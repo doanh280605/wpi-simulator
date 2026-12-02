@@ -1,23 +1,60 @@
-// OSM footprint bases are built by world.js. This file owns their landmark silhouettes.
-// All dimensions beyond the OSM footprint/level tags are visually informed estimates.
+import {BufferGeometry,Float32BufferAttribute} from '../../vendor/three.module.js';
+// Footprint bases and measured eave heights belong to the data pipeline.
+// Roof/addition shapes below follow the viewed WPI references; missing dimensions remain estimates.
 export const historicStyles = {
-  '87658341': {wall:'#a49c8c',roof:'#454849',trim:'#d4c9b3',height:11.6,roofKind:'flat',floorHeight:4.0,windowWidth:1.35,noWindows:true},
-  '87658289': {wall:'#984e3c',roof:'#424747',trim:'#d9cdb5',height:10.3,roofKind:'flat',floorHeight:4.0,windowWidth:1.6},
-  '981021226': {wall:'#8d4a38',roof:'#4b4a45',trim:'#c8b89c',height:14.8,roofKind:'flat',floorHeight:3.7,windowWidth:1.4},
-  '87658306': {wall:'#994e3a',roof:'#4a4a45',trim:'#d4c5ac',height:12.7,roofKind:'flat',floorHeight:4.2,windowWidth:1.55},
-  '87658350': {wall:'#98533f',roof:'#494944',trim:'#cbbb9c',height:14.3,roofKind:'flat',floorHeight:3.6,windowWidth:1.4},
-  '87658344': {wall:'#945b46',roof:'#50514b',trim:'#c9bca3',height:11.9,roofKind:'flat',floorHeight:3.8,windowWidth:1.7},
-  '87658298': {wall:'#855440',roof:'#55544d',trim:'#c6bba5',height:15.6,roofKind:'flat',floorHeight:3.8,windowWidth:1.6},
+  '87658341': {wall:'#a49c8c',roof:'#454849',trim:'#d4c9b3',fallbackHeight:11.6,roofKind:'flat',floorHeight:4.0,windowWidth:1.35,noWindows:true},
+  '87658289': {wall:'#984e3c',roof:'#424747',trim:'#d9cdb5',fallbackHeight:10.3,roofKind:'flat',floorHeight:4.0,windowWidth:1.6},
+  '981021226': {wall:'#8d4a38',roof:'#4b4a45',trim:'#c8b89c',fallbackHeight:14.8,roofKind:'flat',floorHeight:3.7,windowWidth:1.4},
+  '87658306': {wall:'#994e3a',roof:'#4a4a45',trim:'#d4c5ac',fallbackHeight:12.7,roofKind:'flat',floorHeight:4.2,windowWidth:1.55},
+  '87658350': {wall:'#98533f',roof:'#494944',trim:'#cbbb9c',fallbackHeight:14.3,roofKind:'flat',floorHeight:3.6,windowWidth:1.4},
+  '87658344': {wall:'#945b46',roof:'#50514b',trim:'#c9bca3',fallbackHeight:11.9,roofKind:'flat',floorHeight:3.8,windowWidth:1.7},
+  '87658298': {wall:'#855440',roof:'#55544d',trim:'#c6bba5',fallbackHeight:15.6,roofKind:'flat',floorHeight:3.8,windowWidth:1.6},
 };
 
 const A = -0.145;
 const HALF_PI = Math.PI * .5;
+const heightOf=b=>Number.isFinite(b.height)&&b.height>0?b.height:historicStyles[b.id].fallbackHeight;
+const riseOf=(b,fallback)=>Number.isFinite(b.roofHeight)&&b.roofHeight>=0?b.roofHeight:fallback;
 
 // Rotate a facade-local point with exactly the same Y convention as Three.js.
 function frame(b, angle=A) {
   const c=Math.cos(angle), s=Math.sin(angle), g=Number.isFinite(b.ground)?b.ground:0;
   const ring=b.points.map(([x,z])=>[(x-b.x)*c-(z-b.z)*s,(x-b.x)*s+(z-b.z)*c]);
-  return {g,angle,ring,point(u,v){return [b.x+u*c+v*s,b.z-u*s+v*c];}};
+  return {g,h:heightOf(b),measuredRoofSurface:!!b.measuredRoofSurface,angle,ring,point(u,v){return [b.x+u*c+v*s,b.z-u*s+v*c];}};
+}
+function localMesh(ctx,f,points,faces,mat) {
+  const positions=[];
+  for(const face of faces)for(const index of face) {
+    const p=points[index],[x,z]=f.point(p[0],p[2]);positions.push(x,f.g+p[1],z);
+  }
+  const geometry=new BufferGeometry();
+  geometry.setAttribute('position',new Float32BufferAttribute(positions,3));
+  geometry.computeVertexNormals();ctx.add(geometry,mat);
+}
+function mansard(ctx,f,u,y,v,w,d,rise,inset=2.1,mat='slate') {
+  if(f.measuredRoofSurface||rise<=.04)return;
+  const ix=Math.min(inset,w*.46),iz=Math.min(inset,d*.46);
+  const p=[[-w/2,0,-d/2],[w/2,0,-d/2],[w/2,0,d/2],[-w/2,0,d/2],
+    [-w/2+ix,rise,-d/2+iz],[w/2-ix,rise,-d/2+iz],[w/2-ix,rise,d/2-iz],[-w/2+ix,rise,d/2-iz]];
+  const points=p.map(([x,h,z])=>[u+x,y+h,v+z]);
+  localMesh(ctx,f,points,[[0,4,5],[0,5,1],[1,5,6],[1,6,2],[2,6,7],[2,7,3],[3,7,4],[3,4,0],[4,7,6],[4,6,5]],mat);
+}
+function roofClock(ctx,f,u,y,v,r,slope) {
+  // A circular dial lies in the steep roof face, not on a square wall plaque.
+  const up=1/Math.hypot(1,slope),back=-slope*up;
+  const disk=(radius,depth,mat)=>{
+    const p=[[u,y,v+depth]],faces=[];
+    for(let i=0;i<32;i++){const a=i*Math.PI/16;p.push([u+Math.cos(a)*radius,y+Math.sin(a)*radius*up,v+Math.sin(a)*radius*back+depth]);}
+    for(let i=0;i<32;i++)faces.push([0,1+i,1+(i+1)%32]);
+    localMesh(ctx,f,p,faces,mat);
+  };
+  disk(r,.05,'dark');disk(r*.86,.08,'trim');
+  // Simple noon hands; the body and roofing receive the detail budget in this pass.
+  const hand=(width,length)=>{
+    const p=[[-width/2,0],[width/2,0],[width/2,length],[-width/2,length]].map(([x,t])=>[u+x,y+t*up,v+t*back+.11]);
+    localMesh(ctx,f,p,[[0,1,2],[0,2,3]],'dark');
+  };
+  hand(.10,r*.73);hand(.17,r*.46);
 }
 // Intersect a facade-local ray with the actual footprint, including its small setbacks.
 // axis=1 scans v at a fixed u; axis=0 scans u at a fixed v.
@@ -36,6 +73,7 @@ function localBox(ctx,f,u,y,v,w,h,d,mat='trim') {
   const [x,z]=f.point(u,v);ctx.box(x,f.g+y,z,w,h,d,mat,f.angle);
 }
 function localRoof(ctx,f,u,y,v,w,d,h,mat='slate',turn=0) {
+  if(f.measuredRoofSurface||h<=.04)return;
   const [x,z]=f.point(u,v);ctx.roof(x,f.g+y,z,w,d,h,mat,f.angle+turn);
 }
 function localArch(ctx,f,u,y,v,w,h,d,mat='trim',turn=0) {
@@ -53,15 +91,6 @@ function glazedArch(ctx,f,u,y,v,w,h,turn=0) {
   }
   localArch(ctx,f,u,y,v,w,h,.24,'trim',turn);
 }
-function roundPlate(ctx,f,u,y,v,r,mat) {
-  // A 28-strip disk needs only the shared box primitive and makes a round clock
-  // silhouette without adding a new material, helper, texture, or geometry dependency.
-  const [x,z]=f.point(u,v),step=2*r/28;
-  for(let i=0;i<28;i++) {
-    const dy=-r+(i+.5)*step,width=2*Math.sqrt(Math.max(0,r*r-dy*dy));
-    ctx.box(x,f.g+y+dy,z,width,step+.004,.08,mat,f.angle);
-  }
-}
 function bandEdges(ctx,b,y,thickness=.22,mat='trim') {
   const p=b.points,g=Number.isFinite(b.ground)?b.ground:0;
   for(let i=0;i<p.length;i++) {
@@ -76,150 +105,153 @@ function entranceSteps(ctx,f,u,v,width=5) {
 }
 
 function boynton(ctx,b) {
-  const f=frame(b);
-  // Long granite hall, cross-gabled west end, and the projecting southeast clock tower.
-  localRoof(ctx,f,-.5,11.6,-.8,45.7,19.4,6.2);
-  localRoof(ctx,f,-17.1,11.6,-.3,18.7,14.0,5.6,'slate',HALF_PI);
-  localBox(ctx,f,-.5,11.4,-.8,46.3,.35,19.9,'stone');
+  const f=frame(b),h=f.h,rise=riseOf(b,6.2),level=h/11.6;
+  // Viewed front/rear photos show the long steep gable plus the broad west cross-gable.
+  localRoof(ctx,f,-.5,h,-.8,45.7,19.4,rise);
+  localRoof(ctx,f,-17.1,h,-.3,18.7,14.0,rise*.90,'slate',HALF_PI);
+  if(!b.measuredRoofSurface)localBox(ctx,f,-.5,h-.2,-.8,46.3,.35,19.9,'stone');
   for(const side of [-1,1]) {
     for(let i=0;i<10;i++) {
       const u=-20+i*4.4;
       if(side>0 && u>11.2 && u<18.5)continue;
       const v=facadeHit(f,u,side);
       if(v===null)continue;
-      glazedArch(ctx,f,u,3.65,v,1.45,3.15);
-      glazedArch(ctx,f,u,7.95,v,1.45,3.15);
-      localBox(ctx,f,u,2.0,v,1.8,.18,.42,'stone');
-      localBox(ctx,f,u,6.3,v,1.8,.18,.42,'stone');
+      // The viewed lower two storeys have rectangular sashes; the Gothic arch is at roof level.
+      for(const y of [3.65,7.95]) {
+        localBox(ctx,f,u,y*level,v,1.35,3.05*level,.13,'glass');
+        localBox(ctx,f,u,(y-1.64)*level,v,1.8,.18,.42,'stone');
+      }
     }
   }
   for(const side of [-1,1])for(const v of [-5.5,-1.3,2.9]) {
-    const u=facadeHit(f,v,side,0);
-    if(u===null)continue;
-    glazedArch(ctx,f,u,3.65,v,1.35,3.0,HALF_PI);
-    glazedArch(ctx,f,u,7.95,v,1.35,3.0,HALF_PI);
+    const u=facadeHit(f,v,side,0);if(u===null)continue;
+    const [x,z]=f.point(u,v);
+    for(const y of [3.65,7.95])ctx.box(x,f.g+y*level,z,.13,3.0*level,1.35,'glass',f.angle);
   }
-  // Roof dormers break the silhouette instead of adding surface texture.
-  for(const u of [-15,-7,1,8])for(const v of [-6.6,6.3]) {
-    localBox(ctx,f,u,13.4,v,2.5,2.7,2.8,'stone');
-    localRoof(ctx,f,u,14.75,v,3.2,3.6,1.7,'slate',HALF_PI);
-    glazedArch(ctx,f,u,13.5,v+(v<0?-1.56:1.56),1.0,1.8);
+  // The point-cloud surface owns all roof/dormer/tower massing when supplied.
+  // Attaching a clock to the measured tower face is deferred with the detail pass.
+  if(b.measuredRoofSurface)return;
+  // Front gabled stone dormers and rear small pale dormers differ in the actual photographs.
+  for(const u of [-12,-5,2,8]) {
+    const v=7.25;
+    localBox(ctx,f,u,h+rise*.28,v,3.25,rise*.56,2.8,'stone');
+    localRoof(ctx,f,u,h+rise*.56,v,3.5,3.8,rise*.34,'stone',HALF_PI);
+    glazedArch(ctx,f,u,h+rise*.30,v+1.55,1.65,Math.max(1.5,rise*.52));
   }
-  // OSM tower notch: x≈68.5, z≈67, offset from the hall's bounding-box center.
+  for(const u of [-16,-9,-2,5,12]) {
+    localBox(ctx,f,u,h+rise*.24,-7.2,2.2,rise*.48,2.7,'trim');
+    localRoof(ctx,f,u,h+rise*.48,-7.2,2.5,3.1,rise*.16,'slate',HALF_PI);
+    localBox(ctx,f,u,h+rise*.24,-8.7,1.25,Math.max(1.3,rise*.37),.13,'glass');
+  }
+  // Granite tower supports a steep square slate roof; its clock sits in that roof face.
   const towerU=14.9,towerV=7.2;
-  localBox(ctx,f,towerU,11.55,towerV,6.8,23.1,6.8,'stone');
-  for(const y of [4.1,11.4,18.1,23.0])localBox(ctx,f,towerU,y,towerV,7.2,.3,7.2,'trim');
-  glazedArch(ctx,f,towerU,3.0,towerV+3.60,3.4,4.9);
-  glazedArch(ctx,f,towerU,10.6,towerV+3.60,2.1,4.1);
-  glazedArch(ctx,f,towerU,16.5,towerV+3.60,1.7,3.0);
-  // A clock readable at a player's normal approach distance; hands show noon.
-  roundPlate(ctx,f,towerU,20.65,towerV+3.56,1.28,'dark');
-  roundPlate(ctx,f,towerU,20.65,towerV+3.66,1.12,'trim');
-  for(let i=0;i<12;i++) {
-    const angle=i*Math.PI/6;
-    localBox(ctx,f,towerU+Math.sin(angle)*.93,20.65+Math.cos(angle)*.93,towerV+3.75,.09,.12,.06,'dark');
-  }
-  localBox(ctx,f,towerU,21.05,towerV+3.80,.10,1.04,.06,'dark');
-  localBox(ctx,f,towerU,20.92,towerV+3.83,.16,.69,.06,'dark');
-  const [tx,tz]=f.point(towerU,towerV);
-  ctx.cylinder(tx,f.g+27.0,tz,.6,5.0,8,'slate',4);
-  localBox(ctx,f,towerU,31.7,towerV,.12,2.0,.12,'dark');
-  // Chimneys on the granite hall's ridge.
-  for(const u of [-20,-10,5])localBox(ctx,f,u,17.3,-1.2,1.15,2.5,1.65,'stone');
+  const towerBody=Number.isFinite(b.towerHeight)?b.towerHeight:h*1.77;
+  const towerRise=Number.isFinite(b.towerRoofHeight)?b.towerRoofHeight:7.5;
+  localBox(ctx,f,towerU,towerBody/2,towerV,6.8,towerBody,6.8,'stone');
+  for(const y of [h*.35,h*.98,towerBody-.15])localBox(ctx,f,towerU,y,towerV,7.2,.3,7.2,'trim');
+  glazedArch(ctx,f,towerU,2.9,towerV+3.60,3.4,4.9);
+  for(const du of [-1.8,0,1.8])glazedArch(ctx,f,towerU+du,towerBody-3.0,towerV+3.60,1.1,3.5);
+  mansard(ctx,f,towerU,towerBody,towerV,7.7,7.7,towerRise,3.5);
+  const clockY=towerBody+towerRise*.39;
+  const clockV=towerV+3.85-3.5*.39;
+  roofClock(ctx,f,towerU,clockY,clockV,1.33,3.5/towerRise);
+  localBox(ctx,f,towerU,towerBody+towerRise+1.0,towerV,.10,2.0,.10,'dark');
+  for(const u of [-20,-10,5])localBox(ctx,f,u,h+rise*.92,-1.2,1.15,2.2,1.65,'stone');
   entranceSteps(ctx,f,towerU,towerV+4.4,5.4);
 }
 
 function washburn(ctx,b) {
-  const f=frame(b);
-  // The historic shop has a mansard-like slate cap, dormers and an arm-and-hammer tower.
-  localBox(ctx,f,8.9,11.2,2.0,15.7,1.8,64.0,'slate');
-  localRoof(ctx,f,8.9,12.0,2.0,64,15.7,2.5,'slate',HALF_PI);
-  localBox(ctx,f,-4.2,11.2,-20.4,34,1.8,20,'slate');
-  localRoof(ctx,f,-4.2,12,-20.4,34,20,2.6);
+  const f=frame(b),h=f.h,rise=riseOf(b,4.4);
+  // Viewed west facade: two brick storeys, a steep mansard with a flat upper deck,
+  // and a lower flat-roofed west extension. Do not cover that extension with a giant gable.
+  mansard(ctx,f,9.1,h,.5,14.7,66.3,rise,2.2);
+  bandEdges(ctx,b,h-.1,.3);
+  if(b.measuredRoofSurface)return;
   for(let i=0;i<6;i++) {
-    const v=-24+i*10;
-    localBox(ctx,f,16.7,12,v,2.3,2.6,2.4,'brick');
-    localRoof(ctx,f,16.7,13.3,v,2.8,3.1,1.6,'slate');
-    glazedArch(ctx,f,17.93,12.0,v,1.2,1.9,HALF_PI);
+    const v=-26+i*10;
+    localBox(ctx,f,14.65,h+rise*.43,v,2.2,rise*.76,2.2,'trim');
+    localRoof(ctx,f,14.65,h+rise*.81,v,2.4,2.6,.65,'trim');
+    const [x,z]=f.point(15.9,v);
+    ctx.box(x,f.g+h+rise*.43,z,.13,Math.max(1.4,rise*.60),1.15,'glass',f.angle);
   }
-  const u=17.0,v=7.3,[tx,tz]=f.point(u,v);
-  ctx.cylinder(tx,f.g+15.8,tz,3.2,3.2,11.0,'brick',8);
-  ctx.cylinder(tx,f.g+21.6,tz,3.7,3.7,.5,'trim',8);
-  ctx.cylinder(tx,f.g+24.0,tz,1.0,4.0,4.4,'slate',8);
-  ctx.cylinder(tx,f.g+27.0,tz,.03,1.1,2.0,'slate',8);
-  // Small geometry interpretation of the documented arm-and-hammer weathervane.
-  ctx.box(tx,f.g+29,tz,.11,3.0,.11,'dark');
-  ctx.box(tx+.65,f.g+29.7,tz,1.6,.15,.15,'dark');
-  ctx.box(tx+1.3,f.g+30.05,tz,.18,.8,.18,'dark');
-  ctx.box(tx+1.35,f.g+30.5,tz,.68,.25,.26,'dark');
-  for(const y of [15.5,19.1])glazedArch(ctx,f,u,y,v+3.28,1.3,2.2);
-  glazedArch(ctx,f,u,2.6,v+3.65,3.2,4.5);
-  bandEdges(ctx,b,10.25,.3);
+  // Octagonal tower follows the projecting bay, rather than a new rectangular wing.
+  const u=17.0,v=8.3,[tx,tz]=f.point(u,v);
+  const towerBase=h+rise*.6,towerBody=Number.isFinite(b.towerHeight)?b.towerHeight:h+rise+5.4;
+  ctx.cylinder(tx,f.g+(towerBase+towerBody)/2,tz,3.2,3.2,towerBody-towerBase,'brick',8);
+  ctx.cylinder(tx,f.g+towerBody+.15,tz,3.7,3.7,.3,'trim',8);
+  ctx.cylinder(tx,f.g+towerBody+2.3,tz,.8,3.8,4.3,'slate',8);
+  ctx.cylinder(tx,f.g+towerBody+5.0,tz,.03,.85,1.4,'slate',8);
+  ctx.box(tx,f.g+towerBody+6.8,tz,.11,2.2,.11,'dark');
+  ctx.box(tx+.65,f.g+towerBody+7.35,tz,1.6,.15,.15,'dark');
+  ctx.box(tx+1.3,f.g+towerBody+7.65,tz,.18,.65,.18,'dark');
+  ctx.box(tx+1.35,f.g+towerBody+8.1,tz,.68,.25,.26,'dark');
+  glazedArch(ctx,f,u,towerBody-2.1,v+3.3,1.3,2.2);
 }
 
 function salisbury(ctx,b) {
-  const f=frame(b);
-  // Four-storey granite-and-brick laboratory. Roof divided along the two original wings.
-  localRoof(ctx,f,8.5,14.8,0,53,20.5,3.0,'slate',HALF_PI);
-  localRoof(ctx,f,-10,14.8,-5,29,28,3.3);
+  const h=heightOf(b);
+  // The actual whole-building WPI photograph shows a flat parapet on both wings.
+  // The previous pitched roofs and invented dormers were unsupported and are removed.
   bandEdges(ctx,b,2.0,.45,'stone');
-  bandEdges(ctx,b,10.9,.19,'trim');
-  bandEdges(ctx,b,14.65,.42,'trim');
-  // Broad arched portal at the west-wing approach.
-  glazedArch(ctx,f,-21.4,3.0,-.8,3.6,5.1,HALF_PI);
-  localBox(ctx,f,-21.5,6.2,-.8,.48,.7,5.4,'trim');
-  for(const u of [-13,-4,6]) {
-    localBox(ctx,f,u,16.0,-12.5,2.9,2.0,2.7,'brick');
-    localRoof(ctx,f,u,17,-12.5,3.4,3.2,1.6,'slate',HALF_PI);
-  }
+  bandEdges(ctx,b,h*.74,.19,'trim');
+  bandEdges(ctx,b,h-.12,.42,'brick');
+  const f=frame(b),u=facadeHit(f,-.8,-1,0);
+  if(u!==null)glazedArch(ctx,f,u,3.0,-.8,3.6,5.1,HALF_PI);
 }
 
 function atwaterKent(ctx,b) {
+  const f=frame(b,-.499),h=f.h;
   bandEdges(ctx,b,1.0,.5,'stone');
-  bandEdges(ctx,b,8.3,.22);
-  bandEdges(ctx,b,12.65,.4);
-  // The plan's south facade runs diagonally; its portal is set square to that facade.
-  const f=frame(b,-.499);
-  glazedArch(ctx,f,7.5,3.1,19.4,4.7,5.5);
-  localBox(ctx,f,7.5,6.5,19.4,6.2,.65,.7,'trim');
-  localBox(ctx,f,7.5,10.0,19.0,4.5,4.0,.9,'brick');
-  glazedArch(ctx,f,7.5,10.1,19.55,2.5,3.5);
-  // Glass-and-metal circulation bay paired with the historical masonry volume.
-  localBox(ctx,f,-18.0,5.7,2.6,5.3,11.4,7.0,'glass');
-  for(let k=0;k<4;k++)localBox(ctx,f,-18.0,2.8+k*2.8,6.17,5.5,.16,.18,'dark');
-  localBox(ctx,f,-18.0,11.7,2.6,6.4,.38,7.8,'trim');
+  bandEdges(ctx,b,h-.12,.3,'brick');
+  // Viewed entry addition: large flat brick mass, a tall recess, and a full-height
+  // glazed side wall. Earlier small glass box was inside the footprint and in the wrong place.
+  const front=facadeHit(f,3,1);
+  if(front!==null) {
+    glazedArch(ctx,f,3,h*.43,front,4.8,h*.77);
+    localBox(ctx,f,-.3,h*.87,front,29,.8,.14,'glass');
+  }
+  const side=-20.03;
+  localBox(ctx,f,side,h*.49,11.5,.16,h*.96,28,'glass');
+  for(const v of [-1.5,4.0,9.5,15.0,20.5,25.0])localBox(ctx,f,side-.05,h*.49,v,.22,h*.98,.14,'dark');
+  for(const y of [h*.28,h*.55,h*.79])localBox(ctx,f,side-.05,y,11.5,.22,.14,28,'dark');
+  // Older-wing roof elevations require separate measured parts; do not invent new masses.
 }
 
 function stratton(ctx,b) {
-  const f=frame(b);
+  const f=frame(b),h=f.h;
   bandEdges(ctx,b,2.35,.42,'stone');
-  bandEdges(ctx,b,14.1,.4);
-  localRoof(ctx,f,0,14.3,.4,39,17.5,2.3,'slate',HALF_PI);
-  // Completed 2024: copper-clad four-storey circulation link on the west side.
-  localBox(ctx,f,-10.5,7.3,-9.2,5.0,14.6,6.5,'copper');
-  localBox(ctx,f,-13.12,7.0,-9.2,.24,12.8,4.9,'glass');
-  localBox(ctx,f,-10.5,7.0,-12.58,4.25,12.8,.22,'glass');
-  localBox(ctx,f,-10.5,14.8,-9.2,5.7,.40,7.2,'copper');
-  for(let i=1;i<4;i++)localBox(ctx,f,-10.5,i*3.65,-12.75,4.5,.16,.20,'dark');
-  glazedArch(ctx,f,1.2,3.2,19.1,3.0,4.2);
+  bandEdges(ctx,b,h-.15,.4,'brick');
+  // The 2024/2025 photographs show the copper/glass connection in the NORTHWEST
+  // notch between Stratton and the lower Project Center, not beside Stratton's west wall.
+  const u=-6.2,v=-18.25,linkHeight=h+.8,copper='#b77950';
+  localBox(ctx,f,u,linkHeight/2,v,4.5,linkHeight,7.25,copper);
+  localBox(ctx,f,-8.58,h*.46,v,.18,h*.85,6.4,'glass');
+  localBox(ctx,f,-8.70,h*.26,v,.14,.20,6.5,'dark');
+  localBox(ctx,f,-8.70,h*.66,v,.14,.20,6.5,'dark');
+  localBox(ctx,f,u,linkHeight+.15,v,4.8,.30,7.55,copper);
+  // The low connector bay steps down to the neighboring historic Project Center.
+  localBox(ctx,f,u,h*.45,-22.9,4.5,h*.90,2.1,copper);
+  localBox(ctx,f,u,h*.39,-24.03,3.9,h*.66,.16,'glass');
 }
 
 function olin(ctx,b) {
-  const f=frame(b);
-  bandEdges(ctx,b,11.9,.45);
-  // Restrained post-war laboratory volume: horizontal cap, long rows of windows.
-  localBox(ctx,f,-7.7,4.8,18,1.15,9.6,15.0,'trim');
-  localBox(ctx,f,7.7,4.8,18,1.15,9.6,15.0,'trim');
-  localBox(ctx,f,0,2.0,28.0,9.2,3.4,.3,'glass');
-  localBox(ctx,f,0,4.05,30.1,13.0,.45,5.0,'trim');
-  localBox(ctx,f,-5.4,2.0,31.7,.20,4.0,.20,'dark');
-  localBox(ctx,f,5.4,2.0,31.7,.20,4.0,.20,'dark');
-  localBox(ctx,f,0,12.55,-16,8.0,1.3,10.0,'dark');
+  const f=frame(b),h=f.h,rise=riseOf(b,3.3);
+  // Actual WPI image: Georgian brick hall, pitched roof and a central brick pediment.
+  // Remove the invented modern canopy, full-height pale piers and roof plant box.
+  mansard(ctx,f,-.1,h,.1,21.7,66.6,rise,9.6);
+  const entryV=4.5,front=facadeHit(f,entryV,-1,0);
+  if(front!==null) {
+    localRoof(ctx,f,-.1,h,entryV,22.5,23,rise,'slate');
+    localRoof(ctx,f,front-.05,h,entryV,.28,23,rise,'brick');
+    glazedArch(ctx,f,front-.2,2.8,entryV,3.0,4.3,HALF_PI);
+  }
+  bandEdges(ctx,b,h-.1,.32,'trim');
 }
 
 function goddard(ctx,b) {
-  bandEdges(ctx,b,15.6,.42);
-  // Mid-century vertical pale panels distinguish Goddard from the Victorian halls.
+  const h=heightOf(b);
+  // Preserve its real flat-roofed 1965 mass and measured height. No Gothic additions.
+  bandEdges(ctx,b,h-.12,.42);
   const p=b.points,g=Number.isFinite(b.ground)?b.ground:0;
   for(let i=0;i<p.length;i++) {
     const a=p[i],e=p[(i+1)%p.length],dx=e[0]-a[0],dz=e[1]-a[1],len=Math.hypot(dx,dz);
@@ -227,12 +259,9 @@ function goddard(ctx,b) {
     const count=Math.max(1,Math.floor(len/6.2));
     for(let j=1;j<count;j++) {
       const t=j/count;
-      ctx.box(a[0]+dx*t,g+8.1,a[1]+dz*t,.72,14.4,.38,'trim',-Math.atan2(dz,dx));
+      ctx.box(a[0]+dx*t,g+h*.52,a[1]+dz*t,.72,h*.92,.38,'trim',-Math.atan2(dz,dx));
     }
   }
-  const f=frame(b,.59);
-  localBox(ctx,f,-8.5,2.0,19.5,9.5,3.6,.3,'glass');
-  localBox(ctx,f,-8.5,4.2,20.8,11.0,.42,3.2,'trim');
 }
 
 const decorators={

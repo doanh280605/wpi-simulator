@@ -1,4 +1,4 @@
-# Boynton Hill
+# WPI Simulator
 
 An unofficial desktop WPI campus simulator in autumn. Walk and ride bikes around 21 named campus landmarks, with real OpenStreetMap footprints, paths, and USGS terrain. Invite friends into a small WebRTC room, wave, and chat. Buildings are exterior-only.
 
@@ -15,7 +15,7 @@ Open **Boynton-Hill.html** in a current desktop browser. This single file includ
 - M: map and building search
 - P: friend rooms and text chat, also available under Settings → Online
 
-The loading screen is an unbranded blue-to-lavender gradient with a progress line. When loading finishes, the live campus view shows only Play. During play the HUD contains the circular upper-left minimap, current place, noon clock, settings button and required map attribution. Controls live inside Settings; no movement guide or interaction hints cover the scene.
+The loading screen shows WPI Simulator over a blue-to-lavender gradient with a progress line. When loading finishes, the live campus view shows the title and Play. During play the HUD contains the circular upper-left minimap, current place, live Worcester clock, settings button and required map attribution. Controls live inside Settings; no movement guide or interaction hints cover the scene.
 
 ## Hosting
 
@@ -44,15 +44,19 @@ node tools/make_qa.mjs
 
 The build produces hashed static assets, a compressed data copy, and the self-contained playable HTML. `labs/qa.html` is a local-only browser QA harness, excluded from deployment. It checks real game initialization, mounting/parking, safe landmark approaches, frame cadence, console errors, and live room state/chat/wave exchange.
 
-Map and elevation scripts bake source inputs from `data/osm.xml` and `data/exportImage.tiff` to `data/world.json` and `data/terrain.json`. Runtime never calls map or elevation APIs. Source data is a 2026-12-02 snapshot. Reacquire raw source inputs before rebaking if they are absent.
+Map and measurement scripts bake OSM XML, the MassGIS DEM, and classified USGS survey returns to `data/world.json` and `data/terrain.json`. See `research/README.md` for reproducible acquisition commands. Runtime never calls map or elevation APIs. Source data is a 2026-12-02 snapshot. Reacquire raw source inputs before rebaking if they are absent.
 
 ## Data and credits
 
 - © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Data API bbox: `-71.814,42.271,-71.802,42.2795`. Derived geometry is in `data/world.json`.
-- [USGS 3DEP](https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer), public domain. Offline 160×128 float elevation export, bilinear sampling and level building pads.
+- [USGS/MassGIS LiDAR](https://www.mass.gov/info-details/massgis-data-lidar-terrain-data): 14,035,575 local returns from the spring-2021 survey; 480×456 bare-earth elevation grid, measured roof surfaces and explicit construction exclusions.
+- [MassGIS 2025 imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery): 324 local aerial tiles for plan and roof checking.
+- [Reference library](research/README.md): 500 image files / 470 unique photos, source provenance, audits, and the requested [Harvard source review](research/harvard-review.md).
 - [WPI campus directory](https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf) for campus layout and real building names.
 - [Boynton Hall photo reference](https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg), viewed for architecture only; no photograph is imported into the game.
 - Three.js and PeerJS: MIT licenses included in `vendor/` and the static export.
 - Original low-poly models, tree geometry and authored walk keyframes. Original character pose data is provided under CC0.
 
-This is a stylized prototype, not a surveyed architectural reconstruction or an official WPI product. Measured OSM geometry is distinguished from estimated building heights and simplified architectural details. See `DESIGN.md` and `QA.md`.
+The source repository is https://github.com/doanh280605/wpi-simulator .
+
+This is a stylized prototype, not a surveyed architectural reconstruction or an official WPI product. Measured roofs and OSM geometry are distinguished from photo-derived massing and simplified architectural details. See `DESIGN.md` and `QA.md`.

@@ -42,12 +42,18 @@ Walk, sprint, ride and park bicycles, see building names and a campus map, custo
 
 ## Delivery
 
-Desktop keyboard and mouse first; no phone controls in this version. Free static hosting: Sites was allocated owner-private, but outbound Git access was blocked. Verified temporary Netlify Drop deployment is recorded in HOSTING.json; its owner must claim it for durable hosting. Plain ES modules, pinned locally vendored Three.js 0.180.0 and PeerJS 1.5.5. A hashed static export, portable to other static hosts. No subscription or purchased service.
+Desktop keyboard and mouse first; no phone controls in this version. Free static hosting: Sites was allocated owner-private, but outbound Git access was blocked. The user claimed the Netlify project; its public deployment is recorded in HOSTING.json. Plain ES modules, pinned locally vendored Three.js 0.180.0 and PeerJS 1.5.5. A hashed static export, portable to other static hosts. No subscription or purchased service.
 
 ## Interface revision
 
-User requested a plain unbranded gradient loading screen and progress bar, a live scene with Play as its sole menu button, a circular minimap in the upper-left corner, removal of the branded header/control hints, and continuous mouse-look without dragging. Implement those interface changes while preserving the current campus geometry, rendering, foliage, light and colors. Controls are accessible in a compact settings panel; entering Play requests pointer lock and normal mouse movement works if lock is unavailable.
+User requested a plain unbranded gradient loading screen and progress bar, a live scene with Play as its sole menu button, a circular minimap in the upper-left corner, removal of the branded header/control hints, and continuous mouse-look without dragging. This earlier interface request is superseded below for title and real-time lighting. Controls are accessible in a compact settings panel; entering Play requests pointer lock and normal mouse movement works if lock is unavailable.
 
 ## Data and verification
 
 OSM API geometry downloaded 2026-12-02, ODbL, credited visibly. Heights without measurements are estimates, documented in metadata. Terrain is sourced from USGS 3DEP if available; any fallback is explicitly marked as approximate. Photos are reference-only, never imported into the game. QA and limitations are recorded in QA.md.
+
+## Current source and time revision
+
+The user restored the name **WPI Simulator** on the loader and Play screen. Keep Play as the sole menu button and retain the clean circular-minimap game HUD. The clock now follows actual Worcester time (`America/New_York`, including DST), with the sun and sky following the actual date/time. This supersedes fixed noon lighting; autumn foliage remains the chosen art direction.
+
+Prioritize current building correctness and source collection before facade detail/tuning. Use local USGS LiDAR, 2025 MassGIS aerial imagery, OSM and university/architect photos. Review Harvard Simulator as a technical reference for acquisition, movement and camera behavior. Preserve source dates and confidence, and do not treat old LiDAR as evidence for later construction. Push source and reproducible acquisition tools to the user-created `doanh280605/wpi-simulator` repository.

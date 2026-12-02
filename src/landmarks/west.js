@@ -1,13 +1,20 @@
-// Additional silhouettes over the real OSM footprints. Dimensions are metres.
-// Source notes and all inferred dimensions: labs/west-research.md.
+// Photo-checked massing over real footprints. Dimensions are metres.
+// Measured eaves/ridges always win over the fallback values in this module.
+// Source notes and unresolved dimensions: labs/west-research.md.
 export const westStyles = {
   '152166125': { wall: '#a18b70', roof: '#45494a', trim: '#d0bd9b', height: 8.4, roofKind: 'flat', floorHeight: 3.7, windowWidth: 1.1 },
   '87658314': { wall: '#925546', roof: '#42494a', trim: '#d9c8ab', height: 8.4, roofKind: 'flat', floorHeight: 3.8, windowWidth: 1.6 },
-  '87658299': { wall: '#985646', roof: '#585851', trim: '#d0c5ad', height: 10, roofKind: 'flat', floorHeight: 4.5, windowWidth: 2.6 },
+  '87658299': { wall: '#985646', roof: '#585851', trim: '#d0c5ad', height: 10, roofKind: 'flat', floorHeight: 4.5, windowWidth: 2.6, noWindows: true },
   '152166085': { wall: '#934c3e', roof: '#575d58', trim: '#c8c2af', height: 16, roofKind: 'flat', floorHeight: 4.5, windowWidth: 2.4 },
-  '87658294': { wall: '#905543', roof: '#565a56', trim: '#c2b79e', height: 12.5, roofKind: 'flat', floorHeight: 5, windowWidth: 1.5 },
+  '87658294': { wall: '#905543', roof: '#565a56', trim: '#c2b79e', height: 12.5, roofKind: 'flat', floorHeight: 5, windowWidth: 1.5, noWindows: true },
   '87658333': { wall: '#874536', roof: '#444b4a', trim: '#d1c2a5', height: 12, roofKind: 'flat', floorHeight: 4.4, windowWidth: 1.3 },
 };
+
+function metrics(b, fallbackHeight, fallbackRoof = 0) {
+  const h = Number.isFinite(b.height) && b.height > 0 ? b.height : fallbackHeight;
+  const r = Number.isFinite(b.roofHeight) ? Math.max(0, b.roofHeight) : fallbackRoof;
+  return { h, r, top: h + r, measuredRoof: Boolean(b.measuredRoofSurface) };
+}
 
 // A local coordinate frame keeps roofs, bays and facade strips aligned with campus.
 function frame(ctx, b, angle = -0.154) {
@@ -35,112 +42,117 @@ function frame(ctx, b, angle = -0.154) {
 
 function higginsHouse(ctx, b) {
   const f = frame(ctx, b, -0.542);
-  // Intersecting low wings, steep slate gables and an asymmetrical stone tower.
-  f.roof(-7, 8.4, -2, 25, 10.7, 5, 'slate');
-  f.roof(6, 8.4, -7, 16.5, 10, 4.5, 'slate', Math.PI / 2);
-  f.box(2.2, 10.8, -4.8, 8, 5.6, 8, 'stone');
-  f.box(2.2, 13.5, -4.8, 8.7, 0.6, 8.7, 'stone');
-  for (const x of [-1.3, 2.2, 5.7]) {
-    f.box(x, 14.15, -8.3, 1.7, 1, 1.2, 'stone');
-    f.box(x, 14.15, -1.3, 1.7, 1, 1.2, 'stone');
+  const { h, r, top, measuredRoof } = metrics(b, 8.4, 4.5);
+  if (!measuredRoof && r > .05) {
+    // Four actual footprint wings replace the earlier two oversized roof blocks.
+    f.roof(-.5, h, -6.8, 21.7, 8.3, r, 'slate');
+    f.roof(2.1, h, 6.3, 20, 10.9, r, 'slate', Math.PI / 2);
+    f.roof(-15.3, h, .8, 13.1, 8.2, r * .88, 'slate');
+    f.roof(7.9, h, -15.5, 13.5, 9.5, r, 'slate', Math.PI / 2);
   }
-  for (const z of [-4.8]) {
-    f.box(-1.3, 14.15, z, 1.2, 1, 1.7, 'stone');
-    f.box(5.7, 14.15, z, 1.2, 1, 1.7, 'stone');
+  // The stone entry tower is at the north outline's projecting turret, not the
+  // middle of the courtyard. Its top stays inside the inherited measured ridge.
+  if (!measuredRoof && r > .4) {
+    const tt = top - .35;
+    f.box(-5.1, (h + tt) / 2, -10.1, 5.3, Math.max(.05, tt - h), 6.4, 'stone');
+    f.box(-5.1, tt - .23, -10.1, 5.7, .46, 6.8, 'stone');
+    for (const x of [-7.4, -5.1, -2.8]) {
+      f.box(x, tt + .16, -13.15, 1.1, .32, .8, 'stone');
+      f.box(x, tt + .16, -7.05, 1.1, .32, .8, 'stone');
+    }
   }
-  // Timber is represented at the scale at which it reads from a footpath.
-  for (const x of [-16.7, -11.8, -7, -2.2]) {
-    f.box(x, 7.3, 3.5, 0.27, 2.2, 0.15, 'wood');
-  }
-  f.box(-9.5, 6.25, 3.5, 19, 0.3, 0.2, 'wood');
-  for (const x of [-12.8, 10.4]) {
-    f.box(x, 11.5, -3, 1.45, 5.7, 1.5, 'stone');
-    f.box(x, 14.4, -3, 1.9, 0.5, 1.9, 'stone');
-  }
-  f.arch(-7, 2.6, 4.15, 2.9, 4.3, 0.25, 'stone');
+  // Retain only the large half-timber band apparent in the viewed facade.
+  f.box(-15.4, h * .64, 4.7, 12.4, .24, .18, 'wood');
+  for (const x of [-20.7, -17.2, -13.7, -10.2]) f.box(x, h * .76, 4.7, .24, h * .25, .18, 'wood');
 }
 
 function bartlett(ctx, b) {
   const f = frame(ctx, b);
-  // Traditional brick/roof massing with the large glazed Quad-facing wall.
-  f.roof(0, 8.4, 0, 38, 21.5, 5.4, 'slate', Math.PI / 2);
-  f.box(-10.5, 4.3, 0, 0.2, 6.7, 22.5, 'glass');
-  for (let z = -10.5; z <= 10.5; z += 3.5) {
-    f.box(-10.7, 4.3, z, 0.3, 7, 0.2, 'trim');
+  const { h, r, measuredRoof } = metrics(b, 8.4, 4.7);
+  if (!measuredRoof && r > .05) {
+    // WPI's front photograph shows twin WEST-facing gables flanking the entry.
+    f.roof(0, h, -12.4, 20.7, 15.8, r, 'slate');
+    f.roof(0, h, 12.4, 20.7, 15.8, r, 'slate');
+    f.roof(2, h, 0, 11, 13.5, r * .72, 'slate', Math.PI / 2);
   }
-  f.box(-10.7, 4.35, 0, 0.3, 0.22, 23, 'trim');
-  f.box(0, 4.1, 19.5, 6.4, 0.7, 4.5, 'trim');
-  f.box(-2.6, 2, 20.2, 0.45, 4, 0.45, 'trim');
-  f.box(2.6, 2, 20.2, 0.45, 4, 0.45, 'trim');
-  for (let i = 0; i < 3; i++) {
-    f.box(0, 0.14 + i * 0.16, 22 - i * 0.45, 7, 0.25, 1.8, 'trim');
-  }
+  f.box(-6.45, h * .47, 0, .2, h * .88, 9.4, 'glass');
+  f.box(-8, h * .48, 0, 3.3, .38, 9.8, 'trim');
+  for (const z of [-4.65, 4.65]) f.box(-9.4, h * .24, z, .45, h * .48, .45, 'trim');
 }
 
 function innovation(ctx, b) {
   const f = frame(ctx, b);
-  // Messenger Hall is a separate overlapping OSM footprint. Do not duplicate it.
-  f.box(19, 4.7, 1.6, 0.25, 8.5, 30.5, 'glass');
-  for (let z = -12; z < 17; z += 4.8) {
-    f.box(19.2, 4.7, z, 0.45, 9, 0.25, 'trim');
+  const { h } = metrics(b, 10);
+  // Gensler's views show the exposed low pavilion is glazed to both corners.
+  // Messenger's separately measured upper footprint must start at minHeight,
+  // handled by the shared building renderer; never add a second tower here.
+  f.box(21.82, h * .49, 3.7, .2, h * .96, 32.8, 'glass');
+  f.box(6.6, h * .49, 20.36, 30.4, h * .96, .2, 'glass');
+  for (let z = -11.7; z <= 19; z += 3.85) f.box(21.96, h * .49, z, .16, h * .97, .12, 'dark');
+  for (let x = -7.9; x <= 21.4; x += 3.7) f.box(x, h * .49, 20.5, .12, h * .97, .16, 'dark');
+  for (const y of [h * .09, h * .51, h * .95]) {
+    f.box(21.96, y, 3.7, .16, .13, 32.8, 'dark');
+    f.box(6.6, y, 20.5, 30.4, .13, .16, 'dark');
   }
-  f.box(2, 9.65, 18.4, 36, 0.4, 2.5, 'trim');
-  f.box(2, 5, 17.15, 35.5, 8.8, 0.2, 'glass');
-  for (let x = -14; x <= 18; x += 4) {
-    f.box(x, 5, 17.35, 0.25, 9, 0.4, 'trim');
-  }
-  f.box(2, 4.9, 17.35, 35.7, 0.2, 0.4, 'trim');
-  f.box(19.1, 4.9, 1.5, 0.4, 0.2, 31.5, 'trim');
 }
 
 function recreation(ctx, b) {
+  const { h } = metrics(b, 16);
   // The long field-facing facade follows the actual diagonal OSM boundary.
   const facade = { ...b, x: -237.6, z: -23.3 };
   const f = frame(ctx, facade, 0.947);
-  f.box(0, 8.9, 0, 72.7, 10.3, 0.35, 'glass');
-  f.box(0, 14.4, 0, 77, 0.6, 4.1, 'trim');
-  f.box(0, 3.6, 0, 74, 0.55, 0.7, 'trim');
-  f.box(0, 8.4, 0, 73, 0.4, 0.6, 'trim');
+  f.box(0, h * .56, 0, 72.7, h * .64, .3, 'glass');
+  f.box(0, h - .25, 0, 77, .5, 3.8, 'trim');
+  f.box(0, h * .23, 0, 74, .4, .5, 'trim');
+  f.box(0, h * .53, 0, 73, .3, .5, 'trim');
   for (let x = -35; x <= 35; x += 5.8) {
-    f.box(x, 8.7, -0.1, 0.38, 11.2, 0.6, 'trim');
+    f.box(x, h * .55, -.1, .3, h * .7, .5, 'trim');
   }
   const e = frame(ctx, b);
-  e.box(24.1, 6.7, -19, 0.3, 10.8, 21, 'glass');
-  e.box(26.8, 13, -19, 7.2, 0.5, 23.5, 'trim');
+  // Quad-facing photo: broad south glazed pavilion, lower brick/window middle,
+  // and projecting glass entrance at the north end. Roof edges are separate.
+  e.box(32.55, h * .52, 24, .25, h * .92, 25.7, 'glass');
+  e.box(32.2, h - .2, 24, 4.7, .4, 28.5, 'trim');
+  e.box(30, h * .43, -.8, .25, h * .72, 22, 'glass');
+  e.box(30.1, h * .5, -.8, .3, h * .17, 22.2, 'brick');
+  e.box(39.25, h * .51, -18.5, .25, h * .93, 11.8, 'glass');
+  e.box(38.5, h - .2, -18.5, 9.5, .4, 15, 'trim');
 }
 
 function harrington(ctx, b) {
   const f = frame(ctx, b);
-  f.box(-2, 12.9, -3, 59, 0.8, 33, 'trim');
-  // High auditorium glazing, light roof edge and a low entrance canopy.
-  f.box(-1, 10.2, 21.25, 48, 2.4, 0.2, 'glass');
-  for (let x = -23; x <= 22; x += 5.5) {
-    f.box(x, 10.3, 21.4, 0.3, 3.1, 0.3, 'trim');
+  const { h, r, top, measuredRoof } = metrics(b, 12.5, 3.4);
+  if (!measuredRoof && r > .05) f.roof(-3.8, h, -.3, 46, 72, r, 'trim', Math.PI / 2);
+  // 2024 WPI photograph: shallow gable and two tall brick ventilation towers.
+  const towerTop = Math.max(h, top - .15);
+  for (const x of [-21.2, 13.4]) {
+    if (!measuredRoof) f.box(x, towerTop / 2, 21.4, 4.8, towerTop, 5.7, 'brick');
+    f.box(x, towerTop * .68, 24.32, 3.7, towerTop * .54, .16, 'dark');
+    f.box(x, towerTop * .27, 24.33, 3.7, towerTop * .31, .16, 'glass');
   }
-  f.box(0, 4.4, 22.3, 13, 0.45, 5, 'trim');
-  f.box(0, 2.3, 20.2, 8.5, 3.7, 0.25, 'glass');
+  f.box(-3.8, h * .56, 21.95, 27.9, h * .73, .18, 'glass');
+  if (!measuredRoof && r > .05) f.roof(-3.8, h * .925, 22.05, .16, 27.9, r, 'glass', Math.PI / 2);
+  f.box(-3.8, h * .24, 25.2, 20.2, .3, 3.8, 'trim');
 }
 
 function alden(ctx, b) {
   const f = frame(ctx, b);
-  f.roof(-0.9, 12, -5.6, 38, 20.7, 6.7, 'slate', Math.PI / 2);
-  // A taller Gothic entrance mass and corner buttresses give the hall its profile.
-  f.box(0, 13.4, 17.8, 12, 4.4, 9.5, 'brick');
-  f.box(0, 15.7, 17.8, 12.8, 0.45, 10.2, 'trim');
-  for (const x of [-6.3, 6.3]) {
-    f.box(x, 8.7, 20.1, 1.3, 17.4, 1.9, 'trim');
-    f.roof(x, 17.4, 20.1, 1.65, 1.9, 1.5, 'slate');
+  const { h, r, top, measuredRoof } = metrics(b, 12, 6.7);
+  const frontH = b.parts?.length || measuredRoof ? h : h * .77;
+  if (!measuredRoof && r > .05) {
+    f.roof(.9, h, -10.8, 32.2, 22.6, r, 'slate', Math.PI / 2);
+    f.roof(1.2, frontH, 13.5, 18.1, 34.1, r * .78, 'slate', Math.PI / 2);
   }
-  for (const x of [-3.6, 0, 3.6]) {
-    f.arch(x, 3.5, 22.6, 2.8, 6.2, 0.35, 'trim');
-    f.arch(x, 11.8, 22.65, 2.1, 4, 0.25, 'trim');
-  }
-  for (const z of [-16, -7, 2]) {
-    f.box(-11.1, 6.3, z, 1.3, 12.6, 1.45, 'trim');
-    f.box(9.4, 6.3, z, 1.3, 12.6, 1.45, 'trim');
-  }
-  for (let i = 0; i < 5; i++) {
-    f.box(0, 0.12 + 0.17 * i, 26.1 - i * 0.65, 14, 0.26, 3.4, 'trim');
+  // One broad portal and a lower front gable replace the invented front tower.
+  f.box(1.2, frontH * .19, 22.24, 31.7, frontH * .38, .2, 'stone');
+  f.arch(1.2, frontH * .48, 22.4, 7.5, frontH * .72, .25, 'trim');
+  f.box(1.2, 1.5, 22.56, 3, 3, .12, 'wood');
+  for (const x of [-14.4, 16.9]) f.box(x, frontH * .53, 21.7, 1.2, frontH * 1.06, 1.4, 'trim');
+  // The visible west-side square tower remains bounded by the measured ridge.
+  const tt = Math.min(top, h + r * .74);
+  if (!measuredRoof) {
+    f.box(-13.1, tt / 2, 8.2, 5.1, tt, 5.1, 'brick');
+    f.box(-13.1, tt - .2, 8.2, 5.5, .4, 5.5, 'trim');
   }
 }
 
@@ -148,8 +160,7 @@ function stadium(ctx, b) {
   const f = frame(ctx, b, -0.6025);
   // The OSM ring is the 110m x 57m playing surface, not an axis-aligned rectangle.
   f.box(0, 0.035, 0, 53.8, 0.06, 109.7, 'field');
-  f.box(0, 0.08, -50.3, 53.7, 0.06, 8.7, 'red');
-  f.box(0, 0.08, 50.3, 53.7, 0.06, 8.7, 'red');
+  // WPI's 2022 aerial shows green end zones; the red surface is the outer track.
   for (const x of [-26.8, 26.8]) f.box(x, 0.13, 0, 0.14, 0.05, 109.7, 'white');
   for (let n = -5; n <= 5; n++) {
     const z = n * 9.144;

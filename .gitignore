@@ -10,3 +10,13 @@ data/*.tgz
 /Boynton-Hill-Web.zip
 /data/osm.xml
 /data/exportImage.tiff
+/data/raw/
+/data/*.tiff
+/data/*-page.html
+/data/noaa-*.html
+/tools/geolibs/
+/research/photos/
+/research/pages/
+/research/imagery/
+__pycache__/
+/WPI-Source-Data.zip

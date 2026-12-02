@@ -1,0 +1,1950 @@
+{
+  "source": "MassGIS spring 2025 orthophotography",
+  "tiles": 324,
+  "images": [
+    {
+      "file": "data/raw/ortho-2025-19-194075-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157557",
+      "bytes": 22256,
+      "sha256": "0b7de96ba178b0bfc567d8c66fd3a22bd0c46bbca5f6812c136fb5203bc0620e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157558",
+      "bytes": 20577,
+      "sha256": "ede8798201fc1a1832404c5383cf7fa65e571fc08087334a1fc3d8bdac99fa53"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157559",
+      "bytes": 21688,
+      "sha256": "67aa956cfd4a4f3515367ea8b07b91410561831101149a3e02fe210c67297aa2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157560",
+      "bytes": 19736,
+      "sha256": "f413ed940fd2bfee719415224338bfa3d5bdd943841231b8a80cf09fe2dce499"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157561",
+      "bytes": 20378,
+      "sha256": "a5e193f73f888cfa53f88bf096373804766f97b668ebafcfb4e1a721b0c7ff08"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157562",
+      "bytes": 20592,
+      "sha256": "a2deba4ad2c972e5a8a51de40af48fe5457c1774c0d94c7b427b34730e7deac2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157563",
+      "bytes": 20557,
+      "sha256": "08b8d666524851835c5f22600028d1a2bb3982e9ce8850b37ec6be916f3b7dde"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157564",
+      "bytes": 19486,
+      "sha256": "64620c75b4a7647f62f213689c578349879e8c0998fc0175a508177a38e751dd"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157565",
+      "bytes": 19483,
+      "sha256": "d0b08c854e30ca51a5239405e32aa6f8605e1ba8556689bc6de736cc98bcb547"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157566",
+      "bytes": 23952,
+      "sha256": "dc4c90215150035e4cf4a57b61fbec9cd019f73db22a4a907a00ff8fa49a5dff"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157567",
+      "bytes": 23384,
+      "sha256": "936d2fbc5a70c860f7f1744e58c89aa348150775567130df38b604e455e222c7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157568",
+      "bytes": 22624,
+      "sha256": "2cc4da9dd070bc9c638202a9e35133d1043ab3fce3ae907ef57f016f460d1200"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157569",
+      "bytes": 22448,
+      "sha256": "2d7564d32b87e522ecdd37befad4ac5b0232e62ca78cb767bc731bd1259d14d3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157570",
+      "bytes": 20463,
+      "sha256": "6cb158bbe4e2be542b1a1c9cf186f28415ccb77b64cc481c46c86502bb134a04"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157571",
+      "bytes": 17795,
+      "sha256": "0bf9a2a9b1a0074743be694a2b47859a3f4c902be6d0ced40cf16e28dc532a87"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157572",
+      "bytes": 21072,
+      "sha256": "9b69622f5d60ffaa3d3009efe418d15d29eeb91b63b2a87a4dfcd6bbe44235b0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157573",
+      "bytes": 18176,
+      "sha256": "44b2b62286a17141ecf144acc5faad28bea3d00adf9ddb0f29e8b15d43b957fb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194075-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194075/157574",
+      "bytes": 17746,
+      "sha256": "7a2cf2aa1e390d6cfbc8b8379391135e66f507e6a1a4a8533c6cd0759a24ccc2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157557",
+      "bytes": 21570,
+      "sha256": "fcbe34552d66ce570f828a1d4581eaaa79a1004b02244203f571259264f5a066"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157558",
+      "bytes": 20215,
+      "sha256": "16654b03d26734e268129cc0a606a9626ac43093b62520f7a349de11e0cd4008"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157559",
+      "bytes": 20858,
+      "sha256": "fd36da9e310abb32c0bbe7d2a145223a8b1a5239eef46f51dd1d70218b60a520"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157560",
+      "bytes": 21397,
+      "sha256": "7b47edafa729d70add0ac39568fd486995370b886e4356d5ceb44fa7b3620666"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157561",
+      "bytes": 20361,
+      "sha256": "a7d0a1b41848b3ff297cbd22a5170dc891da2f669224a0b655596916ac4c3962"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157562",
+      "bytes": 19983,
+      "sha256": "18250dcb27fd7ef52d8cb55c1481543cb3e85324ad8a92a16df47da1abd1ab7d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157563",
+      "bytes": 20383,
+      "sha256": "f88f7b0d4fc4daa426908c87d7920554d9b017f1f9c318e7e4239b0816f4cf1f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157564",
+      "bytes": 18475,
+      "sha256": "1e6449d95e863c863235f5b9c8cfd9f69a58a8fe75903e17458cd0375e5ad2fc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157565",
+      "bytes": 19441,
+      "sha256": "f3101f8e70ddef0f91c73669d72c073d5896d5314cb9878707fe3c7d27e16653"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157566",
+      "bytes": 22743,
+      "sha256": "a0322c3a1a38e8a790bb8c3f34c7e5d2b418b9efd24bbd22da3c589629d4b273"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157567",
+      "bytes": 23938,
+      "sha256": "a3def922f1f4c3d0b4ad92aa14ae0e0d3eb1630ee1de0f75b55fd83e4d31d8fb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157568",
+      "bytes": 23308,
+      "sha256": "d7af27a5606a317b290419515368a40911ca85516b9f97c258f1293badf900b0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157569",
+      "bytes": 21321,
+      "sha256": "f15a3f9bddc50c5bed9d470db7120e580365599ac11f7ed07da05c033989c59f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157570",
+      "bytes": 23434,
+      "sha256": "05b78296bcce3c8f10a2f8d5aaa55379e8dada60d9055156a68e3af3f67f2a6d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157571",
+      "bytes": 20576,
+      "sha256": "861cbd03960607b94d26f59daff525a0745e823ae3524fc3b2913716e0e18ee3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157572",
+      "bytes": 18724,
+      "sha256": "488815ca33c528f1c6595f65d032ec0323500a1f0fcbe49b47ba5dc54ca52517"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157573",
+      "bytes": 18687,
+      "sha256": "23220dedb91cd590daa7236e71fb6f400afb581d0a828ebe12bfce6d905bd9c4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194076-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194076/157574",
+      "bytes": 18274,
+      "sha256": "660c3ce53f046d2a05b0ab26c7e080d485f3f4c1b73052be428154c062eaad25"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157557",
+      "bytes": 20502,
+      "sha256": "f03639d07071b552efde7a48b5774d399ddc181833a2b33492ad232b792aa448"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157558",
+      "bytes": 20922,
+      "sha256": "c85cbc50b6250f0a03e3e1361ec40ed0696dda39aab414102b3b4c7fc05fbb85"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157559",
+      "bytes": 21795,
+      "sha256": "0236f4d97f257459887a3b0a2b63c966b36994d03995ba84a291b3330ed43b6f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157560",
+      "bytes": 23236,
+      "sha256": "ae4c027fa78af47b4c6b7337cf4ed1920213ed181e8d48a8ab5d624e47adcb45"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157561",
+      "bytes": 20193,
+      "sha256": "4f15eee9d45f020531cbc0d36ca7783c7c042f268012f2a76f43bd7e3ec15aa6"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157562",
+      "bytes": 20925,
+      "sha256": "5d7e2d789002c7e0fe360b321f4bdd0c931e216543e15a0998bc0f1e6d331d51"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157563",
+      "bytes": 19616,
+      "sha256": "d9cd1dbe719adba3770cf5ffd02b0359198c8c2688887704d67dba99e180f669"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157564",
+      "bytes": 18807,
+      "sha256": "8dc7d18a97cafbad0b1767b5ab995976799daa3a5a3a3aed75ffd4099786bd0b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157565",
+      "bytes": 17801,
+      "sha256": "43443fd2ad8fcfbc56281cfb03cfa51331f19e37f2c68a1a81467b687df79330"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157566",
+      "bytes": 18245,
+      "sha256": "311b361dcdb137042e82c0f610fc9bc2fd85d7b5fe3d03ca91a31315123100aa"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157567",
+      "bytes": 15781,
+      "sha256": "b878ad21e56ea742d34bdea9479f7821d70f32ad60c799bdfe49c0333c7bf82f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157568",
+      "bytes": 15989,
+      "sha256": "4138e7c6756de0fa047858c200a1d9f2a5583ef0a2ef5b0a9c7f0b94992bae91"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157569",
+      "bytes": 20865,
+      "sha256": "f71257fcdd8f48387611f1f50ab25dc0f5bb8657d7d137a0536b3cad0e049f4b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157570",
+      "bytes": 22888,
+      "sha256": "82bcf4f9e66861dce331dffabf0c45e157d522825f90caa7e9abb07a2a50bc8a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157571",
+      "bytes": 24714,
+      "sha256": "ea550d327cf3d661334567d801b2e1dcd08f0696b1fb985d160355261e974f57"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157572",
+      "bytes": 19745,
+      "sha256": "ad6e108359a3daf2292e1629f42e45c15340307d8c4270f41307579eaa21d09a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157573",
+      "bytes": 19436,
+      "sha256": "ea0bcd1918800a4f654537dfd6ed59678baa7edca9a1a2531436c359ae792567"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194077-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194077/157574",
+      "bytes": 19526,
+      "sha256": "6a955fb05489ad9223f72d0e8fbd50d5099196bea974605c8b7d9eb9724a2d7f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157557",
+      "bytes": 19974,
+      "sha256": "dd104aa78a2414f934b8ace98726500e8fdfb416760247901902afc477b41cac"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157558",
+      "bytes": 21268,
+      "sha256": "ff92a8ef5eeb4b1788a1ab3e3373d04161efae586c25056f26f239a64dc9d434"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157559",
+      "bytes": 21422,
+      "sha256": "77f3bd0d5293e56604e985087639b878114317d3b6c36e35a921c21c659a1dd4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157560",
+      "bytes": 20701,
+      "sha256": "48b9e515eb3c6455d5b238c616fa29be99d9dcbfac6ef3679eb4ef5ae94d7ed4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157561",
+      "bytes": 20903,
+      "sha256": "5593d1e5ba57a27ad8fab534d1cc24ba721f31489ffd21ccfe801604c14ffc1c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157562",
+      "bytes": 20578,
+      "sha256": "b1d473fab39d47d008e546bfd2c558bf5351fc0d2cb2cfe1f203aeab39f75e9a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157563",
+      "bytes": 19188,
+      "sha256": "c02fab46defcaacdb45e3ef888a796117c144e624133f40b03f653f9931662f4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157564",
+      "bytes": 19369,
+      "sha256": "84191b85487917455ea0aec49eb42afeebd7645b664abc7c9dd72c2b0621a9c1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157565",
+      "bytes": 15751,
+      "sha256": "407b6971e4fc80754fdaa888a2071d61b77a1be456dc8536899019646e8a3b19"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157566",
+      "bytes": 9657,
+      "sha256": "00632546d439304a49421bb71fecf8d23d294b7646958d2da5231f7b85cec939"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157567",
+      "bytes": 11888,
+      "sha256": "079f9d3a05b6c91657920c1b00c07f0a57f7e9290ef55bb5d07c79eda0b31928"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157568",
+      "bytes": 13328,
+      "sha256": "a539cbe9b9f20b30b49192dc82115768961cd2e25672a6d6cddbe36e3a12d96c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157569",
+      "bytes": 9162,
+      "sha256": "f1dc8ef841df5048571b3a13188bbdb62bbaff432291632084aa4817915b79ca"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157570",
+      "bytes": 20314,
+      "sha256": "c4e3f9cb7ce4f00fc5923386ab3274c62fbb562fa386f6703f1b4b297b6685dc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157571",
+      "bytes": 22447,
+      "sha256": "1139974af862f734f30a7d2e562a75df18988fd4460b7abe1ff6aceea2c2ace9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157572",
+      "bytes": 21150,
+      "sha256": "43fb7b294579579a0ec3e200972e3d2e5d9b4109ae902220d50167fcbb1d1478"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157573",
+      "bytes": 15534,
+      "sha256": "ed3bdf4de4e8db194299eba57dca5924a0385b1eb6fbdd44527fb24313df6c9c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194078-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194078/157574",
+      "bytes": 10185,
+      "sha256": "7c977516c0db81541f843e53a5b2cfa616e2a30f675b9a01b40dab325bfc56a2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157557",
+      "bytes": 19686,
+      "sha256": "da9dc7bb1cadb655e1f4d031156ad47c1aebe73545529f3140f984b2d7c781cc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157558",
+      "bytes": 20343,
+      "sha256": "1dafcf50053795094867df4c58005956f93607b9f1247dd5f43bb44e335ae04f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157559",
+      "bytes": 21881,
+      "sha256": "d6115bc442e1e73e7beb7e2ef0ca44bc7dd19a22b84d53e632352908b60373d4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157560",
+      "bytes": 20464,
+      "sha256": "b417e49654b04980af693d9f8f177c7a29dc49ec016acf4568d96adaee1c8c2a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157561",
+      "bytes": 21825,
+      "sha256": "c604d77a3dc293e9c982b30913029ed6821b29acca32c68d45dfaf8f19765ce2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157562",
+      "bytes": 21584,
+      "sha256": "7b350928326b5ad983f62248ba37d70e4ffd8e8f534dfe60d05d01d705b00033"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157563",
+      "bytes": 20210,
+      "sha256": "6779dfda2240c618a277f83921d9b80b9d59a0a40d80a231744b021c85e848f1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157564",
+      "bytes": 19477,
+      "sha256": "9becaedfa98d22dc80270d46f1f7ebd6284f429ef6eedf44f3c51512c6eba7be"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157565",
+      "bytes": 16503,
+      "sha256": "3e27e51b9dbfbd76c9961c24eb24f54ddb849fabd7aa98d7cc69e63071b22f10"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157566",
+      "bytes": 8671,
+      "sha256": "1abaab5ad70bde80b98563bce441f46c844d6f06e573f81a2299ea6051e381d0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157567",
+      "bytes": 10189,
+      "sha256": "0bb58fe89527107e5d31d601c79b9eb19872887e5759931e7503a931a8e70944"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157568",
+      "bytes": 9400,
+      "sha256": "a7c4e47927648d0c223834eb97aa716052dafc370954264bd6b1098e733a3d67"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157569",
+      "bytes": 7984,
+      "sha256": "7194db6058a6a1d351c5c23c19f1f1242ed3159a4ba2795f0c97c61456e7fd00"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157570",
+      "bytes": 20673,
+      "sha256": "428ce696cac8abae6cc2bb8844a23e2bacc3ebab6df2c00f4204acf05642255c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157571",
+      "bytes": 20042,
+      "sha256": "913e1bbe44640f0151e137c308df8250847b41db60bec14bd47c8bd0ec2a34a0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157572",
+      "bytes": 21418,
+      "sha256": "f1836f08d48eebf6355db8889a144d46c92ba9ea4a8f9eec2e0a2e8eaa210f3d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157573",
+      "bytes": 19690,
+      "sha256": "e9670996237fb2ddb6c3bc5def18124b508ea8a43a7211f1df63fda796323fca"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194079-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194079/157574",
+      "bytes": 21451,
+      "sha256": "5020dfd82f69a3b13e982d308ed9d82bed67ec23ac257e287cf6ab417bbe9759"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157557",
+      "bytes": 20144,
+      "sha256": "94a71ce28664abdaffef0a6e0c2dfe583ffc4e7735f46adcca76e94d98630810"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157558",
+      "bytes": 21159,
+      "sha256": "7b94378b46a10478356bf85c37069a65ed5616d111c97554bfef616bc9763036"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157559",
+      "bytes": 18746,
+      "sha256": "6386ec92e50fe4ce90da571440101de8611964c94271390d2068dca704c7b027"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157560",
+      "bytes": 22712,
+      "sha256": "1fa1112b95cf2900ecaefd474a40366ba6f22693245072b0f575a62963bfcb6c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157561",
+      "bytes": 22132,
+      "sha256": "94428db828f8f8b16dc16fa13725e6ac8c662ec2bf8f7ae3901af056f385cb21"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157562",
+      "bytes": 21005,
+      "sha256": "62f8cdbf12d1394248bfa70ad401f3c364863142e06ed737454421a3ebe70bcf"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157563",
+      "bytes": 20850,
+      "sha256": "4f8f44f019ebf80ba7edc4e3d64955ed5211b5c116bd8483418019f39625be72"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157564",
+      "bytes": 18200,
+      "sha256": "33c273d01b1cbc767a50f2f1e72535326b26a13b6374326a8841ea38339a1592"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157565",
+      "bytes": 18197,
+      "sha256": "b4ae751322f7494a73fa25f3d5c57dec8e13515ac4aa5b1aaa1440085b76b671"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157566",
+      "bytes": 18408,
+      "sha256": "d74fab399678716834fba6ab24147b36518c49b7375880b37854de6888277eda"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157567",
+      "bytes": 16465,
+      "sha256": "8d1b46c9803bc4d9535b0c3c38df0cd1432dafd246ed6ddc5fb92c2729f313ee"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157568",
+      "bytes": 18329,
+      "sha256": "ca4152e2ad75a74234e7b5613e938482852431bb63002d06470ad38d6e1126da"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157569",
+      "bytes": 11929,
+      "sha256": "45640e2857bc8124f1386b60a1c08b7383f2e3738ff29435844c40ccbe9db940"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157570",
+      "bytes": 17539,
+      "sha256": "827e3d27b039880f7d3f4aa1b97c9a9f39a1f134518bacaa24a3d458decdcf43"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157571",
+      "bytes": 16487,
+      "sha256": "aa70debccf219f80b802aeb216a89a6008bc6e6b230797b52ad4e11ff078f089"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157572",
+      "bytes": 14100,
+      "sha256": "52181a32b983b10a800fbf562d8e12d43c317fb7c1f90a2c115d49de525f8cfe"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157573",
+      "bytes": 13954,
+      "sha256": "cb736346348117be25cde78bc4e339efd162001d44b0b7dbb6958f3585aea195"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194080-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194080/157574",
+      "bytes": 19237,
+      "sha256": "1a159c6c7e1107c02e536bdbbb84dfecc02386a2bbd05c56ee2e99e8f7265688"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157557",
+      "bytes": 19670,
+      "sha256": "d5f5a7f84ead497ba5ac35112f4f8cc008e84185aad6f61f29f9738d28d5e150"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157558",
+      "bytes": 19939,
+      "sha256": "bedaeed815fe9b1dd381fe4d7c4c746320ced20420fa045bd1bfc294b2282c1b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157559",
+      "bytes": 18762,
+      "sha256": "cd82691bf620a9c3b917ede63e4777275917b54e841d46667ca5eb946a152457"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157560",
+      "bytes": 19906,
+      "sha256": "574198bfe9eadd7af0ead7c6942c48144c03fa2af07de6758f71286954a3b22f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157561",
+      "bytes": 21052,
+      "sha256": "97dd6e8f443440d658701bb57d3fc0169b674d97ab8b4255887394eadd6d1555"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157562",
+      "bytes": 19961,
+      "sha256": "1ec73e800632f4cf86d4f517edf4a080da2e29597798174dd36a9ee9d5d9235b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157563",
+      "bytes": 24620,
+      "sha256": "97b51d37c10a444d771ca41842b52dfd9625ab0300db4ce696669d8fb9fdd057"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157564",
+      "bytes": 22840,
+      "sha256": "90feabcfab0e50125cfce456e65ed2c19b56f6f77e2432624e3fcc686e042f35"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157565",
+      "bytes": 20719,
+      "sha256": "a7213eca09f1c92e47cd494b8b9d19674b01b0aa6a8148db28d161160c70fdd4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157566",
+      "bytes": 15902,
+      "sha256": "27dd3a9e736f7ffb9da9b15b44fa407cadd7450785f74587887ff7cd9545780c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157567",
+      "bytes": 16122,
+      "sha256": "020401b852987d19946faf073dc24ea4f3f33e2c791b9166af0d74f99dc20252"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157568",
+      "bytes": 20051,
+      "sha256": "a1aef786e1075855abe87a1f639de4e774cb22af97758df1ab442d023c5f2f96"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157569",
+      "bytes": 17262,
+      "sha256": "4de6ce6361d6b9feb85a752dfa30c988b93f717cc6c2aa7d40e65ee85294ced7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157570",
+      "bytes": 10468,
+      "sha256": "fbae7b97c5bc9b65794f01134ca3799321fe1272ed2aa0c3a064364bdddf50a8"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157571",
+      "bytes": 9341,
+      "sha256": "152ec1fddd44cb8880af155817166fa34921e6085d673023f247b2795a73246b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157572",
+      "bytes": 9225,
+      "sha256": "f7850b949d59475306d0499b2afa4ce18780d1d598e9c4b969d7644b8426c19a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157573",
+      "bytes": 10607,
+      "sha256": "8e2489a8f1c071372f24f0723c2f44d2d5a901c6065f9196769c2365d650d3b5"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194081-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194081/157574",
+      "bytes": 19532,
+      "sha256": "c38fc527803f40bef9d6dcbb988c725cfc709ba45f633eae6a36fecbd18470f3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157557",
+      "bytes": 19082,
+      "sha256": "e1b98db92d1effd852a23e72b13f218c6446917a4c72ffb95f3d2408af6f6e6b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157558",
+      "bytes": 20461,
+      "sha256": "aa6bc8105ac9fc3a5a9dadf8e408d9c2791f8aa508ea5b8aaddcdebe9c0f4963"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157559",
+      "bytes": 19190,
+      "sha256": "a02b03cea635a9cd611c3f32c5b6e29b8cf0a46486159ebf546ddb54865726ec"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157560",
+      "bytes": 21484,
+      "sha256": "f33ad9439708060200abe36568a3da1a8ea8e09013e5bc557a7edc57cf3238fd"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157561",
+      "bytes": 19862,
+      "sha256": "59a3bb3cc95f21d7e0bbde77a81fc239352b351f89c352700da6ade8f5d23e24"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157562",
+      "bytes": 15669,
+      "sha256": "bc5cc0c4b229b8e9f088217563452bfc0092c690148abe7df3bc1723a68da1f8"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157563",
+      "bytes": 18065,
+      "sha256": "67eb643dd910b0e19c6eb4496392d7257ea0370aa2a18f61c6920b2b09901ed7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157564",
+      "bytes": 23042,
+      "sha256": "b4d02da8e1d12eeb7eee29c6e6b1ceaaa3bbcdf4c59af8e364520f2baf1d01a1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157565",
+      "bytes": 22386,
+      "sha256": "db48b8011a84e1d107dafb5780c8409ed70798fe3b3dd144b02b182497c1fd27"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157566",
+      "bytes": 25110,
+      "sha256": "c43991629b08725880047369e7680e2bc1c78c69c1ee4ce6181778d29129a300"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157567",
+      "bytes": 19674,
+      "sha256": "7d4477ad63ed81f27e3df5fadc54b7a215e94f13b961c830375d155fa12109ed"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157568",
+      "bytes": 18086,
+      "sha256": "014e7bb7338cd8276e0b6c5013d3c5f2efe5d4098f3dc65c0ad6bbf840328e0b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157569",
+      "bytes": 16060,
+      "sha256": "93a5595ff65bd56ef7349ce93d31a43a3608118f49f2e0e9463ddc15a680c2a0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157570",
+      "bytes": 18499,
+      "sha256": "b43089a7803b3a639468dfae892b74f66f3c2effc6c2e8e87dcb3097aae5ce74"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157571",
+      "bytes": 17664,
+      "sha256": "9c177d1364580d689264c2f083e389dff31c0a9cc7fffde6d66110e87e0c309c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157572",
+      "bytes": 16496,
+      "sha256": "0efab29825ff210797dbf99f0a594ee66256dfa016970f407e0805bb3f27e499"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157573",
+      "bytes": 14993,
+      "sha256": "44c446e2655989f97237c0929e60f41c1a05badd81053cd7f9e190de0884c08e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194082-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194082/157574",
+      "bytes": 17784,
+      "sha256": "f3ae0827a4d395cfb7052e791f88a3aa15f4a0d2c86ec55a4640656cfaa18759"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157557",
+      "bytes": 19724,
+      "sha256": "3a846274f0f8ab607b5111efefb2b4e2a2426ab16a8166891d45e09c300e5114"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157558",
+      "bytes": 20532,
+      "sha256": "fe5341647c8773a003e6da14fc1074607aa2ac8ab8443cc81360c592169bf509"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157559",
+      "bytes": 15189,
+      "sha256": "c69e4cc369fd0d285daa9329ad446543a144434d1de7b6f610c41e8909ecef8a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157560",
+      "bytes": 17827,
+      "sha256": "236dd1c940f03d9b660040793227ec04ff0af7945001f70568802b2f1466029f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157561",
+      "bytes": 19359,
+      "sha256": "4e3504d3c9fdaee7cf77fca06f485f220fea0b0f0920c4889873a6791ef60e4e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157562",
+      "bytes": 12937,
+      "sha256": "b3560686297253edd9d0e4fe44b46ee840828a621b7e6992b97a222b6c740673"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157563",
+      "bytes": 18694,
+      "sha256": "7c0f8bc46fe68b1a9a3a70ff42738f3939361c7ed9649bac560697fbb7e6c5be"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157564",
+      "bytes": 21631,
+      "sha256": "0be022ae445cf1ee8d674693ad9a29faab0538fb432545a7df147dcf5897385a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157565",
+      "bytes": 21879,
+      "sha256": "9931421c1a4db00cfcf5cb2fe361bff74135532b73ea1860ed6990d6dd0abb46"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157566",
+      "bytes": 23964,
+      "sha256": "24300b2480a19f2598d140722845cfb9fa1f9f08724c5fec6599e6ac6dc3a65a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157567",
+      "bytes": 22609,
+      "sha256": "7f1483c01ba3ca5785cfda634cfaed367810630a06ba4b97ac624a213f4c575f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157568",
+      "bytes": 23628,
+      "sha256": "46e78cfa23f6af4f90287170fecab11ca1eab5ef6d55aba3b35a4a6f7a8f3d0c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157569",
+      "bytes": 20412,
+      "sha256": "865e336f0a7c470376d7751ace3464c3fbf6948e3e292f384e5bd582db398b65"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157570",
+      "bytes": 14813,
+      "sha256": "f82ff6a6df6bfd676ee24408f1d21d8c37eefa2cba56e6f66a3d874f82c033db"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157571",
+      "bytes": 16428,
+      "sha256": "24453e7066397267dab78ac3f52c231f5779437a2fb5841b0352d486ebd285ad"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157572",
+      "bytes": 16026,
+      "sha256": "95310190e12a2b5010f4e6671ab812087c5ad3c812eb7d2c4320d6e0e639b2cb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157573",
+      "bytes": 21174,
+      "sha256": "8acafd92017c7c741df2a8ce5f7a68e30741c746d4067f372d702dd86f948f9f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194083-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194083/157574",
+      "bytes": 18423,
+      "sha256": "23d3cf43cfd0d2d647e6e24d049183a93e777dab2a95151bd262f2a7572759a3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157557",
+      "bytes": 19783,
+      "sha256": "fc2dc4a27b27e0f36f6ab18d478398181a80fc6b00e5aea8a6596523e7b37a74"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157558",
+      "bytes": 19093,
+      "sha256": "5653863d0d5cf9cc33c9617ed72c74172ccadea29dd2eecf592451f06fe04427"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157559",
+      "bytes": 14589,
+      "sha256": "443ec664ebeede838ea6187d47506e8295cf8cde7d12674c36beba69df8c77f9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157560",
+      "bytes": 19993,
+      "sha256": "6a81df7590530a887194d551e74acc9b1f1604f97d3921283b2f88b4b2dce22d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157561",
+      "bytes": 16914,
+      "sha256": "0ac323ca3dd12409ffc24c59e4095c7547288fd2600c935f0a2f401672f558cd"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157562",
+      "bytes": 17443,
+      "sha256": "b7469cbdf3778e18d17de547c15e63d61b1503af320a6c07081a00f12acb1bb3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157563",
+      "bytes": 19455,
+      "sha256": "51c61434dfbd5548cac6e5c14faed1198a6fd42939a1d1d3ecde52d3c4659e49"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157564",
+      "bytes": 20193,
+      "sha256": "df8701331e76da272e149206b46938b7dcfb8ade095a9040723bebcf4f635232"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157565",
+      "bytes": 21126,
+      "sha256": "9e205b4a0b6663ecaa0d8cf70253823717394121eeb0fca7ed3a979f4181a2de"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157566",
+      "bytes": 21692,
+      "sha256": "a1f0d1723b28a09fef0581b74dbd27bfd85faf600d357279a30f19f6370b6c0b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157567",
+      "bytes": 23778,
+      "sha256": "1b4c5f2303b622e37756e45a1a67c5d51eb89f16948e311b73dccb2353cad84a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157568",
+      "bytes": 25773,
+      "sha256": "a6146812cee6e9e173d220b0c965f587f5ce95575cfbe044080aa7b45f579fff"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157569",
+      "bytes": 22074,
+      "sha256": "05b4ef2f9f5ef6e7b0be025e7481bdf80be0833fd9f3d49d844972647fe8938e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157570",
+      "bytes": 20930,
+      "sha256": "a1f3025d9bb2b974d6cab7b5198f24b4c56c52c41181bc421bb2fcf97c81f8d2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157571",
+      "bytes": 17128,
+      "sha256": "88b61c5b8c5ebe7a084871858f74973ae7661a17233569c92db4b11e4c2e495e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157572",
+      "bytes": 18688,
+      "sha256": "1dfe8b6539762eaabc4fe3696ba4b290de69eb6e42fabd84d6ca968882348568"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157573",
+      "bytes": 23219,
+      "sha256": "8f9f9dace624e43d5c71e4bbf92ee24cfb10f48077c487a5827785983b73bbbb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194084-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194084/157574",
+      "bytes": 18757,
+      "sha256": "1437826930fe82815d3456b6487572cb8449d26ca682a4d9b3839f0ccf5384bf"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157557",
+      "bytes": 21477,
+      "sha256": "b4e58fb337a1cb3b3cc2c73c6425d61fefa471702547d332074d19436a80fc6c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157558",
+      "bytes": 21209,
+      "sha256": "85a15f403e0f916f9fd44c7bfad4f120414b002f1a94db6f4c124413cf4eaac5"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157559",
+      "bytes": 19295,
+      "sha256": "49f6ffbc8bc66be2e0ec43dc30bb87b6f533ad16862730e70f3cb38e695cb9ea"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157560",
+      "bytes": 20204,
+      "sha256": "f5874e6332ce563aabd71dedf43e72a950506c57951fe620cbc7d70582039b3c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157561",
+      "bytes": 18609,
+      "sha256": "573f18a19065b539c62ae72743bdc86bf98fd4deeaf5421cb978b5a68d76a652"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157562",
+      "bytes": 18051,
+      "sha256": "773df78c6f864d7d7d85313e5eb3bcdbb4f07065b4fd798ccd456197d408e404"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157563",
+      "bytes": 13238,
+      "sha256": "d7eafe995adfdd3f3235342516bf5591353259ab81be0ae13faa2bc5dec453b1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157564",
+      "bytes": 20595,
+      "sha256": "7790a3928d8465be5c3fc0452ca38fecaf87f6fe58b319a2cf068e2686375ea5"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157565",
+      "bytes": 20848,
+      "sha256": "f9717137134938e110b21e823bcddcc5a48342347d42f4e56977a68eab62a7cb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157566",
+      "bytes": 23421,
+      "sha256": "d51ccca1e7e4071bdd406035bc767ed9a9d6b7c1e75b311668d484a0213e37ef"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157567",
+      "bytes": 22353,
+      "sha256": "f44ec904f798b347d0e1bb47fd9f80287abd27172c43ead71c07e9f557d534a0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157568",
+      "bytes": 22781,
+      "sha256": "94b331d394a29fe5efd61e5ef214ec10fc5940b07b8a4ba8929f9dda1dd01ae0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157569",
+      "bytes": 21099,
+      "sha256": "78d9e7e5929e7d528d986b7fde36c79f8c66c35b138d33b6d0dc73ec811c48eb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157570",
+      "bytes": 20158,
+      "sha256": "54300a64262a92385efa0c5e448fe14ef19606d40085b8c87aeaa1e8f1251dc6"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157571",
+      "bytes": 21655,
+      "sha256": "641a7d2f06a1dcf365a7fc1ce68227bd9cfe4ed982c97762fb67636cc760a4f6"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157572",
+      "bytes": 20415,
+      "sha256": "386604f6d16e6c3e0b5dbe431369c56ef6ba0f592db954b07f59d5bfeee92183"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157573",
+      "bytes": 22067,
+      "sha256": "5d97f20af5d4314f731eed9f10bd816c86b1818d727fc74f8380c50f1b015386"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194085-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194085/157574",
+      "bytes": 20923,
+      "sha256": "9dbe3e20a53a2f4e9f75d1e5503892b6bc0adbaeb0451dcd98bcecda348165c9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157557",
+      "bytes": 21309,
+      "sha256": "e6fed8ac0c35629dd075ed95a8cc1fe08d816bc23892f31ccdb5890ed70663bb"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157558",
+      "bytes": 20468,
+      "sha256": "259a454cf1400e32751ba8bd43e350a33b3900b03d2f19b581f71497ac31dc56"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157559",
+      "bytes": 21858,
+      "sha256": "341499e78429fc746e38f1c66c73913239d66745818c85bfc1a8bf29f3186993"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157560",
+      "bytes": 18427,
+      "sha256": "c78e26c848d131244ead9efac0073567db13c1687d431c9cb6d8b5f9bf5170fd"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157561",
+      "bytes": 20138,
+      "sha256": "b52cd8763ff0eaebf94fe2bf99c8799f9c0b65c79e791fc4d04642c4058b411e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157562",
+      "bytes": 17948,
+      "sha256": "771487a3a28f5b395e53bb9e570e60ae18b3265eafdbe2f54f16964c82ee3ba5"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157563",
+      "bytes": 15446,
+      "sha256": "3b849811bb0561ce075f35019bee1817adbd2b2f6ac476c8eecf3f7334424f6f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157564",
+      "bytes": 18661,
+      "sha256": "67d107fe54d10d74c47f9dca95ea908c8459702efc722627ffa7d769aa2f1548"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157565",
+      "bytes": 22658,
+      "sha256": "25fdab440ac747cdc57473c1e497919e2464067a479102d95fc21f7594c05a0e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157566",
+      "bytes": 22343,
+      "sha256": "e63d898c7ed52beab78f14c250a88b822784546fbe22a502244b6b5e1991e1de"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157567",
+      "bytes": 23588,
+      "sha256": "3530f7db64982d10cf970bad82366918c13aa13be7de1c0ff71a9e2e0c84d9d3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157568",
+      "bytes": 21654,
+      "sha256": "167c4393d0419e156142b6eb61b192f508e87b027ceb6a98d857988a948e0448"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157569",
+      "bytes": 22345,
+      "sha256": "9315f3d6d835ac020c869f2bfdca35b67fe71aaa0eaee4a4f634fd5ec57266c7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157570",
+      "bytes": 25322,
+      "sha256": "1cd063da8250b3722f6070f52cc57f15b12ba9a005c604448cd4c40941dbb6c9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157571",
+      "bytes": 20492,
+      "sha256": "23cd214f61482ca4575d0a4262970bc06c0730beec44cecc04d916deefd2919f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157572",
+      "bytes": 21116,
+      "sha256": "42e5e3a01ba4e596d41602d0df980f88362bdfad501065aa4e4351225fa0ea27"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157573",
+      "bytes": 21107,
+      "sha256": "2878c804ac1b90730fb67bbda23d5981f6a69f3c67fe1c9bd6858fb6a03fb37b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194086-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194086/157574",
+      "bytes": 20707,
+      "sha256": "8a5c1032132ebd9c3ad4232fcff4c54e9b8961da68c2e5595500a18fd2f73c2c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157557",
+      "bytes": 20908,
+      "sha256": "6fa9d693e0303ab86d55c67a2baf257c7bc749d81e2828f052ea1f1e045cf61b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157558",
+      "bytes": 20819,
+      "sha256": "63771e195213930b67f72ebd427adb4bcd65912bcd6fafbd3743f2cea1b3407a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157559",
+      "bytes": 19279,
+      "sha256": "8b6c4fe223c0dbd7efc57dfd90e578a75e9d46519055a29f0981bee95d6d1eae"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157560",
+      "bytes": 19200,
+      "sha256": "c27646f9598fe4858531596dcca603f7f354fe1d08c765663f255f0e665df260"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157561",
+      "bytes": 19312,
+      "sha256": "48448e6f90d255e23674892918dbe02a7fdfd8f4a2765bfe1dc417c899fae523"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157562",
+      "bytes": 21032,
+      "sha256": "a61b00956511857e8e1f257b6ca2429d63e6fc9959ad19d7628a26a5dd77c537"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157563",
+      "bytes": 18610,
+      "sha256": "4c7c9ddbe239af23805fdca696bc9de404c64cffbcc734974a0dbc79dab709bd"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157564",
+      "bytes": 20651,
+      "sha256": "3b8ca8c440c073eb444af1d454ea607f542285ac16a5751c6e28cd1ab98de9ea"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157565",
+      "bytes": 20310,
+      "sha256": "6ddc283c69d150ed9a7dbfa6ed209f68db54b4e1b0a8d683c54ad99258769785"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157566",
+      "bytes": 21046,
+      "sha256": "3b55dae50006b966710d4baf273c7e291e0be2c197cfcd37afc0cc54de552ba3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157567",
+      "bytes": 20641,
+      "sha256": "fd780563f49574482c65fda8da6347b330eb2f56c17bdd0ae84bb789207c6b4b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157568",
+      "bytes": 18237,
+      "sha256": "e09dfb5997ddc835aa1f53e0b043c9e9be27acb86f35da4e662d86f4e815f89f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157569",
+      "bytes": 21121,
+      "sha256": "67aa98b65b1f9e7df9c054f02d0062071c7f8c50cff5c5d7f46065e378a6e0e6"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157570",
+      "bytes": 23925,
+      "sha256": "a865ad01f3dfaa68b00f7bc246df3b94a480c679a6c20d7f313762c45809b5e9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157571",
+      "bytes": 21757,
+      "sha256": "bab84f437e9eb07b56a8d9ab4bea90b26a4270f802779886634e6f90746e96f3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157572",
+      "bytes": 20749,
+      "sha256": "423b243e693bed3853ede0c61d19cc406744463516134e8fb35d25b820d5a9e2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157573",
+      "bytes": 19878,
+      "sha256": "1b759e02bc9adcfa784f556c931af19bb0883c5d3942e3690dd5472184112768"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194087-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194087/157574",
+      "bytes": 19807,
+      "sha256": "f8757132fd52d4df11db96c75f666f9ca7b37749a9ff8c4491416b63d4491a8f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157557",
+      "bytes": 20542,
+      "sha256": "e4bd11d417e9d8ff05e518b7803ed20bc528cee868ff78c8d577867bb06723fc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157558",
+      "bytes": 19756,
+      "sha256": "a70b54f52e27e5692d697d0f433a310f48a21cf991c1c64818b9cd8fda91f28e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157559",
+      "bytes": 20848,
+      "sha256": "dbb46dbf9083ad60ff874ecce41e1a8a6b7cdc92eb5d0c6110d03818709de90b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157560",
+      "bytes": 21888,
+      "sha256": "e1b75e7d37dfb2f015aee27d12531ad126abdd6591bed076aa588cefb5e1b826"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157561",
+      "bytes": 20262,
+      "sha256": "4f354c01436fbbd91a9c55addb0860a66d9dae78666e1f03387175fa4646c885"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157562",
+      "bytes": 20699,
+      "sha256": "6e329912bf8eb74880815fa1114946ef4bef81613401f035c833f64a36fff0ba"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157563",
+      "bytes": 20943,
+      "sha256": "4560cc410cfded6dbb12431a7b8572b6d2e6aa20e8c782d6151220337baccdc1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157564",
+      "bytes": 22793,
+      "sha256": "3664983caffb344a86d522e6f114a5741e6ce031467e22e580ef5c46d25cf8a2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157565",
+      "bytes": 21111,
+      "sha256": "e90dd6d3a52f247ca55bde57246a18e1161ae6614af8322010157e04b72fceb0"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157566",
+      "bytes": 19113,
+      "sha256": "777114cfc345e416453c3a70c0c43fbbec024a511927d002f7ae30b1d11ba095"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157567",
+      "bytes": 18147,
+      "sha256": "42bef7ee9a028ef4fcd8386ed61cf136a0d406354299d6fc1bb7c9497d213f63"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157568",
+      "bytes": 19215,
+      "sha256": "2742df730cc7bbfb5df5969ac377b26a85cb593f7f7a9059481b958d2280377b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157569",
+      "bytes": 23081,
+      "sha256": "2c7c253c5e9155d37e2ef1bf1636a444f0c0267cb1b899586269bf921d9e520b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157570",
+      "bytes": 24486,
+      "sha256": "518520342749f915b2e066ab64207d641b7991eeb4715c494656f17647a8a199"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157571",
+      "bytes": 22782,
+      "sha256": "6fad271a9e5f8eddc1367e1b1febd8d39aec3a4ec7a3e022493d3b1509e8e389"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157572",
+      "bytes": 22040,
+      "sha256": "135e30ad81dc288864f084fb41d099e1ec3d9bd60f138e426b63f745ea94edd9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157573",
+      "bytes": 20227,
+      "sha256": "7f2d9394d9d943c3dbe58107cc3f948e9b3408b4ce78eb22225fd45cb469f537"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194088-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194088/157574",
+      "bytes": 21851,
+      "sha256": "242732506481b9e688ed97ad0be9ace14f737cddceff24875bf689522588d7d5"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157557",
+      "bytes": 20666,
+      "sha256": "b992a8078d98d0c5ab7cfe6a56bd1ed12cb0b05bbccf87fa09765cb2762404c4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157558",
+      "bytes": 20612,
+      "sha256": "90ec4bc36b7f03ba7de28ad0fab940eb17ded0b5bef421b1ccdf601139aea1b1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157559",
+      "bytes": 21274,
+      "sha256": "e7702339bfa27552e385d159e17b11b4f5b9b80c9e2e4bbcf3c72cd160abdcce"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157560",
+      "bytes": 20405,
+      "sha256": "55b69cec31234eb7d46c430c198223a73a924252f118798e685c58589b3f4129"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157561",
+      "bytes": 21372,
+      "sha256": "d3925c07f8b88667b5cbdaf5f4f43d0e9748a89b65981a62bcaf70c8e84f18f4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157562",
+      "bytes": 21202,
+      "sha256": "c99ddcf00ec2e20455aa8b0ccb3a2c4dccdb2ceaa7beb55b08479acf6f6c7e0e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157563",
+      "bytes": 21195,
+      "sha256": "2e96d6f9b7c753b4d3b012c3f5bbdc9fe445f0e96845238998b7d4735eca10ab"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157564",
+      "bytes": 22429,
+      "sha256": "b6c3d618b2bfb06f926153bb22f1aaf352173d35c4f21db97fb4ba31af220559"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157565",
+      "bytes": 23188,
+      "sha256": "ff79497b9c13bffa6ad8ae3d427f572a6a82844b9323be0886ccbf0a478136a6"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157566",
+      "bytes": 22399,
+      "sha256": "134d1e28d187f14eb2fdc63f361423e4e1de2b813cee1a913c2000cdd9a53358"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157567",
+      "bytes": 18992,
+      "sha256": "d27afc18ad898c8f617fabb6b5074ffa082d9bd58e76fda3ecc79ca31f249afa"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157568",
+      "bytes": 20937,
+      "sha256": "f06bd6de147f48614285709921d136ce32075692ce02b7a382b42792d17af800"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157569",
+      "bytes": 21592,
+      "sha256": "032d914cbe6999270c127f8a808ac01608f1e7f90a9d6ea30bceb3836282a7da"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157570",
+      "bytes": 23075,
+      "sha256": "580e85962fd808025c2d29bec58584e01551bd7a3e8aa3acccd139e3dc94ee3b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157571",
+      "bytes": 21744,
+      "sha256": "e1bec6d4d0e93a0e8f37377ba196cbb10f9e1444bda5ee7ddbf714a22990f38f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157572",
+      "bytes": 22034,
+      "sha256": "a3c890f9096ba51ae068f9e79eff545bcb5b6b83d16ded436479da07c457f90d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157573",
+      "bytes": 19859,
+      "sha256": "5e67949e20985403f5fd35cdb3a1a0be0baf953c9908715d59c7b4e3b42f5eac"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194089-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194089/157574",
+      "bytes": 19572,
+      "sha256": "aa8fafc390ab0fcfec21643381ad2b86923d869736dfa5a2a0738a4c4634e415"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157557",
+      "bytes": 20685,
+      "sha256": "b25af6990c7f18bb33435b5c7ddea57e72ba606fc5c1c17d2212d9cc8c0b9e3a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157558",
+      "bytes": 20330,
+      "sha256": "2756e8d159ca743f3e66542a3414fc996ee19a18157ecb65903d21c54eedd4ac"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157559",
+      "bytes": 19753,
+      "sha256": "c5238df223b8b6b4d751a7f81299711983a0c848ead2069a436155ffa7d514a8"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157560",
+      "bytes": 19672,
+      "sha256": "94a858b15a4dda509343ce07b5751f5b1b59e0faab96e0dc907548599fb1d8dc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157561",
+      "bytes": 20306,
+      "sha256": "f834fe771f0d286cc9550c6b948a4e12fefc744f24c1f3069ea5c99069ce1943"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157562",
+      "bytes": 22137,
+      "sha256": "fc0c5c6a4ef000836948fd588861dac68e702656b33dd1f176d2c0560bff177c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157563",
+      "bytes": 19805,
+      "sha256": "aabba167275b934759edbd1daa9d2cc884ac0f3860e838bb22f0e4e758d1cfe9"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157564",
+      "bytes": 21556,
+      "sha256": "598e5a83d07fbe46f6c264131bb8798795490370c1c11da635fa1e5ffce5f056"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157565",
+      "bytes": 22950,
+      "sha256": "0007c5d100423027f250531f2a0919fc3f26c9a0d0ef0b35c20181939d2be7cf"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157566",
+      "bytes": 22799,
+      "sha256": "e9c0ef15573ecd833e01a43722c1ff2875c028286185e3bd267f4b4e405aee1d"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157567",
+      "bytes": 23385,
+      "sha256": "2f045886b81378c717c8691300184692a10fef61a4cdda100065c6ef6a93e2ea"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157568",
+      "bytes": 23616,
+      "sha256": "66526487de925beec55119a8cf85d817e2ceda63071791db6ede542257f79787"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157569",
+      "bytes": 23572,
+      "sha256": "6312c14e0a10aacdf50aa196a7b8eb0b9c504258e177d89ecb1b9618ad1b2a4c"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157570",
+      "bytes": 22519,
+      "sha256": "55cd4cfecbe9c803cc9ca2f0259051bbfd75b530053072534ce0f7be345df569"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157571",
+      "bytes": 22116,
+      "sha256": "23b6baf4b471f5703a7a4c6549d8ba64c05d176e2827319f06d036d1b84c987f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157572",
+      "bytes": 22186,
+      "sha256": "50ca8118b05216790fca5458a2c0b7b132bff0f956212aec5f4d330123f61f76"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157573",
+      "bytes": 20151,
+      "sha256": "7c850ba386d0a8dda027c5b774fa4d8f8f096d19828ccbcfaeb5bdd2445f7332"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194090-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194090/157574",
+      "bytes": 18570,
+      "sha256": "dd9229d843d7f393c31482307867d1d9fea26bf8da43aea7743289434aa887de"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157557",
+      "bytes": 19703,
+      "sha256": "71095f57fc9eda278d7ce19a1ca07e3021699972663c15be4ced6b9dfaab8a96"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157558",
+      "bytes": 20376,
+      "sha256": "e52532c3f293218cacf8935f62112199e58c49df5c091956dcb1c597b6407ad3"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157559",
+      "bytes": 20690,
+      "sha256": "6e20a5c57a81ad5be5d270c07d289c02da3ac7da6e4682750dc7df6b8d26013f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157560",
+      "bytes": 20074,
+      "sha256": "93dcb8d410c0834583ceaa04de5f8e9d6e3e29a6b3eda462bda2c10f3f6fd963"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157561",
+      "bytes": 22125,
+      "sha256": "0323c1a36678639012e1a14b7aa9edbfd6006713fc0b67a8def69b79f0e9f36f"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157562",
+      "bytes": 21608,
+      "sha256": "c7687d3d64e14bb6c6cf37e49cf218813b3bf9544f1219b7ac6ccda0d10c6b6a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157563",
+      "bytes": 22182,
+      "sha256": "3fb172ac27aa028bfa18e3a7357ef9fa46b74558c35461ba86990c9e8c33eacc"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157564",
+      "bytes": 21961,
+      "sha256": "cec98e7327eeef6cfbff669472878760a280aa256cda8ad3fef8ffd0ffcdc9c8"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157565",
+      "bytes": 20554,
+      "sha256": "3fe4914e54ddcf00c07cef08ae4043ec1d747cefa2d4fa3463cb8cf6e3c7bdb4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157566",
+      "bytes": 24199,
+      "sha256": "6c3d01f035728e809d3903fe5de8b2aba9a98abddb83c0fd201100dcc81183d4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157567",
+      "bytes": 22639,
+      "sha256": "83ff87a2341d858b64aa74f86926e2bc9012ee5484e30c89936d98f02b77885e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157568",
+      "bytes": 22610,
+      "sha256": "807229e4e887a48127d28193e3578d5112daddb20e02f16a05b58252567f1734"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157569",
+      "bytes": 22217,
+      "sha256": "d10da882aed539e44f7fdc06b711ea896f27a25a28fc69fd4688be55110d312e"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157570",
+      "bytes": 21041,
+      "sha256": "3f2ae6d46c40a45ae7264eb787cabbb4b1215c20590e378d21d067756cab2e40"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157571",
+      "bytes": 21452,
+      "sha256": "ff3c57d95d94114cbdf175a91149f0b4ccd015ce4330b79554d4381b8f3016a7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157572",
+      "bytes": 20476,
+      "sha256": "df2efb258748a36e7b78e4e4699b638e5ac0ab952a4c7dc1c88729813c352f6b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157573",
+      "bytes": 20878,
+      "sha256": "fe3688901ead5e39c85139861a92f281415d4ca03be6a6aa55427499f87f1752"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194091-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194091/157574",
+      "bytes": 20870,
+      "sha256": "d6f053b5b3ba2c1775eabc1d74b2f1674a4d5e8b70f23df21b89bc84584965d2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157557.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157557",
+      "bytes": 20816,
+      "sha256": "89fc3570e92f84aef617df86bfd5aa480763ccf8f9db0eb60a37bbfad0edd447"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157558.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157558",
+      "bytes": 18684,
+      "sha256": "2dd3c2fec1862d8c4f5b0c45a08d4c7483c40e3d6206dc74a4aace63544b2189"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157559.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157559",
+      "bytes": 22176,
+      "sha256": "246cd05049a66de9b45b8a6b5c77ba51a13b48651216fc0cd72b09f43753a5d1"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157560.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157560",
+      "bytes": 21168,
+      "sha256": "b9252d41738ffe7b0f29b906d54335e37001c01f05f86ba60f99bd6f70a544d8"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157561.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157561",
+      "bytes": 20809,
+      "sha256": "94c51a386171594f95fd0e49f52c68df966f7f736cd0f3c242e941fe08293145"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157562.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157562",
+      "bytes": 21393,
+      "sha256": "94b182688aff395a35fa4cb678b8029a7b987a002ce3439afd44b3dec94a8f16"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157563.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157563",
+      "bytes": 20562,
+      "sha256": "5766ce7d7308f550563c14700d90255f8a0b349ab19372a0a59b9b5f2c5cb9d7"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157564.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157564",
+      "bytes": 18993,
+      "sha256": "3bdc0720b27950a1bd32393f59fe28d27fd92311d09cf53c64e09a83ec0e6831"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157565.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157565",
+      "bytes": 21625,
+      "sha256": "b2b626c977bc0a3ed0ab7f940fca9d070c79d8d3cb92b25b41a6a2d2029583f4"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157566.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157566",
+      "bytes": 22300,
+      "sha256": "3587ac4fc394d6ae8651f9db23adec593c97d54c09843bdc3aa4563c85cfa368"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157567.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157567",
+      "bytes": 21701,
+      "sha256": "5b0219c04bc805114d5c851655c2653951c0bccec820b55f42e2ff29de8bfcc2"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157568.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157568",
+      "bytes": 21454,
+      "sha256": "15e854826c575e100d3fc24c036e02598213bde864ce86ab77c9824eff6acd8a"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157569.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157569",
+      "bytes": 24466,
+      "sha256": "3336c6e35b5277c7b73a758507bcc429af7e0c72905550ea61ec6f968da14912"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157570.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157570",
+      "bytes": 21769,
+      "sha256": "bc3e76a18e5defe24a2e0e86c858750b34a80e1b059c0e2e43e5eeced966a956"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157571.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157571",
+      "bytes": 20355,
+      "sha256": "cbfb6fd853936d74fd1b8a77128b25f94bb80fd5298a347d70665bd39ad6d495"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157572.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157572",
+      "bytes": 21211,
+      "sha256": "f3a56f98627248ee12c3ecde79d2f3b434168c632d7c1272accda000f4d4e000"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157573.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157573",
+      "bytes": 21021,
+      "sha256": "d88a9b993961e27c15249dcd4cc9821a6352d9d5ada3250e59119998246b8d0b"
+    },
+    {
+      "file": "data/raw/ortho-2025-19-194092-157574.jpg",
+      "url": "https://tiles.arcgis.com/tiles/hGdibHYSPO59RG1h/arcgis/rest/services/Massachusetts_Aerial_Imagery_2025/MapServer/tile/19/194092/157574",
+      "bytes": 21013,
+      "sha256": "a4379a8bc3fb0b4bff8f0a63a680eaccf94de21185d458dc93e782a734381abf"
+    }
+  ]
+}

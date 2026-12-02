@@ -51,20 +51,33 @@ export function architecture(scene) {
     m.customProgramCacheKey=()=>key;matCache.set(key,m);return m;
   }
   function building(b,style={}) {
-    b.height=style.height||b.height;
-    const verts=[],uv=[],p=b.points,h=b.height;
+    if(!b.survey&&b.heightSource==='estimated')b.height=style.height||style.fallbackHeight||b.height;
+    const parts=typeof style.parts==='function'?style.parts(b):style.parts;
+    if(parts?.length&&!b.measuredRoofSurface){
+      for(const part of parts){const offset=part.baseOffset||0;building({...b,...part,heightSource:'part',ground:b.ground+offset,minHeight:part.minHeight||0,survey:null},{...style,parts:null});}
+      return;
+    }
+    const verts=[],uv=[],p=b.points,h=b.height,base=b.ground+(b.minHeight||0);
+    const boundary=b.roofBoundary?.length?b.roofBoundary:p.map(v=>[v[0],v[1],h]);
     // Normalize ring winding so outward-facing walls survive backface culling.
-    const signed=p.reduce((a,v,i)=>a+v[0]*p[(i+1)%p.length][1]-p[(i+1)%p.length][0]*v[1],0);
-    const q=signed>0?p:p.slice().reverse();
+    const signed=boundary.reduce((a,v,i)=>a+v[0]*boundary[(i+1)%boundary.length][1]-boundary[(i+1)%boundary.length][0]*v[1],0);
+    const q=signed>0?boundary:boundary.slice().reverse();
     for(let i=0;i<q.length;i++) {
       const a=q[i],c=q[(i+1)%q.length],len=Math.hypot(c[0]-a[0],c[1]-a[1]);
-      const points=[[a[0],b.ground,a[1]],[a[0],b.ground+h,a[1]],[c[0],b.ground,c[1]],[c[0],b.ground,c[1]],[a[0],b.ground+h,a[1]],[c[0],b.ground+h,c[1]]];
-      verts.push(...points.flat());uv.push(0,0,0,h,len,0,len,0,0,h,len,h);
+      const ah=b.ground+a[2],ch=b.ground+c[2];
+      const points=[[a[0],base,a[1]],[a[0],ah,a[1]],[c[0],base,c[1]],[c[0],base,c[1]],[a[0],ah,a[1]],[c[0],ch,c[1]]];
+      verts.push(...points.flat());uv.push(0,0,0,ah-base,len,0,len,0,0,ah-base,len,ch-base);
     }
     const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geo.computeVertexNormals();add(geo,facade(style));
-    const shape=new THREE.Shape(q.map(v=>new THREE.Vector2(v[0],-v[1]))),top=new THREE.ShapeGeometry(shape);top.rotateX(-Math.PI/2);top.translate(0,b.ground+h,0);add(top,style.roof||'slate');
+    if(b.roofMesh?.length){
+      const top=new THREE.BufferGeometry(),v=new Float32Array(b.roofMesh);
+      for(let i=1;i<v.length;i+=3)v[i]+=b.ground;
+      top.setAttribute('position',new THREE.BufferAttribute(v,3));top.computeVertexNormals();add(top,style.roof||'slate');
+    }else{
+      const shape=new THREE.Shape(q.map(v=>new THREE.Vector2(v[0],-v[1]))),top=new THREE.ShapeGeometry(shape);top.rotateX(-Math.PI/2);top.translate(0,b.ground+h,0);add(top,style.roof||'slate');
+    }
     const xs=p.map(p=>p[0]),zs=p.map(p=>p[1]),w=Math.max(...xs)-Math.min(...xs),d=Math.max(...zs)-Math.min(...zs),x=(Math.max(...xs)+Math.min(...xs))*.5,z=(Math.max(...zs)+Math.min(...zs))*.5;
-    if(style.roofKind==='gable'||(!b.landmark&&b.type!=='university'&&w<28&&d<28))roof(x,b.ground+h,z,w+1,d+1,Math.min(w,d)*.3,style.roof||'slate',0);
+    if(!b.measuredRoofSurface&&(style.roofKind==='gable'||(!b.landmark&&b.type!=='university'&&w<28&&d<28)))roof(x,b.ground+h,z,w+1,d+1,b.roofHeight||Math.min(w,d)*.3,style.roof||'slate',0);
   }
   function finish() {
     const group=new THREE.Group();group.name='Architecture';
@@ -76,5 +89,5 @@ export function architecture(scene) {
     }
     scene.add(group);buckets.clear();return group;
   }
-  return {box,roof,cylinder,sphere,arch,building,finish,material};
+  return {add,box,roof,cylinder,sphere,arch,building,finish,material};
 }

@@ -44,3 +44,13 @@ The revised Boynton facade was visually compared with WPI's actual ground-level 
 - No building interiors. No official WPI affiliation. No campus-map directory submission was made.
 - Terminal networking and socket binding are blocked by the session sandbox. The automatic permission review rejected elevated Git access. Consequently a terminal-served/headless boot run and Sites source push were unavailable; native browser QA and a Netlify Drop upload were used.
 - The initial Netlify Drop upload was temporary. The user subsequently claimed the project; the current interface revision is published to that same public Netlify site.
+
+## Source, clock and geometry revision — 2026-12-02
+
+Acquired all 398 intersecting USGS EPT source nodes and clipped 14,035,575 actual returns to the campus bounds, including 1,845,452 class-6 building points. Saved 324 MassGIS 2025 orthophoto tiles and 500 successfully decoded reference-image files (470 distinct SHA-256 hashes); failed requests remain visible in the manifest. Downloading a reference is not a claim it was individually reviewed. Photos stay local, outside Git/static export.
+
+The game now uses 378 simplified measured roof surfaces and 402 derived building height records. Unity is excluded from 2021 roof reconstruction because that survey predates its finished massing. Studio/Messenger have separate lower and elevated upper volumes. MassGIS roofprints are comparison data; feature source dates are preserved and no old roofprint is silently labeled 2025.
+
+`npm run check` passes roof finite-value/winding checks, stacked-volume checks, collision and camera-boom checks, Worcester DST and day/night solar checks, all source syntax and all 21 safe landmark approaches. Safari local browser checks pass WPI title/loading stages, Play-only menu, real Worcester clock, continuous no-button mouse-look, circle minimap, settings pause and bike mounting/parking, with no runtime errors and WebGL error 0. Visible frame cadence was approximately 17.37 ms, p95 18 ms, at DPR 1.5; the title view rendered 470,894 triangles in 149 draws.
+
+Daylight review caught facade returns pulling the first roof-mesh attempt down into walls. That version was rejected. The sampler now uses a local upper envelope; the repaired Boynton silhouette was re-opened from ground level. Roofs remain simplified; this is not a claim of finished photo-real architecture or a full visual sign-off for every facade. Character/camera changes add acceleration, stable turning, boom-radius collision and post-smoothing correction without importing Harvard code. Harvard source findings and next modeling requirements are in `research/harvard-review.md`.

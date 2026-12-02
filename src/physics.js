@@ -25,7 +25,7 @@ export function createCollision(buildings,bounds) {
     if(x<bounds[0]+2||x>bounds[2]-2||z<bounds[1]+2||z>bounds[3]-2) return true;
     const bs=cells.get(Math.floor(x/size)+','+Math.floor(z/size))||[];
     for(const b of bs) {
-      if(y!==null && y>b.ground+b.height+1) continue;
+      if(y!==null && (y>b.ground+(b.roofTop||b.height)+1 || y<b.ground+(b.minHeight||0)-.1)) continue;
       const p=b.points;
       if(inside(x,z,p))return true;
       if(r>0)for(let i=0;i<p.length;i++)if(segmentDistance(x,z,p[i],p[(i+1)%p.length])<r)return true;
@@ -44,5 +44,14 @@ export function createCollision(buildings,bounds) {
     for(let r=2;r<80;r+=2)for(let a=0;a<6.28;a+=.35){const nx=x+Math.cos(a)*r,nz=z+Math.sin(a)*r;if(!blocked(nx,nz,.9))return{x:nx,z:nz};}
     return {x:-122,z:44};
   }
-  return {blocked,move,safeSpot};
+  function cameraFraction(start,end,radius=.22){
+    const distance=Math.hypot(end.x-start.x,end.y-start.y,end.z-start.z);
+    const steps=Math.max(1,Math.ceil(distance/.12));
+    for(let i=1;i<=steps;i++){
+      const t=i/steps;
+      if(blocked(start.x+(end.x-start.x)*t,start.z+(end.z-start.z)*t,radius,start.y+(end.y-start.y)*t))return Math.max(0,(i-2)/steps);
+    }
+    return 1;
+  }
+  return {blocked,move,safeSpot,cameraFraction};
 }

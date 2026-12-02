@@ -1,0 +1,445 @@
+{
+  "summary": {
+    "source": "USGS MA_CentralEastern_1_2021",
+    "acquisition": "spring 2021",
+    "totalReturns": 14035575,
+    "classificationCounts": {
+      "1": 825070,
+      "2": 7633364,
+      "3": 628117,
+      "4": 574850,
+      "5": 2477520,
+      "6": 1845452,
+      "7": 6190,
+      "9": 21736,
+      "18": 13734,
+      "20": 9542
+    },
+    "measuredBuildings": 402,
+    "measuredRoofMeshes": 378,
+    "aerialSource": "MassGIS spring 2025 imagery",
+    "roofprintRelease": "MassGIS 2026-05-22; feature source dates vary"
+  },
+  "landmarks": [
+    {
+      "id": "87658289",
+      "name": "Washburn Shops and Stoddard Laboratories",
+      "survey": {
+        "count": 17212,
+        "ground": 171.0,
+        "eave": 180.94,
+        "p05": 177.04,
+        "median": 184.77,
+        "p90": 185.52,
+        "roof": 188.27
+      },
+      "height": 9.94,
+      "roofHeight": 4.58,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174677_891538",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.508,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658294",
+      "name": "Harrington Auditorium",
+      "survey": {
+        "count": 31929,
+        "ground": 168.0,
+        "eave": 175.03,
+        "p05": 174.08,
+        "median": 178.75,
+        "p90": 181.68,
+        "roof": 182.77
+      },
+      "height": 7.03,
+      "roofHeight": 6.65,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174488_891597",
+      "massgisSourceDate": 20170913,
+      "footprintIoU": 0.495,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658298",
+      "name": "Goddard Hall",
+      "survey": {
+        "count": 17686,
+        "ground": 162.0,
+        "eave": 176.38,
+        "p05": 172.3,
+        "median": 176.38,
+        "p90": 179.21,
+        "roof": 180.63
+      },
+      "height": 14.38,
+      "roofHeight": 2.83,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174611_891747",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.714,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658299",
+      "name": "WPI Innovation Studio",
+      "survey": {
+        "count": 8630,
+        "ground": 169.0,
+        "eave": 178.57,
+        "p05": 178.5,
+        "median": 178.57,
+        "p90": 179.05,
+        "roof": 190.54
+      },
+      "height": 10,
+      "roofHeight": 0,
+      "heightSource": "OSM explicit 10m lower plinth; verified Gensler exterior photos",
+      "massgisStructure": "174488_891597",
+      "massgisSourceDate": 20170913,
+      "footprintIoU": 0.326,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": false
+    },
+    {
+      "id": "87658301",
+      "name": "Higgins Laboratories",
+      "survey": {
+        "count": 21421,
+        "ground": 169.0,
+        "eave": 184.37,
+        "p05": 180.7,
+        "median": 184.37,
+        "p90": 185.44,
+        "roof": 185.98
+      },
+      "height": 15.37,
+      "roofHeight": 1.07,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174576_891569",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.757,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658306",
+      "name": "Atwater Kent Laboratories",
+      "survey": {
+        "count": 25050,
+        "ground": 162.21,
+        "eave": 176.39,
+        "p05": 173.54,
+        "median": 176.39,
+        "p90": 178.31,
+        "roof": 178.43
+      },
+      "height": 14.18,
+      "roofHeight": 1.92,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174683_891681",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.729,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658310",
+      "name": "Rubin Campus Center",
+      "survey": {
+        "count": 22755,
+        "ground": 166.0,
+        "eave": 177.34,
+        "p05": 172.86,
+        "median": 177.34,
+        "p90": 180.23,
+        "roof": 180.89
+      },
+      "height": 11.34,
+      "roofHeight": 2.89,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174563_891645",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.74,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658314",
+      "name": "Bartlett Center",
+      "survey": {
+        "count": 3225,
+        "ground": 169.0,
+        "eave": 177.34,
+        "p05": 173.21,
+        "median": 180.12,
+        "p90": 182.71,
+        "roof": 184.01
+      },
+      "height": 8.34,
+      "roofHeight": 5.37,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174518_891520",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.76,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658319",
+      "name": "George C. Gordon Library",
+      "survey": {
+        "count": 17312,
+        "ground": 160.48,
+        "eave": 177.94,
+        "p05": 177.82,
+        "median": 177.94,
+        "p90": 181.41,
+        "roof": 182.16
+      },
+      "height": 17.46,
+      "roofHeight": 3.47,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174730_891574",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.594,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658326",
+      "name": "Fuller Laboratories",
+      "survey": {
+        "count": 19151,
+        "ground": 159.73,
+        "eave": 173.62,
+        "p05": 169.42,
+        "median": 173.62,
+        "p90": 174.93,
+        "roof": 175.74
+      },
+      "height": 13.89,
+      "roofHeight": 1.31,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174733_891665",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.671,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658333",
+      "name": "Alden Memorial",
+      "survey": {
+        "count": 13913,
+        "ground": 165.83,
+        "eave": 177.39,
+        "p05": 175.36,
+        "median": 182.24,
+        "p90": 186.1,
+        "roof": 189.17
+      },
+      "height": 11.56,
+      "roofHeight": 8.71,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174564_891459",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.616,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658341",
+      "name": "Boynton Hall",
+      "survey": {
+        "count": 6307,
+        "ground": 171.0,
+        "eave": 182.24,
+        "p05": 177.45,
+        "median": 186.57,
+        "p90": 188.4,
+        "roof": 194.04
+      },
+      "height": 11.24,
+      "roofHeight": 6.16,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174653_891493",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.554,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658344",
+      "name": "Olin Hall",
+      "survey": {
+        "count": 14769,
+        "ground": 166.0,
+        "eave": 177.96,
+        "p05": 175.4,
+        "median": 177.96,
+        "p90": 180.1,
+        "roof": 180.73
+      },
+      "height": 11.96,
+      "roofHeight": 2.14,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174602_891659",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.677,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658345",
+      "name": "Kaven Hall",
+      "survey": {
+        "count": 11559,
+        "ground": 154.0,
+        "eave": 167.32,
+        "p05": 162.57,
+        "median": 167.32,
+        "p90": 169.55,
+        "roof": 170.35
+      },
+      "height": 13.32,
+      "roofHeight": 2.23,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174777_891650",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.649,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658349",
+      "name": "Power House",
+      "survey": {
+        "count": 4326,
+        "ground": 172.0,
+        "eave": 178.25,
+        "p05": 176.81,
+        "median": 178.25,
+        "p90": 181.59,
+        "roof": 183.05
+      },
+      "height": 6.25,
+      "roofHeight": 3.34,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174677_891538",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.141,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "87658350",
+      "name": "Stratton Hall",
+      "survey": {
+        "count": 6532,
+        "ground": 170.0,
+        "eave": 186.31,
+        "p05": 175.02,
+        "median": 186.31,
+        "p90": 186.46,
+        "roof": 189.09
+      },
+      "height": 16.31,
+      "roofHeight": 0.15,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174627_891538",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.41,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "152166085",
+      "name": "WPI Sports and Recreation Center",
+      "survey": {
+        "count": 54267,
+        "ground": 164.05,
+        "eave": 178.87,
+        "p05": 178.68,
+        "median": 178.87,
+        "p90": 182.74,
+        "roof": 182.86
+      },
+      "height": 14.82,
+      "roofHeight": 3.87,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174388_891568",
+      "massgisSourceDate": 20160427,
+      "footprintIoU": 0.724,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "152166125",
+      "name": "Higgins House",
+      "survey": {
+        "count": 6116,
+        "ground": 161.0,
+        "eave": 167.92,
+        "p05": 166.76,
+        "median": 169.86,
+        "p90": 172.17,
+        "roof": 172.51
+      },
+      "height": 6.92,
+      "roofHeight": 4.25,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174525_891715",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.709,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "981021226",
+      "name": "Salisbury Laboratories",
+      "survey": {
+        "count": 20560,
+        "ground": 169.0,
+        "eave": 186.93,
+        "p05": 173.57,
+        "median": 186.93,
+        "p90": 189.3,
+        "roof": 190.22
+      },
+      "height": 17.93,
+      "roofHeight": 2.37,
+      "heightSource": "USGS 2021 classified building returns; derived roof levels",
+      "massgisStructure": "174675_891622",
+      "massgisSourceDate": 20110000,
+      "footprintIoU": 0.675,
+      "note": "OSM ground footprint retained; MassGIS roofprint is independent comparison",
+      "measuredRoofSurface": true
+    },
+    {
+      "id": "988097287",
+      "name": "Unity Hall",
+      "survey": {
+        "count": 23272,
+        "ground": 155.62,
+        "eave": 171.08,
+        "p05": 170.61,
+        "median": 175.5,
+        "p90": 180.67,
+        "roof": 180.89
+      },
+      "height": 19.2,
+      "roofHeight": null,
+      "heightSource": "OSM levels",
+      "massgisStructure": "174746_891515",
+      "massgisSourceDate": 20210400,
+      "footprintIoU": 0.791,
+      "note": "2021 scan predates finished Unity Hall; height remains photo-based",
+      "measuredRoofSurface": false
+    }
+  ]
+}

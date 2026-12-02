@@ -7,6 +7,7 @@ import {bicycle} from './player.js';
 import {historicStyles,decorateHistoric} from './landmarks/historic.js';
 import {eastStyles,decorateEast} from './landmarks/east.js';
 import {westStyles,decorateWest} from './landmarks/west.js';
+import {campusTime} from './campus-time.js';
 
 export async function createWorld(scene,progress) {
   await progress(18,'Loading map');
@@ -26,7 +27,7 @@ export async function createWorld(scene,progress) {
     const ordinary={wall:b.type==='dormitory'?'#8d5141':b.type==='house'||b.type==='residential'?'#a39b83':'#9a7960',roof:'#515653'};
     context.building(b,styles[b.id]||ordinary);
   }
-  for(const l of data.landmarks){const b=data.buildings.find(b=>b.id===l.id);l.ground=b?b.ground:height(l.x,l.z);if(b)l.height=b.height;}
+  for(const l of data.landmarks){const b=data.buildings.find(b=>b.id===l.id);l.ground=b?b.ground:height(l.x,l.z);if(b)for(const k of ['height','roofHeight','roofTop','heightSource','measuredRoofSurface','survey'])if(b[k]!==undefined)l[k]=b[k];}
   await progress(52,'Loading buildings');
   decorateHistoric(context,data.landmarks);decorateEast(context,data.landmarks);decorateWest(context,data.landmarks);
   // Campus furniture follows real pedestrian areas; small objects use shared materials.
@@ -56,12 +57,30 @@ export async function createWorld(scene,progress) {
     const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
     const mesh=new THREE.Mesh(new THREE.PlaneGeometry(2.5,.625),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));mesh.position.set(p.x,height(p.x,p.z)+1.45,p.z);scene.add(mesh);signs.push(mesh);
   }
+  const dayTop=new THREE.Color('#7fadb9'),nightTop=new THREE.Color('#0c1834'),dayHorizon=new THREE.Color('#e4dac2'),nightHorizon=new THREE.Color('#26334e');
+  let clock=campusTime(),lastClock=0,referenceTime=null;
   function update(dt,p,camera) {
     foliage.update(dt,p);sky.position.copy(camera.position);
+    const now=Date.now();
+    if(now-lastClock>=1000){
+      lastClock=now;clock=campusTime(new Date(referenceTime??now));
+      const degrees=clock.altitude*180/Math.PI;
+      const daylight=THREE.MathUtils.smoothstep(degrees,-8,12);
+      sky.material.uniforms.top.value.copy(nightTop).lerp(dayTop,daylight);
+      sky.material.uniforms.bottom.value.copy(nightHorizon).lerp(dayHorizon,daylight);
+      scene.fog.color.copy(sky.material.uniforms.bottom.value);
+      ambient.intensity=THREE.MathUtils.lerp(.42,1.4,daylight);
+      ambient.color.set(daylight>.5?'#ecedda':'#9cadcf');
+      ambient.groundColor.set(daylight>.5?'#6f734f':'#55596c');
+      sun.intensity=2.15*THREE.MathUtils.smoothstep(degrees,-1,25);
+      sun.color.set(degrees<12?'#ffd1a0':'#ffe5b7');
+      sun.castShadow=degrees>0;
+      const el=document.getElementById('campus-clock');if(el){el.textContent=clock.label;el.dateTime=clock.iso;el.title='Worcester, Massachusetts · Eastern Time';}
+    }
     const x=Math.round(p.x*4)/4,z=Math.round(p.z*4)/4,y=height(x,z);
-    sun.position.set(x-52,y+110,z+45);sun.target.position.set(x,y,z);
+    sun.position.set(x+clock.direction[0]*180,y+clock.direction[1]*180,z+clock.direction[2]*180);sun.target.position.set(x,y,z);
     for(const sign of signs)sign.rotation.y=Math.atan2(camera.position.x-sign.position.x,camera.position.z-sign.position.z);
   }
   await progress(90,'Preparing scene');
-  return {data,height,collision,bikes,update,sun,architectureGroup,foliage,terrainSource:terrain?.source||'Approximate terrain'};
+  return {data,height,collision,bikes,update,sun,architectureGroup,foliage,terrainSource:terrain?.source||'Approximate terrain',clock:()=>clock,setReferenceTime(value=null){referenceTime=value===null?null:new Date(value).getTime();lastClock=0;}};
 }

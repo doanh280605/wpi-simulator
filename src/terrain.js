@@ -16,8 +16,9 @@ export function makeTerrainHeight(data,buildings) {
     const xs=b.points.map(p=>p[0]),zs=b.points.map(p=>p[1]);
     const box=[Math.min(...xs),Math.min(...zs),Math.max(...xs),Math.max(...zs)];
     const hh=b.points.map(p=>raw(...p)-zero).sort((a,b)=>a-b);
-    b.ground=hh[Math.floor(hh.length/2)];pads.push({box,b});
+    b.ground=Number.isFinite(b.groundElevation)?b.groundElevation-zero:hh[Math.floor(hh.length/2)];pads.push({box,b});
   }
+  for(const b of buildings)if(b.baseBuilding){const base=buildings.find(a=>a.id===b.baseBuilding);if(base)b.ground=base.ground;}
   const cells=new Map();
   for(const pad of pads)for(let x=Math.floor((pad.box[0]-4)/30);x<=Math.floor((pad.box[2]+4)/30);x++)for(let z=Math.floor((pad.box[1]-4)/30);z<=Math.floor((pad.box[3]+4)/30);z++){const k=x+','+z;if(!cells.has(k))cells.set(k,[]);cells.get(k).push(pad);}
   return function height(x,z) {

@@ -1,0 +1,238 @@
+{
+  "west-extra-urls.json": {
+    "retrieved": "2026-12-02",
+    "purpose": "Public architectural references only; do not ship photographs as textures",
+    "sources": [
+      {
+        "building": "Innovation Studio and Messenger Hall",
+        "page": "https://www.gensler.com/projects/wpi-innovation-studio",
+        "images": [
+          "https://static1.gensler.com/uploads/image/26661/filename/01_WPI_Edited_1549038718.jpg",
+          "https://static1.gensler.com/uploads/image/26662/filename/02_WPI_Edited_1549038746.jpg"
+        ]
+      },
+      {
+        "building": "Sports & Recreation Center",
+        "page": "https://www.wpi.edu/student-experience/sports-recreation",
+        "images": [
+          "https://www.wpi.edu/sites/default/files/2016/08/26/sportsandrecenter-hero-1400x650.jpg"
+        ],
+        "documents": [
+          "https://web.wpi.edu/Images/CMS/Alumni/RecCenterTalkingPoints.pdf",
+          "https://www.wpi.edu/sites/default/files/2022/05/10/PresidentialSearchPIeceFinal.pdf"
+        ]
+      },
+      {
+        "building": "Harrington Auditorium",
+        "page": "https://athletics.wpi.edu/facilities/harrington-auditorium/3",
+        "images": [
+          "https://athletics.wpi.edu/images/2024/8/16/Harrington_Auditorium-1.jpeg"
+        ]
+      },
+      {
+        "building": "Bartlett Center",
+        "page": "https://www.wpi.edu/about/locations/bartlett-center",
+        "images": [
+          "https://www.wpi.edu/sites/default/files/2019/09/24/Bartlett%20Center.jpg"
+        ]
+      },
+      {
+        "building": "Alden Memorial",
+        "page": "https://www.wpi.edu/about/locations/alden-memorial",
+        "images": [
+          "https://www.wpi.edu/sites/default/files/2019/09/24/Alden%20Memorial.jpg",
+          "https://150.wpi.edu/files/2014/10/inlogo-alden-5-640x480.jpg",
+          "https://150.wpi.edu/files/2014/10/inlogo-alden-4-640x480.jpg"
+        ]
+      },
+      {
+        "building": "Higgins House",
+        "page": "https://www.wpi.edu/about/locations/higgins-house",
+        "images": [
+          "https://www.wpi.edu/sites/default/files/2019/09/24/Higgins%20House.jpg",
+          "https://wp.wpi.edu/journal/files/2023/04/Higgins-House1320x800.jpg"
+        ],
+        "additionalPages": [
+          "https://wp.wpi.edu/journal/articles/happy-centenary-higgins-house/",
+          "https://www.wpi.edu/news/mysteries-castle"
+        ]
+      },
+      {
+        "building": "Alumni Stadium",
+        "page": "https://athletics.wpi.edu/sports/2023/6/8/facilities-AlumniStadium-index.aspx",
+        "images": [
+          "https://athletics.wpi.edu/images/2022/9/26/Aerial_2022.jpg"
+        ]
+      }
+    ]
+  },
+  "reference-urls.json": {
+    "unity": "https://static2.gensler.com/uploads/image/80254/03_WPIUnityHall_2000px_1674489290.jpg",
+    "unity-upper": "https://static1.gensler.com/uploads/image/80253/02_WPIUnityHall_2000px_1674489232.jpg",
+    "higgins-labs": "https://www.wpi.edu/sites/default/files/inline-image/News/Daily-Herd/Higgins_laboratories.jpg",
+    "rubin": "https://www.wpi.edu/sites/default/files/2024-09/Rubin-Campus-Center.jpg",
+    "power": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/04/29/power-plant.jpg?itok=5CQF6O9g",
+    "kaven": "https://www.wpi.edu/sites/default/files/2021/08/12/Kaven%20Hall%201.jpg",
+    "fuller": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Fuller%20Labs-locations-500x300.jpg?itok=xMNRrHXc",
+    "gordon": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gordon%20Library-locations-500x300.jpg?itok=Uh_6E1G5",
+    "boynton-3": "https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg",
+    "boynton-6": "https://150.wpi.edu/files/2014/10/inlogo-boynton-6-640x480.jpg",
+    "washburn-4": "https://150.wpi.edu/files/2014/10/inlogo-washburn-4-640x480.jpg",
+    "washburn-8": "https://150.wpi.edu/files/2014/10/inlogo-washburn-8-640x480.jpg",
+    "atwater-kent": "https://150.wpi.edu/files/2014/10/inlogo-atwater-kent-2-640x480.jpg",
+    "stratton": "https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_03_0.jpg",
+    "stratton-2025": "https://www.wpi.edu/sites/default/files/2025-10/UA_04_Stratton.png",
+    "salisbury": "https://www.wpi.edu/sites/default/files/2024-01/ETerm.png",
+    "goddard": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Goddard_Hall%2C_Worcester_Polytechnic_Institute.jpg",
+    "harrington": "https://athletics.wpi.edu/images/2024/8/16/Harrington_Auditorium-1.jpeg",
+    "bartlett": "https://www.wpi.edu/sites/default/files/2019/09/24/Bartlett%20Center.jpg",
+    "alden": "https://www.wpi.edu/sites/default/files/2019/09/24/Alden%20Memorial.jpg",
+    "higgins-house": "https://www.wpi.edu/sites/default/files/2019/09/24/Higgins%20House.jpg",
+    "olin": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.jpg?itok=7ANVC55y",
+    "salisbury-wide": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.jpg?itok=XCl_1u0M",
+    "stadium": "https://athletics.wpi.edu/images/2022/9/26/Aerial_2022.jpg"
+  },
+  "east-extra-urls.json": {
+    "description": "Primary reference URLs inspected in the east-landmark correction pass; reference-only, never shipped as game textures.",
+    "images": {
+      "fuller": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Fuller%20Labs-locations-500x300.jpg?itok=xMNRrHXc",
+      "unity-street": "https://static2.gensler.com/uploads/image/80254/03_WPIUnityHall_2000px_1674489290.jpg",
+      "unity-upper-connector": "https://static1.gensler.com/uploads/image/80253/02_WPIUnityHall_2000px_1674489232.jpg",
+      "higgins-labs": "https://www.wpi.edu/sites/default/files/inline-image/News/Daily-Herd/Higgins_laboratories.jpg",
+      "rubin": "https://www.wpi.edu/sites/default/files/2024-09/Rubin-Campus-Center.jpg",
+      "power-house": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/04/29/power-plant.jpg?itok=5CQF6O9g",
+      "kaven-renovation": "https://www.wpi.edu/sites/default/files/2021/08/12/Kaven%20Hall%201.jpg",
+      "kaven-courtyard-roof": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Kaven%20Hall-locations-500x300.jpg?itok=ywQt0l06",
+      "gordon": "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gordon%20Library-locations-500x300.jpg?itok=Uh_6E1G5"
+    },
+    "additionalOfficialPages": [
+      "https://www.wpi.edu/about/locations/fuller-laboratories",
+      "https://www.wpi.edu/about/locations/kaven-hall",
+      "https://www.wpi.edu/about/locations/higgins-laboratories",
+      "https://www.wpi.edu/about/locations/george-c-gordon-library",
+      "https://www.wpi.edu/about/locations/unity-hall",
+      "https://www.gensler.com/projects/wpi-unity-hall",
+      "https://www.wpi.edu/about/locations/power-house",
+      "https://www.wpi.edu/about/locations/rubin-campus-center",
+      "https://www.wpi.edu/library/summer-2026-renovation",
+      "https://www.wpi.edu/sites/default/files/2025-07/IH-Handbook-2025-2026_0.pdf"
+    ]
+  },
+  "historic-extra-urls.json": {
+    "retrieved": "2026-12-02",
+    "scope": "Seven historic landmark source collection; exact URLs returned by public web sources. This is a discovery list, not a claim every image was downloaded or viewed.",
+    "landmarks": [
+      {
+        "id": "87658341",
+        "name": "Boynton Hall",
+        "photoUrls": [
+          "https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg",
+          "https://150.wpi.edu/files/2014/10/inlogo-boynton-6-640x480.jpg",
+          "https://150.wpi.edu/files/2014/10/inlogo-boynton-1-640x480.jpg",
+          "https://www.wpi.edu/sites/default/files/2023-06/campus_beauty_spring_2023_DSC09399.jpg",
+          "https://www.wpi.edu/sites/default/files/2026-03/Boynton-Hall-in-winter-snow-view.png",
+          "https://www.wpi.edu/sites/default/files/2020/09/01/MJB_6542_Large.jpg",
+          "https://www.wpi.edu/sites/default/files/2018/06/11/Exterior.jpg"
+        ],
+        "pageUrls": [
+          "https://150.wpi.edu/explore/index.html",
+          "https://www.wpi.edu/news/turning-hands-time",
+          "https://www.wpi.edu/about/wpi-history"
+        ],
+        "notes": "Roof and tower heights require distinct LiDAR clusters; tallest roof percentile is not the main gable rise."
+      },
+      {
+        "id": "87658289",
+        "name": "Washburn Shops / Stoddard Laboratories",
+        "photoUrls": [
+          "https://150.wpi.edu/files/2014/10/inlogo-washburn-4-640x480.jpg",
+          "https://150.wpi.edu/files/2014/10/inlogo-washburn-8-640x480.jpg",
+          "https://www.wpi.edu/sites/default/files/2023-11/02.jpg"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/washburn-shops",
+          "https://150.wpi.edu/explore/index.html",
+          "https://www.f-t.com/post/worcester-polytechnic-institute-washburn-hall",
+          "https://www.wpi.edu/c/journeycontinues"
+        ],
+        "notes": "Two reference bitmaps viewed. Full tower elevation remains needed; 02.jpg is a close-up of the arm-and-hammer vane."
+      },
+      {
+        "id": "981021226",
+        "name": "Salisbury Laboratories",
+        "photoUrls": [
+          "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.jpg?itok=XCl_1u0M",
+          "https://www.wpi.edu/sites/default/files/2024-01/ETerm.png"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/salisbury-laboratories",
+          "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+          "https://www.wpi.edu/sites/default/files/inline-image/NEW%20updated%20for%20WEBPAGE%204-7-2017%20HUA-Brochure-Aug2013-Web.pdf",
+          "https://web.wpi.edu/academics/library/history/seventyyears/page132.html",
+          "https://hub.wpi.edu/building/43/salisbury-labs"
+        ],
+        "notes": "Wide official bitmap proves both main wings have flat parapets. Historical archive describes original floor plan, not current roof dimensions."
+      },
+      {
+        "id": "87658306",
+        "name": "Atwater Kent Laboratories",
+        "photoUrls": [
+          "https://150.wpi.edu/files/2014/10/inlogo-atwater-kent-2-640x480.jpg"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+          "https://150.wpi.edu/explore/index.html",
+          "https://www.wpi.edu/academics/engineering/research/facilities",
+          "https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf"
+        ],
+        "notes": "Reference bitmap shows modern flat entry mass and glass side; older pitched wings need separate height parts."
+      },
+      {
+        "id": "87658350",
+        "name": "Stratton Hall",
+        "photoUrls": [
+          "https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_03_0.jpg",
+          "https://www.wpi.edu/sites/default/files/2025-10/UA_04_Stratton.png",
+          "https://www.stantec.com/content/dam/stantec/images/projects/0037/worcester-polytechnic-institute-stratton-hall-renovation-250971.jpg",
+          "https://www.wpi.edu/sites/default/files/2023-06/StrattonRendering_1000x576.png"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/stratton-hall",
+          "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+          "https://www.stantec.com/en/projects/united-states-projects/w/worcester-polytechnic-institute-stratton-hall-renovation",
+          "https://www.wpi.edu/sites/default/files/2025-11/2024-2025_AnnualSustainabilityReport.pdf"
+        ],
+        "notes": "2024 and 2025 bitmaps viewed. 2023 image is a rendering, not as-built evidence. Link postdates 2021 LiDAR."
+      },
+      {
+        "id": "87658344",
+        "name": "Olin Hall",
+        "photoUrls": [
+          "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.jpg?itok=7ANVC55y"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/olin-hall",
+          "https://fdg2024.org/venue",
+          "https://www.wpi.edu/news/summer-projects",
+          "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+          "https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf"
+        ],
+        "notes": "Official bitmap viewed. Georgian pediment and pitched roof; reject photos of same-named halls at other universities."
+      },
+      {
+        "id": "87658298",
+        "name": "Goddard Hall",
+        "photoUrls": [
+          "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Goddard%20Hall.jpg?itok=KZEU_Utu",
+          "https://upload.wikimedia.org/wikipedia/commons/7/7a/Goddard_Hall%2C_Worcester_Polytechnic_Institute.jpg"
+        ],
+        "pageUrls": [
+          "https://www.wpi.edu/about/locations/goddard-hall",
+          "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+          "https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf"
+        ],
+        "notes": "Wikimedia download returned 403, not viewed. Official photo URL resolved from WPI location page; parent download requested. Towers Tuesday page returned inaccessible via web tool."
+      }
+    ]
+  }
+}

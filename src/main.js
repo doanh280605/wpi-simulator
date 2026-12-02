@@ -15,6 +15,7 @@ const keys=new Set(),player={...SPAWN,rotation:0},camera=new THREE.PerspectiveCa
 let renderer,world,localAvatar,mapImage,miniCtx,nearestBike,closestLandmark,lastPlace=0,lastFrame=performance.now(),elapsed=0,lookYaw=.2,lookPitch=.19,cameraDistance=6.0,toastTimer,frameTimes=[],nearestPerson,wavePending=false;
 const remotes=new Map(),remoteBikes=new Map();
 const flat=new THREE.Vector3(),target=new THREE.Vector3(),desired=new THREE.Vector3();
+const velocity={x:0,z:0},cameraAnchor=new THREE.Vector3();
 let panelType='',audioContext=null,windGain=null;
 let pendingRoom=location.hash.startsWith('#room=')?location.hash.slice(6):'';
 const mouseLook=createMouseLook(canvas,{
@@ -125,13 +126,15 @@ function update(dt,time){
     let forward=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown'));
     let side=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
     const norm=Math.hypot(side,forward);let moved=0;
-    if(norm){side/=norm;forward/=norm;const speed=state.riding?9.0:keys.has('ShiftLeft')||keys.has('ShiftRight')?4.6:2.65;
-      const dx=(side*Math.cos(lookYaw)-forward*Math.sin(lookYaw))*speed*dt,dz=(-forward*Math.cos(lookYaw)-side*Math.sin(lookYaw))*speed*dt,ox=player.x,oz=player.z;
-      world.collision.move(player,dx,dz);moved=Math.hypot(player.x-ox,player.z-oz);state.walked+=moved;
-      const angle=Math.atan2(-dx,-dz);player.rotation+=Math.atan2(Math.sin(angle-player.rotation),Math.cos(angle-player.rotation))*Math.min(1,dt*12);
-    }
+    const speed=state.riding?9.0:keys.has('ShiftLeft')||keys.has('ShiftRight')?4.6:2.65;
+    if(norm){side/=norm;forward/=norm;}
+    const tx=(side*Math.cos(lookYaw)-forward*Math.sin(lookYaw))*speed,tz=(-forward*Math.cos(lookYaw)-side*Math.sin(lookYaw))*speed;
+    const blend=1-Math.exp(-dt*(norm?10:18));velocity.x+=(tx-velocity.x)*blend;velocity.z+=(tz-velocity.z)*blend;
+    const dx=velocity.x*dt,dz=velocity.z*dt,ox=player.x,oz=player.z;
+    world.collision.move(player,dx,dz);moved=Math.hypot(player.x-ox,player.z-oz);state.walked+=moved;
+    if(moved>.0001){const angle=Math.atan2(-dx,-dz);player.rotation+=Math.atan2(Math.sin(angle-player.rotation),Math.cos(angle-player.rotation))*(1-Math.exp(-dt*12));}
     localAvatar.update(dt,moved,!!state.riding,wavePending);wavePending=false;
-  }else localAvatar.update(dt,0,false,false);
+  }else {velocity.x=velocity.z=0;localAvatar.update(dt,0,false,false);}
   localAvatar.root.position.set(player.x,world.height(player.x,player.z),player.z);localAvatar.root.rotation.y=player.rotation;
   rideModel.visible=state.playing&&!!state.riding;rideModel.position.copy(localAvatar.root.position);rideModel.rotation.y=player.rotation;
   if(state.riding)for(const w of rideModel.userData.wheels)w.rotation.x+=dt*3;
@@ -142,8 +145,13 @@ function update(dt,time){
     target.y=Math.max(target.y,world.height(target.x,target.z)+1.8);
     let distance=cameraDistance+(state.riding?2:0);const horizontal=distance*Math.cos(lookPitch);
     desired.set(player.x+Math.sin(lookYaw)*horizontal,head+Math.sin(lookPitch)*distance+.7,player.z+Math.cos(lookYaw)*horizontal);
-    for(let t=.12;t<=1;t+=.08){const xx=THREE.MathUtils.lerp(target.x,desired.x,t),zz=THREE.MathUtils.lerp(target.z,desired.z,t),yy=THREE.MathUtils.lerp(target.y,desired.y,t);if(world.collision.blocked(xx,zz,0,yy)){desired.lerpVectors(target,desired,Math.max(.13,t-.12));break;}}
-    desired.y=Math.max(desired.y,world.height(desired.x,desired.z)+.65);camera.position.lerp(desired,1-Math.exp(-dt*9));camera.lookAt(target);
+    cameraAnchor.set(player.x,head+.35,player.z);
+    const clear=world.collision.cameraFraction(cameraAnchor,desired);desired.lerpVectors(cameraAnchor,desired,clear);
+    desired.y=Math.max(desired.y,world.height(desired.x,desired.z)+.35);camera.position.lerp(desired,1-Math.exp(-dt*9));
+    const safe=world.collision.cameraFraction(cameraAnchor,camera.position);if(safe<1)camera.position.lerpVectors(cameraAnchor,camera.position,safe);
+    localAvatar.root.visible=camera.position.distanceTo(cameraAnchor)>1;
+    const fov=state.riding?60:(keys.has('ShiftLeft')||keys.has('ShiftRight'))?60:55;
+    camera.fov=THREE.MathUtils.damp(camera.fov,fov,5,dt);camera.updateProjectionMatrix();camera.lookAt(target);
   }else{
     const t=matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.sin(elapsed*.035);
     camera.position.set(-3+t*9,world.height(0,110)+14,126+t*2);camera.lookAt(58,world.height(53,57)+12,56);
