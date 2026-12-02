@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-02",
+  "browser": "Safari desktop, visible native window",
+  "referenceTime": "2026-10-15T16:00:00Z, QA only",
+  "captureSize": [
+    1800,
+    1200
+  ],
+  "baselineRelease": "visual-audit-2026-12-02",
+  "sameCamera": true,
+  "photoRegistration": "Public approach comparisons; photographs were not camera-calibrated.",
+  "views": [
+    {
+      "view": "stratton",
+      "before": {
+        "name": "ground-before-stratton",
+        "camera": {
+          "position": [
+            8,
+            0.8344711215149119,
+            17
+          ],
+          "target": [
+            15,
+            -23
+          ]
+        },
+        "bench": {
+          "ms": 0.2,
+          "calls": 46,
+          "triangles": 680331,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {
+          "meanFrameMs": 16.616666666666667,
+          "p95FrameMs": 18,
+          "visible": true
+        },
+        "errors": [],
+        "captureSha256": "edabd9800db80ef448beb8d262f47cd8fff6c56cc5caf712a0fad04c9301f200"
+      },
+      "after": {
+        "name": "ground-after-stratton",
+        "camera": {
+          "position": [
+            8,
+            0.8344711215149119,
+            17
+          ],
+          "target": [
+            15,
+            -23
+          ]
+        },
+        "bench": {
+          "ms": 0.3333333333333333,
+          "calls": 172,
+          "triangles": 894005,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {
+          "meanFrameMs": 16.533333333333335,
+          "p95FrameMs": 18,
+          "visible": true
+        },
+        "errors": [],
+        "captureSha256": "b56ba563436c7d444a80b38619e1a6b600ee8734f49071541101001e708424a3"
+      }
+    },
+    {
+      "view": "north",
+      "before": {
+        "name": "ground-before-north",
+        "camera": {
+          "position": [
+            22,
+            0.7682319969508911,
+            -82
+          ],
+          "target": [
+            29,
+            -115
+          ]
+        },
+        "bench": {
+          "ms": 0.2,
+          "calls": 15,
+          "triangles": 679311,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "2333db5d937bd23e644037075f48bbf172e065347f98bf56d3edc40198216276"
+      },
+      "after": {
+        "name": "ground-after-north",
+        "camera": {
+          "position": [
+            22,
+            0.7682319969508911,
+            -82
+          ],
+          "target": [
+            29,
+            -115
+          ]
+        },
+        "bench": {
+          "ms": 0.3333333333330908,
+          "calls": 110,
+          "triangles": 860025,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "aa8eef3acd1d30198b01b7d8b878dbdd498bdfdb342e011876548e0214e9dac3"
+      }
+    },
+    {
+      "view": "court",
+      "before": {
+        "name": "ground-before-court",
+        "camera": {
+          "position": [
+            38,
+            3.8,
+            31
+          ],
+          "target": [
+            43,
+            -5
+          ]
+        },
+        "bench": {
+          "ms": 0.2,
+          "calls": 78,
+          "triangles": 681543,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "dfddbb671e2e007bd44e0e395ebd4b1c4a36cb695c06ee28cdd55441e5c551d0"
+      },
+      "after": {
+        "name": "ground-after-court",
+        "camera": {
+          "position": [
+            38,
+            3.8,
+            31
+          ],
+          "target": [
+            43,
+            -5
+          ]
+        },
+        "bench": {
+          "ms": 0.4,
+          "calls": 201,
+          "triangles": 889563,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "61b311532c130235c9648ac6697252b87ca3b4be3363b975201c1cc2ee3f1ab6"
+      }
+    },
+    {
+      "view": "quad",
+      "before": {
+        "name": "ground-before-quad",
+        "camera": {
+          "position": [
+            -148,
+            1.8,
+            21
+          ],
+          "target": [
+            -111,
+            -5
+          ]
+        },
+        "bench": {
+          "ms": 0.13333333333321207,
+          "calls": 78,
+          "triangles": 681543,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "51a92395a93e8bd8b0aae140fac530d8e94251c8845d834d8273e18e44aa7bda"
+      },
+      "after": {
+        "name": "ground-after-quad",
+        "camera": {
+          "position": [
+            -148,
+            1.8,
+            21
+          ],
+          "target": [
+            -111,
+            -5
+          ]
+        },
+        "bench": {
+          "ms": 0.3333333333330908,
+          "calls": 226,
+          "triangles": 915244,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "a0b54bdf026a4b48c63a027d049cd51f49485728b9da49b3647fa9a964317170"
+      }
+    },
+    {
+      "view": "freeman",
+      "before": {
+        "name": "ground-before-freeman",
+        "camera": {
+          "position": [
+            43,
+            1.8,
+            -48
+          ],
+          "target": [
+            60,
+            -43
+          ]
+        },
+        "bench": {
+          "ms": 0.13333333333333333,
+          "calls": 47,
+          "triangles": 680503,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "d0649fb45e3f26d1e46b04403bf7b445f321511625df9e6b0b826909a290687b"
+      },
+      "after": {
+        "name": "ground-after-freeman",
+        "camera": {
+          "position": [
+            43,
+            1.8,
+            -48
+          ],
+          "target": [
+            60,
+            -43
+          ]
+        },
+        "bench": {
+          "ms": 0.26666666666666666,
+          "calls": 131,
+          "triangles": 893284,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "c6a0c47a58319b4dcb22fd022a1ec573db693346f9df3997c9ab57d6c215d952"
+      }
+    },
+    {
+      "view": "beech",
+      "before": {
+        "name": "ground-before-beech",
+        "camera": {
+          "position": [
+            -53,
+            0.8,
+            47
+          ],
+          "target": [
+            -33,
+            26
+          ]
+        },
+        "bench": {
+          "ms": 0.19999999999987875,
+          "calls": 47,
+          "triangles": 680523,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "4251291771ef4782f228fb207c098ce05d195f5491cef147ee4bf50281c6ffbb"
+      },
+      "after": {
+        "name": "ground-after-beech",
+        "camera": {
+          "position": [
+            -53,
+            0.8,
+            47
+          ],
+          "target": [
+            -33,
+            26
+          ]
+        },
+        "bench": {
+          "ms": 0.3333333333333333,
+          "calls": 183,
+          "triangles": 907194,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "ea36fdf31759f6bc657e1f246c3ed37728f10a6f705bb9b23bf2d22b0ee42239"
+      }
+    },
+    {
+      "view": "fountain",
+      "before": {
+        "name": "ground-before-fountain",
+        "camera": {
+          "position": [
+            19,
+            1.8,
+            -42
+          ],
+          "target": [
+            18,
+            -58
+          ]
+        },
+        "bench": {
+          "ms": 0.2,
+          "calls": 46,
+          "triangles": 680331,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "127cf990836c2d40cabf326c0d0b599c201f9acbcef01cdcd8d8322ce8e74e61"
+      },
+      "after": {
+        "name": "ground-after-fountain",
+        "camera": {
+          "position": [
+            19,
+            1.8,
+            -42
+          ],
+          "target": [
+            18,
+            -58
+          ]
+        },
+        "bench": {
+          "ms": 0.3333333333333333,
+          "calls": 158,
+          "triangles": 879745,
+          "webglError": 0,
+          "pixelRatio": 1.5
+        },
+        "cadence": {},
+        "errors": [],
+        "captureSha256": "e2feec2cfc48af41943dcc57104197166d7ead89a040f2582450842542a61680"
+      }
+    }
+  ]
+}

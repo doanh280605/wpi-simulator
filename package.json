@@ -3,6 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "scripts": {"dev":"python3 tools/serve.py", "build":"node tools/build.mjs", "check":"node tools/check.mjs && node tools/check-architecture.mjs"},
+  "scripts": {"dev":"python3 tools/serve.py", "build":"node tools/build.mjs", "check":"node tools/check.mjs && node tools/check-architecture.mjs && node tools/check-surfaces.mjs"},
   "devDependencies": {"esbuild":"0.28.2"}
 }

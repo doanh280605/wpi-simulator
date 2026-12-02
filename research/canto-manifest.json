@@ -1,0 +1,116 @@
+{
+  "reviewedOn": "2026-12-02",
+  "album": "https://wpi.canto.com/v/dam/album/K109T",
+  "albumItemsObserved": 72,
+  "downloadedAndViewed": 6,
+  "images": [
+    {
+      "localFile": "research/canto/quad-2026.jpg",
+      "assetId": "fphrlo0f1d0k92o0ji1nbq5g1t",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=fphrlo0f1d0k92o0ji1nbq5g1t&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/fphrlo0f1d0k92o0ji1nbq5g1t/download",
+      "dimensions": [
+        16384,
+        8192
+      ],
+      "bytes": 79680174,
+      "sha256": "56427d86f8498dfa5383f044b014c72f577fc8983556320137b3e4d6ecf5cf95",
+      "cantoCreatedMetadata": "2026-07-22",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Red running-bond memorial brick, central circle and branching walks.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    },
+    {
+      "localFile": "research/canto/gompei-2026.jpg",
+      "assetId": "3n2v4529st5tr320d7l8m0965v",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=3n2v4529st5tr320d7l8m0965v&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/3n2v4529st5tr320d7l8m0965v/download",
+      "dimensions": [
+        15000,
+        7500
+      ],
+      "bytes": 33249432,
+      "sha256": "ae6e9ad8d328df451e6205f4706f64681e44ed6bff73723d39ae2458140f3c7a",
+      "cantoCreatedMetadata": "2026",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Curved brick apron outside Bartlett/Gompei, planted edges.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    },
+    {
+      "localFile": "research/canto/earle-bridge-2026.jpg",
+      "assetId": "5ogs4adoql11pda2djdb7e1c3c",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=5ogs4adoql11pda2djdb7e1c3c&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/5ogs4adoql11pda2djdb7e1c3c/download",
+      "dimensions": [
+        15000,
+        7500
+      ],
+      "bytes": 70061741,
+      "sha256": "278cb3d89674df48d9f016c6beec93a0553ecca3691d1f2207b9275bae1bfb0c",
+      "cantoCreatedMetadata": "2026",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Pale concrete bridge deck, black rails, asphalt and granite curb below.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    },
+    {
+      "localFile": "research/canto/stratton-2026.jpg",
+      "assetId": "6h8co7erfp63r74a3m9o2f3s1i",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=6h8co7erfp63r74a3m9o2f3s1i&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/6h8co7erfp63r74a3m9o2f3s1i/download",
+      "dimensions": [
+        16384,
+        8192
+      ],
+      "bytes": 55874185,
+      "sha256": "2ad390dec1638535ccbc87d38a26a260dfe6f49b7dc8f6c828d3c2560ebfebed",
+      "cantoCreatedMetadata": "2026-07-24",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Gray herringbone south spine, red/brown brick margins, granite curb; renovated Stratton entrance.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    },
+    {
+      "localFile": "research/canto/freeman-2026.jpg",
+      "assetId": "8a54o5kg895a75rre79o1u525q",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=8a54o5kg895a75rre79o1u525q&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/8a54o5kg895a75rre79o1u525q/download",
+      "dimensions": [
+        16384,
+        8192
+      ],
+      "bytes": 47228419,
+      "sha256": "472a584bb215292e043cc940d21b6d0c279f16880084ddcfe77f5313af710535",
+      "cantoCreatedMetadata": "2026-07-24",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Concrete slabs, exposed aggregate fields, paver strips, low planters and steps.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    },
+    {
+      "localFile": "research/canto/beech-2026.jpg",
+      "assetId": "cuvap3qtn16u74ml5fikesjn5e",
+      "previewUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=cuvap3qtn16u74ml5fikesjn5e&origin=classic",
+      "downloadUrl": "https://wpi.canto.com/rest/v/dam/binary/advance/image/cuvap3qtn16u74ml5fikesjn5e/download",
+      "dimensions": [
+        16384,
+        8192
+      ],
+      "bytes": 48817814,
+      "sha256": "472af79de84475fa23bd94bc35488bd7c601cc986b3a46bc435214411fa1f9db",
+      "cantoCreatedMetadata": "2026-07-24",
+      "dateCaution": "Canto metadata is retained as evidence; image creation/export metadata is not independent survey dating.",
+      "reviewed": true,
+      "reviewMethod": "Decoded original, viewed 4096px overview; ground detail crops inspected for surface classification.",
+      "observations": "Asphalt loop, continuous yellow curb stripe, large beech lawn island and granite curb.",
+      "rights": "WPI reference imagery only. Pixels are excluded from Git, game assets and distributable archives."
+    }
+  ]
+}

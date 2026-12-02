@@ -1,3 +1,15 @@
+## Ground surfaces verification —2026-12-02
+
+Rebuilt paving from outdoor OSM topology and current photo/aerial checks:344 valid polygons,28 documented edits,21 path overrides and one sourced Beech curb stripe.40 indoor ways are excluded and4 closed pedestrian areas are filled as polygons. Quantisation preserves topology. Tests verify area/holes, upward winding, finite coordinates and the actual runtime tessellation budget:252,984 ground triangles. Full architecture, collision, solar clock/DST and500-file reference coverage checks pass.
+
+Reviewed seven walking-height views against the published visual-audit build at identical cameras and October-noon QA lighting. Actual renders/errors/cameras are recorded in `research/ground-render-review.json`; `research/ground-review-sheet.jpg` shows the comparisons. Canto originals were decoded and viewed rather than accepted from filenames. Current Stratton gray herringbone/brick margins supersede the old2017 south-spine inference. Northern transition remains uncertain.
+
+Fixed false grass patches protruding through sloped paving, flat triangular shading, missing asphalt coverage at the Beech curb, and yellow paint sinking into road triangles. Paving has100m culling batches, shared physical materials, metric joints/grain, and source-following edge profiles. Survey heights and building models are retained. Small crowns now rotate only around their vertical axis to keep pedestrian clearance.
+
+Visible desktop Safari at DPR1.5,1800×1200 comparison canvas: the final Stratton view remains approximately60Hz, with p9518ms. Views draw roughly860k–915k triangles with no recorded console/runtime errors and WebGL error0. A separate final live-time title sample averaged17.12ms/p9524ms at939,439 triangles/265 calls. These are observations on this computer, not cross-device guarantees.
+
+The final QA game checks pass: Play-only menu, loader sequencing, walk start, real Worcester clock, click-free mouse look, circular top-left minimap, clean HUD, paused look in menus, bike mount/park and21 safe outside landmark positions. Production keeps real date/time. Detailed bridge support/stairs, Freeman aggregate-field layout/planter walls and exact fountain seat walls remain unfinished; widths without measurements are documented estimates.
+
 # Current verification — full architectural image review, 2026-12-02
 
 All 500 downloaded files / 470 distinct image hashes have visual review records. All 41 contact sheets were actually viewed, useful originals enlarged, and duplicates/interiors/historical/unrelated images classified. See `research/visual-audit.md` and `research/full-image-audit.json`. All 21 final packaged models were captured without runtime or WebGL errors. Their camera/render records and model inspection sheet are in `research/render-review.json` and `research/model-review-sheet.jpg`. All primary cameras are verified outside footprints. All 21 landmarks were revisited; source coverage and unsurveyed dimensions remain explicit.

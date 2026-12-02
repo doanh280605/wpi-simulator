@@ -17,9 +17,12 @@ export function createFoliage(scene,data,height,collision) {
     const y=baseY??height(x,z),trunkHeight=h*.65;q.identity();m.compose(v.set(x,y+trunkHeight/2,z),q,s.set(Math.max(.55,h/12),trunkHeight,Math.max(.55,h/12)));trunk.setMatrixAt(i,m);
     const color=new THREE.Color(leafColor||colors[Math.floor(random()*colors.length)]);
     for(let j=0;j<3;j++){
-      q.setFromEuler(new THREE.Euler(random(),random(),random()));
+      // Yaw only: rotating a wide, shallow crown onto its side used to put
+      // foliage through pedestrian paths and hide the whole Freeman approach.
+      q.setFromEuler(new THREE.Euler(0,random()*Math.PI*2,0));
       const ry=Math.min(h*.30,r*1.2),size=.73+random()*.18;
-      m.compose(v.set(x+(j-1)*r*.48,y+h-ry-(j===1?-.12:.12)*r,z+(j===1?-.22:.2)*r),q,s.set(r*size,ry,r*size));crown.setMatrixAt(i*3+j,m);crown.setColorAt(i*3+j,color.clone().multiplyScalar(.88+random()*.2));
+      const cy=Math.max(y+(h>=5?2.5:h*.25)+ry,y+h-ry-(j===1?-.08:.05)*Math.min(r,h/3));
+      m.compose(v.set(x+(j-1)*r*.48,cy,z+(j===1?-.22:.2)*r),q,s.set(r*size,ry,r*size));crown.setMatrixAt(i*3+j,m);crown.setColorAt(i*3+j,color.clone().multiplyScalar(.88+random()*.2));
     }
   });
   trunk.castShadow=true;crown.castShadow=true;crown.receiveShadow=true;trunk.name='Tree trunks';crown.name='Autumn canopy';scene.add(trunk,crown);

@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {buildSurfaces,surfaceMaterial} from './ground-surfaces.js';
 export const EXTENT=[-500,-610,500,350];
 export function makeTerrainHeight(data,buildings) {
   const grid=data?.values,nx=data?.width,nz=data?.height;
@@ -30,7 +31,7 @@ export function paintMap(data,size=2048,forMap=false) {
   const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)|0;return(seed>>>0)/4294967296;};
   if(!forMap)for(let i=0;i<38000;i++){
     g.fillStyle=['#9a9560','#8b8f58','#727b49','#b09c63'][i%4];g.globalAlpha=.09+rand()*.14;
-    g.fillRect(rand()*size,rand()*size,2+rand()*35,2+rand()*25);
+    g.fillRect(rand()*size,rand()*size,1+rand()*2,1+rand()*3);
   }
   g.globalAlpha=1;
   function poly(p){g.beginPath();p.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}
@@ -38,42 +39,43 @@ export function paintMap(data,size=2048,forMap=false) {
     g.fillStyle=({parking:forMap?'#9e9e96':'#6e7068',water:'#7eaaa4',pitch:'#667c4b',track:'#a3684e',wood:'#647444',forest:'#647444',grass:forMap?'#c0bd9f':'#929259',garden:'#8b874e',park:forMap?'#bfc2a3':'#7a874d'})[a.type]||'#828450';
     poly(a.points);g.fill();
   }
-  for(const p of data.paths) {
+  if(forMap&&!data.groundSurfaces)for(const p of data.paths) {
+    if(p.type==='corridor')continue;
     if(!p.points.length)continue;
     const walk=['footway','path','pedestrian','steps','cycleway'].includes(p.type);
     g.lineCap=g.lineJoin='round';g.lineWidth=(p.width+(walk?.5:1.5))/(maxx-minx)*size;
     g.strokeStyle=walk?'#b9ae8e':'#b5b29e';g.beginPath();p.points.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.stroke();
-    g.lineWidth=p.width/(maxx-minx)*size;g.strokeStyle=walk?(p.surface==='asphalt'?'#989485':'#c6bc9e'):'#71766f';g.stroke();
+    g.lineWidth=p.width/(maxx-minx)*size;g.strokeStyle=p.surface==='brick'?'#a56a52':p.surface==='paving_stones'?'#aaa498':walk?(p.surface==='asphalt'?'#989485':'#c6bc9e'):'#71766f';g.stroke();
+  }
+  if(forMap)for(const s of data.groundSurfaces||[]){
+    g.fillStyle=({asphalt:'#71766f',concrete:'#d0cbb9',pavers:'#aaa498',brick:'#a56a52',gravel:'#b8ad93',mulch:'#79684e',grass:'#b4b995'})[s.material];
+    g.beginPath();for(const r of [s.ring,...s.holes]){r.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}g.fill('evenodd');
   }
   if(forMap)for(const b of data.buildings){poly(b.points);g.fillStyle=b.landmark?'#75473e':'#969185';g.fill();g.lineWidth=1;g.strokeStyle='#c9bca3';g.stroke();}
   return c;
 }
 export function buildGround(scene,data,height) {
   const [x0,z0,x1,z1]=EXTENT;
-  const geo=new THREE.PlaneGeometry(x1-x0,z1-z0,255,255);geo.rotateX(-Math.PI/2);geo.translate((x0+x1)/2,0,(z0+z1)/2);
+  const geo=new THREE.PlaneGeometry(x1-x0,z1-z0,383,383);geo.rotateX(-Math.PI/2);geo.translate((x0+x1)/2,0,(z0+z1)/2);
   const pos=geo.attributes.position;
   for(let i=0;i<pos.count;i++)pos.setY(i,height(pos.getX(i),pos.getZ(i))-.05);
   geo.computeVertexNormals();
   const texture=new THREE.CanvasTexture(paintMap(data,4096));texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=8;
-  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({map:texture,roughness:1}));mesh.receiveShadow=true;mesh.name='Terrain';scene.add(mesh);
-  // Actual mapped path edges stay sharp at walking distance. Sample the same
-  // height field as the player, rather than stretching a low-resolution image.
-  const positions=[],colors=[];
-  for(const path of data.paths){
-    const walk=['footway','path','pedestrian','steps','cycleway'].includes(path.type);
-    const color=new THREE.Color(walk?(path.surface==='asphalt'?'#97988d':'#c6bdab'):'#71766f');
-    const points=path.points,half=path.width/2;
-    for(let i=1;i<points.length;i++){
-      const a=points[i-1],b=points[i],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz);if(len<.02)continue;
-      const nx=-dz/len*half,nz=dx/len*half,count=Math.ceil(len/1.8);
-      const point=(t,side)=>{const x=a[0]+dx*t+nx*side,z=a[1]+dz*t+nz*side;return[x,height(x,z)+.035,z]};
-      for(let j=0;j<count;j++){
-        const q=[point(j/count,-1),point(j/count,1),point((j+1)/count,1),point((j+1)/count,-1)];
-        for(const k of [0,1,2,0,2,3]){positions.push(...q[k]);colors.push(color.r,color.g,color.b);}
-      }
-    }
-  }
-  const paths=new THREE.BufferGeometry();paths.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));paths.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));paths.computeVertexNormals();
-  const paving=new THREE.Mesh(paths,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.96}));paving.receiveShadow=true;paving.name='Mapped paths';scene.add(paving);
+  const mat=new THREE.MeshStandardMaterial({map:texture,roughness:1});
+  const grain=surfaceMaterial('grass').map;
+  // Survey meshes and paving triangulations have different diagonals. Mask the
+  // soil below vector paving so it cannot protrude through roads on a grade.
+  const maskCanvas=document.createElement('canvas');maskCanvas.width=maskCanvas.height=4096;const mg=maskCanvas.getContext('2d');mg.fillStyle='#000';mg.fillRect(0,0,4096,4096);mg.fillStyle='#fff';
+  for(const s of data.groundSurfaces||[]){if(s.material==='grass')continue;mg.beginPath();for(const ring of [s.ring,...s.holes]){ring.forEach(([x,z],i)=>{const px=(x-x0)/(x1-x0)*4096,pz=(z-z0)/(z1-z0)*4096;i?mg.lineTo(px,pz):mg.moveTo(px,pz);});mg.closePath();}mg.fill('evenodd');}
+  const pavingMask=new THREE.CanvasTexture(maskCanvas);pavingMask.minFilter=pavingMask.magFilter=THREE.LinearFilter;pavingMask.generateMipmaps=false;
+  mat.onBeforeCompile=s=>{
+    s.uniforms.groundGrain={value:grain};
+    s.uniforms.groundPavingMask={value:pavingMask};
+    s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec2 groundXZ;').replace('#include <uv_vertex>','#include <uv_vertex>\ngroundXZ=position.xz;');
+    s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D groundGrain;uniform sampler2D groundPavingMask;varying vec2 groundXZ;');
+    s.fragmentShader=s.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\nif(texture2D(groundPavingMask,vMapUv).r>.5)discard;float grainValue=dot(texture2D(groundGrain,groundXZ/2.).rgb,vec3(.2,.7,.1))/.18;diffuseColor.rgb*=clamp(grainValue,.78,1.22);');
+  };
+  const mesh=new THREE.Mesh(geo,mat);mesh.receiveShadow=true;mesh.name='Terrain';scene.add(mesh);
+  buildSurfaces(scene,data,height);
   return mesh;
 }

@@ -1,0 +1,2041 @@
+{
+  "surfaces": [
+    {
+      "id": "beech-loop-asphalt-coverage",
+      "material": "asphalt",
+      "ring": [
+        [
+          -57.171,
+          39.715
+        ],
+        [
+          -57.001,
+          41.915
+        ],
+        [
+          -56.904,
+          42.632
+        ],
+        [
+          -56.494,
+          44.742
+        ],
+        [
+          -56.169,
+          45.855
+        ],
+        [
+          -55.529,
+          47.475
+        ],
+        [
+          -54.821,
+          48.787
+        ],
+        [
+          -53.631,
+          50.477
+        ],
+        [
+          -52.208,
+          51.928
+        ],
+        [
+          -50.478,
+          53.198
+        ],
+        [
+          -48.807,
+          54.075
+        ],
+        [
+          -45.767,
+          55.125
+        ],
+        [
+          -44.601,
+          55.407
+        ],
+        [
+          -29.271,
+          57.597
+        ],
+        [
+          -28.463,
+          57.659
+        ],
+        [
+          -26.183,
+          57.689
+        ],
+        [
+          -24.815,
+          57.558
+        ],
+        [
+          -22.655,
+          57.108
+        ],
+        [
+          -21.287,
+          56.654
+        ],
+        [
+          -19.327,
+          55.744
+        ],
+        [
+          -18.415,
+          55.224
+        ],
+        [
+          -16.885,
+          54.174
+        ],
+        [
+          -15.917,
+          53.355
+        ],
+        [
+          -14.527,
+          51.915
+        ],
+        [
+          -13.533,
+          50.563
+        ],
+        [
+          -12.543,
+          48.753
+        ],
+        [
+          -12.064,
+          47.631
+        ],
+        [
+          -11.184,
+          44.851
+        ],
+        [
+          -10.954,
+          43.847
+        ],
+        [
+          -9.654,
+          34.807
+        ],
+        [
+          -9.601,
+          34.282
+        ],
+        [
+          -9.481,
+          32.252
+        ],
+        [
+          -9.67,
+          30.304
+        ],
+        [
+          -10.29,
+          27.904
+        ],
+        [
+          -10.71,
+          26.755
+        ],
+        [
+          -11.54,
+          25.025
+        ],
+        [
+          -12.341,
+          23.765
+        ],
+        [
+          -13.411,
+          22.455
+        ],
+        [
+          -14.01,
+          21.817
+        ],
+        [
+          -15.22,
+          20.697
+        ],
+        [
+          -15.966,
+          20.105
+        ],
+        [
+          -17.796,
+          18.865
+        ],
+        [
+          -19.102,
+          18.187
+        ],
+        [
+          -21.562,
+          17.257
+        ],
+        [
+          -22.866,
+          16.918
+        ],
+        [
+          -38.506,
+          14.598
+        ],
+        [
+          -39.695,
+          14.536
+        ],
+        [
+          -41.835,
+          14.626
+        ],
+        [
+          -42.941,
+          14.771
+        ],
+        [
+          -44.511,
+          15.121
+        ],
+        [
+          -45.823,
+          15.57
+        ],
+        [
+          -47.523,
+          16.37
+        ],
+        [
+          -48.626,
+          17.034
+        ],
+        [
+          -49.996,
+          18.064
+        ],
+        [
+          -50.765,
+          18.747
+        ],
+        [
+          -52.275,
+          20.327
+        ],
+        [
+          -53.232,
+          21.629
+        ],
+        [
+          -54.162,
+          23.309
+        ],
+        [
+          -54.705,
+          24.622
+        ],
+        [
+          -55.325,
+          26.782
+        ],
+        [
+          -55.499,
+          27.578
+        ],
+        [
+          -57.119,
+          38.288
+        ]
+      ],
+      "holes": [
+        [
+          [
+            -50.89,
+            39.23
+          ],
+          [
+            -49.27,
+            28.52
+          ],
+          [
+            -48.65,
+            26.36
+          ],
+          [
+            -47.72,
+            24.68
+          ],
+          [
+            -46.21,
+            23.1
+          ],
+          [
+            -44.84,
+            22.07
+          ],
+          [
+            -43.14,
+            21.27
+          ],
+          [
+            -41.57,
+            20.92
+          ],
+          [
+            -39.43,
+            20.83
+          ],
+          [
+            -23.79,
+            23.15
+          ],
+          [
+            -21.33,
+            24.08
+          ],
+          [
+            -19.5,
+            25.32
+          ],
+          [
+            -18.29,
+            26.44
+          ],
+          [
+            -17.22,
+            27.75
+          ],
+          [
+            -16.39,
+            29.48
+          ],
+          [
+            -15.77,
+            31.88
+          ],
+          [
+            -15.89,
+            33.91
+          ],
+          [
+            -17.19,
+            42.95
+          ],
+          [
+            -18.07,
+            45.73
+          ],
+          [
+            -19.06,
+            47.54
+          ],
+          [
+            -20.45,
+            48.98
+          ],
+          [
+            -21.98,
+            50.03
+          ],
+          [
+            -23.94,
+            50.94
+          ],
+          [
+            -26.1,
+            51.39
+          ],
+          [
+            -28.38,
+            51.36
+          ],
+          [
+            -43.71,
+            49.17
+          ],
+          [
+            -46.75,
+            48.12
+          ],
+          [
+            -48.48,
+            46.85
+          ],
+          [
+            -49.67,
+            45.16
+          ],
+          [
+            -50.31,
+            43.54
+          ],
+          [
+            -50.72,
+            41.43
+          ]
+        ]
+      ],
+      "replace": false,
+      "source": "Viewed WPI Canto beech-2026.jpg and MassGIS2025 aerial: asphalt reaches the exact OSM87658284 lawn curb. 6.3m exterior coverage is an aerial/photo estimate; existing mapped concrete sidewalks retain priority.",
+      "confidence": 0.81
+    },
+    {
+      "id": "quad-brick-87658290",
+      "material": "brick",
+      "ring": [
+        [
+          -105.09,
+          -9.5
+        ],
+        [
+          -145.14,
+          14.59
+        ],
+        [
+          -149.23,
+          17.05
+        ],
+        [
+          -153.24,
+          19.47
+        ],
+        [
+          -176.45,
+          33.4
+        ],
+        [
+          -174.59,
+          36.48
+        ],
+        [
+          -151.38,
+          22.55
+        ],
+        [
+          -147.37,
+          20.13
+        ],
+        [
+          -143.28,
+          17.67
+        ],
+        [
+          -103.23,
+          -6.42
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; OSM 87658290 centerline, aerial width estimate",
+      "confidence": 0.91
+    },
+    {
+      "id": "quad-brick-87658296",
+      "material": "brick",
+      "ring": [
+        [
+          -146.95,
+          17.83
+        ],
+        [
+          -149.35,
+          13.57
+        ],
+        [
+          -163.46,
+          -11.43
+        ],
+        [
+          -166.16,
+          -9.91
+        ],
+        [
+          -152.05,
+          15.09
+        ],
+        [
+          -149.65,
+          19.35
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; OSM 87658296 centerline, aerial width estimate",
+      "confidence": 0.91
+    },
+    {
+      "id": "quad-brick-980366317",
+      "material": "brick",
+      "ring": [
+        [
+          -149.29,
+          19.79
+        ],
+        [
+          -145.85,
+          22.61
+        ],
+        [
+          -114.76,
+          54.01
+        ],
+        [
+          -112.56,
+          51.83
+        ],
+        [
+          -143.67,
+          20.41
+        ],
+        [
+          -147.31,
+          17.39
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; OSM 980366317 centerline, aerial width estimate",
+      "confidence": 0.91
+    },
+    {
+      "id": "quad-brick-1046330903",
+      "material": "brick",
+      "ring": [
+        [
+          -151.92,
+          53.17
+        ],
+        [
+          -147.45,
+          23.34
+        ],
+        [
+          -146.77,
+          18.82
+        ],
+        [
+          -149.83,
+          18.36
+        ],
+        [
+          -150.51,
+          22.88
+        ],
+        [
+          -154.98,
+          52.71
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; OSM 1046330903 centerline, aerial width estimate",
+      "confidence": 0.91
+    },
+    {
+      "id": "quad-central-brick-circle",
+      "material": "brick",
+      "ring": [
+        [
+          -149.08,
+          13.76
+        ],
+        [
+          -147.94,
+          13.72
+        ],
+        [
+          -146.49,
+          14.08
+        ],
+        [
+          -145.19,
+          14.89
+        ],
+        [
+          -144.21,
+          16.13
+        ],
+        [
+          -143.89,
+          16.8
+        ],
+        [
+          -143.66,
+          17.65
+        ],
+        [
+          -143.61,
+          18.83
+        ],
+        [
+          -143.97,
+          20.27
+        ],
+        [
+          -144.76,
+          21.51
+        ],
+        [
+          -145.98,
+          22.52
+        ],
+        [
+          -147.48,
+          23.08
+        ],
+        [
+          -148.98,
+          23.11
+        ],
+        [
+          -150.32,
+          22.73
+        ],
+        [
+          -151.17,
+          22.24
+        ],
+        [
+          -151.97,
+          21.51
+        ],
+        [
+          -152.31,
+          21.01
+        ],
+        [
+          -152.97,
+          19.6
+        ],
+        [
+          -153.04,
+          19.24
+        ],
+        [
+          -153.08,
+          17.81
+        ],
+        [
+          -152.68,
+          16.46
+        ],
+        [
+          -151.9,
+          15.27
+        ],
+        [
+          -150.7,
+          14.33
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; exact closed OSM977042899 outline",
+      "confidence": 0.96
+    },
+    {
+      "id": "gompei-brick-forecourt",
+      "material": "brick",
+      "ring": [
+        [
+          -86.1,
+          21.6
+        ],
+        [
+          -89.5,
+          20.8
+        ],
+        [
+          -92,
+          21.8
+        ],
+        [
+          -94,
+          24
+        ],
+        [
+          -94.5,
+          27
+        ],
+        [
+          -93.6,
+          30.2
+        ],
+        [
+          -91.3,
+          32.6
+        ],
+        [
+          -87,
+          33.4
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto quad-2026.jpg and gompei-2026.jpg actual panorama pixels; 2025 aerial boundary check; aerial tracing around Bartlett west entry; facade-adjacent edge partly occluded",
+      "confidence": 0.82
+    },
+    {
+      "id": "academic-north-concrete-152166611",
+      "material": "concrete",
+      "ring": [
+        [
+          22.47,
+          -61.11
+        ],
+        [
+          23.05,
+          -65.03
+        ],
+        [
+          24.11,
+          -72.1
+        ],
+        [
+          27.69,
+          -96.08
+        ],
+        [
+          30.7,
+          -116.17
+        ],
+        [
+          31.8,
+          -123.55
+        ],
+        [
+          26.46,
+          -124.35
+        ],
+        [
+          25.36,
+          -116.97
+        ],
+        [
+          22.35,
+          -96.88
+        ],
+        [
+          18.77,
+          -72.9
+        ],
+        [
+          17.71,
+          -65.83
+        ],
+        [
+          17.13,
+          -61.89
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; OSM 152166611 centerline; outer width from aerial; north segment only; current exact finish transition not established by south-facing panorama",
+      "confidence": 0.77
+    },
+    {
+      "id": "academic-paver-band-152166611--1",
+      "material": "pavers",
+      "ring": [
+        [
+          18.31,
+          -61.72
+        ],
+        [
+          18.89,
+          -65.65
+        ],
+        [
+          19.95,
+          -72.72
+        ],
+        [
+          23.53,
+          -96.7
+        ],
+        [
+          26.54,
+          -116.79
+        ],
+        [
+          27.64,
+          -124.17
+        ],
+        [
+          27.3,
+          -124.22
+        ],
+        [
+          26.2,
+          -116.84
+        ],
+        [
+          23.19,
+          -96.75
+        ],
+        [
+          19.61,
+          -72.77
+        ],
+        [
+          18.55,
+          -65.7
+        ],
+        [
+          17.97,
+          -61.77
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; band width inferred from visible panel proportions",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-paver-band-152166611-1",
+      "material": "pavers",
+      "ring": [
+        [
+          21.63,
+          -61.23
+        ],
+        [
+          22.21,
+          -65.16
+        ],
+        [
+          23.27,
+          -72.23
+        ],
+        [
+          26.85,
+          -96.21
+        ],
+        [
+          29.86,
+          -116.3
+        ],
+        [
+          30.96,
+          -123.68
+        ],
+        [
+          30.62,
+          -123.73
+        ],
+        [
+          29.52,
+          -116.35
+        ],
+        [
+          26.51,
+          -96.26
+        ],
+        [
+          22.93,
+          -72.28
+        ],
+        [
+          21.87,
+          -65.21
+        ],
+        [
+          21.29,
+          -61.28
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; band width inferred from visible panel proportions",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-south-gray-pavers-1218105650",
+      "material": "pavers",
+      "ring": [
+        [
+          10.06,
+          21.29
+        ],
+        [
+          10.44,
+          19.34
+        ],
+        [
+          11.98,
+          9.01
+        ],
+        [
+          15.51,
+          -14.59
+        ],
+        [
+          15.8,
+          -16.51
+        ],
+        [
+          10.46,
+          -17.31
+        ],
+        [
+          10.17,
+          -15.39
+        ],
+        [
+          6.64,
+          8.21
+        ],
+        [
+          5.1,
+          18.5
+        ],
+        [
+          4.76,
+          20.27
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment",
+      "confidence": 0.97
+    },
+    {
+      "id": "academic-red-brick-border-1218105650--1",
+      "material": "brick",
+      "ring": [
+        [
+          5.26,
+          20.36
+        ],
+        [
+          5.61,
+          18.58
+        ],
+        [
+          7.14,
+          8.29
+        ],
+        [
+          10.67,
+          -15.31
+        ],
+        [
+          10.96,
+          -17.24
+        ],
+        [
+          10.49,
+          -17.31
+        ],
+        [
+          10.2,
+          -15.39
+        ],
+        [
+          6.67,
+          8.22
+        ],
+        [
+          5.13,
+          18.51
+        ],
+        [
+          4.79,
+          20.27
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment; border width/offset inferred from visible proportions",
+      "confidence": 0.9
+    },
+    {
+      "id": "academic-red-brick-border-1218105650-1",
+      "material": "brick",
+      "ring": [
+        [
+          10.03,
+          21.29
+        ],
+        [
+          10.41,
+          19.33
+        ],
+        [
+          11.95,
+          9.0
+        ],
+        [
+          15.48,
+          -14.59
+        ],
+        [
+          15.77,
+          -16.51
+        ],
+        [
+          15.3,
+          -16.58
+        ],
+        [
+          15.01,
+          -14.67
+        ],
+        [
+          11.48,
+          8.93
+        ],
+        [
+          9.93,
+          19.26
+        ],
+        [
+          9.56,
+          21.2
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment; border width/offset inferred from visible proportions",
+      "confidence": 0.9
+    },
+    {
+      "id": "academic-fountain-paver-plaza",
+      "material": "pavers",
+      "ring": [
+        [
+          11.8,
+          -58.7
+        ],
+        [
+          16.3,
+          -61.1
+        ],
+        [
+          22.4,
+          -60.1
+        ],
+        [
+          26,
+          -56.2
+        ],
+        [
+          26.2,
+          -51.3
+        ],
+        [
+          22.4,
+          -46.9
+        ],
+        [
+          15.3,
+          -47.6
+        ],
+        [
+          10.1,
+          -51.3
+        ],
+        [
+          10.3,
+          -55.4
+        ]
+      ],
+      "holes": [
+        [
+          [
+            20.32,
+            -51.59
+          ],
+          [
+            19.21,
+            -50.48
+          ],
+          [
+            17.65,
+            -50.48
+          ],
+          [
+            16.54,
+            -51.59
+          ],
+          [
+            16.54,
+            -53.15
+          ],
+          [
+            17.65,
+            -54.26
+          ],
+          [
+            19.21,
+            -54.26
+          ],
+          [
+            20.32,
+            -53.15
+          ]
+        ]
+      ],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; user0mFYaO September2009 confirms small pavers and low stone perimeter; current paving finish partly obscured by trees",
+      "confidence": 0.8
+    },
+    {
+      "id": "freeman-plaza-concrete",
+      "material": "concrete",
+      "ring": [
+        [
+          44.21,
+          -34.26
+        ],
+        [
+          44.97,
+          -34.15
+        ],
+        [
+          49.9,
+          -33.47
+        ],
+        [
+          61.56,
+          -31.83
+        ],
+        [
+          62.4,
+          -32.83
+        ],
+        [
+          63.63,
+          -33.43
+        ],
+        [
+          64.12,
+          -36.73
+        ],
+        [
+          64.58,
+          -39.7
+        ],
+        [
+          63.69,
+          -40.37
+        ],
+        [
+          63.18,
+          -41.21
+        ],
+        [
+          63.07,
+          -42.13
+        ],
+        [
+          63.24,
+          -43.39
+        ],
+        [
+          63.46,
+          -45.13
+        ],
+        [
+          63.61,
+          -46.3
+        ],
+        [
+          61.76,
+          -46.55
+        ],
+        [
+          59.74,
+          -46.83
+        ],
+        [
+          49.04,
+          -48.28
+        ],
+        [
+          43.33,
+          -49.06
+        ],
+        [
+          42.54,
+          -49.17
+        ],
+        [
+          41.98,
+          -45.82
+        ],
+        [
+          41.45,
+          -42.11
+        ],
+        [
+          45.24,
+          -41.55
+        ]
+      ],
+      "holes": [],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; exact closed OSM979697275 ring, current plaza color pale gray",
+      "confidence": 0.9
+    },
+    {
+      "id": "stratton-powerhouse-asphalt-court",
+      "material": "asphalt",
+      "ring": [
+        [
+          36.5,
+          29.8
+        ],
+        [
+          37.6,
+          23
+        ],
+        [
+          39.6,
+          9
+        ],
+        [
+          41.1,
+          -2
+        ],
+        [
+          42.3,
+          -12
+        ],
+        [
+          43,
+          -18
+        ],
+        [
+          47.4,
+          -17
+        ],
+        [
+          46.5,
+          -9
+        ],
+        [
+          45.7,
+          0
+        ],
+        [
+          44.7,
+          8.2
+        ],
+        [
+          44.2,
+          10.3
+        ],
+        [
+          42.3,
+          21
+        ],
+        [
+          41.2,
+          31.2
+        ]
+      ],
+      "holes": [],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; usereTLs9F September2009 confirms asphalt, granite edge and parking court; fire escape excluded",
+      "confidence": 0.86
+    },
+    {
+      "id": "boynton-north-asphalt-court",
+      "material": "asphalt",
+      "ring": [
+        [
+          26,
+          48
+        ],
+        [
+          27,
+          44
+        ],
+        [
+          29,
+          40
+        ],
+        [
+          33,
+          36
+        ],
+        [
+          36,
+          32
+        ],
+        [
+          41,
+          31
+        ],
+        [
+          42,
+          32
+        ],
+        [
+          59,
+          34
+        ],
+        [
+          65,
+          36
+        ],
+        [
+          78,
+          39
+        ],
+        [
+          82,
+          42
+        ],
+        [
+          84,
+          46
+        ],
+        [
+          83,
+          50
+        ],
+        [
+          78,
+          49
+        ],
+        [
+          77,
+          47
+        ],
+        [
+          34,
+          41
+        ],
+        [
+          32,
+          42
+        ],
+        [
+          30,
+          46
+        ],
+        [
+          30,
+          49
+        ]
+      ],
+      "holes": [],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; asphalt parking/service apron between Boynton, Stratton and Power House, shadowed boundaries approximated",
+      "confidence": 0.79
+    },
+    {
+      "id": "academic-lawn-island-981021221",
+      "material": "grass",
+      "ring": [
+        [
+          45.43,
+          -79.64
+        ],
+        [
+          45.37,
+          -80.8
+        ],
+        [
+          45.6,
+          -81.97
+        ],
+        [
+          27.29,
+          -94.09
+        ],
+        [
+          25.26,
+          -80.55
+        ],
+        [
+          26.93,
+          -80.31
+        ],
+        [
+          26.47,
+          -77.13
+        ],
+        [
+          24.79,
+          -77.37
+        ],
+        [
+          23.39,
+          -68.04
+        ]
+      ],
+      "holes": [],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; precise mapped OSM planted/lawn edge; StreetView EJ62Lc confirms separated lawn/planting",
+      "confidence": 0.9
+    },
+    {
+      "id": "academic-lawn-island-981021219",
+      "material": "grass",
+      "ring": [
+        [
+          27.18,
+          -53.75
+        ],
+        [
+          34.92,
+          -52.52
+        ],
+        [
+          42.86,
+          -51.38
+        ],
+        [
+          43.68,
+          -57.48
+        ],
+        [
+          41.99,
+          -57.72
+        ],
+        [
+          42.82,
+          -63.62
+        ],
+        [
+          44.52,
+          -63.39
+        ],
+        [
+          46.44,
+          -76.89
+        ],
+        [
+          45.9,
+          -77.89
+        ],
+        [
+          23.06,
+          -65.87
+        ],
+        [
+          22.17,
+          -59.85
+        ],
+        [
+          24.29,
+          -59.49
+        ],
+        [
+          27.39,
+          -55.23
+        ]
+      ],
+      "holes": [],
+      "source": "MassGIS 2025 orthophoto, labs/ground-aerial.jpg, local-metre grid; traced edges/OSM alignment; widths estimated to nearest0.25\u20130.5m; precise mapped OSM planted/lawn edge; StreetView EJ62Lc confirms separated lawn/planting",
+      "confidence": 0.9
+    },
+    {
+      "id": "academic-granite-curb-1218105650--1",
+      "material": "concrete",
+      "ring": [
+        [
+          4.77,
+          20.27
+        ],
+        [
+          5.11,
+          18.51
+        ],
+        [
+          6.65,
+          8.21
+        ],
+        [
+          10.18,
+          -15.39
+        ],
+        [
+          10.47,
+          -17.31
+        ],
+        [
+          10.31,
+          -17.34
+        ],
+        [
+          10.02,
+          -15.41
+        ],
+        [
+          6.49,
+          8.19
+        ],
+        [
+          4.95,
+          18.48
+        ],
+        [
+          4.61,
+          20.24
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-granite-curb-1218105650-1",
+      "material": "concrete",
+      "ring": [
+        [
+          10.21,
+          21.32
+        ],
+        [
+          10.59,
+          19.36
+        ],
+        [
+          12.13,
+          9.03
+        ],
+        [
+          15.66,
+          -14.57
+        ],
+        [
+          15.95,
+          -16.48
+        ],
+        [
+          15.79,
+          -16.51
+        ],
+        [
+          15.5,
+          -14.59
+        ],
+        [
+          11.97,
+          9.01
+        ],
+        [
+          10.43,
+          19.33
+        ],
+        [
+          10.05,
+          21.29
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-granite-curb-152166611--1-north",
+      "material": "concrete",
+      "ring": [
+        [
+          17.14,
+          -61.89
+        ],
+        [
+          17.72,
+          -65.83
+        ],
+        [
+          18.78,
+          -72.9
+        ],
+        [
+          22.36,
+          -96.88
+        ],
+        [
+          25.37,
+          -116.97
+        ],
+        [
+          26.47,
+          -124.35
+        ],
+        [
+          26.31,
+          -124.37
+        ],
+        [
+          25.21,
+          -116.99
+        ],
+        [
+          22.2,
+          -96.9
+        ],
+        [
+          18.62,
+          -72.92
+        ],
+        [
+          17.56,
+          -65.85
+        ],
+        [
+          16.98,
+          -61.92
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-granite-curb-152166611--1-south",
+      "material": "concrete",
+      "ring": [
+        [
+          10.47,
+          -17.31
+        ],
+        [
+          10.76,
+          -19.23
+        ],
+        [
+          14.59,
+          -44.87
+        ],
+        [
+          14.43,
+          -44.89
+        ],
+        [
+          10.6,
+          -19.25
+        ],
+        [
+          10.31,
+          -17.34
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-granite-curb-152166611-1-north",
+      "material": "concrete",
+      "ring": [
+        [
+          22.62,
+          -61.08
+        ],
+        [
+          23.2,
+          -65.01
+        ],
+        [
+          24.26,
+          -72.08
+        ],
+        [
+          27.84,
+          -96.06
+        ],
+        [
+          30.85,
+          -116.15
+        ],
+        [
+          31.95,
+          -123.53
+        ],
+        [
+          31.79,
+          -123.55
+        ],
+        [
+          30.69,
+          -116.17
+        ],
+        [
+          27.68,
+          -96.08
+        ],
+        [
+          24.1,
+          -72.1
+        ],
+        [
+          23.04,
+          -65.03
+        ],
+        [
+          22.46,
+          -61.11
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-granite-curb-152166611-1-south",
+      "material": "concrete",
+      "ring": [
+        [
+          15.95,
+          -16.48
+        ],
+        [
+          16.24,
+          -18.41
+        ],
+        [
+          20.07,
+          -44.05
+        ],
+        [
+          19.91,
+          -44.07
+        ],
+        [
+          16.08,
+          -18.43
+        ],
+        [
+          15.79,
+          -16.51
+        ]
+      ],
+      "holes": [],
+      "source": "User StreetView EJ62Lc, October2017, inspected; 2025 aerial confirms surviving alignment; granite curb material observed; narrow footprint inferred, use pale stone treatment rather than concrete slabs",
+      "confidence": 0.7
+    },
+    {
+      "id": "academic-south-gray-pavers-152166611",
+      "material": "pavers",
+      "ring": [
+        [
+          15.8,
+          -16.51
+        ],
+        [
+          16.09,
+          -18.43
+        ],
+        [
+          19.92,
+          -44.07
+        ],
+        [
+          14.58,
+          -44.87
+        ],
+        [
+          10.75,
+          -19.23
+        ],
+        [
+          10.46,
+          -17.31
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment; north end stops south of fountain; exact finish transition estimated",
+      "confidence": 0.9
+    },
+    {
+      "id": "academic-red-brick-border-152166611--1",
+      "material": "brick",
+      "ring": [
+        [
+          10.96,
+          -17.24
+        ],
+        [
+          11.25,
+          -19.15
+        ],
+        [
+          15.08,
+          -44.79
+        ],
+        [
+          14.61,
+          -44.86
+        ],
+        [
+          10.78,
+          -19.22
+        ],
+        [
+          10.49,
+          -17.31
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment; border dimensions inferred",
+      "confidence": 0.85
+    },
+    {
+      "id": "academic-red-brick-border-152166611-1",
+      "material": "brick",
+      "ring": [
+        [
+          15.77,
+          -16.51
+        ],
+        [
+          16.06,
+          -18.44
+        ],
+        [
+          19.89,
+          -44.08
+        ],
+        [
+          19.42,
+          -44.15
+        ],
+        [
+          15.59,
+          -18.51
+        ],
+        [
+          15.3,
+          -16.58
+        ]
+      ],
+      "holes": [],
+      "source": "WPI Canto stratton-2026.jpg, overview and large ground crop actually inspected: gray herringbone pavers, muted red/brown brick border, granite curb;2025 aerial/OSM centreline alignment; border dimensions inferred",
+      "confidence": 0.85
+    }
+  ],
+  "pathOverrides": {
+    "87658290": {
+      "material": "brick",
+      "width": 3.6
+    },
+    "87658296": {
+      "material": "brick",
+      "width": 3.1
+    },
+    "980366317": {
+      "material": "brick",
+      "width": 3.1
+    },
+    "1046330903": {
+      "material": "brick",
+      "width": 3.1
+    },
+    "152166611": {
+      "material": "concrete",
+      "width": 5.4
+    },
+    "1218105650": {
+      "material": "pavers",
+      "width": 5.4
+    },
+    "87658311": {
+      "material": "pavers",
+      "width": 5.4
+    },
+    "9601815": {
+      "material": "asphalt",
+      "width": 7.2
+    },
+    "153999661": {
+      "material": "asphalt",
+      "width": 5.8
+    },
+    "152167069": {
+      "material": "asphalt",
+      "width": 5.4
+    },
+    "153999662": {
+      "material": "concrete",
+      "width": 3.2
+    },
+    "152167493": {
+      "material": "asphalt",
+      "width": 3.8
+    },
+    "959563287": {
+      "material": "concrete",
+      "width": 2.0
+    },
+    "87658340": {
+      "material": "concrete",
+      "width": 2.0
+    },
+    "981021217": {
+      "material": "concrete",
+      "width": 2.0
+    },
+    "981021216": {
+      "material": "concrete",
+      "width": 2.0
+    },
+    "1071727298": {
+      "material": "pavers",
+      "width": 2.6
+    },
+    "1071727299": {
+      "material": "pavers",
+      "width": 2.6
+    },
+    "1071727303": {
+      "material": "pavers",
+      "width": 2.6
+    },
+    "1071727304": {
+      "material": "pavers",
+      "width": 2.6
+    },
+    "1071727305": {
+      "material": "pavers",
+      "width": 2.6
+    }
+  },
+  "notes": [
+    "Local metres: x east,z south, origin42.274,-71.808. The1947x1755 annotated aerial is a crop approximately x[-200,230],z[-245,140]; trace precision is limited by labels/shadows and orthophoto resolution.",
+    "All four user StreetView screenshots and three WPI Canto panoramas were actually viewed; three ground-detail panorama crops and three gridded aerial crops were inspected. Panoramas are reference only and are not imported into the game.",
+    "2025 aerial and2026 WPI panoramas take precedence over2009/2017 geometry. Do not restore Stratton external fire escape or obsolete facade details.",
+    "The Quad has red/brown running-bond memorial brick, subtle worn pale patches and soldier-course margins. Engraved names are not copied or invented. Existing grass polygons should be masked under explicit brick strips, not replaced by one broad paved Quad.",
+    "Pale granite curb strips use concrete only because the schema has no granite material; renderer should treat IDs containing granite-curb as pale stone with about0.12\u20130.16m reveal if edge extrusion is supported. Width and reveal are estimates, not survey measurements.",
+    "Fountain approximate center[18.43,-52.37], octagonal central basin radius2.05m; source2009 confirms low pale stone seat/perimeter walls. Do not create arbitrary walls from the complete plaza ring; exact present-day wall run lengths remain uncertain.",
+    "Boynton north court and Stratton/Power House service court are dark asphalt. Parking striping and utility details need separate current-pixel tracing. Width changes do not imply a new road route.",
+    "Avoid double rendering closed OSM pedestrian areas such as Freeman Plaza and Quad center as both a filled polygon and a wide polyline. These overrides should replace/mask original ground patches in their footprints.",
+    "No building geometry was changed. No fabricated LiDAR-derived surface classification is claimed. Confidence represents reference agreement, not numerical geospatial accuracy.",
+    "Granite-curb footprints are interrupted at the fountain plaza; no curb strip should cross the central fountain paving. Other door/crosswalk curb cuts remain approximate.",
+    "CURRENT2026 CORRECTION: Stratton south academic spine is gray herringbone PAVERS with muted red/brown BRICK margins; the previous full-length concrete inference from2017 is superseded in the photographed south segment. North of the fountain remains a separately labeled lower-confidence concrete interpretation until exact current transition is verified.",
+    "Current WPI Freeman2026 panorama confirms pale scored concrete slabs interspersed with exposed-aggregate fields and narrow muted paver strips, plus steps and low planter walls. It does not show the fountain in-frame. No fountain is moved into Freeman Plaza.",
+    "Current WPI Beech2026 panorama confirms dark asphalt loop, pale granite curb, large beech on rounded lawn island, and a continuous yellow edge stripe. Optional markings follows the existing OSM lawn boundary offset into asphalt; this is a curb-edge stripe, not a lane centreline. Width/offset are estimates."
+  ],
+  "markings": [
+    {
+      "points": [
+        [
+          -51.31,
+          39.18
+        ],
+        [
+          -49.68,
+          28.45
+        ],
+        [
+          -49.04,
+          26.2
+        ],
+        [
+          -48.06,
+          24.43
+        ],
+        [
+          -46.49,
+          22.79
+        ],
+        [
+          -45.06,
+          21.71
+        ],
+        [
+          -43.28,
+          20.87
+        ],
+        [
+          -41.62,
+          20.5
+        ],
+        [
+          -39.38,
+          20.41
+        ],
+        [
+          -23.72,
+          22.74
+        ],
+        [
+          -21.14,
+          23.71
+        ],
+        [
+          -19.24,
+          24.99
+        ],
+        [
+          -17.98,
+          26.15
+        ],
+        [
+          -16.86,
+          27.53
+        ],
+        [
+          -15.99,
+          29.34
+        ],
+        [
+          -15.35,
+          31.83
+        ],
+        [
+          -15.47,
+          33.96
+        ],
+        [
+          -16.78,
+          43.03
+        ],
+        [
+          -17.68,
+          45.89
+        ],
+        [
+          -18.72,
+          47.79
+        ],
+        [
+          -20.18,
+          49.3
+        ],
+        [
+          -21.77,
+          50.4
+        ],
+        [
+          -23.81,
+          51.34
+        ],
+        [
+          -26.06,
+          51.81
+        ],
+        [
+          -28.43,
+          51.78
+        ],
+        [
+          -43.78,
+          49.58
+        ],
+        [
+          -46.93,
+          48.5
+        ],
+        [
+          -48.78,
+          47.14
+        ],
+        [
+          -50.04,
+          45.36
+        ],
+        [
+          -50.71,
+          43.65
+        ],
+        [
+          -51.14,
+          41.49
+        ],
+        [
+          -51.31,
+          39.18
+        ]
+      ],
+      "width": 0.12,
+      "color": "#d9b24a",
+      "source": "WPI Canto beech-2026.jpg actual overview/ground crop: continuous yellow asphalt edge beside rounded beech lawn;2025 aerial + exact OSM87658284 lawn boundary;0.42m curb-to-line offset and0.12m width are estimates"
+    }
+  ]
+}

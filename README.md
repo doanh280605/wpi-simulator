@@ -42,7 +42,7 @@ npm run build
 node tools/make_qa.mjs
 ```
 
-`npm run check` also builds every architectural model, checks finite geometry, raycasts an actual recessed wall opening, and verifies complete reference-review coverage.
+`npm run check` validates paving polygon holes, upward winding, finite tessellation and the ground triangle budget. It also builds every architectural model, checks finite geometry, raycasts an actual recessed wall opening, and verifies complete reference-review coverage.
 
 The build produces hashed static assets, a compressed data copy, and the self-contained playable HTML. `labs/qa.html` is a local-only browser QA harness, excluded from deployment. It checks real game initialization, mounting/parking, safe landmark approaches, frame cadence, console errors, and live room state/chat/wave exchange.
 
@@ -54,6 +54,7 @@ Map and measurement scripts bake OSM XML, the MassGIS DEM, and classified USGS s
 - [USGS/MassGIS LiDAR](https://www.mass.gov/info-details/massgis-data-lidar-terrain-data): 14,035,575 local returns from the spring-2021 survey; 480×456 bare-earth elevation grid, measured roof surfaces and explicit construction exclusions.
 - [MassGIS 2025 imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery): 324 local aerial tiles for plan and roof checking.
 - [Reference library](research/README.md): 500 reviewed image files / 470 distinct image hashes, [complete visual audit](research/visual-audit.md), source provenance, and the requested [Harvard source review](research/harvard-review.md).
+- [WPI Canto panoramas](https://wpi.canto.com/v/dam/album/K109T): six additional originals actually viewed for current paving, curbs and entrance references; [sourced ground review](research/ground-reference-review.md) and [before/after comparisons](research/ground-review-sheet.jpg).
 - [WPI campus directory](https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf) for campus layout and real building names.
 - [Boynton Hall photo reference](https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg), viewed for architecture only; no photograph is imported into the game.
 - Three.js and PeerJS: MIT licenses included in `vendor/` and the static export.

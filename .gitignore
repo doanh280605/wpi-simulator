@@ -21,3 +21,5 @@ data/*.tgz
 /research/imagery/
 __pycache__/
 /WPI-Source-Data.zip
+
+/research/canto/
