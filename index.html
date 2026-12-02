@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#382d2a"><meta name="description" content="A quiet autumn walk around Worcester Polytechnic Institute. Explore Boynton Hill, ride a bicycle, and meet friends on campus.">
+  <title>Boynton Hill — An autumn at WPI</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+  <main id="game" aria-label="WPI campus simulator"><canvas id="scene" aria-label="Three-dimensional WPI campus. Use WASD to walk after choosing Take a walk."></canvas></main>
+  <div id="vignette" aria-hidden="true"></div>
+  <header class="masthead"><div class="wordmark">WPI <span>BOYNTON HILL</span></div><div class="season">Worcester, Massachusetts <span>October · 12:00 pm</span></div></header>
+  <section id="title-screen" aria-labelledby="title">
+    <div class="title-copy"><p class="eyebrow">AN UNOFFICIAL CAMPUS EXPLORATION</p><h1 id="title">A little time<br>on the Hill.</h1><p class="intro">The familiar paths. The falling leaves.<br>Your campus, at your own pace.</p>
+      <div id="loading"><div class="loading-track"><span id="loading-bar"></span></div><p id="loading-text" role="status">Opening the gates…</p></div>
+      <div id="start-actions" hidden><div class="start-row"><button id="play" class="primary">Take a walk</button><button id="title-friends" class="secondary">Bring a friend</button></div><button id="customize" class="text-button">Make yourself at home · Customize</button></div>
+    </div><div class="title-caption"><span>BOYNTON HALL</span><span>Est. 1865 · Made for wandering</span></div>
+  </section>
+  <div id="hud" hidden>
+    <nav class="toolbar" aria-label="Game controls"><button id="open-map">Campus map <kbd>M</kbd></button><button id="open-friends">Friends <kbd>P</kbd><span id="friend-count"></span></button><button id="open-settings">Menu <kbd>Esc</kbd></button></nav>
+    <div id="place"><span class="eyebrow">YOU ARE WANDERING THROUGH</span><h2 id="place-name">Boynton Hill</h2><p id="waypoint-text"></p></div>
+    <div id="interaction" hidden><kbd>E</kbd><span id="interaction-text">Ride bicycle</span></div>
+    <div class="map-corner"><div class="map-heading"><span>THE HILL</span><span>N</span></div><button id="minimap-button" aria-label="Open campus map"><canvas id="minimap" width="360" height="360"></canvas></button><div class="map-footer"><span id="travel-mode">On foot</span><span id="travel-distance">0 m wandered</span></div></div>
+    <div class="control-hints"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Walk</span><span><kbd>Shift</kbd> Sprint</span><span>Drag to look</span><span><kbd>Q</kbd> Wave</span></div>
+    <div id="player-labels" aria-hidden="true"></div><div id="chat-log" aria-live="polite"></div>
+  </div>
+  <footer><span>Unofficial WPI experience · Desktop preview</span><span>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> <button id="credits">Credits</button></span></footer>
+  <p id="toast" role="status" hidden></p>
+  <dialog id="panel"><div class="panel-header"><p class="eyebrow" id="panel-kicker">BOYNTON HILL</p><button id="close-panel" aria-label="Close panel">Close <kbd>Esc</kbd></button></div><div id="panel-content"></div></dialog>
+  <div id="fatal" hidden><h2>A small detour.</h2><p id="fatal-message"></p><button onclick="location.reload()">Try again</button></div>
+  <script src="./vendor/peerjs.min.js" defer></script><script type="module" src="./src/main.js"></script>
+</body>
+</html>

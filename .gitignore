@@ -1,0 +1,8 @@
+node_modules/
+dist/
+labs/
+output/
+*.tar.gz
+data/*.tgz
+.env*
+.DS_Store

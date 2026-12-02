@@ -1,0 +1,8 @@
+{
+  "name": "boynton-hill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"python3 tools/serve.py", "build":"node tools/build.mjs", "check":"node tools/check.mjs"},
+  "devDependencies": {"esbuild":"0.28.2"}
+}
