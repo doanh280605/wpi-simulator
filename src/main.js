@@ -3,6 +3,7 @@ import {createWorld} from './world.js';
 import {avatar,bicycle} from './player.js';
 import {paintMap,EXTENT} from './terrain.js';
 import {CampusRoom} from './network.js';
+import {createMouseLook} from './mouse-look.js';
 
 const $=id=>document.getElementById(id);
 const canvas=$('scene'),scene=new THREE.Scene();
@@ -11,20 +12,26 @@ let saved={};try{saved=JSON.parse(localStorage.getItem('boynton-hill-profile')||
 const profile={name:typeof saved.name==='string'?saved.name.slice(0,24):'Visitor',color:saved.color||'#923d3b',skin:saved.skin||'#c2916e'};
 const SPAWN={x:26,z:83};
 const keys=new Set(),player={...SPAWN,rotation:0},camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.15,1800);
-let renderer,world,localAvatar,mapImage,mapCtx,miniCtx,nearestBike,closestLandmark,lastPlace=0,lastFrame=performance.now(),elapsed=0,lookYaw=.2,lookPitch=.19,cameraDistance=6.0,dragging=false,lastX=0,lastY=0,toastTimer,frameTimes=[],nearestPerson,wavePending=false;
+let renderer,world,localAvatar,mapImage,miniCtx,nearestBike,closestLandmark,lastPlace=0,lastFrame=performance.now(),elapsed=0,lookYaw=.2,lookPitch=.19,cameraDistance=6.0,toastTimer,frameTimes=[],nearestPerson,wavePending=false;
 const remotes=new Map(),remoteBikes=new Map();
 const flat=new THREE.Vector3(),target=new THREE.Vector3(),desired=new THREE.Vector3();
 let panelType='',audioContext=null,windGain=null;
+let pendingRoom=location.hash.startsWith('#room=')?location.hash.slice(6):'';
+const mouseLook=createMouseLook(canvas,{
+  enabled:()=>state.playing&&!$('panel').open,
+  onMove:(dx,dy)=>{lookYaw-=dx*state.sensitivity;lookPitch=THREE.MathUtils.clamp(lookPitch+dy*state.sensitivity,-.15,.9);},
+  onUnlock:()=>{if(state.playing&&!$('panel').open)settingsPanel();},
+});
 
 function fatal(message){$('fatal-message').textContent=message;$('fatal').hidden=false;}
 function toast(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,4200);}
 function saveProfile(){try{localStorage.setItem('boynton-hill-profile',JSON.stringify(profile));}catch{}}
-function progress(n,text){$('loading-bar').style.width=n+'%';$('loading-text').textContent=text;}
+function progress(n,text){$('loading-bar').style.width=n+'%';$('loading-progress').setAttribute('aria-valuenow',String(n));$('loading-text').textContent=text;return new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));}
 const loadTimer=setTimeout(()=>{if(!state.ready)$('loading-text').textContent='Still shaping the hill. The first visit takes a moment…';},12000);
 function escapeHTML(s){const el=document.createElement('span');el.textContent=s;return el.innerHTML;}
-function closePanel(){if($('panel').open)$('panel').close();panelType='';keys.clear();}
-function openPanel(type,markup){document.exitPointerLock?.();keys.clear();panelType=type;$('panel-content').innerHTML=markup;if(!$('panel').open)$('panel').showModal();}
-function begin(){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;lookYaw=-.65;lookPitch=.12;localAvatar.root.visible=true;toast('WASD to walk. Drag to look around. Bikes are just ahead.');}
+function closePanel({capturePointer=false}={}){if($('panel').open)$('panel').close();panelType='';document.body.classList.remove('panel-open');keys.clear();mouseLook.reset();if(capturePointer)mouseLook.capture();}
+function openPanel(type,markup){keys.clear();panelType=type;$('panel').dataset.panel=type;$('panel-kicker').textContent=({settings:'Settings',map:'Campus map',friends:'Friends',customize:'Character',credits:'Credits'})[type]||type;$('panel-content').innerHTML=markup;document.body.classList.add('panel-open');if(!$('panel').open)$('panel').showModal();mouseLook.release();}
+function begin({capturePointer=false}={}){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;lookYaw=-.65;lookPitch=.12;localAvatar.root.visible=true;if(capturePointer)mouseLook.capture();if(pendingRoom){room.open(pendingRoom,false);pendingRoom='';}}
 
 const room=new CampusRoom(event=>{
   if(event.type==='status'||event.type==='error'){
@@ -45,7 +52,6 @@ const room=new CampusRoom(event=>{
     const line=document.createElement('div');line.className='chat-line';line.textContent=event.name+': '+event.text;$('chat-log').append(line);while($('chat-log').children.length>4)$('chat-log').firstElementChild.remove();setTimeout(()=>line.remove(),15000);
     if($('room-messages')){const entry=document.createElement('p');entry.className='chat-entry';entry.textContent=event.name+': '+event.text;$('room-messages').append(entry);}
   }
-  $('friend-count').textContent=remotes.size?' · '+remotes.size:'';
 });
 
 function friendsPanel(){
@@ -67,12 +73,13 @@ function customizePanel(){
   $('save-look').onclick=()=>{saveProfile();closePanel();if(!state.playing)begin();};
 }
 function settingsPanel(){
-  openPanel('settings',`<h2 class="panel-title">Take your time.</h2><p class="panel-intro">A quiet October afternoon. Nothing to rush.</p><div class="panel-content-row"><div><div class="field"><label for="quality">Picture quality</label><select id="quality"><option value="auto">Auto</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></div><div class="field"><label for="look-speed">Look sensitivity</label><input id="look-speed" type="range" min="1" max="7" step=".5" value="${state.sensitivity*1000}"></div><button class="panel-action alt" id="sound-toggle">Ambient sound: ${state.sound?'On':'Off'}</button></div><div><div class="key-grid"><span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>E</kbd> Ride / park</span><span><kbd>Q</kbd> Wave</span><span><kbd>M</kbd> Campus map</span><span><kbd>P</kbd> Friends & chat</span><span><kbd>F</kbd> Mouse lock</span><span><kbd>Esc</kbd> Release / menu</span></div><p class="small-note">Drag the scene to look. Scroll to adjust camera distance. Arrow keys also move.</p></div></div><div class="rule"></div><div class="button-row"><button class="panel-action" id="resume">Back to the Hill</button><button class="panel-action alt" id="edit-look">Change your look</button><button class="panel-action alt" id="return-title">Title screen</button></div>`);
+  openPanel('settings',`<div class="settings-tabs" role="tablist" aria-label="Settings sections"><button role="tab" aria-selected="true" aria-controls="settings-controls" id="tab-controls">Controls</button><button role="tab" aria-selected="false" aria-controls="settings-display" id="tab-display">Display</button><button role="tab" aria-selected="false" aria-controls="settings-online" id="tab-online">Online</button></div><section id="settings-controls" role="tabpanel" aria-labelledby="tab-controls"><h2 class="settings-section-title">Movement</h2><div class="control-row"><span>Forward</span><kbd>W</kbd></div><div class="control-row"><span>Back</span><kbd>S</kbd></div><div class="control-row"><span>Left</span><kbd>A</kbd></div><div class="control-row"><span>Right</span><kbd>D</kbd></div><div class="control-row"><span>Sprint</span><kbd>Shift</kbd></div><h2 class="settings-section-title">Bike</h2><div class="control-row"><span>Get on / off</span><kbd>E</kbd></div><h2 class="settings-section-title">Camera</h2><div class="control-row"><span>Look around</span><kbd>Mouse</kbd></div><div class="control-row"><span>Zoom</span><kbd>Scroll</kbd></div><h2 class="settings-section-title">World</h2><div class="control-row"><span>Open map</span><kbd>M</kbd></div><div class="control-row"><span>Wave</span><kbd>Q</kbd></div><div class="control-row"><span>Friends & chat</span><kbd>P</kbd></div></section><section id="settings-display" role="tabpanel" aria-labelledby="tab-display" hidden><div class="field"><label for="quality">Picture quality</label><select id="quality"><option value="auto">Auto</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></div><div class="field"><label for="look-speed">Look sensitivity</label><input id="look-speed" type="range" min="1" max="7" step=".5" value="${state.sensitivity*1000}"></div><button class="panel-action alt" id="sound-toggle">Ambient sound: ${state.sound?'On':'Off'}</button></section><section id="settings-online" role="tabpanel" aria-labelledby="tab-online" hidden><button class="panel-action alt" id="settings-friends">Friends & chat</button><p class="small-note">${room.active?'Room '+escapeHTML(room.room):'Exploring solo'}</p></section><div class="settings-actions"><button class="panel-action" id="resume">Resume</button><button class="panel-action alt" id="return-title">Main menu</button><button class="text-button" id="edit-look">Character</button><button class="text-button" id="settings-credits">Credits</button></div>`);
+  for(const section of ['controls','display','online'])$('tab-'+section).onclick=()=>{for(const name of ['controls','display','online']){$('tab-'+name).setAttribute('aria-selected',String(name===section));$('settings-'+name).hidden=name!==section;}};
   $('quality').value=state.quality;$('quality').onchange=e=>setQuality(e.target.value);
   $('look-speed').oninput=e=>state.sensitivity=Number(e.target.value)/1000;
   $('sound-toggle').onclick=()=>{toggleSound();$('sound-toggle').textContent='Ambient sound: '+(state.sound?'On':'Off');};
-  $('resume').onclick=()=>state.playing?closePanel():begin();$('edit-look').onclick=customizePanel;
-  $('return-title').onclick=()=>{closePanel();state.playing=false;document.body.classList.remove('playing');$('title-screen').hidden=false;$('hud').hidden=true;localAvatar.root.visible=false;};
+  $('resume').onclick=()=>state.playing?closePanel({capturePointer:true}):begin({capturePointer:true});$('edit-look').onclick=customizePanel;$('settings-friends').onclick=friendsPanel;$('settings-credits').onclick=creditsPanel;
+  $('return-title').onclick=()=>{state.playing=false;closePanel();mouseLook.release();document.body.classList.remove('playing');$('title-screen').hidden=false;$('hud').hidden=true;localAvatar.root.visible=false;};
 }
 function setQuality(q){state.quality=q;const r={low:.8,medium:1.25,high:Math.min(devicePixelRatio,2),auto:Math.min(devicePixelRatio,1.5)}[q];renderer.setPixelRatio(r);renderer.shadowMap.enabled=q!=='low';resize();}
 function toggleSound(){
@@ -98,7 +105,7 @@ function drawFullMap(){
   g.fillStyle='#fcf0d1';g.strokeStyle='#5b3b32';g.lineWidth=3;g.beginPath();g.arc(px(player.x),pz(player.z),9,0,Math.PI*2);g.fill();g.stroke();
 }
 function drawMinimap(){
-  const g=miniCtx,s=360,scale=1.35;
+  const g=miniCtx,s=$('minimap').width,scale=1.35;
   const mx=(player.x-EXTENT[0])/(EXTENT[2]-EXTENT[0])*mapImage.width,mz=(player.z-EXTENT[1])/(EXTENT[3]-EXTENT[1])*mapImage.height;
   g.fillStyle='#b4b399';g.fillRect(0,0,s,s);const crop=s/scale;g.drawImage(mapImage,mx-crop/2,mz-crop/2,crop,crop,0,0,s,s);
   const factor=scale*mapImage.width/(EXTENT[2]-EXTENT[0]);
@@ -108,7 +115,7 @@ function drawMinimap(){
 }
 function interact(){
   if(state.riding){const bike=state.riding,p=world.collision.safeSpot(player.x+1.2,player.z);bike.x=player.x;bike.z=player.z;bike.mesh.position.set(bike.x,world.height(bike.x,bike.z),bike.z);bike.mesh.visible=true;bike.occupied=false;state.riding=null;player.x=p.x;player.z=p.z;toast('Bicycle parked.');return;}
-  if(nearestBike){state.riding=nearestBike;nearestBike.occupied=true;nearestBike.mesh.visible=false;toast('You’re on a bike. WASD to ride. E to park.');return;}
+  if(nearestBike){state.riding=nearestBike;nearestBike.occupied=true;nearestBike.mesh.visible=false;return;}
   if(nearestPerson){wavePending=true;room.wave();toast('You waved to '+nearestPerson.target.name+'.');}
 }
 const rideModel=bicycle();rideModel.visible=false;scene.add(rideModel);
@@ -155,13 +162,10 @@ function update(dt,time){
 function updateHUD(){
   let distance=Infinity;
   for(const l of world.data.landmarks){const d=Math.hypot(l.x-player.x,l.z-player.z);if(d<distance){distance=d;closestLandmark=l;}}
-  $('place-name').textContent=closestLandmark&&distance<110?closestLandmark.name:'Boynton Hill';
+  $('place-name').textContent=closestLandmark&&distance<110?closestLandmark.name:'Campus';
   if(player.x< -90&&player.x> -175&&player.z>-5&&player.z<65)$('place-name').textContent='The Quad';
-  $('travel-mode').textContent=state.riding?'By bicycle':'On foot';$('travel-distance').textContent=Math.round(state.walked)+' m wandered';
   nearestBike=null;let bd=3.3;for(const b of world.bikes){const d=Math.hypot(b.x-player.x,b.z-player.z);if(!b.occupied&&d<bd){bd=d;nearestBike=b;}}
   nearestPerson=null;for(const r of remotes.values())if(Math.hypot(r.target.x-player.x,r.target.z-player.z)<5){nearestPerson=r;break;}
-  const interaction=state.riding?'Park bicycle':nearestBike?'Ride bicycle':nearestPerson?'Wave to '+nearestPerson.target.name:'';
-  $('interaction').hidden=!interaction||!state.playing||$('panel').open;$('interaction-text').textContent=interaction;
   if(state.waypoint){const d=Math.round(Math.hypot(state.waypoint.x-player.x,state.waypoint.z-player.z));$('waypoint-text').textContent=state.waypoint.name+' · '+d+' m';}else $('waypoint-text').textContent='';
   drawMinimap();if(panelType==='map')drawFullMap();
 }
@@ -169,7 +173,7 @@ function renderFrame(time){const dt=Math.min(.05,Math.max(.001,(time-lastFrame)/
 function resize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);}
 function isInput(){return ['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);}
 window.addEventListener('keydown',e=>{
-  if(e.code==='Escape'){keys.clear();if($('panel').open){e.preventDefault();closePanel();}else if(state.playing&&!document.pointerLockElement)settingsPanel();return;}
+  if(e.code==='Escape'){keys.clear();if($('panel').open){e.preventDefault();closePanel({capturePointer:true});}else if(state.playing&&!document.pointerLockElement)settingsPanel();return;}
   if(isInput())return;
   if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();
   if($('panel').open)return;
@@ -177,18 +181,15 @@ window.addEventListener('keydown',e=>{
   if(e.code==='KeyM')mapPanel();if(e.code==='KeyP')friendsPanel();
   if(e.code==='KeyE'&&state.playing)interact();
   if(e.code==='KeyQ'&&state.playing){wavePending=true;room.wave();}
-  if(e.code==='KeyF'&&state.playing)canvas.requestPointerLock?.();
+  if(e.code==='KeyF'&&state.playing)mouseLook.capture();
 });
-window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>{keys.clear();dragging=false;});
-canvas.addEventListener('pointerdown',e=>{if(!state.playing)return;dragging=true;lastX=e.clientX;lastY=e.clientY;canvas.setPointerCapture(e.pointerId);});
-canvas.addEventListener('pointerup',()=>dragging=false);
-window.addEventListener('pointermove',e=>{if(!state.playing||$('panel').open)return;if(document.pointerLockElement===canvas){lookYaw-=e.movementX*state.sensitivity;lookPitch=THREE.MathUtils.clamp(lookPitch+e.movementY*state.sensitivity,-.15,.9);}else if(dragging){lookYaw-=(e.clientX-lastX)*state.sensitivity;lookPitch=THREE.MathUtils.clamp(lookPitch+(e.clientY-lastY)*state.sensitivity,-.15,.9);lastX=e.clientX;lastY=e.clientY;}});
+window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>keys.clear());
 canvas.addEventListener('wheel',e=>{if(!state.playing)return;e.preventDefault();cameraDistance=THREE.MathUtils.clamp(cameraDistance+e.deltaY*.006,2.5,11);},{passive:false});
 window.addEventListener('resize',resize);window.addEventListener('beforeunload',()=>room.close());
-$('close-panel').onclick=closePanel;$('panel').addEventListener('cancel',e=>{e.preventDefault();closePanel();});
-$('play').onclick=begin;$('title-friends').onclick=()=>{begin();friendsPanel();};$('customize').onclick=customizePanel;
-$('open-map').onclick=mapPanel;$('minimap-button').onclick=mapPanel;$('open-friends').onclick=friendsPanel;$('open-settings').onclick=settingsPanel;
-$('credits').onclick=()=>openPanel('credits',`<h2 class="panel-title">A place we know.</h2><p class="panel-intro">An independent, unofficial interpretation of Worcester Polytechnic Institute. Not affiliated with or endorsed by WPI.</p><p class="small-note">Map geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Terrain: USGS 3DEP, public domain. Campus layout checked against WPI’s official campus directory. Buildings are stylized; unmeasured heights and architectural details are estimates. Exterior exploration only.</p><p class="small-note">Three.js 0.180.0 and PeerJS 1.5.5, MIT licenses. Original procedural models, tree meshes and authored character poses. No third-party photographs, map tiles, or models are used in the scene.</p><p class="small-note">Multiplayer uses PeerJS’s public signaling service. Movement, display name, avatar color, waves and chat are sent to room participants. Room data is not saved by this site.</p><div class="button-row"><button class="panel-action" id="credits-close">Back to campus</button></div>`);
+$('close-panel').onclick=()=>closePanel({capturePointer:true});$('panel').addEventListener('cancel',e=>{e.preventDefault();closePanel({capturePointer:true});});
+$('play').onclick=()=>begin({capturePointer:true});
+$('minimap-button').onclick=mapPanel;$('open-settings').onclick=settingsPanel;
+function creditsPanel(){openPanel('credits',`<h2 class="panel-title">A place we know.</h2><p class="panel-intro">An independent, unofficial interpretation of Worcester Polytechnic Institute. Not affiliated with or endorsed by WPI.</p><p class="small-note">Map geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Terrain: USGS 3DEP, public domain. Campus layout checked against WPI’s official campus directory. Buildings are stylized; unmeasured heights and architectural details are estimates. Exterior exploration only.</p><p class="small-note">Three.js 0.180.0 and PeerJS 1.5.5, MIT licenses. Original procedural models, tree meshes and authored character poses. No third-party photographs, map tiles, or models are used in the scene.</p><p class="small-note">Multiplayer uses PeerJS’s public signaling service. Movement, display name, avatar color, waves and chat are sent to room participants. Room data is not saved by this site.</p><div class="button-row"><button class="panel-action" id="credits-close">Back to campus</button></div>`);}
 $('panel-content').addEventListener('click',e=>{if(e.target.id==='credits-close')closePanel();});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();fatal('The graphics connection was interrupted. Reload to return to campus.');});
 window.addEventListener('error',e=>{if(!state.ready)fatal(e.message||'The campus could not open. Please reload.');});
@@ -200,13 +201,13 @@ async function init(){
     renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
     world=await createWorld(scene,progress);localAvatar=avatar(profile.color,profile.skin);localAvatar.root.visible=false;scene.add(localAvatar.root);
     const spawn=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=spawn.x;player.z=spawn.z;
-    mapImage=paintMap(world.data,1536,true);miniCtx=$('minimap').getContext('2d');progress(100,'Welcome to Boynton Hill');
+    mapImage=paintMap(world.data,1536,true);miniCtx=$('minimap').getContext('2d');await progress(100,'Ready');
     state.ready=true;clearTimeout(loadTimer);update(1/60,performance.now());renderer.render(scene,camera);
-    $('loading').hidden=true;$('start-actions').hidden=false;requestAnimationFrame(renderFrame);
-    if(location.hash.startsWith('#room=')){begin();friendsPanel();$('room-input').value=location.hash.slice(6);room.open(location.hash.slice(6),false);}
+    document.body.classList.remove('loading');$('loading-screen').hidden=true;$('title-screen').hidden=false;$('play').disabled=false;requestAnimationFrame(renderFrame);
     // Explicit QA handles: deterministic player placement, camera snapshots and GPU timings.
     if(location.hostname==='127.0.0.1'||location.hostname==='localhost'||location.protocol==='file:')window.campusDebug={
-      state,player,world,scene,renderer,camera,room,begin,interact,
+      state,player,world,scene,renderer,camera,room,begin,interact,closePanel,
+      look(){return {yaw:lookYaw,pitch:lookPitch,locked:document.pointerLockElement===canvas};},
       goto(x,z){const p=world.collision.safeSpot(x,z);player.x=p.x;player.z=p.z;update(1/60,performance.now());renderer.render(scene,camera);},
       aim(x,y,z){camera.lookAt(x,y,z);renderer.render(scene,camera);},
       setCamera(x,y,z,tx,ty,tz){state.frozen=true;camera.position.set(x,y,z);camera.lookAt(tx,ty,tz);renderer.render(scene,camera);},

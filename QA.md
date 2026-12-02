@@ -1,5 +1,17 @@
 # Verification
 
+## Interface revision: loading, HUD and mouse-look
+
+Validated the revised standalone in Safari and the initial menu in Brave. The real browser QA harness passed: Play-only main menu, unbranded loader, clean HUD, circular upper-left minimap, mouse-look from mousemove events with `buttons: 0` and no mousedown, look paused while settings are open, bike mounting/parking, and safe approaches to all 21 landmarks. No captured console/runtime errors; WebGL error 0.
+
+The loading observer recorded actual stages 0, 18, 34, 52, 68, 90 and 100. At every stage, the main menu and gameplay HUD stayed hidden and loading content contained no school/site name. The normal standalone menu was visually checked without the QA overlay: one centered Play button over the existing scene, plus required map attribution.
+
+Native Play-button click in Safari confirmed `document.pointerLockElement === canvas`, with no errors. Releasing pointer lock opened the settings panel. Safari uses the first Escape to dismiss its pointer-lock banner and the second Escape to release the pointer. A separate input check also verified normal continuous movement when pointer lock is denied, first-event reset after focus changes, and no camera movement while a menu is open.
+
+These changes cover the interface and input handling. Campus models, terrain, foliage and scene lighting were preserved. Static archive and standalone were regenerated from the revised source.
+
+## Initial prototype verification
+
 Validated 2026-12-02 in desktop Brave on the local computer, using the actual rendered standalone build. The live Netlify build was subsequently opened, its assets and data loaded, and keyboard walking exercised.
 
 ## Passed

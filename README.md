@@ -8,12 +8,14 @@ Open **Boynton-Hill.html** in a current desktop browser. This single file includ
 
 - WASD or arrow keys: walk
 - Shift: sprint
-- Drag: look around; scroll: adjust camera distance
-- F: lock the mouse; Escape: release it / menu
+- Move the mouse: look around; scroll: adjust camera distance
+- Play captures the mouse automatically; Escape opens settings and releases it
 - E near a bike: ride; E while riding: park
 - Q: wave
 - M: map and building search
-- P: friend rooms and text chat
+- P: friend rooms and text chat, also available under Settings → Online
+
+The loading screen is an unbranded blue-to-lavender gradient with a progress line. When loading finishes, the live campus view shows only Play. During play the HUD contains the circular upper-left minimap, current place, noon clock, settings button and required map attribution. Controls live inside Settings; no movement guide or interaction hints cover the scene.
 
 ## Hosting
 

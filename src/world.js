@@ -9,7 +9,7 @@ import {eastStyles,decorateEast} from './landmarks/east.js';
 import {westStyles,decorateWest} from './landmarks/west.js';
 
 export async function createWorld(scene,progress) {
-  progress(18,'Reading the campus map');
+  await progress(18,'Loading map');
   let data,terrain;
   if(window.__CAMPUS_DATA__){data=window.__CAMPUS_DATA__.world;terrain=window.__CAMPUS_DATA__.terrain;}
   else {
@@ -18,7 +18,7 @@ export async function createWorld(scene,progress) {
     data=await mapResponse.json();terrain=terrainResponse.ok?await terrainResponse.json():null;
   }
   const height=makeTerrainHeight(terrain,data.buildings);
-  progress(34,'Shaping Boynton Hill');
+  await progress(34,'Loading terrain');
   buildGround(scene,data,height);
   const styles={...historicStyles,...eastStyles,...westStyles};
   const context=architecture(scene);
@@ -27,7 +27,7 @@ export async function createWorld(scene,progress) {
     context.building(b,styles[b.id]||ordinary);
   }
   for(const l of data.landmarks){const b=data.buildings.find(b=>b.id===l.id);l.ground=b?b.ground:height(l.x,l.z);if(b)l.height=b.height;}
-  progress(52,'Restoring the campus landmarks');
+  await progress(52,'Loading buildings');
   decorateHistoric(context,data.landmarks);decorateEast(context,data.landmarks);decorateWest(context,data.landmarks);
   // Campus furniture follows real pedestrian areas; small objects use shared materials.
   for(const [x,z,ry] of [[-116,35,0],[-150,10,0],[-115,-35,Math.PI/2],[6,93,0],[-43,-151,.1],[-83,-112,1.5]]){
@@ -36,7 +36,7 @@ export async function createWorld(scene,progress) {
   }
   const architectureGroup=context.finish();
   const collision=createCollision(data.buildings,EXTENT);
-  progress(68,'Turning the leaves');
+  await progress(68,'Loading trees');
   const foliage=createFoliage(scene,data,height,collision);
   const bikes=[];
   for(const [x,z,angle] of [[23,86,.6],[26,87,.6],[-101,51,1.4],[-98,52,1.4],[-60,-141,0],[-185,44,1.4],[115,-67,0]]){
@@ -62,6 +62,6 @@ export async function createWorld(scene,progress) {
     sun.position.set(x-52,y+110,z+45);sun.target.position.set(x,y,z);
     for(const sign of signs)sign.rotation.y=Math.atan2(camera.position.x-sign.position.x,camera.position.z-sign.position.z);
   }
-  progress(90,'Finding a quiet place to start');
+  await progress(90,'Preparing scene');
   return {data,height,collision,bikes,update,sun,architectureGroup,foliage,terrainSource:terrain?.source||'Approximate terrain'};
 }
