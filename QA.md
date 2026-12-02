@@ -12,6 +12,8 @@ At the visible title scene, DPR 1.5: 682,184 triangles / 110 draws; 60 requestAn
 
 Current limits: stylized authored architecture, uneven exterior-photo coverage, inferred hidden elevations and fine details, ordinary surrounding buildings more procedural, 2021 LiDAR predates Unity/new renovations. No photorealistic or surveyed-accuracy claim. Multiplayer code is unchanged from its previous real WebRTC verification. No interiors or mobile controls.
 
+Production published to the existing Netlify site under deploy `6b0fdeb9e61ba0218c2b3169` at 01:02 Pacific on December 2. Opened the public site in Brave, observed the revised Boynton roof/dormers and Play-only menu, clicked Play and confirmed native pointer capture, the Worcester 4:03 AM clock, keyboard movement and Escape opening Settings. Returned to the main menu.
+
 ---
 
 # Earlier verification history (superseded geometry and source limits)
