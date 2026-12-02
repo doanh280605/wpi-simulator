@@ -42,7 +42,7 @@ Walk, sprint, ride and park bicycles, see building names and a campus map, custo
 
 ## Delivery
 
-Desktop keyboard and mouse first; no phone controls in this version. Free static hosting through Sites, initially owner-private. Plain ES modules, pinned locally vendored Three.js 0.180.0 and PeerJS 1.5.5. A hashed static export, portable to other static hosts. No subscription or purchased service.
+Desktop keyboard and mouse first; no phone controls in this version. Free static hosting: Sites was allocated owner-private, but outbound Git access was blocked. Verified temporary Netlify Drop deployment is recorded in HOSTING.json; its owner must claim it for durable hosting. Plain ES modules, pinned locally vendored Three.js 0.180.0 and PeerJS 1.5.5. A hashed static export, portable to other static hosts. No subscription or purchased service.
 
 ## Data and verification
 

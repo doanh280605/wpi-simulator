@@ -11,12 +11,18 @@ document.getElementById('qa-test').onclick=()=>{
  d.goto(26,83);d.state.frozen=false;document.getElementById('qa-report').textContent=JSON.stringify({checks,errors:window.qaErrors,...d.bench(30)});
 };
 document.getElementById('qa-web').onclick=async()=>{
- const d=window.campusDebug,report=document.getElementById('qa-report'),host=new Peer(),guest=new Peer();let done=false;
- report.textContent='Connecting two real WebRTC peers…';const timeout=setTimeout(()=>{if(!done){report.textContent='WebRTC test timed out';host.destroy();guest.destroy();}},22000);
- host.on('error',e=>report.textContent='Host error: '+e.type);guest.on('error',e=>report.textContent='Guest error: '+e.type);
- host.on('connection',c=>c.on('data',data=>{if(data==='campus-test')c.send('campus-received');}));
- await Promise.all([new Promise(r=>host.on('open',r)),new Promise(r=>guest.on('open',r))]);
- const conn=guest.connect(host.id,{reliable:true});conn.on('open',()=>conn.send('campus-test'));conn.on('data',data=>{done=true;clearTimeout(timeout);report.textContent='WebRTC '+(data==='campus-received'?'PASS: live peer round-trip':'FAIL');host.destroy();guest.destroy();});
+ const d=window.campusDebug,report=document.getElementById('qa-report'),events=[];
+ const host=new d.room.constructor(e=>events.push(e)),guest=new d.room.constructor(()=>{}),code=crypto.randomUUID().slice(0,8);
+ const waitFor=async fn=>{const deadline=performance.now()+14000;while(!fn()){if(performance.now()>deadline)throw Error('Connection timed out');await new Promise(r=>setTimeout(r,100));}};
+ report.textContent='Testing live room, avatar state, chat and wave…';
+ try {
+  await host.open(code,true);await waitFor(()=>host.connected);await guest.open(code,false);await waitFor(()=>guest.connected);
+  host.update({x:26,z:83,rotation:0,name:'QA Host',color:'#923d3b'},performance.now());
+  guest.update({x:28,z:83,rotation:0,name:'QA Guest',color:'#4d6470'},performance.now());
+  guest.chat('QA Guest','Campus test');guest.wave();
+  await waitFor(()=>host.states.has(guest.id)&&events.some(e=>e.type==='chat')&&events.some(e=>e.type==='wave'));
+  report.textContent='WebRTC PASS: real room joined, avatar state received, chat received, wave received';
+ } catch(e){report.textContent='WebRTC FAIL: '+e.message;}finally{host.close();guest.close();host.channel?.close();guest.channel?.close();}
 };
 </script>`;
 html=html.replace('</body>',()=>qa+'</body>');await writeFile('labs/qa.html',html);console.log('labs/qa.html ready');

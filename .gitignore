@@ -6,3 +6,7 @@ output/
 data/*.tgz
 .env*
 .DS_Store
+/Boynton-Hill.html
+/Boynton-Hill-Web.zip
+/data/osm.xml
+/data/exportImage.tiff

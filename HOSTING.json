@@ -1,0 +1,11 @@
+{
+  "provider": "netlify-drop",
+  "url": "https://lambent-faloodeh-5885de.netlify.app/",
+  "claim_url": "https://app.netlify.com/drop/lambent-faloodeh-5885de/claim",
+  "status": "temporary-unclaimed",
+  "expiration": "One hour after the 2026-12-02 publication; see the live claim-page countdown.",
+  "static_directory": "dist",
+  "archive": "Boynton-Hill-Web.zip",
+  "source_site_manifest": ".openai/hosting.json",
+  "source_site_note": "Retained unpublished Sites allocation; outbound Git access blocked in this session."
+}

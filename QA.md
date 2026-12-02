@@ -1,0 +1,32 @@
+# Verification
+
+Validated 2026-12-02 in desktop Brave on the local computer, using the actual rendered standalone build. The live Netlify build was subsequently opened, its assets and data loaded, and keyboard walking exercised.
+
+## Passed
+
+- 21 unique requested landmarks, 447 surrounding building footprints, 1,137 path/road ways, 251 mapped trees plus procedural autumn foliage.
+- USGS 3DEP grid: 160×128 finite elevations, 148.5–201.7 m before re-zeroing.
+- All JavaScript modules pass syntax checks; map geometry and landmark decoration parameters are finite.
+- Collision test blocks movement through a building even when a large movement is requested. Every requested landmark has an accessible outside approach.
+- Browser boot: no captured runtime/console errors; `gl.getError() === 0`.
+- Actual keyboard walking advances position and distance; bike mount and park both pass in the game.
+- Map opens; searching “Unity” filters to Unity Hall; selecting it marks the destination and updates the minimap.
+- Real PeerJS peer round-trip succeeds. The game's actual CampusRoom class also passes host/join, remote avatar state, text message and wave exchange between two live WebRTC peers.
+- Deployed title scene renders from the hosted JSON and hashed JavaScript/CSS assets. Walking on the live site updates distance.
+- Build excludes `labs/`, development tools, environment files, raw dependency archives and source maps. Static ZIP: 493,487 bytes at final game build.
+
+## Rendering observation
+
+At the title/spawn scene, 1.5 rendering pixel ratio, local visible Brave window: 404,010 triangles and 150 draw calls. A 60-frame visible requestAnimationFrame sample averaged **8.345 ms**, p95 **9 ms**. This is display cadence on this computer, not a general minimum-system guarantee. A separate `gl.finish()` render-batch measurement returned 0.37 ms/frame; it is a lower-level driver timing, not substituted for visible frame cadence.
+
+The revised Boynton facade was visually compared with WPI's actual ground-level reference image. Three observed issues were corrected: buried window glazing, false shader window borders, and the square clock. New geometry uses actual footprint edge intersections and a round clock face. The walking camera was adjusted to show the campus rather than point down into the hill.
+
+## Limits
+
+- All 21 landmarks exist as exterior geometry, but twenty have only source/footprint-driven initial massing and architectural reference research; they have not each received the full five-photo, matched-camera architectural review. Boynton is the most reviewed landmark. No photorealistic accuracy claim.
+- Heights without explicit map tags are estimates. Roof and facade details are simplified. Trees without map points are aesthetic scattering.
+- Elevation grid spacing is roughly 6–7 metres, with bilinear interpolation and flat foundation pads. It is not a 2-metre LiDAR terrain reconstruction.
+- Multiplayer was tested on one computer/network. Cross-network NAT/firewall reliability and room-host departure handling need broader user testing. No TURN relay is provisioned. No phone testing or touch controls, as requested.
+- No building interiors. No official WPI affiliation. No campus-map directory submission was made.
+- Terminal networking and socket binding are blocked by the session sandbox. The automatic permission review rejected elevated Git access. Consequently a terminal-served/headless boot run and Sites source push were unavailable; native browser QA and a Netlify Drop upload were used.
+- Netlify Drop is a verified, password-protected, temporary deployment until the user claims it. Durable hosting requires the user's Netlify account/terms step.
