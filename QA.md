@@ -1,5 +1,7 @@
 ## Ground surfaces verification —2026-12-02
 
+Published to the existing Netlify production site at01:53Pacific, deploy `6b0fea8ad07cae1d8f7cf6d0`. The public page and JavaScript match the local build byte-for-byte; hosted data contains344 surfaces/28 edits. In Brave, Play entered actual pointer lock, the live Worcester clock showed04:54AM Eastern, keyboard walking was exercised, and Escape opened settings. GitHub release `ground-surfaces-2026-12-02` contains the static ZIP, standalone and comparison sheet.
+
 Rebuilt paving from outdoor OSM topology and current photo/aerial checks:344 valid polygons,28 documented edits,21 path overrides and one sourced Beech curb stripe.40 indoor ways are excluded and4 closed pedestrian areas are filled as polygons. Quantisation preserves topology. Tests verify area/holes, upward winding, finite coordinates and the actual runtime tessellation budget:252,984 ground triangles. Full architecture, collision, solar clock/DST and500-file reference coverage checks pass.
 
 Reviewed seven walking-height views against the published visual-audit build at identical cameras and October-noon QA lighting. Actual renders/errors/cameras are recorded in `research/ground-render-review.json`; `research/ground-review-sheet.jpg` shows the comparisons. Canto originals were decoded and viewed rather than accepted from filenames. Current Stratton gray herringbone/brick margins supersede the old2017 south-spine inference. Northern transition remains uncertain.

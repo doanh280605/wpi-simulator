@@ -4,16 +4,16 @@
   "dashboard_url": "https://app.netlify.com/projects/lambent-faloodeh-5885de/overview",
   "status": "published",
   "access": "public",
-  "deploy_id": "6b0fdeb9e61ba0218c2b3169",
-  "published_display_time": "2026-12-02 01:02 America/Los_Angeles",
+  "deploy_id": "6b0fea8ad07cae1d8f7cf6d0",
+  "published_display_time": "2026-12-02 01:53 America/Los_Angeles",
   "static_directory": "dist",
   "archive": "Boynton-Hill-Web.zip",
   "source_site_manifest": ".openai/hosting.json",
   "source_site_note": "Retained unpublished Sites allocation from initial setup. Active hosting is the user's claimed Netlify project.",
   "source_repository": "https://github.com/doanh280605/wpi-simulator",
-  "release_url": "https://github.com/doanh280605/wpi-simulator/releases/tag/visual-audit-2026-12-02",
-  "source_commit": "938abeb",
-  "archive_sha256": "56a7e8f1bfa2bec9e7bd8c69df456d807cdcbb8bb06a45182936998cd4cbca68",
+  "release_url": "https://github.com/doanh280605/wpi-simulator/releases/tag/ground-surfaces-2026-12-02",
+  "source_commit": "95a7ddc",
+  "archive_sha256": "0219a221dcf3a8e435a4dfa2f0978c7e296c2664c5c12a30634c14e0c708fdfb",
   "source_data_release_url": "https://github.com/doanh280605/wpi-simulator/releases/tag/reference-data-2026-12-02",
-  "verified_game_bundle": "assets/campus-ca8775ba08.js"
+  "verified_game_bundle": "assets/campus-1ebcb45e3b.js"
 }
