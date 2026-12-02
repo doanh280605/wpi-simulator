@@ -1,0 +1,1108 @@
+{
+  "group": "west",
+  "uniqueImages": 77,
+  "files": 77,
+  "sheets": [
+    "research/contact-sheets/west-01.jpg",
+    "research/contact-sheets/west-02.jpg",
+    "research/contact-sheets/west-03.jpg",
+    "research/contact-sheets/west-04.jpg",
+    "research/contact-sheets/west-05.jpg",
+    "research/contact-sheets/west-06.jpg",
+    "research/contact-sheets/west-07.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 1,
+      "sha256": "fcda263c8aff2363456d09f90a2c4fcdbcbb06b7518d7bc27cbfa327746b746d",
+      "file": "research/photos/e813ca79c6f213c8.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-alden-4-640x480.jpg"
+      ],
+      "contexts": [
+        "Alden Memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 2,
+      "sha256": "230c871ddb20dad9f91569fbc8f326d8ea2022dc930c9cfaa4e8965af03f07c5",
+      "file": "research/photos/f7ebdcdd736c3650.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-alden-5-640x480.jpg"
+      ],
+      "contexts": [
+        "Alden Memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 9,
+      "sha256": "56803f55fb9a28456aac1bf658016ba5bff610477987620147cd9729730509e0",
+      "file": "research/photos/eaea92872f0db2e9.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2019/5/15/HarringtonInside.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 10,
+      "sha256": "8634a9a620636df70947e3c683a1157182a7ca5577133d42798e9eb18541a3ab",
+      "file": "research/photos/df50bf333fb3b850.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2022/9/26/Aerial_2022.jpg"
+      ],
+      "contexts": [
+        "Alumni Stadium",
+        "WPI campus"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 11,
+      "sha256": "1e4f50f1f06e6c6103f646ec64ce54d56750c6060d6ee949a6050dfa0a33263c",
+      "file": "research/photos/4c03d792f20e87f9.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2023/6/14/0211_in_Harrington.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 12,
+      "sha256": "ace31b0c9e2b6f0aef9a662a9273abfeb20692b6ac74d5c61b9f7238dcba76f2",
+      "file": "research/photos/77b6e1253eab7dd9.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2023/8/24/Harrington-Slideshow-2023.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 13,
+      "sha256": "4cef0c8b280c16377bc9610a4e3c929ab09173163facdb2ec4be25dbb70ddca7",
+      "file": "research/photos/a44a9ef12fd83f86.jpeg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2024/8/16/Harrington_Auditorium-1.jpeg"
+      ],
+      "contexts": [
+        "Harrington Auditorium",
+        "WPI campus",
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 14,
+      "sha256": "be7f70dc39fd3083e07cfb289b94bd9895b4205210d3377006c305dba29007af",
+      "file": "research/photos/8adcbad06d807a6c.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2024/8/16/IMG_9177.JPG"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 15,
+      "sha256": "a735715580ff66910111647e9be1ed3d79ebd8020f7e4dad4622ce3c3416f9fb",
+      "file": "research/photos/567eba135d892247.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2025/3/3/MBB-GENERIC-THUMB-2024-25.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 16,
+      "sha256": "efa37e13a04cb0276d043190f010b95dd2ece31e5265780a26c52c409bbaa98a",
+      "file": "research/photos/6a33ef212bfe52ec.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/20/Harrington-1920x1080-March2026.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 17,
+      "sha256": "d0107df980aa40cfd036d175e0979e1fa667763d46ee5aff091856132b724c75",
+      "file": "research/photos/80cdc7d09c33fd33.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/21/MSD-THUMB-112126.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 18,
+      "sha256": "f641d6a2c874c33adb8e3b43257a2cc0df643780fb9a45954273a685c4eb7115",
+      "file": "research/photos/e351b4ba10d422df.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/21/MXC-THUMB-112126.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 19,
+      "sha256": "7822e1022f707175f8632bff1d8c3fbef9bfc2f71310125da50ca2095b4631f2",
+      "file": "research/photos/f4a17b7630e08983.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/21/WBB-THUMB-112126.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 20,
+      "sha256": "09b8aa1e3b904b3f0e113d0eeb362c536b4a045e11c875381f98e4b6cab50aca",
+      "file": "research/photos/9db0f84c16cf9424.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/21/WRES-THUMB-112126.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 21,
+      "sha256": "2dcb2c3f04a32f52d9d5c0e94662f5e1f133db7ee15eb82721ec27a4ef35b29d",
+      "file": "research/photos/944553aa809d6d29.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/24/MBB-THUMB-112426.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 22,
+      "sha256": "e7d94414d12cb0d6006c659f973d180ee7d02c3d75e627b136893893f90bcbae",
+      "file": "research/photos/2c7cf29e72da48f0.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/11/24/WBB-THUMB-112426.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 23,
+      "sha256": "06e6a587cc858f497cd06f4047e0b228b012cef340dc1108420aa5da0d8517e8",
+      "file": "research/photos/85ab64460a853976.jpg",
+      "urls": [
+        "https://athletics.wpi.edu/images/2026/12/1/WBB-THUMB-120126.jpg"
+      ],
+      "contexts": [
+        "https://athletics.wpi.edu/facilities/harrington-auditorium/3"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 24,
+      "sha256": "194e5b80198ef1eaf93ac2eddbcd4de8615e8b7bd6ba73f16fc81cb50f95d19b",
+      "file": "research/photos/884e7d0309a79180.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/26661/filename/01_WPI_Edited_1549038718.jpg"
+      ],
+      "contexts": [
+        "Innovation Studio and Messenger Hall",
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 25,
+      "sha256": "7ebc217a844001229783ce5e0525eea907b89b956d4bef002a3ac3671aae575f",
+      "file": "research/photos/dd815ddd8bc2d60d.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/26662/filename/02_WPI_Edited_1549038746.jpg"
+      ],
+      "contexts": [
+        "Innovation Studio and Messenger Hall",
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 26,
+      "sha256": "d46ab99ac0d738247d1f9430dce221d38a5d01b94293c4f628f62bfbee92d2eb",
+      "file": "research/photos/3360941bbd3183a7.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/26666/filename/06_WPI_Edited_1549038827.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 27,
+      "sha256": "16a87098290aa72955692fe66a5306c4d447cbd786d5ab08e76611e0931981ce",
+      "file": "research/photos/5ceb4936589c1381.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/26667/filename/07_WPI_Edited_1549038848.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 28,
+      "sha256": "753b8d3078c1a4deeff4d4334238aafe549730f7f54faaf2799827b6a565b93f",
+      "file": "research/photos/c9be8d1bc83b26cb.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/49480/250x250/WPI_Foisie_media_1635875561_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 29,
+      "sha256": "245e23f9d397461edd1113cc0592947a58f2bcfe0f1fff22c50cfc6dd1243be1",
+      "file": "research/photos/55f7795af2c51964.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/55933/250x250/df2018-pubilcation-508x508_1538949830_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 30,
+      "sha256": "da07485ce8c1b338ed60c3dd48daa52829a971606b487f7fd2f00da1ff9c3fc4",
+      "file": "research/photos/97d9d4e08fef8375.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/66008/250x250/project_san-jacinto-college_large_05_1446046159_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 41,
+      "sha256": "abd2d29439feb96c7aa708c7b86cdedbe9989ca68e2eed19e3050f630e89634f",
+      "file": "research/photos/50e3f41164640a76.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/99373/250x250/Keller-Roughton_508x508_1755025170.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio",
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 42,
+      "sha256": "5960acd4c0936f036955882435e43162a582f0f3eaf8a19e0d6f90235ba513e6",
+      "file": "research/photos/82e386dc210c232e.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/99947/1757358913231/250x250/confidential-thumbnail-508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio",
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 43,
+      "sha256": "294d34625de10b36229a89e4c0f5b5a87e5bb6f1c906e58d79489383f778f3f2",
+      "file": "research/photos/fd652d81e054d605.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/26663/filename/03_WPI_Edited_1549038766.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 44,
+      "sha256": "43baac2b4910e2d9b2dd779fd2dffcaf795603863f0a9d07c32de339d9a5f9ba",
+      "file": "research/photos/1039378f0485a4e1.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/26664/filename/04_WPI_Edited_1549038785.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 45,
+      "sha256": "acd611ca902f23682a4472c92e6fb9090d0d249860bb7a35439bde2897a64e2f",
+      "file": "research/photos/339dec196801cb27.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/26665/filename/05_WPI_Edited_1549038805.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 46,
+      "sha256": "8a45a72ad32be506afd8fd885dc2de7d3fab021aca0c8fee3bfdb159d4e7509d",
+      "file": "research/photos/505d703efa6ea044.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/26668/filename/08_WPI_Edited_1549038867.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 47,
+      "sha256": "59c182eb8c2f19e2f425718929ce99f8f88811ecda69ceeb9e262364749f298b",
+      "file": "research/photos/8a3dc2affec67abf.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/66000/250x250/the-garage_508x508_1445456268_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 48,
+      "sha256": "e4392adf7e47917c458bb0b750a8fc2243ffb3485a827346becd424894fa1ed0",
+      "file": "research/photos/fe558eec2f02b504.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/68605/01_WPI_Edited_1549038718.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 49,
+      "sha256": "2cac602785b9da4cf13594287d1e6554a4335fa288ae3098434f32e88cbc2896",
+      "file": "research/photos/85d60816e39cb599.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/71649/250x250/pr-experience-index_508x508_1509492293_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 53,
+      "sha256": "25078c43b025dca2e4131e71dca3823c61061c7ecb37bf60765c9faa3c34fe4b",
+      "file": "research/photos/dcf660b21508fa82.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/97763/250x250/project-uc-davis-segundo-infill-housing-508x508_1746728191.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 59,
+      "sha256": "b80d2100f4bea71edea5a08b9c56b8cc30e5c8346af23fe268f2ae10efad5512",
+      "file": "research/photos/1a2aca6a90f6b6dd.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2016/08/26/sportsandrecenter-hero-1400x650.jpg"
+      ],
+      "contexts": [
+        "Sports & Recreation Center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 63,
+      "sha256": "505248745d97e99a16ac6aa3ccd55856299a280d73173deb786af03fc8d760a8",
+      "file": "research/photos/11cd10a699cf9a64.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Alden%20Memorial.jpg"
+      ],
+      "contexts": [
+        "Alden Memorial",
+        "WPI campus",
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 65,
+      "sha256": "2f5784f96996802e78bdf0b25eaebfba4e10c8fc988b220c14c323c79c818cc1",
+      "file": "research/photos/dfab786bdcab8df1.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Bartlett%20Center.jpg"
+      ],
+      "contexts": [
+        "Bartlett Center",
+        "WPI campus",
+        "https://www.wpi.edu/about/locations/bartlett-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 67,
+      "sha256": "44d70b9d1c1f77177dd2a30ac62b16a39ea4aebc1dd2aea7dc26854e2eded9d5",
+      "file": "research/photos/abcce76c55ea2fdf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Foisie%20Innovation%20Center.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/innovation-studio"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 69,
+      "sha256": "41767f485439a0508e84bfccde8ba73b9682fb6083cb0e75084bc4475f1c262d",
+      "file": "research/photos/2c9af2483fc76bfc.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Harrington%20Auditorium.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 70,
+      "sha256": "4f4b9b313d4f6a388c47e71048014c15f42833a89acf4a7fae8c2471aa6acabc",
+      "file": "research/photos/219627e1f466e610.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Higgins%20House.jpg"
+      ],
+      "contexts": [
+        "Higgins House",
+        "WPI campus",
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 75,
+      "sha256": "8f6131c152b956003aa2dbb4701129ba1b90f8d0565871bc6e8f257f29766b4f",
+      "file": "research/photos/fcdc77c4034de597.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Sports%20and%20Rec%20Center.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 158,
+      "sha256": "3ec633023c882fca0a8f7f1d357f12f20dd6e9f093cbeba89e73ba0dd4bbc3f4",
+      "file": "research/photos/96f459b0da33a909.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2016/08/26/sportsandrecenter-hero-1400x650.jpg?itok=eWZwzip6"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 159,
+      "sha256": "4bee9889cc24093c974281c06f4fc220109bc109ae636dde7bd5d8b443ecaa37",
+      "file": "research/photos/61b0d1bbb0703fe9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2016/08/26/sportsandrecenter-hero-1400x650.webp?itok=eWZwzip6"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 176,
+      "sha256": "aab4a18f06aae44d7d3c3209335dc3b5c190ca85f3ed997da146ed8f299abeb3",
+      "file": "research/photos/db50fd05b6c3f3e4.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2016/08/26/sportsandrecenter-hero-1400x650.jpg?itok=YzoPssuO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 177,
+      "sha256": "a9ec5d885e6bb2c120c367dff3edd7425f697713904a081b92886bdceffaf827",
+      "file": "research/photos/a3e0d27ad8a5c287.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2016/08/26/sportsandrecenter-hero-1400x650.webp?itok=YzoPssuO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 195,
+      "sha256": "56dec702e558227e734dd19ef4d4415574fd8c0e412afe6949de4e81f2d299e2",
+      "file": "research/photos/35149d397440e687.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/03/02/FIRST%20Media%20Advisory%20photo%201_0.jpg?itok=5qWmua8n"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 196,
+      "sha256": "2308474c89e3087c387b0f8fa385d7ae0b48832252f12b44f04dc19a1acdf126",
+      "file": "research/photos/7e68ffe5612a5332.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/03/08/faculty%20lead.jpg?itok=rw9weKSd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 197,
+      "sha256": "de8297570fbb41f5da93197eae39f8210345d1bcb95db89148a80e70d73fd5b4",
+      "file": "research/photos/27799ed0e2315ab5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/03/24/gradnation%20lead%20image.jpg?itok=VSTGkLZL"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 198,
+      "sha256": "9919179a2ee06ddd3d133452ffc8f05b0e498906924dd2b52595744575e4c501",
+      "file": "research/photos/dff07adc432131a5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/04/07/Falco_Jazz%20History%20Database2.jpg?itok=bJ8GBtCc"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 199,
+      "sha256": "497ce8eb869a8482db07a58bf366f7eac836142e69a5cda2e08fcda6a63c7911",
+      "file": "research/photos/425347e652eeb3f9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/04/26/jazz%20falco%20lead%20image.jpg?itok=990P7Jlz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 200,
+      "sha256": "68e8206d197b219c4a9306d1bd73809d7262bc58b4db14cd5d92d785ba9384cc",
+      "file": "research/photos/a7570155082dbc3a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/05/18/Robotics.jpg?itok=-anh7GVz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 204,
+      "sha256": "b78cc835351df5b7f263ab6b1ef2baafcf3babac60f0c39a8183a74e67e28a43",
+      "file": "research/photos/d82cd96ae2613d95.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/10/13/math%20meet%201.jpg?itok=_1BmUGyr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 207,
+      "sha256": "ef813c6d9cd4b466dbfa33ebd26e7cc8aa7fd067b7f284e8bf731cc0a65a00d9",
+      "file": "research/photos/c612a476d33e0591.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2018/05/17/FRC%202018%20A.jpg?itok=c-C5kIP7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 208,
+      "sha256": "7553e9cc992e61f193639fb4a2c274eff36c465ac39b7fcd8dc6a5ded78cb645",
+      "file": "research/photos/5b91f278e9a2ae80.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2019/02/11/higgins_header.jpg?itok=PCIDOaSk"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 209,
+      "sha256": "65b49be12882dc0b2e81e2bdf79c3347d773070b06a666c45397ba8d3c196f80",
+      "file": "research/photos/25de8087e2f419da.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2019/02/20/Jack%20Bauer%201%20%282%29_0.jpg?itok=eI3YHL2e"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 211,
+      "sha256": "1cac62dd948bfe29f54ced8dccd1a40b800b8d15e56f969d743f0da5785fd09d",
+      "file": "research/photos/5d04415fdc47b9b0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2019/06/21/wpi_100513_007.jpg?itok=S45Ff_Ka"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 212,
+      "sha256": "14267c97335c1872d47a6bbd96dd6cb73cbe3b9da27d9ed8eb2ed3444c453393",
+      "file": "research/photos/e7f2beba865b2237.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2019/10/01/rotc%20swearing%20officers_0.jpg?itok=ShpfkYGo"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 215,
+      "sha256": "e520a57dffebf74ee2c6c355dfbfc660072f01b870b4bf4b66c114bd07d174d0",
+      "file": "research/photos/c160810dfbe3d9ad.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2021/07/06/DougWeeks%20piano%20spring%202018%204.jpg?itok=yrXkVLWt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 227,
+      "sha256": "350cf9ee367a7fab079e11636f130f793ef68a18efc863457c9799da0841b1e0",
+      "file": "research/photos/db561b2e797bffc2.jpeg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2024-08/Assumption_UnivAgreement_su24_03_0.jpeg?itok=GGKSY7V5"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 278,
+      "sha256": "e364170ddffa9461b204e284999e875635377f4b4cf4df45e5d9c82eead98289",
+      "file": "research/photos/c60961879e873262.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Alden%20Memorial.jpg?itok=mkSG3UDp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 279,
+      "sha256": "c833a3f66094c44d4ab1913b1fa6c611e1dfaaa2ff423d0941592cbc8ec5322a",
+      "file": "research/photos/9747493b31164fd2.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Alden%20Memorial.webp?itok=mkSG3UDp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 282,
+      "sha256": "dd02c90ecc3b04e183fd2f460c09d2def3dccc90788334a0480f97edbefb0808",
+      "file": "research/photos/6f1570c749bfb55e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Bartlett%20Center.jpg?itok=Y81F0q4r"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/bartlett-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 283,
+      "sha256": "2966c6874057f53fe3d79d468fd85ba82c72c4c2ab97970b2fe3da2003877d62",
+      "file": "research/photos/5aca9b63051b6bca.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Bartlett%20Center.webp?itok=Y81F0q4r"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/bartlett-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 288,
+      "sha256": "f85abea41a2f7a66d0eec118e6e2b25c4c61a765033badbef2128ac8b8cdb38a",
+      "file": "research/photos/321f8e7eae6801f2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Harrington%20Auditorium.jpg?itok=hReEznKw"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 289,
+      "sha256": "b7bdf2f1cda3170a9818faeaa35a50975fccf00d84731ceb6dca6e862936fb67",
+      "file": "research/photos/d01bf4fa075574d7.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Harrington%20Auditorium.webp?itok=hReEznKw"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/harrington-auditorium"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 290,
+      "sha256": "db63b77711051115aa17ee873659bf723b78ca9172676f824e5f52c0a499dd3a",
+      "file": "research/photos/9eee870419b03df0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Higgins%20House.jpg?itok=AvTtaYIl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 291,
+      "sha256": "bfb6d77e13bb125bcaf5d1d2e3c711947ee3a20ef437294160eddd9ab1e01380",
+      "file": "research/photos/b290e35511c72438.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Higgins%20House.webp?itok=AvTtaYIl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-house"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 300,
+      "sha256": "5faa4d1ce0ffbc37f501bf05e3af226b95b8360974856235b4740cbfbeac2c04",
+      "file": "research/photos/1b3f025580e614cf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Sports%20and%20Rec%20Center.jpg?itok=Hk5opR12"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 301,
+      "sha256": "640704f59421e70f428876f84e12b0e43746b68df61ecc89e6424fa856a5b4be",
+      "file": "research/photos/a4ff9aa537cbaf76.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Sports%20and%20Rec%20Center.webp?itok=Hk5opR12"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/sports-recreation-center"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 332,
+      "sha256": "8b3ac8da6ecbec8465dc43c7043915ddfb5c6477600c5d391339a8b0aebaf038",
+      "file": "research/photos/9674f478a32eba07.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/Alumni-Stadium%2C-Aerial-Drone-UAV%2C-Aug-2026-14.jpg?itok=okFEezm5"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 333,
+      "sha256": "00750166b118a5821b93778e3129a4b2d7a7382ac2ef22046a04c63303bb472d",
+      "file": "research/photos/6ec0cb53cdfa2039.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/Alumni-Stadium%2C-Aerial-Drone-UAV%2C-Aug-2026-14.webp?itok=okFEezm5"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 373,
+      "sha256": "8a85d59638933d000b7a0903128a8d3f4d8b3a52dc4119cd11ab82bd9ea2abce",
+      "file": "research/photos/c9f3a66d0b9428c0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/Alumni-Stadium%2C-Aerial-Drone-UAV%2C-Aug-2026-14.jpg?itok=D9xITvgz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 374,
+      "sha256": "70ec2f275dc2582bcc03a39a97f51f37b3d8283547f8d097be0b407a2223be92",
+      "file": "research/photos/b28f83ec2e7d394b.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/Alumni-Stadium%2C-Aerial-Drone-UAV%2C-Aug-2026-14.webp?itok=D9xITvgz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 401,
+      "sha256": "db27b6a34268948776b4df98ff45ea518d8a77121b373cc958bef7f8f86115e2",
+      "file": "research/photos/b81b6d7c20c31a6f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2016/08/26/sportsandrecenter-hero-1400x650.jpg?itok=pLEoDq3Q"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 402,
+      "sha256": "b77d3e50b5735b2b98d08a326390be3b6e00aac1d62604d234ff470621c5ed74",
+      "file": "research/photos/9d606c964820c67f.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2016/08/26/sportsandrecenter-hero-1400x650.webp?itok=pLEoDq3Q"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 417,
+      "sha256": "7476475c614a1aea31e20301ea65fc13e0af38690933301eeb5c7cd1ec98f664",
+      "file": "research/photos/e05e772d3891313f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2016/08/26/sportsandrecenter-hero-1400x650.jpg?itok=jcYHeoKF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 418,
+      "sha256": "e264f086716ef711987aa270be32bffcde55a1148d888463ccfb1a3b20312cff",
+      "file": "research/photos/33e37b8c870b7197.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2016/08/26/sportsandrecenter-hero-1400x650.webp?itok=jcYHeoKF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "west",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    }
+  ]
+}

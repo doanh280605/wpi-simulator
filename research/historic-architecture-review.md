@@ -1,74 +1,25 @@
-# Historic landmark evidence and model status
+# Historic landmark review — current state
 
-Updated 2026-12-02. Current priority: correct plan, massing, roof shape and current additions. Detail and cosmetic tuning are deferred. The parent owns current MassGIS footprints, classified-point roof meshes, browser screenshots and final integration QA.
+Updated 2026-12-02. This report replaces the earlier fallback-roof notes. The visible historic models now use clean photo-authored roofs, not raw point-cloud envelopes. Original survey records remain available as dimensional references. This is not a photorealism or measured-accuracy acceptance.
 
-## Photos actually viewed
+## Pixels actually inspected
 
-The parent downloaded these public WPI source images, and this agent inspected their bitmaps with `view_image`. They are references only, excluded from the shipped game.
+All nine `research/contact-sheets/historic-01.jpg` through `historic-09.jpg` sheets were opened, covering all102 assigned image IDs. `historic-image-review.json` records every ID, observed content, status and duplicate relationships:40 current/useful exterior IDs,30 historic/construction IDs,19 interior IDs,10 irrelevant IDs and3 unclear IDs.57 IDs are visible crop/format/resolution duplicates, not independent viewpoints. Contact-sheet inspection is not a claim that all102 originals were opened separately at full resolution.
 
-| Landmark | Local bitmap | Source |
-| --- | --- | --- |
-| Boynton front | `/private/tmp/wpi-ref-boynton-3.jpg` | https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg |
-| Boynton rear | `/private/tmp/wpi-ref-boynton-6.jpg` | https://150.wpi.edu/files/2014/10/inlogo-boynton-6-640x480.jpg |
-| Washburn facade | `/private/tmp/wpi-ref-washburn-4.jpg` | https://150.wpi.edu/files/2014/10/inlogo-washburn-4-640x480.jpg |
-| Washburn entry | `/private/tmp/wpi-ref-washburn-8.jpg` | https://150.wpi.edu/files/2014/10/inlogo-washburn-8-640x480.jpg |
-| Atwater Kent entry and glass side | `/private/tmp/wpi-ref-atwater-kent.jpg` | https://150.wpi.edu/files/2014/10/inlogo-atwater-kent-2-640x480.jpg |
-| Stratton link under construction, 2024 | `/private/tmp/wpi-ref-stratton.jpg` | https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_03_0.jpg |
-| Stratton completed link, 2025 | `/private/tmp/wpi-ref-stratton-2025.jpg` | https://www.wpi.edu/sites/default/files/2025-10/UA_04_Stratton.png |
-| Salisbury entry | `/private/tmp/wpi-ref-salisbury.jpg` | https://www.wpi.edu/sites/default/files/2024-01/ETerm.png |
-| Salisbury full wings | `/private/tmp/wpi-ref-salisbury-wide.jpg` | https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.jpg?itok=XCl_1u0M |
-| Olin facade and pediment | `/private/tmp/wpi-ref-olin.jpg` | https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.jpg?itok=7ANVC55y |
+Selected full originals were also inspected, including Boynton front/rear, the clear clock-tower photograph `84ef74617129d73e.jpg`, Two Towers/cupola `f130ef412625eeab.jpg`, Washburn Quad entrance `62bbffeb72382135.jpg`, Salisbury portal/full wings, Atwater Kent arch/glass wall, Stratton2024/2025 copper link, Olin short end `5c0df31d14a3feff.jpg` and long side `969af3a37ae8ebe0.png`, and Goddard parking elevation `7848c195acf43132.jpg`. Source URLs remain in `photo-manifest.json`; photographs are reference-only and are not game textures.
 
-Goddard's Wikimedia bitmap returned 403 and was **not viewed**. Its official image was resolved to https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Goddard%20Hall.jpg?itok=KZEU_Utu and sent to the parent downloader. Earlier web-image captions were treated as discovery leads, not direct visual evidence. This is not yet the skill's complete 5–10-photo set for every landmark.
+## Applied corrections
 
-## Evidence-backed corrections
+- Boynton Hall: gray/buff granite designation; steep slate main/cross roofs; Gothic front dormers with actual pointed glazing holes; smaller pale rear dormers; rectangular body sashes; open upper tower arches; black dial/pale hands in the granite clock gable; dark timber entrance porch. Fresh render confirmed the body sashes should remain rectangular. Roof overlap and subdued reddish slate courses were corrected after comparison with the actual tower photograph. Clock hands remain static decorative geometry.
+- Washburn/Stoddard: separate flat Quad-wing and eastern mansard footprint parts; square brick tower and white open-post cupola with arm/hammer vane. Source photos show these distinct forms. Camera moved to the open Quad corridor after the rendered review revealed the previous camera was blocked by the Project Center/Stratton.
+- Salisbury: clean flat parapets, localized pale arched portal and lower band. Main body height remains survey-referenced; exact floor/bay cadence is an inferred template.
+- Atwater Kent: tall arch, narrow high clerestory and real glazing on the exposed7m side of the entry projection. The previous28m glass box was inside the footprint. Older wings still need separately surveyed roof-part elevations.
+- Stratton: warm copper/glass connector placed in the northwest notch, with its lower Project Center connection; latest2025 image takes precedence over construction renderings and2021 LiDAR.
+- Olin: short-end brick triangular pediment moved forward onto the actual south facade; small round attic window; pale sash frames; separate stone entrance surround and rounded doorhead at the upper plaza level, approximately3m above the footprint datum. Long-side rounded entrance remains separate. Previous render showed the pediment behind the projecting end wall and the main portal missing. Extra physical door aperture now requests a real opening in the shared wall builder.
+- Goddard: broad blank brick planes with sparse vertical window stacks, replacing a universal grid. Current parking photo supports this character; precise placement of every stack and the entrance needs more matched-angle work.
 
-### Boynton Hall — 87658341
+## Render review and limits
 
-The actual front and rear differ. The two lower storeys have rectangular sashes; Gothic windows belong to the roof-level stone gables. Rear dormers are small and pale rather than the front's taller stone gables. The round clock is in the steep slate tower roof face, not a square plaque on a vertical granite wall. The warm granite color remains distinct from the brick campus halls.
+Actually opened both the initial render set and the corrected fresh daylight PNGs `labs/review-captures/01` through `07`, plus Gordon12. The second set exposed invalid Washburn/Gordon viewpoints, Olin's misplaced end pediment, dark Olin/Washburn casings, and missing upper-plaza portal. Those corrections are applied. New review metadata uses real footprint-clear sightlines, with relative eye heights checked against the DEM. Parent owns the final recapture, foliage controls, whole-campus shadows, ground integration and GPU timing. The updated Olin/roof/camera edits require that final capture; no final visual acceptance is implied here.
 
-The fallback model now separates front/rear dormer forms, uses rectangular body glazing, and places a compact circular clock in the tower roof plane. Main facade glazing intersects the actual footprint edges instead of a bounding-box approximation. When a measured roof surface exists, all fallback dormers, tower masses and clock attachment are skipped so they cannot double the measured silhouette; accurately attaching a clock is deferred.
-
-### Washburn Shops / Stoddard Laboratories — 87658289
-
-The facade bitmap clearly shows two brick storeys under a steep slate mansard with a flat upper deck, plus an adjoining lower flat-roofed part. The earlier stacked box and shallow gable was the wrong silhouette. It is replaced by a real 10-triangle roof frustum over the long main block; the west extension is no longer buried under an invented giant gable. Measured roof surfaces suppress all manual roof and tower masses. The supplied photos do not show the entire tower, so its fallback dimensions remain estimates.
-
-The [official location history](https://www.wpi.edu/about/locations/washburn-shops) confirms brick, the Stoddard north wing and arm-and-hammer weathervane; the [official architectural history](https://150.wpi.edu/explore/index.html) explains its relation to Boynton's tower.
-
-### Salisbury Laboratories — 981021226
-
-The wide official photograph shows flat parapets over both main wings. The prior pitched roofs and invented dormers were unsupported and are removed. The real irregular footprint and measured building data now control its body. The portal and restrained facade bands remain.
-
-The point-cloud edge estimator initially returned an approximately 8m eave and 13m roof rise, inconsistent with the photographed flat multi-storey walls. This was reported to the parent; the parent is replacing a single edge statistic with a measured roof surface and median height for photo-supported flat halls. No baked data was edited by this agent.
-
-### Atwater Kent Laboratories — 87658306
-
-The bitmap shows the large flat-topped brick entry addition, a high arched recess, narrow high glazing and a full-height glazed side wall; an older pitched wing is visible beside it. The old small glass box was buried inside the footprint and in the wrong location. Glazing now follows the modern mass's exposed side at local u≈−20 and v≈−2.5…25.5; the portal is attached to the actual front boundary. Arbitrary projecting entry masses are removed. Separate heights for the older wings and the entry addition must come from roof-part data, not new guessed blocks.
-
-### Stratton Hall — 87658350
-
-The 2024 and completed 2025 bitmaps show a copper and black/glass connector to the lower Project Center, not a patinated green block on a random side of Stratton. Plan alignment places the connection in the northwestern notch between the two buildings, approximately local u=−6.2, v=−18.25. The connector was moved there and uses warm copper. Its low bay steps down toward the Project Center. The old generic gable is removed.
-
-The [official 2024 account](https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer) and [Stantec project record](https://www.stantec.com/en/projects/united-states-projects/w/worcester-polytechnic-institute-stratton-hall-renovation) confirm the addition and removed external fire escapes. The link postdates 2021 LiDAR, so its mass remains an explicit as-built photographic addition. Exact link dimensions await the parent's current footprint collection.
-
-### Olin Hall — 87658344
-
-The actual official bitmap shows a Georgian brick facade with a triangular pediment and pitched roofing. The previous interpretation as a flat modern laboratory with tall pale piers and a projecting canopy was wrong. Those invented masses are removed. The fallback is a shallow hipped main roof with a central brick cross-gable; measured roof geometry suppresses it when available. The precise orientation of the pediment/entrance on the long plan remains inferred until more views are collected.
-
-### Goddard Hall — 87658298
-
-No new massing was invented without a viewed bitmap. The [official location record](https://www.wpi.edu/about/locations/goddard-hall) identifies the 1965 building and the 2008 four-floor educational-center renovation. Its real footprint, measured height and measured roof are retained; existing restrained vertical facade panels remain. A full visual review remains pending the official photo download.
-
-## Height and measured-roof contract
-
-- `historicStyles` uses `fallbackHeight` metadata and contains no unconditional `height` overrides.
-- Decorators use the supplied positive `landmark.height`; the style fallback is used only if no usable height exists.
-- `roofHeight` is consumed only as the dominant pitched-roof rise where supplied. `roofTop` and tower percentiles must not be treated as the main roof rise.
-- `measuredRoofSurface:true` disables every manually generated gable, mansard, dormer and tower body in this module. Facade glazing, portals, bands and the post-2021 Stratton connection remain.
-- All local coordinate transforms preserve the actual footprint's rotation. No baked map, collision or source-footprint file was changed.
-
-## Validation and collection handoff
-
-`node --check src/landmarks/historic.js` passes. Numerical probes with changed eave heights found no nonfinite geometry or style height overrides. A dedicated seven-building probe verified that `measuredRoofSurface:true` emits **zero manual roof calls and zero custom roof meshes** for every owned landmark. Fallback model geometry is substantially smaller than the former detail-heavy blockout, with Boynton around 3.4k decoration triangles in the numerical probe.
-
-`labs/historic-extra-urls.json` contains exact photo and source-page URLs for the parent's broader downloader, with limits and historical/rendering labels. Current collection coverage remains uneven; no claim is made that every source bitmap was downloaded or reviewed. Player-camera screenshots, wall/roof integration checks, and GPU timings belong to the parent review loop. Boynton's fallback clock remains static; real-time clock attachment should be handled in a later dedicated integration pass.
+All decorators use at most three shared physical material batches. Syntax and finite-coordinate checks pass. Authored dimensions, finials, recess depths, window spacing and cupola proportions remain photographic estimates. The resulting geometry is a more faithful stylized reconstruction; it is not a laser-exact facade survey.

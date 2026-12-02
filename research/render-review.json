@@ -1,0 +1,762 @@
+{
+  "lighting": "October15 noon Eastern, diagnostic only",
+  "foliage": "hidden for facade inspection only; normal gameplay unchanged",
+  "records": [
+    {
+      "name": "01-boynton-hall-0-day",
+      "landmark": "Boynton Hall",
+      "view": {
+        "name": "Boynton lawn front and clock tower",
+        "position": [
+          48,
+          -1.3,
+          111
+        ],
+        "target": [
+          53.5,
+          12.8,
+          60
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        48,
+        0.7788191439720322,
+        111
+      ],
+      "target": [
+        53.5,
+        14.8,
+        60
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 77,
+        "triangles": 567639,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "02-washburn-shops-stoddard-laboratories-0-day",
+      "landmark": "Washburn Shops / Stoddard Laboratories",
+      "view": {
+        "name": "Washburn west Quad facade and rear cupola",
+        "position": [
+          40,
+          2.5,
+          14
+        ],
+        "target": [
+          54,
+          10.6,
+          -8
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        40,
+        4.508941158093154,
+        14
+      ],
+      "target": [
+        54,
+        12.6,
+        -8
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 46,
+        "triangles": 566619,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "03-salisbury-laboratories-0-day",
+      "landmark": "Salisbury Laboratories",
+      "view": {
+        "name": "Salisbury west courtyard and arched portal",
+        "position": [
+          23,
+          0.7,
+          -75
+        ],
+        "target": [
+          53,
+          8.2,
+          -73
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        23,
+        0.8,
+        -75
+      ],
+      "target": [
+        53,
+        8.2,
+        -73
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 46,
+        "triangles": 566599,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "04-atwater-kent-laboratories-0-day",
+      "landmark": "Atwater Kent Laboratories",
+      "view": {
+        "name": "Atwater Kent south arch and west glazing",
+        "position": [
+          39,
+          6.49,
+          -102
+        ],
+        "target": [
+          75,
+          9.3,
+          -119
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        39,
+        -0.19999999999999996,
+        -102
+      ],
+      "target": [
+        75,
+        2.5100000000000087,
+        -119
+      ],
+      "bench": {
+        "ms": 0,
+        "calls": 14,
+        "triangles": 565407,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "05-stratton-hall-0-day",
+      "landmark": "Stratton Hall",
+      "view": {
+        "name": "Stratton northwest copper and glass connection",
+        "position": [
+          6,
+          0.7,
+          -41
+        ],
+        "target": [
+          25,
+          8.5,
+          -4
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        6,
+        1.8,
+        -41
+      ],
+      "target": [
+        25,
+        9.5,
+        -4
+      ],
+      "bench": {
+        "ms": 0.1666666666663635,
+        "calls": 91,
+        "triangles": 567967,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "06-olin-hall-0-day",
+      "landmark": "Olin Hall",
+      "view": {
+        "name": "Olin south Georgian pediment",
+        "position": [
+          1,
+          4.7,
+          -53
+        ],
+        "target": [
+          1,
+          7.8,
+          -79
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        1,
+        1.7458952521760296,
+        -53
+      ],
+      "target": [
+        1,
+        4.8,
+        -79
+      ],
+      "bench": {
+        "ms": 0,
+        "calls": 45,
+        "triangles": 566427,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "07-goddard-hall-0-day",
+      "landmark": "Goddard Hall",
+      "view": {
+        "name": "Goddard west parking-side sparse window stacks",
+        "position": [
+          -44,
+          -1.3,
+          -215
+        ],
+        "target": [
+          -7,
+          8.3,
+          -201
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -44,
+        -8.3,
+        -215
+      ],
+      "target": [
+        -7,
+        1.3000000000000007,
+        -201
+      ],
+      "bench": {
+        "ms": 0.1666666666663635,
+        "calls": 46,
+        "triangles": 566599,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "08-fuller-laboratories-0-day",
+      "landmark": "Fuller Laboratories",
+      "view": {
+        "name": "Fuller southwest glass stair",
+        "position": [
+          110,
+          9.47,
+          -63
+        ],
+        "target": [
+          132,
+          7.8,
+          -116
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        110,
+        0.1999999999999904,
+        -63
+      ],
+      "target": [
+        132,
+        -1.4700000000000104,
+        -116
+      ],
+      "bench": {
+        "ms": 0.1666666666663635,
+        "calls": 43,
+        "triangles": 566067,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "09-kaven-hall-0-day",
+      "landmark": "Kaven Hall",
+      "view": {
+        "name": "Kaven courtyard entrance",
+        "position": [
+          211.4,
+          1.2,
+          -117.1
+        ],
+        "target": [
+          184.8,
+          7,
+          -102.5
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        211.4,
+        -13.8,
+        -117.1
+      ],
+      "target": [
+        184.8,
+        -8,
+        -102.5
+      ],
+      "bench": {
+        "ms": 0.3333333333336365,
+        "calls": 245,
+        "triangles": 572895,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "10-higgins-laboratories-0-day",
+      "landmark": "Higgins Laboratories",
+      "view": {
+        "name": "Higgins southwest front",
+        "position": [
+          -80,
+          2.2,
+          0
+        ],
+        "target": [
+          -20,
+          9,
+          -20
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -80,
+        2.2,
+        0
+      ],
+      "target": [
+        -20,
+        9,
+        -20
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 47,
+        "triangles": 566791,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "11-higgins-house-0-day",
+      "landmark": "Higgins House",
+      "view": {
+        "name": "Higgins courtyard turret",
+        "position": [
+          -52.6,
+          2.2,
+          -197.9
+        ],
+        "target": [
+          -69,
+          5.8,
+          -171.5
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -52.6,
+        -5.8,
+        -197.9
+      ],
+      "target": [
+        -69,
+        -2.2,
+        -171.5
+      ],
+      "bench": {
+        "ms": 0.16666666666696983,
+        "calls": 138,
+        "triangles": 569487,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "12-george-c-gordon-library-0-day",
+      "landmark": "George C. Gordon Library",
+      "view": {
+        "name": "Quad entrance \u2014 photo angle",
+        "position": [
+          95,
+          10.2,
+          -50
+        ],
+        "target": [
+          114,
+          13.2,
+          -24.5
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        95,
+        1.8,
+        -50
+      ],
+      "target": [
+        114,
+        4.679999999999989,
+        -24.5
+      ],
+      "bench": {
+        "ms": 0.1666666666663635,
+        "calls": 13,
+        "triangles": 565219,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "13-unity-hall-0-day",
+      "landmark": "Unity Hall",
+      "view": {
+        "name": "Street glass spine",
+        "position": [
+          212,
+          2.1,
+          25
+        ],
+        "target": [
+          187,
+          11,
+          28
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        212,
+        -11.279999999999996,
+        25
+      ],
+      "target": [
+        187,
+        -2.3799999999999955,
+        28
+      ],
+      "bench": {
+        "ms": 0.33333333333303017,
+        "calls": 183,
+        "triangles": 570855,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "14-bartlett-center-0-day",
+      "landmark": "Bartlett Center",
+      "view": {
+        "name": "Bartlett west portico",
+        "position": [
+          -128,
+          2.2,
+          21.2
+        ],
+        "target": [
+          -76.7,
+          6,
+          29.2
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -128,
+        2.2,
+        21.2
+      ],
+      "target": [
+        -76.7,
+        6,
+        29.2
+      ],
+      "bench": {
+        "ms": 0.1666666666663635,
+        "calls": 154,
+        "triangles": 570199,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "15-innovation-studio-0-day",
+      "landmark": "Innovation Studio",
+      "view": {
+        "name": "User photo south-east plaza",
+        "position": [
+          -47.5,
+          2.2,
+          -1.2
+        ],
+        "target": [
+          -69.5,
+          10.3,
+          -40
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -47.5,
+        2.2,
+        -1.2
+      ],
+      "target": [
+        -69.5,
+        10.3,
+        -40
+      ],
+      "bench": {
+        "ms": 0.16666666666696983,
+        "calls": 45,
+        "triangles": 566427,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "16-power-house-0-day",
+      "landmark": "Power House",
+      "view": {
+        "name": "Power House southwest approach",
+        "position": [
+          28,
+          1.2,
+          43
+        ],
+        "target": [
+          52,
+          3.4,
+          18
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        28,
+        4.2,
+        43
+      ],
+      "target": [
+        52,
+        6.4,
+        18
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 46,
+        "triangles": 566619,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "17-alumni-stadium-0-day",
+      "landmark": "Alumni Stadium",
+      "view": {
+        "name": "Alumni Stadium south end",
+        "position": [
+          -360,
+          2.2,
+          68.2
+        ],
+        "target": [
+          -311.8,
+          1,
+          -1.9
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -360,
+        -7.8,
+        68.2
+      ],
+      "target": [
+        -311.8,
+        -9,
+        -1.9
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 45,
+        "triangles": 566427,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "18-sports-recreation-center-0-day",
+      "landmark": "Sports & Recreation Center",
+      "view": {
+        "name": "Recreation quad facade",
+        "position": [
+          -96.2,
+          2.2,
+          2.3
+        ],
+        "target": [
+          -184,
+          8.2,
+          -23
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -96.2,
+        1.8,
+        2.3
+      ],
+      "target": [
+        -184,
+        3.2500000000000107,
+        -23
+      ],
+      "bench": {
+        "ms": 0,
+        "calls": 13,
+        "triangles": 563207,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "19-harrington-auditorium-0-day",
+      "landmark": "Harrington Auditorium",
+      "view": {
+        "name": "Harrington south glazing",
+        "position": [
+          -148.1,
+          2.2,
+          6.7
+        ],
+        "target": [
+          -142.2,
+          7.2,
+          -30.7
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -148.1,
+        1.792174132479022,
+        6.7
+      ],
+      "target": [
+        -142.2,
+        6.2,
+        -30.7
+      ],
+      "bench": {
+        "ms": 0.16666666666666666,
+        "calls": 45,
+        "triangles": 566427,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "20-alden-memorial-0-day",
+      "landmark": "Alden Memorial",
+      "view": {
+        "name": "Alden north Gothic entrance",
+        "position": [
+          -24.4,
+          2.2,
+          24
+        ],
+        "target": [
+          -34.3,
+          9.4,
+          74.4
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -24.4,
+        1.561455138923708,
+        24
+      ],
+      "target": [
+        -34.3,
+        6.230000000000013,
+        74.4
+      ],
+      "bench": {
+        "ms": 0.16666666666606034,
+        "calls": 14,
+        "triangles": 565407,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    },
+    {
+      "name": "21-rubin-campus-center-0-day",
+      "landmark": "Rubin Campus Center",
+      "view": {
+        "name": "Rubin south entry bay",
+        "position": [
+          -40,
+          5.2,
+          -52
+        ],
+        "target": [
+          -28.6,
+          7.5,
+          -73.65
+        ]
+      },
+      "foliageHidden": true,
+      "camera": [
+        -40,
+        2.2,
+        -52
+      ],
+      "target": [
+        -28.6,
+        4.5,
+        -73.65
+      ],
+      "bench": {
+        "ms": 0,
+        "calls": 14,
+        "triangles": 565407,
+        "webglError": 0,
+        "pixelRatio": 1
+      },
+      "errors": []
+    }
+  ]
+}

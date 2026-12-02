@@ -8,6 +8,12 @@ import {historicStyles,decorateHistoric} from './landmarks/historic.js';
 import {eastStyles,decorateEast} from './landmarks/east.js';
 import {westStyles,decorateWest} from './landmarks/west.js';
 import {campusTime} from './campus-time.js';
+import * as historicModels from './landmarks/historic.js';
+import * as eastModels from './landmarks/east.js';
+import * as westModels from './landmarks/west.js';
+import {buildInnovationStudio,studioReview} from './landmarks/innovation-studio.js';
+import {buildUnityHall,unityReview} from './landmarks/unity-hall.js';
+import {buildGordonLibrary,gordonReview} from './landmarks/gordon-library.js';
 
 export async function createWorld(scene,progress) {
   await progress(18,'Loading map');
@@ -19,17 +25,24 @@ export async function createWorld(scene,progress) {
     data=await mapResponse.json();terrain=terrainResponse.ok?await terrainResponse.json():null;
   }
   const height=makeTerrainHeight(terrain,data.buildings);
+  historicModels.prepareHistoricBuildings?.(data.buildings);eastModels.prepareEastBuildings?.(data.buildings);westModels.prepareWestBuildings?.(data.buildings);
   await progress(34,'Loading terrain');
   buildGround(scene,data,height);
   const styles={...historicStyles,...eastStyles,...westStyles};
   const context=architecture(scene);
+  const photoModels={'87658299':buildInnovationStudio,'988097287':buildUnityHall,'87658319':buildGordonLibrary};
+  const replaced=new Set([...Object.keys(photoModels),'977042892']);
   for(const b of data.buildings) {
+    if(photoModels[b.id]){photoModels[b.id](context,b,data);continue;}
+    if(replaced.has(b.id))continue;
+    if(westModels.buildWestCustom?.(context,b,data)||eastModels.buildEastCustom?.(context,b,data)){replaced.add(b.id);continue;}
     const ordinary={wall:b.type==='dormitory'?'#8d5141':b.type==='house'||b.type==='residential'?'#a39b83':'#9a7960',roof:'#515653'};
     context.building(b,styles[b.id]||ordinary);
   }
-  for(const l of data.landmarks){const b=data.buildings.find(b=>b.id===l.id);l.ground=b?b.ground:height(l.x,l.z);if(b)for(const k of ['height','roofHeight','roofTop','heightSource','measuredRoofSurface','survey'])if(b[k]!==undefined)l[k]=b[k];}
+  for(const l of data.landmarks){const b=data.buildings.find(b=>b.id===l.id);l.ground=b?b.ground:height(l.x,l.z);if(b)for(const k of ['height','roofHeight','roofTop','heightSource','measuredRoofSurface','survey','towerHeight','towerRoofHeight','modelSource'])if(b[k]!==undefined)l[k]=b[k];}
   await progress(52,'Loading buildings');
-  decorateHistoric(context,data.landmarks);decorateEast(context,data.landmarks);decorateWest(context,data.landmarks);
+  const ordinaryLandmarks=data.landmarks.filter(l=>!replaced.has(l.id));
+  decorateHistoric(context,ordinaryLandmarks);decorateEast(context,ordinaryLandmarks);decorateWest(context,data.landmarks);
   // Campus furniture follows real pedestrian areas; small objects use shared materials.
   for(const [x,z,ry] of [[-116,35,0],[-150,10,0],[-115,-35,Math.PI/2],[6,93,0],[-43,-151,.1],[-83,-112,1.5]]){
     const y=height(x,z);context.box(x,y+.48,z,2,.12,.55,'wood',ry);context.box(x,y+.88,z+.2,2,.6,.10,'wood',ry);
@@ -47,18 +60,21 @@ export async function createWorld(scene,progress) {
   // Put shader includes on their own lines for every supported WebGL compiler.
   sky.material.fragmentShader=sky.material.fragmentShader.replace(';#include',';\n#include');scene.add(sky);
   scene.fog=new THREE.Fog('#dfd4be',170,730);
-  const ambient=new THREE.HemisphereLight('#ecedda','#6f734f',1.4);scene.add(ambient);
-  const sun=new THREE.DirectionalLight('#ffe5b7',2.15);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=sun.shadow.camera.bottom=-70;sun.shadow.camera.right=sun.shadow.camera.top=70;sun.shadow.camera.near=1;sun.shadow.camera.far=260;sun.shadow.normalBias=.04;sun.shadow.bias=-.00012;sun.shadow.camera.updateProjectionMatrix();scene.add(sun,sun.target);
-  const signs=[];
-  for(const l of data.landmarks) {
-    const p=collision.safeSpot(l.x,l.z+l.depth/2+3.5),c=document.createElement('canvas');c.width=512;c.height=128;const g=c.getContext('2d');
-    g.fillStyle='#632c30';g.fillRect(0,0,512,128);g.fillStyle='#eee3cc';g.font='22px Georgia';g.fillText('WORCESTER POLYTECHNIC INSTITUTE',20,32);g.font='29px Georgia';
-    const n=l.name.replace('George C. ','').replace(' / Stoddard Laboratories','');g.fillText(n,20,83,470);
-    const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
-    const mesh=new THREE.Mesh(new THREE.PlaneGeometry(2.5,.625),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));mesh.position.set(p.x,height(p.x,p.z)+1.45,p.z);scene.add(mesh);signs.push(mesh);
+  const ambient=new THREE.HemisphereLight('#dfe8ee','#84817a',1.1);scene.add(ambient);
+  const sun=new THREE.DirectionalLight('#fff2e3',2.15);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.camera.left=sun.shadow.camera.bottom=-70;sun.shadow.camera.right=sun.shadow.camera.top=70;sun.shadow.camera.near=1;sun.shadow.camera.far=260;sun.shadow.normalBias=.04;sun.shadow.bias=-.00012;sun.shadow.camera.updateProjectionMatrix();scene.add(sun,sun.target);
+  // Wayfinding stays in the map. The old rotating, floating school plaques
+  // were invented scenery and obscured the actual building entrances.
+  const dayTop=new THREE.Color('#8eb8d6'),nightTop=new THREE.Color('#0c1834'),dayHorizon=new THREE.Color('#dbe4e3'),nightHorizon=new THREE.Color('#26334e');
+  let clock=campusTime(),lastClock=0,referenceTime=null,envRenderer=null,reflectionDirty=true,reflectionTime=0,environment=null;
+  function prepareReflections(renderer){
+    envRenderer=renderer;
+    const target=new THREE.WebGLCubeRenderTarget(128,{type:THREE.HalfFloatType,generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter});
+    const capture=new THREE.CubeCamera(.5,1000,target);capture.position.set(-115,height(-115,5)+3,5);
+    scene.environment=null;capture.update(renderer,scene);
+    const generator=new THREE.PMREMGenerator(renderer),next=generator.fromCubemap(target.texture);
+    scene.environment=next.texture;environment?.dispose();environment=next;
+    generator.dispose();target.dispose();reflectionDirty=false;reflectionTime=Date.now();
   }
-  const dayTop=new THREE.Color('#7fadb9'),nightTop=new THREE.Color('#0c1834'),dayHorizon=new THREE.Color('#e4dac2'),nightHorizon=new THREE.Color('#26334e');
-  let clock=campusTime(),lastClock=0,referenceTime=null;
   function update(dt,p,camera) {
     foliage.update(dt,p);sky.position.copy(camera.position);
     const now=Date.now();
@@ -69,18 +85,20 @@ export async function createWorld(scene,progress) {
       sky.material.uniforms.top.value.copy(nightTop).lerp(dayTop,daylight);
       sky.material.uniforms.bottom.value.copy(nightHorizon).lerp(dayHorizon,daylight);
       scene.fog.color.copy(sky.material.uniforms.bottom.value);
-      ambient.intensity=THREE.MathUtils.lerp(.42,1.4,daylight);
-      ambient.color.set(daylight>.5?'#ecedda':'#9cadcf');
-      ambient.groundColor.set(daylight>.5?'#6f734f':'#55596c');
+      ambient.intensity=THREE.MathUtils.lerp(.42,1.1,daylight);
+      ambient.color.set(daylight>.5?'#dfe8ee':'#9cadcf');
+      ambient.groundColor.set(daylight>.5?'#84817a':'#55596c');
       sun.intensity=2.15*THREE.MathUtils.smoothstep(degrees,-1,25);
-      sun.color.set(degrees<12?'#ffd1a0':'#ffe5b7');
+      sun.color.set(degrees<12?'#ffd1a0':'#fff2e3');
       sun.castShadow=degrees>0;
       const el=document.getElementById('campus-clock');if(el){el.textContent=clock.label;el.dateTime=clock.iso;el.title='Worcester, Massachusetts · Eastern Time';}
     }
     const x=Math.round(p.x*4)/4,z=Math.round(p.z*4)/4,y=height(x,z);
     sun.position.set(x+clock.direction[0]*180,y+clock.direction[1]*180,z+clock.direction[2]*180);sun.target.position.set(x,y,z);
-    for(const sign of signs)sign.rotation.y=Math.atan2(camera.position.x-sign.position.x,camera.position.z-sign.position.z);
+    if(envRenderer&&(reflectionDirty||now-reflectionTime>600000))prepareReflections(envRenderer);
   }
   await progress(90,'Preparing scene');
-  return {data,height,collision,bikes,update,sun,architectureGroup,foliage,terrainSource:terrain?.source||'Approximate terrain',clock:()=>clock,setReferenceTime(value=null){referenceTime=value===null?null:new Date(value).getTime();lastClock=0;}};
+  const reviews={'Innovation Studio':studioReview,'Unity Hall':unityReview,'George C. Gordon Library':gordonReview};
+  for(const group of [historicModels.historicReview,eastModels.eastReview,westModels.westReview])for(const [id,view] of Object.entries(group||{})){const l=data.landmarks.find(l=>l.id===id);if(l)reviews[l.name]={views:[view]};}
+  return {data,height,collision,bikes,update,sun,architectureGroup,foliage,prepareReflections,reviews,terrainSource:terrain?.source||'Approximate terrain',clock:()=>clock,setReferenceTime(value=null){referenceTime=value===null?null:new Date(value).getTime();lastClock=0;reflectionDirty=true;}};
 }

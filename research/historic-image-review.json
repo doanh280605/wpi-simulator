@@ -1,0 +1,1029 @@
+{
+  "reviewedImages": 102,
+  "method": "All nine contact sheets actually viewed. IDs refer to each visible downloaded image; visually repeated encodings/crops explicitly grouped. This is not a claim that102 independent viewpoints or all full-resolution files were opened.",
+  "images": [
+    {
+      "imageId": 3,
+      "status": "current",
+      "buildings": [
+        "Atwater Kent Laboratories"
+      ],
+      "observations": "Viewed entry addition: flat-topped red brick mass, large arched recess, tall glazed side wall; this is the modern addition, not a whole-building pitched roof.",
+      "file": "research/photos/52582e94fb5c0e16.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 4,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Night close-up of pointed granite arch and timber doors; useful opening/portal reference, not whole-building massing.",
+      "file": "research/photos/11cd693f294e2fdf.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 5,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Long granite front, steep slate roof, tall pointed stone dormers, timber central porch, clock tower at far right. Lower body has rectangular sashes.",
+      "file": "research/photos/6038a7671de6d122.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 6,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Rear granite facade has plain rectangular windows and repeated pale roof dormers; front/rear dormers are different.",
+      "file": "research/photos/4ce8bc70f20e99ff.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 7,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Rear/side elevation: red brick storeys, steep slate mansard, pale window surrounds, dormer row; this treatment does not cover every wing.",
+      "file": "research/photos/49479ea5ec5e49d1.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 8,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Quad-side arched entrance below red brick rectangular sash rows; pale metal/stone entrance arch, sloping grade and low retaining walls.",
+      "file": "research/photos/62bbffeb72382135.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 54,
+      "status": "unclear",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Architectural presentation view of renewed Stratton, pale rusticated base and copper/glass link. Capture/as-built status cannot be established from pixels; do not substitute for completed 2025 photo120.",
+      "file": "research/photos/5d5c9c997028ac10.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 60,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Whole front seen behind trees, granite tower and slate roof visible; vegetation obscures lower details.",
+      "file": "research/photos/90511162c5118991.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 64,
+      "status": "current",
+      "buildings": [
+        "Atwater Kent Laboratories"
+      ],
+      "observations": "Same composition in alternate resolutions/formats: flat brick addition with large tall round-arched entry and glazed side; older wing visible to left. No separate angle is gained by variants.",
+      "file": "research/photos/8754b3baec4778e5.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 66,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Same whole-building lawn-side composition in alternate encodings: long steep gable and pointed dormers, square granite clock tower with steep slate cap.",
+      "file": "research/photos/28c3ecba7d43dc9e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 68,
+      "status": "current",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same parking-side composition: flat-roof modern brick laboratory, broad blank wall planes, narrow vertically stacked windows in pale strips. It is not a uniformly punched historic sash facade.",
+      "file": "research/photos/7848c195acf43132.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 72,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same short Georgian end facade: two main storeys above grade, triangular brick pediment, central stone entrance surround, pitched/hipped roof.",
+      "file": "research/photos/5c0df31d14a3feff.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 74,
+      "status": "current",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Same courtyard/side composition: flat parapet brick wings, rusticated lower stone zone, modest rectangular sash rhythm, mature tree obscures central junction.",
+      "file": "research/photos/3841602842dc63ee.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 76,
+      "status": "current",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same front composition: broad flat-roof brick main hall, stone entry/base, four high sash rows; no whole-building gable or mansard.",
+      "file": "research/photos/c44698b22bc586b9.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 77,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Same Quad/front composition: tall flat-parapet brick wing and square raised tower/step, arched doorway and pale sash rows. This is distinct from mansard rear seen in007.",
+      "file": "research/photos/54ead6adbd83cf70.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 78,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Very wide crop of leafy clock-tower view. Useful tower silhouette, but not independent full facade evidence.",
+      "file": "research/photos/498860b69ac822ea.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 81,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same proposed architectural rendering in multiple formats/resolutions. Shows massing of copper/glass link; artificial patinated-green finish is not evidence of the orange copper visible in completed2025 photo120.",
+      "file": "research/photos/bb03711af3b1d653.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 82,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Spring front photograph, clear granite/roof clock tower, pointed dormers and central timber porch. Photo colors show mixed gray/buff granite rather than uniform painted yellow.",
+      "file": "research/photos/3588e1cd024f594e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 83,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same business-school people/interior photograph; wall sign and brick visible, but no exterior massing or roof evidence.",
+      "file": "research/photos/0e55592887d9b58c.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 84,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Close-up of arm-and-hammer copper weather vane on slender dark spindle; useful roof ornament reference, not whole tower dimensions.",
+      "file": "research/photos/815413a60958c6a0.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 85,
+      "status": "current",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Stone arched portal with tall flanking sash openings, red brick wall, lawn and steps. Broad entrance arch is localized, not a pitched building roof.",
+      "file": "research/photos/d413681dcd03f079.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 86,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "Exterior of a modern gray/metal/glass building from below; building identity is not established from this crop, so not used to model a historic landmark.",
+      "file": "research/photos/16db0c1c74ab1cc8.jpeg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 87,
+      "status": "current",
+      "buildings": [
+        "Daniels Hall"
+      ],
+      "observations": "Visible Daniels Hall/Center for Well-Being sign and brick/vertical-window exterior; outside assigned historic seven but identifiable campus evidence.",
+      "file": "research/photos/4d7605b10677c517.jpeg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 88,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "South Village sign/building photograph; outside current main-campus historic landmark assignment and not used as substitute evidence.",
+      "file": "research/photos/747e1cd6b5c67d79.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 89,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "Close crop of brick laboratory facade with stone vertical piers; cannot reliably identify the building from pixels alone.",
+      "file": "research/photos/cb90e061ab1cc651.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 90,
+      "status": "current",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Twin brick gable-front wings and recessed glazed center with tall white piers; useful evidence for Bartlett, not assigned historic seven.",
+      "file": "research/photos/4c10be9a2eb11c62.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 91,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Main entrance under construction in2024, protective boarding/lift visible. The stone entry surround is useful; temporary construction state is not current appearance.",
+      "file": "research/photos/05ad4cafbe152b0d.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 92,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "file": "research/photos/c983d8b06c5b4094.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 93,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Renovation corridor/interior doors, no exterior geometry evidence.",
+      "file": "research/photos/ac141f1a0d714c92.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 94,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Same student research poster event photograph in alternate files; not an architectural exterior reference.",
+      "file": "research/photos/96885258347c2a4c.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 120,
+      "status": "current",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Completed2025 copper/glass link, warm orange copper cladding and two-level glazed connector to lower brick Project Center. Strong current reference.",
+      "file": "research/photos/d0f2f81e96ea17bf.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 122,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Snowy whole front: granite cross-gable, pointed dormers and timber porch; same architectural form in winter, not evidence to change requested autumn foliage.",
+      "file": "research/photos/25bf13d4913ee239.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 126,
+      "status": "interior",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same people/laboratory equipment image in alternate encodings. Interior lab evidence only; no exterior roof/massing inference.",
+      "file": "research/photos/af92903750d14d01.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 170,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/13d13a5edea49f00.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 171,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/ba3d5d9096a8fb43.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 188,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/2aa1af6952219951.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 189,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/0d9d8f2e680069f3.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 192,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants on gray background; unrelated to architectural modeling.",
+      "file": "research/photos/6c73151a2ddfacc1.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 193,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants on gray background; unrelated to architectural modeling.",
+      "visualDuplicateOf": 192,
+      "file": "research/photos/a47882a464d157fb.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 194,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants; no campus exterior information.",
+      "file": "research/photos/97d829e9e7b365d3.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 202,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Award/podium ceremony photograph. No useful exterior architectural information.",
+      "file": "research/photos/0c696e99ac10430e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 205,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Scientist holding laboratory material indoors; building identity/exterior not established.",
+      "file": "research/photos/bee224893dabf218.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 206,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Scientist examining sample indoors; no exterior geometry evidence.",
+      "file": "research/photos/8d6537b7c425b5ad.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 213,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Battlebot competition/arena image, unrelated to campus exterior architecture.",
+      "file": "research/photos/fb982bcf3dfd3aef.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 216,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage and WPI mark; no exterior building geometry.",
+      "file": "research/photos/b03b520880c095e9.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 226,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/6bcb3f9c3bc02b9b.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 230,
+      "status": "interior",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "People operating shop machinery indoors. Useful program context only; no exterior shape information.",
+      "file": "research/photos/b91559c5c6fc04ce.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 231,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same proposed architectural rendering in multiple formats/resolutions. Shows massing of copper/glass link; artificial patinated-green finish is not evidence of the orange copper visible in completed2025 photo120.",
+      "visualDuplicateOf": 81,
+      "file": "research/photos/955b41dad95488ca.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 232,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same proposed architectural rendering in multiple formats/resolutions. Shows massing of copper/glass link; artificial patinated-green finish is not evidence of the orange copper visible in completed2025 photo120.",
+      "visualDuplicateOf": 81,
+      "file": "research/photos/2073851eb533464b.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 233,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same business-school people/interior photograph; wall sign and brick visible, but no exterior massing or roof evidence.",
+      "visualDuplicateOf": 83,
+      "file": "research/photos/fb106ed1d5e7cfd8.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 234,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same business-school people/interior photograph; wall sign and brick visible, but no exterior massing or roof evidence.",
+      "visualDuplicateOf": 83,
+      "file": "research/photos/5410f059db83d4be.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 235,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/3767a2d1907e937e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 236,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/450fac91655f75f4.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 237,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Same student research poster event photograph in alternate files; not an architectural exterior reference.",
+      "visualDuplicateOf": 94,
+      "file": "research/photos/c0105276f062c745.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 238,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Same student research poster event photograph in alternate files; not an architectural exterior reference.",
+      "visualDuplicateOf": 94,
+      "file": "research/photos/b7db97aea4de1798.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 245,
+      "status": "interior",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same people/laboratory equipment image in alternate encodings. Interior lab evidence only; no exterior roof/massing inference.",
+      "visualDuplicateOf": 126,
+      "file": "research/photos/cf447bae1da67a9e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 246,
+      "status": "interior",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same people/laboratory equipment image in alternate encodings. Interior lab evidence only; no exterior roof/massing inference.",
+      "visualDuplicateOf": 126,
+      "file": "research/photos/036ea004189bf277.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 272,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same steel-frame construction photograph in alternate encodings; finished building identity is not proven by the crop and exposed temporary frame must not be modeled as current exterior.",
+      "file": "research/photos/13da983e4d237cd5.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 273,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same steel-frame construction photograph in alternate encodings; finished building identity is not proven by the crop and exposed temporary frame must not be modeled as current exterior.",
+      "visualDuplicateOf": 272,
+      "file": "research/photos/afd804f11318960b.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 276,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same archival Robert Goddard laboratory/rocket photograph in alternate encodings; not an exterior view of modern Goddard Hall.",
+      "file": "research/photos/b4ad4ac77fcd952b.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 277,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same archival Robert Goddard laboratory/rocket photograph in alternate encodings; not an exterior view of modern Goddard Hall.",
+      "visualDuplicateOf": 276,
+      "file": "research/photos/08ccd924f7b4cf30.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 280,
+      "status": "current",
+      "buildings": [
+        "Atwater Kent Laboratories"
+      ],
+      "observations": "Same composition in alternate resolutions/formats: flat brick addition with large tall round-arched entry and glazed side; older wing visible to left. No separate angle is gained by variants.",
+      "visualDuplicateOf": 64,
+      "file": "research/photos/efd066d7cff01c29.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 281,
+      "status": "current",
+      "buildings": [
+        "Atwater Kent Laboratories"
+      ],
+      "observations": "Same composition in alternate resolutions/formats: flat brick addition with large tall round-arched entry and glazed side; older wing visible to left. No separate angle is gained by variants.",
+      "visualDuplicateOf": 64,
+      "file": "research/photos/f17d99c60cc6968d.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 284,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Same whole-building lawn-side composition in alternate encodings: long steep gable and pointed dormers, square granite clock tower with steep slate cap.",
+      "visualDuplicateOf": 66,
+      "file": "research/photos/bd40a3a566af3dcf.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 285,
+      "status": "current",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Same whole-building lawn-side composition in alternate encodings: long steep gable and pointed dormers, square granite clock tower with steep slate cap.",
+      "visualDuplicateOf": 66,
+      "file": "research/photos/4f14aa0edab07202.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 286,
+      "status": "current",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same parking-side composition: flat-roof modern brick laboratory, broad blank wall planes, narrow vertically stacked windows in pale strips. It is not a uniformly punched historic sash facade.",
+      "visualDuplicateOf": 68,
+      "file": "research/photos/23919a6f4ef2dac3.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 287,
+      "status": "current",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same parking-side composition: flat-roof modern brick laboratory, broad blank wall planes, narrow vertically stacked windows in pale strips. It is not a uniformly punched historic sash facade.",
+      "visualDuplicateOf": 68,
+      "file": "research/photos/af1fc229bc2650dc.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 294,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same short Georgian end facade: two main storeys above grade, triangular brick pediment, central stone entrance surround, pitched/hipped roof.",
+      "visualDuplicateOf": 72,
+      "file": "research/photos/13035f5ea945f5fb.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 295,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same short Georgian end facade: two main storeys above grade, triangular brick pediment, central stone entrance surround, pitched/hipped roof.",
+      "visualDuplicateOf": 72,
+      "file": "research/photos/1c3948ab8351550c.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 298,
+      "status": "current",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Same courtyard/side composition: flat parapet brick wings, rusticated lower stone zone, modest rectangular sash rhythm, mature tree obscures central junction.",
+      "visualDuplicateOf": 74,
+      "file": "research/photos/313dbb7eafc82c5e.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 299,
+      "status": "current",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Same courtyard/side composition: flat parapet brick wings, rusticated lower stone zone, modest rectangular sash rhythm, mature tree obscures central junction.",
+      "visualDuplicateOf": 74,
+      "file": "research/photos/f43ecb9d46181a0c.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 302,
+      "status": "current",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same front composition: broad flat-roof brick main hall, stone entry/base, four high sash rows; no whole-building gable or mansard.",
+      "visualDuplicateOf": 76,
+      "file": "research/photos/eda1e1d064874a6b.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 303,
+      "status": "current",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same front composition: broad flat-roof brick main hall, stone entry/base, four high sash rows; no whole-building gable or mansard.",
+      "visualDuplicateOf": 76,
+      "file": "research/photos/ecfb2daacfc22040.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 304,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Same Quad/front composition: tall flat-parapet brick wing and square raised tower/step, arched doorway and pale sash rows. This is distinct from mansard rear seen in007.",
+      "visualDuplicateOf": 77,
+      "file": "research/photos/e9bd836acf1e3bf8.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 305,
+      "status": "current",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Same Quad/front composition: tall flat-parapet brick wing and square raised tower/step, arched doorway and pale sash rows. This is distinct from mansard rear seen in007.",
+      "visualDuplicateOf": 77,
+      "file": "research/photos/884e7c5c1fd700e3.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 307,
+      "status": "historic",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Same archival machine-shop interior in alternate encodings; shows historical equipment/ceiling, not current facade.",
+      "file": "research/photos/1ba671ceb2a36174.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 334,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same long-side exterior composition: narrow white sash windows, brick masonry, small rounded stone door pediment and a projecting cornice. The large triangular pediment belongs on the short end, not this long wall.",
+      "file": "research/photos/969af3a37ae8ebe0.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 335,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same long-side exterior composition: narrow white sash windows, brick masonry, small rounded stone door pediment and a projecting cornice. The large triangular pediment belongs on the short end, not this long wall.",
+      "visualDuplicateOf": 334,
+      "file": "research/photos/db1ac0e565511314.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 343,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same steel-frame construction photograph in alternate encodings; finished building identity is not proven by the crop and exposed temporary frame must not be modeled as current exterior.",
+      "visualDuplicateOf": 272,
+      "file": "research/photos/02e4218d64be9d2a.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 344,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same steel-frame construction photograph in alternate encodings; finished building identity is not proven by the crop and exposed temporary frame must not be modeled as current exterior.",
+      "visualDuplicateOf": 272,
+      "file": "research/photos/a600632089899696.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 347,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same archival Robert Goddard laboratory/rocket photograph in alternate encodings; not an exterior view of modern Goddard Hall.",
+      "visualDuplicateOf": 276,
+      "file": "research/photos/a1fb121462bb3a75.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 348,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Same archival Robert Goddard laboratory/rocket photograph in alternate encodings; not an exterior view of modern Goddard Hall.",
+      "visualDuplicateOf": 276,
+      "file": "research/photos/9c1dd49b198bd724.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 350,
+      "status": "historic",
+      "buildings": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "observations": "Same archival machine-shop interior in alternate encodings; shows historical equipment/ceiling, not current facade.",
+      "visualDuplicateOf": 307,
+      "file": "research/photos/d9c9db3d503af242.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 375,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same long-side exterior composition: narrow white sash windows, brick masonry, small rounded stone door pediment and a projecting cornice. The large triangular pediment belongs on the short end, not this long wall.",
+      "visualDuplicateOf": 334,
+      "file": "research/photos/44d0bb5596884673.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 376,
+      "status": "current",
+      "buildings": [
+        "Olin Hall"
+      ],
+      "observations": "Same long-side exterior composition: narrow white sash windows, brick masonry, small rounded stone door pediment and a projecting cornice. The large triangular pediment belongs on the short end, not this long wall.",
+      "visualDuplicateOf": 334,
+      "file": "research/photos/d7090f1dd7517ef0.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 413,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/5daa1f597d744b5c.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 414,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/93f7e0deda01d0ee.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 429,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/de5ea466bada7446.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 430,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/f4362ef2c4a4d5c3.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 433,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants on gray background; unrelated to architectural modeling.",
+      "visualDuplicateOf": 192,
+      "file": "research/photos/772c72a90b46bf51.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 434,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants on gray background; unrelated to architectural modeling.",
+      "visualDuplicateOf": 192,
+      "file": "research/photos/50aa7b3fba29eaf1.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 435,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Same faculty portrait variants; no campus exterior information.",
+      "visualDuplicateOf": 194,
+      "file": "research/photos/fb38b4770741c275.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 436,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same proposed architectural rendering in multiple formats/resolutions. Shows massing of copper/glass link; artificial patinated-green finish is not evidence of the orange copper visible in completed2025 photo120.",
+      "visualDuplicateOf": 81,
+      "file": "research/photos/257e545c6702df30.png",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 437,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same proposed architectural rendering in multiple formats/resolutions. Shows massing of copper/glass link; artificial patinated-green finish is not evidence of the orange copper visible in completed2025 photo120.",
+      "visualDuplicateOf": 81,
+      "file": "research/photos/5b1f50de38b584af.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 438,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same business-school people/interior photograph; wall sign and brick visible, but no exterior massing or roof evidence.",
+      "visualDuplicateOf": 83,
+      "file": "research/photos/a67d97f5a9ee4b0a.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 439,
+      "status": "interior",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same business-school people/interior photograph; wall sign and brick visible, but no exterior massing or roof evidence.",
+      "visualDuplicateOf": 83,
+      "file": "research/photos/b4356eb23ed3e8c2.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 440,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/dbe17c6c19d28e09.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 441,
+      "status": "historic",
+      "buildings": [
+        "Stratton Hall"
+      ],
+      "observations": "Same2024 construction-stage copper/glass link photograph in many encodings/crops. Copper orange and glazing proportions are useful; crane/unfinished site is temporary. Use completed2025 photo120 for current massing confirmation.",
+      "visualDuplicateOf": 92,
+      "file": "research/photos/269cb11106ed157c.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 442,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Same student research poster event photograph in alternate files; not an architectural exterior reference.",
+      "visualDuplicateOf": 94,
+      "file": "research/photos/84e58de9fe1593e6.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 443,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Same student research poster event photograph in alternate files; not an architectural exterior reference.",
+      "visualDuplicateOf": 94,
+      "file": "research/photos/cb3e76fb30f3d210.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 450,
+      "status": "interior",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same people/laboratory equipment image in alternate encodings. Interior lab evidence only; no exterior roof/massing inference.",
+      "visualDuplicateOf": 126,
+      "file": "research/photos/4a5edd7125de4008.jpg",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    },
+    {
+      "imageId": 451,
+      "status": "interior",
+      "buildings": [
+        "Goddard Hall"
+      ],
+      "observations": "Same people/laboratory equipment image in alternate encodings. Interior lab evidence only; no exterior roof/massing inference.",
+      "visualDuplicateOf": 126,
+      "file": "research/photos/dba5045514fffe1a.webp",
+      "viewedVia": "historic contact sheet; selected representative originals also opened"
+    }
+  ]
+}

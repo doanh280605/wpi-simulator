@@ -1,5 +1,4 @@
 import * as THREE from 'three';
-import {inside} from './physics.js';
 export const EXTENT=[-500,-610,500,350];
 export function makeTerrainHeight(data,buildings) {
   const grid=data?.values,nx=data?.width,nz=data?.height;
@@ -11,31 +10,16 @@ export function makeTerrainHeight(data,buildings) {
     const ix=Math.floor(u),iz=Math.floor(v),fx=u-ix,fz=v-iz;
     return THREE.MathUtils.lerp(THREE.MathUtils.lerp(grid[iz*nx+ix],grid[iz*nx+ix+1],fx),THREE.MathUtils.lerp(grid[(iz+1)*nx+ix],grid[(iz+1)*nx+ix+1],fx),fz);
   }
-  const zero=raw(-110,25),pads=[];
+  const zero=raw(-110,25);
   for(const b of buildings) {
-    const xs=b.points.map(p=>p[0]),zs=b.points.map(p=>p[1]);
-    const box=[Math.min(...xs),Math.min(...zs),Math.max(...xs),Math.max(...zs)];
     const hh=b.points.map(p=>raw(...p)-zero).sort((a,b)=>a-b);
-    b.ground=Number.isFinite(b.groundElevation)?b.groundElevation-zero:hh[Math.floor(hh.length/2)];pads.push({box,b});
+    b.ground=Number.isFinite(b.groundElevation)?b.groundElevation-zero:hh[Math.floor(hh.length/2)];
+    b.foundationBottom=Math.min(b.ground,...hh)-.25;
   }
   for(const b of buildings)if(b.baseBuilding){const base=buildings.find(a=>a.id===b.baseBuilding);if(base)b.ground=base.ground;}
-  const cells=new Map();
-  for(const pad of pads)for(let x=Math.floor((pad.box[0]-4)/30);x<=Math.floor((pad.box[2]+4)/30);x++)for(let z=Math.floor((pad.box[1]-4)/30);z<=Math.floor((pad.box[3]+4)/30);z++){const k=x+','+z;if(!cells.has(k))cells.set(k,[]);cells.get(k).push(pad);}
-  return function height(x,z) {
-    let h=raw(x,z)-zero;
-    for(const {box,b} of cells.get(Math.floor(x/30)+','+Math.floor(z/30))||[]) {
-      if(x<box[0]-4||x>box[2]+4||z<box[1]-4||z>box[3]+4)continue;
-      if(inside(x,z,b.points))return b.ground;
-      let d=Infinity;
-      for(let i=0;i<b.points.length;i++) {
-        const a=b.points[i],c=b.points[(i+1)%b.points.length],dx=c[0]-a[0],dz=c[1]-a[1];
-        const t=THREE.MathUtils.clamp(((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz||1),0,1);
-        d=Math.min(d,Math.hypot(x-a[0]-dx*t,z-a[1]-dz*t));
-      }
-      if(d<4){const t=THREE.MathUtils.smoothstep(d,.8,4);h=THREE.MathUtils.lerp(b.ground,h,t);}
-    }
-    return h;
-  };
+  // Preserve the surveyed hillside. A single median pad used to carve false
+  // trenches at Unity's bridge and the Library's second-floor Quad entrance.
+  return (x,z)=>raw(x,z)-zero;
 }
 export function paintMap(data,size=2048,forMap=false) {
   const c=document.createElement('canvas');c.width=c.height=size;
@@ -70,7 +54,26 @@ export function buildGround(scene,data,height) {
   const pos=geo.attributes.position;
   for(let i=0;i<pos.count;i++)pos.setY(i,height(pos.getX(i),pos.getZ(i))-.05);
   geo.computeVertexNormals();
-  const texture=new THREE.CanvasTexture(paintMap(data));texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=4;
-  const mesh=new THREE.Mesh(geo,new THREE.MeshLambertMaterial({map:texture}));mesh.receiveShadow=true;mesh.name='Terrain';scene.add(mesh);
+  const texture=new THREE.CanvasTexture(paintMap(data,4096));texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=8;
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({map:texture,roughness:1}));mesh.receiveShadow=true;mesh.name='Terrain';scene.add(mesh);
+  // Actual mapped path edges stay sharp at walking distance. Sample the same
+  // height field as the player, rather than stretching a low-resolution image.
+  const positions=[],colors=[];
+  for(const path of data.paths){
+    const walk=['footway','path','pedestrian','steps','cycleway'].includes(path.type);
+    const color=new THREE.Color(walk?(path.surface==='asphalt'?'#97988d':'#c6bdab'):'#71766f');
+    const points=path.points,half=path.width/2;
+    for(let i=1;i<points.length;i++){
+      const a=points[i-1],b=points[i],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz);if(len<.02)continue;
+      const nx=-dz/len*half,nz=dx/len*half,count=Math.ceil(len/1.8);
+      const point=(t,side)=>{const x=a[0]+dx*t+nx*side,z=a[1]+dz*t+nz*side;return[x,height(x,z)+.035,z]};
+      for(let j=0;j<count;j++){
+        const q=[point(j/count,-1),point(j/count,1),point((j+1)/count,1),point((j+1)/count,-1)];
+        for(const k of [0,1,2,0,2,3]){positions.push(...q[k]);colors.push(color.r,color.g,color.b);}
+      }
+    }
+  }
+  const paths=new THREE.BufferGeometry();paths.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));paths.setAttribute('color',new THREE.Float32BufferAttribute(colors,3));paths.computeVertexNormals();
+  const paving=new THREE.Mesh(paths,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.96}));paving.receiveShadow=true;paving.name='Mapped paths';scene.add(paving);
   return mesh;
 }

@@ -1,0 +1,1759 @@
+{
+  "reviewer": "parent",
+  "sheetsViewed": [
+    "research/contact-sheets/general-01.jpg",
+    "research/contact-sheets/general-02.jpg",
+    "research/contact-sheets/general-03.jpg",
+    "research/contact-sheets/general-04.jpg",
+    "research/contact-sheets/general-05.jpg",
+    "research/contact-sheets/general-06.jpg",
+    "research/contact-sheets/general-07.jpg",
+    "research/contact-sheets/general-08.jpg",
+    "research/contact-sheets/general-09.jpg",
+    "research/contact-sheets/general-10.jpg",
+    "research/contact-sheets/general-11.jpg",
+    "research/contact-sheets/general-12.jpg",
+    "research/contact-sheets/general-13.jpg",
+    "research/contact-sheets/general-14.jpg",
+    "research/contact-sheets/general-15.jpg",
+    "research/contact-sheets/general-16.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 61,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 62,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 118,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Laboratory activity with people; no building elevation.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 119,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait, no architecture.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 121,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Glazed corner with horizontal shading fins and brick/light panels; checked against Rec photo, not Unity.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 127,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Battery-research laboratory close-up, not an exterior.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 128,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock cybersecurity padlock illustration.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 129,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage with WPI logo.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 130,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Materials/mineral science diagram, no architecture.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 132,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 135,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Off-campus horse/farm landscape.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 136,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock instructions sheet in cabinet.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 137,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Granite facade and steep slate clock tower roof viewed through trees; usable silhouette.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 138,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Roof/clock attic with timber framing.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 139,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Writing on clock/attic wall.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 140,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock cabinet and oil cup.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 141,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Looking down from indoor timber gallery.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 142,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Interior decorative painted wall.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 143,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Timber stairs and carved doorway.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 144,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Interior carved balcony with patterned panels.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 145,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Computer/office room.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 146,
+      "status": "irrelevant",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Cartoon artwork photographed indoors, no building geometry.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 147,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Carved timber frieze.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 148,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Carved griffin on timber door.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 149,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Basement/utility exit with ladder.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 150,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Shirt/attendee photograph, no exterior geometry.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 151,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Shirt/attendee photograph, no exterior geometry.",
+      "sameVisualSubjectAs": 150,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 152,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Distant Quad-facing brick wings and central glazed center; useful large massing only.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 153,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Distant Quad-facing brick wings and central glazed center; useful large massing only.",
+      "sameVisualSubjectAs": 152,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 154,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "People at event obscure architecture.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 155,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "People at event obscure architecture.",
+      "sameVisualSubjectAs": 154,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 156,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "People dominate; partial brick gable/gray entrance background has uncertain identity, excluded from geometry authority.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 157,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "People dominate; partial brick gable/gray entrance background has uncertain identity, excluded from geometry authority.",
+      "sameVisualSubjectAs": 156,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 160,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 161,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 162,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 163,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 164,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 165,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 166,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 167,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 168,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 169,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 174,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 175,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 178,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 179,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 180,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 181,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 182,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 183,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 184,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 185,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 186,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 187,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 239,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Laboratory activity with people; no building elevation.",
+      "sameVisualSubjectAs": 118,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 240,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Laboratory activity with people; no building elevation.",
+      "sameVisualSubjectAs": 118,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 241,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait, no architecture.",
+      "sameVisualSubjectAs": 119,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 242,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait, no architecture.",
+      "sameVisualSubjectAs": 119,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 243,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Glazed corner with horizontal shading fins and brick/light panels; checked against Rec photo, not Unity.",
+      "sameVisualSubjectAs": 121,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 244,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Glazed corner with horizontal shading fins and brick/light panels; checked against Rec photo, not Unity.",
+      "sameVisualSubjectAs": 121,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 247,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Battery-research laboratory close-up, not an exterior.",
+      "sameVisualSubjectAs": 127,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 248,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Battery-research laboratory close-up, not an exterior.",
+      "sameVisualSubjectAs": 127,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 249,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock cybersecurity padlock illustration.",
+      "sameVisualSubjectAs": 128,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 250,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock cybersecurity padlock illustration.",
+      "sameVisualSubjectAs": 128,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 251,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage with WPI logo.",
+      "sameVisualSubjectAs": 129,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 252,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage with WPI logo.",
+      "sameVisualSubjectAs": 129,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 253,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Materials/mineral science diagram, no architecture.",
+      "sameVisualSubjectAs": 130,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 254,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Materials/mineral science diagram, no architecture.",
+      "sameVisualSubjectAs": 130,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 261,
+      "status": "outside-scope",
+      "buildings": [],
+      "observations": "Life Sciences/Bioengineering at Gateway Park, outside current bounds.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 266,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 267,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 268,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 269,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 270,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 271,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 274,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Both distinct towers visible: granite/slate clock roof versus white cupola/arm-and-hammer and mansard dormers.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 275,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Both distinct towers visible: granite/slate clock roof versus white cupola/arm-and-hammer and mansard dormers.",
+      "sameVisualSubjectAs": 274,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 306,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Mascot/event in gym, future interior context only.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 310,
+      "status": "landscape",
+      "buildings": [
+        "Earle Bridge"
+      ],
+      "observations": "Pedestrian bridge/path railing and adjacent brick facades, useful route context.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 311,
+      "status": "landscape",
+      "buildings": [
+        "Earle Bridge"
+      ],
+      "observations": "Pedestrian bridge/path railing and adjacent brick facades, useful route context.",
+      "sameVisualSubjectAs": 310,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 312,
+      "status": "detail",
+      "buildings": [
+        "Washburn Shops"
+      ],
+      "observations": "Arm-and-hammer weather vane and curved cupola cap.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 313,
+      "status": "detail",
+      "buildings": [
+        "Washburn Shops"
+      ],
+      "observations": "Arm-and-hammer weather vane and curved cupola cap.",
+      "sameVisualSubjectAs": 312,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 314,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Graduation portrait, no architectural evidence.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 315,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Graduation portrait, no architectural evidence.",
+      "sameVisualSubjectAs": 314,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 316,
+      "status": "exterior",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Recessed dressed-stone roundarch portal, tall paired windows in red brick.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 317,
+      "status": "exterior",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Recessed dressed-stone roundarch portal, tall paired windows in red brick.",
+      "sameVisualSubjectAs": 316,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 318,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People collaborating indoors, not exterior.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 319,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People collaborating indoors, not exterior.",
+      "sameVisualSubjectAs": 318,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 320,
+      "status": "exterior",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Twin brick front gables and pale glazed central portico across lawn. Identified as Bartlett, not Alden.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 321,
+      "status": "exterior",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Twin brick front gables and pale glazed central portico across lawn. Identified as Bartlett, not Alden.",
+      "sameVisualSubjectAs": 320,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 322,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Microscope/laboratory activity.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 323,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Microscope/laboratory activity.",
+      "sameVisualSubjectAs": 322,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 324,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Poster presentation indoors.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 325,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Poster presentation indoors.",
+      "sameVisualSubjectAs": 324,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 326,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Indoor basketball court and upper gallery.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 327,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Indoor basketball court and upper gallery.",
+      "sameVisualSubjectAs": 326,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 328,
+      "status": "context",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Parade partly obscures house Tudor/stone exterior; context only.",
+      "sameVisualSubjectAs": null,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 329,
+      "status": "context",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Parade partly obscures house Tudor/stone exterior; context only.",
+      "sameVisualSubjectAs": 328,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 336,
+      "status": "outside-scope",
+      "buildings": [],
+      "observations": "Life Sciences/Bioengineering at Gateway Park, outside current bounds.",
+      "sameVisualSubjectAs": 261,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 337,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 338,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 339,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 340,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 341,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 342,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Laboratory/foundry/robotics/anechoic equipment and people, no exterior evidence.",
+      "sameVisualSubjectAs": 266,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 345,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Both distinct towers visible: granite/slate clock roof versus white cupola/arm-and-hammer and mansard dormers.",
+      "sameVisualSubjectAs": 274,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 346,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Both distinct towers visible: granite/slate clock roof versus white cupola/arm-and-hammer and mansard dormers.",
+      "sameVisualSubjectAs": 274,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 349,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Mascot/event in gym, future interior context only.",
+      "sameVisualSubjectAs": 306,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 351,
+      "status": "landscape",
+      "buildings": [
+        "Earle Bridge"
+      ],
+      "observations": "Pedestrian bridge/path railing and adjacent brick facades, useful route context.",
+      "sameVisualSubjectAs": 310,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 352,
+      "status": "landscape",
+      "buildings": [
+        "Earle Bridge"
+      ],
+      "observations": "Pedestrian bridge/path railing and adjacent brick facades, useful route context.",
+      "sameVisualSubjectAs": 310,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 353,
+      "status": "detail",
+      "buildings": [
+        "Washburn Shops"
+      ],
+      "observations": "Arm-and-hammer weather vane and curved cupola cap.",
+      "sameVisualSubjectAs": 312,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 354,
+      "status": "detail",
+      "buildings": [
+        "Washburn Shops"
+      ],
+      "observations": "Arm-and-hammer weather vane and curved cupola cap.",
+      "sameVisualSubjectAs": 312,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 355,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Graduation portrait, no architectural evidence.",
+      "sameVisualSubjectAs": 314,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 356,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Graduation portrait, no architectural evidence.",
+      "sameVisualSubjectAs": 314,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 357,
+      "status": "exterior",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Recessed dressed-stone roundarch portal, tall paired windows in red brick.",
+      "sameVisualSubjectAs": 316,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 358,
+      "status": "exterior",
+      "buildings": [
+        "Salisbury Laboratories"
+      ],
+      "observations": "Recessed dressed-stone roundarch portal, tall paired windows in red brick.",
+      "sameVisualSubjectAs": 316,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 359,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People collaborating indoors, not exterior.",
+      "sameVisualSubjectAs": 318,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 360,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People collaborating indoors, not exterior.",
+      "sameVisualSubjectAs": 318,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 361,
+      "status": "exterior",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Twin brick front gables and pale glazed central portico across lawn. Identified as Bartlett, not Alden.",
+      "sameVisualSubjectAs": 320,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 362,
+      "status": "exterior",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Twin brick front gables and pale glazed central portico across lawn. Identified as Bartlett, not Alden.",
+      "sameVisualSubjectAs": 320,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 363,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Microscope/laboratory activity.",
+      "sameVisualSubjectAs": 322,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 364,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Microscope/laboratory activity.",
+      "sameVisualSubjectAs": 322,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 365,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Poster presentation indoors.",
+      "sameVisualSubjectAs": 324,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 366,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Poster presentation indoors.",
+      "sameVisualSubjectAs": 324,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 367,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Indoor basketball court and upper gallery.",
+      "sameVisualSubjectAs": 326,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 368,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Indoor basketball court and upper gallery.",
+      "sameVisualSubjectAs": 326,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 369,
+      "status": "context",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Parade partly obscures house Tudor/stone exterior; context only.",
+      "sameVisualSubjectAs": 328,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 370,
+      "status": "context",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Parade partly obscures house Tudor/stone exterior; context only.",
+      "sameVisualSubjectAs": 328,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 377,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock instructions sheet in cabinet.",
+      "sameVisualSubjectAs": 136,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 378,
+      "status": "exterior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Granite facade and steep slate clock tower roof viewed through trees; usable silhouette.",
+      "sameVisualSubjectAs": 137,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 379,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Roof/clock attic with timber framing.",
+      "sameVisualSubjectAs": 138,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 380,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Writing on clock/attic wall.",
+      "sameVisualSubjectAs": 139,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 381,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock cabinet and oil cup.",
+      "sameVisualSubjectAs": 140,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 382,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Looking down from indoor timber gallery.",
+      "sameVisualSubjectAs": 141,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 383,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Interior decorative painted wall.",
+      "sameVisualSubjectAs": 142,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 384,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Timber stairs and carved doorway.",
+      "sameVisualSubjectAs": 143,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 385,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Interior carved balcony with patterned panels.",
+      "sameVisualSubjectAs": 144,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 386,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Computer/office room.",
+      "sameVisualSubjectAs": 145,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 387,
+      "status": "irrelevant",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Cartoon artwork photographed indoors, no building geometry.",
+      "sameVisualSubjectAs": 146,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 388,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Carved timber frieze.",
+      "sameVisualSubjectAs": 147,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 389,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Carved griffin on timber door.",
+      "sameVisualSubjectAs": 148,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 390,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Basement/utility exit with ladder.",
+      "sameVisualSubjectAs": 149,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 391,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Shirt/attendee photograph, no exterior geometry.",
+      "sameVisualSubjectAs": 150,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 392,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Shirt/attendee photograph, no exterior geometry.",
+      "sameVisualSubjectAs": 150,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 393,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Distant Quad-facing brick wings and central glazed center; useful large massing only.",
+      "sameVisualSubjectAs": 152,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 394,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Distant Quad-facing brick wings and central glazed center; useful large massing only.",
+      "sameVisualSubjectAs": 152,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 395,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "People at event obscure architecture.",
+      "sameVisualSubjectAs": 154,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 396,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "People at event obscure architecture.",
+      "sameVisualSubjectAs": 154,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 397,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "People dominate; partial brick gable/gray entrance background has uncertain identity, excluded from geometry authority.",
+      "sameVisualSubjectAs": 156,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 398,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "People dominate; partial brick gable/gray entrance background has uncertain identity, excluded from geometry authority.",
+      "sameVisualSubjectAs": 156,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 399,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 400,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 403,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 404,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 405,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 406,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 407,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 408,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 409,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 410,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 411,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 412,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 419,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 420,
+      "status": "interior",
+      "buildings": [
+        "Boynton Hall"
+      ],
+      "observations": "Clock gear mechanism, not an exterior.",
+      "sameVisualSubjectAs": 61,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 421,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 422,
+      "status": "exterior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Crenellated stone turret, Tudor timber wing, stone surrounds, tall chimneys.",
+      "sameVisualSubjectAs": 62,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 423,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 424,
+      "status": "historic",
+      "buildings": [
+        "Boynton Hall",
+        "Washburn Shops"
+      ],
+      "observations": "Black-and-white historic campus panorama; not current additions/landscape.",
+      "sameVisualSubjectAs": 164,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 425,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 426,
+      "status": "unclear",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Out-of-focus distant Quad building; unusable for precise facade/roof calibration.",
+      "sameVisualSubjectAs": 166,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 427,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 428,
+      "status": "detail",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Campus Center sign behind flowers; signage/landscape context, not massing.",
+      "sameVisualSubjectAs": 168,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 444,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Laboratory activity with people; no building elevation.",
+      "sameVisualSubjectAs": 118,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 445,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Laboratory activity with people; no building elevation.",
+      "sameVisualSubjectAs": 118,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 446,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait, no architecture.",
+      "sameVisualSubjectAs": 119,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 447,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait, no architecture.",
+      "sameVisualSubjectAs": 119,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 448,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Glazed corner with horizontal shading fins and brick/light panels; checked against Rec photo, not Unity.",
+      "sameVisualSubjectAs": 121,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 449,
+      "status": "exterior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Glazed corner with horizontal shading fins and brick/light panels; checked against Rec photo, not Unity.",
+      "sameVisualSubjectAs": 121,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 452,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Battery-research laboratory close-up, not an exterior.",
+      "sameVisualSubjectAs": 127,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 453,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Battery-research laboratory close-up, not an exterior.",
+      "sameVisualSubjectAs": 127,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 454,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock cybersecurity padlock illustration.",
+      "sameVisualSubjectAs": 128,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 455,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock cybersecurity padlock illustration.",
+      "sameVisualSubjectAs": 128,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 456,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage with WPI logo.",
+      "sameVisualSubjectAs": 129,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 457,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Portrait collage with WPI logo.",
+      "sameVisualSubjectAs": 129,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 458,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Materials/mineral science diagram, no architecture.",
+      "sameVisualSubjectAs": 130,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    },
+    {
+      "imageId": 459,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Materials/mineral science diagram, no architecture.",
+      "sameVisualSubjectAs": 130,
+      "evidence": "Actually viewed in numbered general contact sheets 01\u201316; relevant exteriors forwarded for original-size landmark review."
+    }
+  ]
+}

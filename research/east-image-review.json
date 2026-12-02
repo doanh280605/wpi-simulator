@@ -1,0 +1,763 @@
+{
+  "group": "east",
+  "reviewMethod": "All nine contact sheets viewed at full returned resolution; relevant architecture originals additionally inspected. Classification is based on actual pixels, not URL association.",
+  "images": [
+    {
+      "imageId": 31,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Generic enclosed meeting pod with two people, Gensler unrelated-project thumbnail; no WPI exterior evidence."
+    },
+    {
+      "imageId": 32,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Multilevel workplace/study interior with blue room partition; unrelated Gensler recommendation, not Unity exterior."
+    },
+    {
+      "imageId": 33,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Upper-campus glass pavilion, horizontal louvers, projecting thin slatted canopy and slim posts; Boynton behind. Same architectural view in differently sized files."
+    },
+    {
+      "imageId": 34,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Elevated two-level glazed bridge across the slope, dense horizontal louvers and warm soffit; grass and concrete retaining wall underneath."
+    },
+    {
+      "imageId": 35,
+      "status": "interior",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Robotics teaching lab; exposed white structure and large windows. Useful for simple visible slab/column proportions, not an exterior survey."
+    },
+    {
+      "imageId": 36,
+      "status": "interior",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Academic-services lounge with timber ceiling, white columns and full-height glazing; interiors remain illustrative."
+    },
+    {
+      "imageId": 37,
+      "status": "interior",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Small booth seating, red chairs and timber finishes; no exterior measurements."
+    },
+    {
+      "imageId": 38,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Upper-campus glass pavilion, horizontal louvers, projecting thin slatted canopy and slim posts; Boynton behind. Same architectural view in differently sized files."
+    },
+    {
+      "imageId": 39,
+      "status": "interior",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Computer workspace with glazed outside wall toward hillside/retaining wall; contextual grade and frame evidence only."
+    },
+    {
+      "imageId": 40,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Five small diagrammatic campus-space axonometrics for another Gensler project; not a WPI building image."
+    },
+    {
+      "imageId": 50,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Esports event/auditorium with stepped seating and screens, unrelated project recommendation."
+    },
+    {
+      "imageId": 51,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Street elevation: gray masonry, stepped lower-left mass, tall central glass spine and irregular vertical slots. Full-size original inspected."
+    },
+    {
+      "imageId": 52,
+      "status": "interior",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Maker lab with printers and large window wall. Confirms clear glazing and pale interior columns, no exterior dimensions."
+    },
+    {
+      "imageId": 55,
+      "status": "current",
+      "buildings": [
+        "Power House"
+      ],
+      "observations": "Low industrial brick hall, tall white-trimmed arched openings, pale base course and chimney behind. Same exterior photographed/transcoded in multiple files."
+    },
+    {
+      "imageId": 56,
+      "status": "current",
+      "buildings": [
+        "Fuller Laboratories"
+      ],
+      "observations": "Three visible brick floors, flat main parapet, square white-framed windows and narrow projecting glass stair tower with pointed cap. Same exterior variants."
+    },
+    {
+      "imageId": 57,
+      "status": "current",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Entrance view with large pale panel above doors and tall deep fins at ends; brick planters and pale canopy soffit. Same view variants; passed to Gordon builder."
+    },
+    {
+      "imageId": 58,
+      "status": "current",
+      "buildings": [
+        "Kaven Hall"
+      ],
+      "observations": "Symmetrical C-plan court with stone pilasters, pedimented central door and arched top-row windows; lower courtyard trees obscure some wall. Same view variants."
+    },
+    {
+      "imageId": 71,
+      "status": "current",
+      "buildings": [
+        "Higgins Laboratories"
+      ],
+      "observations": "Brick block with steep hip roof, projecting brick gable/vent lantern, basement windows and narrow glazed west connection. Roof is not flat; same view variants."
+    },
+    {
+      "imageId": 73,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Low brick wings and pale-stone octagonal bay, tall recessed glazed openings, clerestory and shallow dark cap. Same entry-side view variants."
+    },
+    {
+      "imageId": 79,
+      "status": "historic",
+      "buildings": [
+        "Kaven Hall"
+      ],
+      "observations": "Scaffolded Kaven facade, dated 2021 in source URL. Construction condition only; do not reproduce scaffolding or infer finished roof from it."
+    },
+    {
+      "imageId": 80,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Upper-campus glass-and-louver pavilion beside retaining wall and narrow slope approach. Same completed-project exterior in multiple encodings."
+    },
+    {
+      "imageId": 95,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Close pale masonry octagonal bay with full-height glass, white crossing mullions and dark shallow roof/corner canopies; red umbrellas foreground. Full-size original inspected."
+    },
+    {
+      "imageId": 96,
+      "status": "current",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Students foreground; Tudor half-timbered gables and window rows visible in background. Contextual facade silhouette, not a measurement photo."
+    },
+    {
+      "imageId": 97,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Close-up hands and instrument/optical hardware; no architectural exterior."
+    },
+    {
+      "imageId": 98,
+      "status": "unclear",
+      "buildings": [],
+      "observations": "Commencement/bridge-crossing students with small background stone/paved area; insufficient pixels to establish a usable building elevation."
+    },
+    {
+      "imageId": 99,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Students playing on the Quad, with recognizable octagonal glazed Campus Center bay in background. Context only; same photo variants."
+    },
+    {
+      "imageId": 100,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Graduation portrait/group, no useful building facade visible."
+    },
+    {
+      "imageId": 101,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock woman with laptop in domestic setting, unrelated to campus architecture."
+    },
+    {
+      "imageId": 102,
+      "status": "current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Wide Quad view at sunset; broad glass front, brick/metal side masses and terrace level. Useful gross massing context, not bright-light material colors."
+    },
+    {
+      "imageId": 103,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People working in unidentified classroom with windows and linear ceiling lights; no confidently identified exterior."
+    },
+    {
+      "imageId": 104,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Student lounge/dorm seating scene with colored furniture, no exterior evidence."
+    },
+    {
+      "imageId": 105,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Researcher pointing at monitor/plot; no architectural facade."
+    },
+    {
+      "imageId": 106,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "VR users and robot equipment in laboratory; no usable outside building view."
+    },
+    {
+      "imageId": 107,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Outdoor club/activity tables and students, background too small/obscured for building reconstruction."
+    },
+    {
+      "imageId": 108,
+      "status": "interior",
+      "buildings": [],
+      "observations": "VR/maker teaching room with large windows; building identity not established from pixels, do not label Unity by source-page association alone."
+    },
+    {
+      "imageId": 109,
+      "status": "current",
+      "buildings": [
+        "Campus overview"
+      ],
+      "observations": "Wide aerial panorama of main campus, pond and nearby city; useful overall footprint/landscape context, not individual facade dimensions."
+    },
+    {
+      "imageId": 110,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Group project/classroom interior; subject is teaching activity, no reliable exterior identity or geometry."
+    },
+    {
+      "imageId": 111,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Group project/classroom interior; subject is teaching activity, no reliable exterior identity or geometry."
+    },
+    {
+      "imageId": 112,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Visiting students walking on tree-lined path; obscured/distant facade not usable as architectural reference."
+    },
+    {
+      "imageId": 113,
+      "status": "current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Broad modern glazed sports facade with brick central connector and pale metal roof caps; evidence for glazing/opaque mass separation."
+    },
+    {
+      "imageId": 114,
+      "status": "interior",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Dance/fitness studio with tall glass wall and wood floor. Interior reference only."
+    },
+    {
+      "imageId": 115,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Students/instructor at classroom tables; unidentified room, not a campus facade source."
+    },
+    {
+      "imageId": 116,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Students/instructor at classroom tables; unidentified room, not a campus facade source."
+    },
+    {
+      "imageId": 117,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Sports fans in close foreground; no usable building exterior."
+    },
+    {
+      "imageId": 123,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Architectural concept rendering of white studio room, long worktables and coffered ceiling. Rendered design, not a completed-condition exterior photo."
+    },
+    {
+      "imageId": 124,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Cafe concept rendering with wood screening and lounge chairs; no current outside-building geometry."
+    },
+    {
+      "imageId": 125,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Service-desk concept rendering and deep ceiling grid; no exterior survey evidence."
+    },
+    {
+      "imageId": 131,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Collage of multiple library interior photos (reading/cafe/workshop/lounge). Same collage encodings; not four independent exterior sources."
+    },
+    {
+      "imageId": 133,
+      "status": "historic",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Older carpet installation inside the library with a worker and temporary floor condition; no current exterior."
+    },
+    {
+      "imageId": 134,
+      "status": "current",
+      "buildings": [
+        "Higgins Laboratories"
+      ],
+      "observations": "Close glazed stair/entry bay with pale horizontal metal sign beam reading HIGGINS LABORATORIES, door frames and brick sides. Full-size inspected for facade depth."
+    },
+    {
+      "imageId": 172,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 173,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 190,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 191,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 201,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Two people holding an award inside an office; no useful exterior architecture."
+    },
+    {
+      "imageId": 203,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Three researchers posing in lab; background instrument/room, not a building elevation."
+    },
+    {
+      "imageId": 210,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Visitor looking at archival material/display case; no exterior dimensions or current facade evidence."
+    },
+    {
+      "imageId": 214,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Instructor and student at computer workstation; room identity uncertain, no exterior geometry."
+    },
+    {
+      "imageId": 217,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Math workshop in classroom with pale columns/windows and brick corridor; building identity not verified visually, no facade measurements."
+    },
+    {
+      "imageId": 218,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Individual portrait in glazed corridor; background does not establish a building exterior."
+    },
+    {
+      "imageId": 219,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Headshot in front of neutral background; no architectural evidence."
+    },
+    {
+      "imageId": 220,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Stock chalkboard/math-learning photo; no campus architecture."
+    },
+    {
+      "imageId": 221,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Close robotic mechanism in ceiling cavity; no facade or massing evidence."
+    },
+    {
+      "imageId": 222,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Public conversation/talk with podium or panel and audience; event-room imagery, not a building exterior."
+    },
+    {
+      "imageId": 223,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Public conversation/talk with podium or panel and audience; event-room imagery, not a building exterior."
+    },
+    {
+      "imageId": 224,
+      "status": "interior",
+      "buildings": [],
+      "observations": "People at museum/display-case wall; room identity not verified, no facade evidence."
+    },
+    {
+      "imageId": 225,
+      "status": "historic",
+      "buildings": [],
+      "observations": "Close archival engraving/object in display case; historical object image, not a building survey."
+    },
+    {
+      "imageId": 228,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Person reading in dormitory/bedroom; no useful exterior."
+    },
+    {
+      "imageId": 229,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Two professional headshots combined; no architecture."
+    },
+    {
+      "imageId": 255,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Collage of multiple library interior photos (reading/cafe/workshop/lounge). Same collage encodings; not four independent exterior sources."
+    },
+    {
+      "imageId": 256,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Collage of multiple library interior photos (reading/cafe/workshop/lounge). Same collage encodings; not four independent exterior sources."
+    },
+    {
+      "imageId": 257,
+      "status": "current",
+      "buildings": [
+        "Power House"
+      ],
+      "observations": "Low industrial brick hall, tall white-trimmed arched openings, pale base course and chimney behind. Same exterior photographed/transcoded in multiple files."
+    },
+    {
+      "imageId": 258,
+      "status": "current",
+      "buildings": [
+        "Power House"
+      ],
+      "observations": "Low industrial brick hall, tall white-trimmed arched openings, pale base course and chimney behind. Same exterior photographed/transcoded in multiple files."
+    },
+    {
+      "imageId": 259,
+      "status": "current",
+      "buildings": [
+        "Fuller Laboratories"
+      ],
+      "observations": "Three visible brick floors, flat main parapet, square white-framed windows and narrow projecting glass stair tower with pointed cap. Same exterior variants."
+    },
+    {
+      "imageId": 260,
+      "status": "current",
+      "buildings": [
+        "Fuller Laboratories"
+      ],
+      "observations": "Three visible brick floors, flat main parapet, square white-framed windows and narrow projecting glass stair tower with pointed cap. Same exterior variants."
+    },
+    {
+      "imageId": 262,
+      "status": "current",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Entrance view with large pale panel above doors and tall deep fins at ends; brick planters and pale canopy soffit. Same view variants; passed to Gordon builder."
+    },
+    {
+      "imageId": 263,
+      "status": "current",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Entrance view with large pale panel above doors and tall deep fins at ends; brick planters and pale canopy soffit. Same view variants; passed to Gordon builder."
+    },
+    {
+      "imageId": 264,
+      "status": "current",
+      "buildings": [
+        "Kaven Hall"
+      ],
+      "observations": "Symmetrical C-plan court with stone pilasters, pedimented central door and arched top-row windows; lower courtyard trees obscure some wall. Same view variants."
+    },
+    {
+      "imageId": 265,
+      "status": "current",
+      "buildings": [
+        "Kaven Hall"
+      ],
+      "observations": "Symmetrical C-plan court with stone pilasters, pedimented central door and arched top-row windows; lower courtyard trees obscure some wall. Same view variants."
+    },
+    {
+      "imageId": 292,
+      "status": "current",
+      "buildings": [
+        "Higgins Laboratories"
+      ],
+      "observations": "Brick block with steep hip roof, projecting brick gable/vent lantern, basement windows and narrow glazed west connection. Roof is not flat; same view variants."
+    },
+    {
+      "imageId": 293,
+      "status": "current",
+      "buildings": [
+        "Higgins Laboratories"
+      ],
+      "observations": "Brick block with steep hip roof, projecting brick gable/vent lantern, basement windows and narrow glazed west connection. Roof is not flat; same view variants."
+    },
+    {
+      "imageId": 296,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Low brick wings and pale-stone octagonal bay, tall recessed glazed openings, clerestory and shallow dark cap. Same entry-side view variants."
+    },
+    {
+      "imageId": 297,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Low brick wings and pale-stone octagonal bay, tall recessed glazed openings, clerestory and shallow dark cap. Same entry-side view variants."
+    },
+    {
+      "imageId": 308,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Upper-campus glass-and-louver pavilion beside retaining wall and narrow slope approach. Same completed-project exterior in multiple encodings."
+    },
+    {
+      "imageId": 309,
+      "status": "current",
+      "buildings": [
+        "Unity Hall"
+      ],
+      "observations": "Upper-campus glass-and-louver pavilion beside retaining wall and narrow slope approach. Same completed-project exterior in multiple encodings."
+    },
+    {
+      "imageId": 330,
+      "status": "current",
+      "buildings": [
+        "45 Institute House"
+      ],
+      "observations": "Wooden porch railing and entrance sign reading WPI 45 INSTITUTE HOUSE; current nearby-campus porch detail, outside priority landmarks. Same close view variants."
+    },
+    {
+      "imageId": 331,
+      "status": "current",
+      "buildings": [
+        "45 Institute House"
+      ],
+      "observations": "Wooden porch railing and entrance sign reading WPI 45 INSTITUTE HOUSE; current nearby-campus porch detail, outside priority landmarks. Same close view variants."
+    },
+    {
+      "imageId": 371,
+      "status": "current",
+      "buildings": [
+        "45 Institute House"
+      ],
+      "observations": "Wooden porch railing and entrance sign reading WPI 45 INSTITUTE HOUSE; current nearby-campus porch detail, outside priority landmarks. Same close view variants."
+    },
+    {
+      "imageId": 372,
+      "status": "current",
+      "buildings": [
+        "45 Institute House"
+      ],
+      "observations": "Wooden porch railing and entrance sign reading WPI 45 INSTITUTE HOUSE; current nearby-campus porch detail, outside priority landmarks. Same close view variants."
+    },
+    {
+      "imageId": 415,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 416,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 431,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 432,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Repeated reading-room renovation concept rendering, white ceiling grid and desks. File encodings/crops vary; not independent completed-condition photographs."
+    },
+    {
+      "imageId": 460,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Collage of multiple library interior photos (reading/cafe/workshop/lounge). Same collage encodings; not four independent exterior sources."
+    },
+    {
+      "imageId": 461,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "Collage of multiple library interior photos (reading/cafe/workshop/lounge). Same collage encodings; not four independent exterior sources."
+    },
+    {
+      "imageId": 462,
+      "status": "interior",
+      "buildings": [
+        "George C. Gordon Library"
+      ],
+      "observations": "People standing in library reading/cafe room; daylight windows, ceiling and tables visible, no exterior elevation."
+    },
+    {
+      "imageId": 463,
+      "status": "current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "Upper brick wing with dark vertical spandrels and full-height end glazing. Outside view useful to Studio builder; no Unity evidence."
+    },
+    {
+      "imageId": 464,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Students around maker-space table behind clear glass structure; same activity photo variants, no outside massing measurements."
+    },
+    {
+      "imageId": 465,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Collaborative work group around laptops; outside building identity not established."
+    },
+    {
+      "imageId": 466,
+      "status": "current",
+      "buildings": [
+        "Rubin Campus Center"
+      ],
+      "observations": "Students playing on the Quad, with recognizable octagonal glazed Campus Center bay in background. Context only; same photo variants."
+    },
+    {
+      "imageId": 467,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Students around maker-space table behind clear glass structure; same activity photo variants, no outside massing measurements."
+    },
+    {
+      "imageId": 468,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Student-startup demonstration in modern lab/workspace; no validated exterior identity."
+    },
+    {
+      "imageId": 469,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Chip/instrument microscope close-up; no architecture."
+    },
+    {
+      "imageId": 470,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Innovation/entrepreneurship marketing collage with signage, robot and keyboard; no exterior reconstruction evidence."
+    }
+  ]
+}

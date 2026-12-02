@@ -26,4 +26,7 @@ assert.equal(data.buildings.find(b=>b.id==='977042892').minHeight,10);
 assert.equal(data.buildings.find(b=>b.id==='87658299').height,10);
 const files=await readdir('src',{recursive:true});for(const f of files.filter(f=>f.endsWith('.js'))){const r=spawnSync(process.execPath,['--check','src/'+f],{encoding:'utf8'});assert.equal(r.status,0,r.stderr);}
 for(const f of ['historic.js','east.js','west.js']){const mod=await import('../src/landmarks/'+f);const decorate=Object.entries(mod).find(([k])=>k.startsWith('decorate'))[1];let calls=0;const ctx=new Proxy({},{get:()=> (...args)=>{assert(args.slice(0,6).every(x=>typeof x!=='number'||Number.isFinite(x)));calls++;}});decorate(ctx,data.landmarks.map(l=>({...l,ground:0})));assert(calls>20);}
-console.log('PASS: 21 landmarks, measured roof winding/finite geometry, USGS terrain, stacked Studio/Messenger, walking/camera collision, Worcester clock/DST/solar position, all module syntax.');
+const reviewViews=[];
+for(const file of ['historic','east','west','innovation-studio','unity-hall','gordon-library']){const mod=await import('../src/landmarks/'+file+'.js');for(const [key,value] of Object.entries(mod))if(key.endsWith('Review'))reviewViews.push(...(value.views?[value.views[0]]:Object.values(value)));}
+assert.equal(reviewViews.length,21);for(const view of reviewViews)assert(!data.buildings.some(b=>inside(view.position[0],view.position[2],b.points)),view.name+' camera is inside a building');
+console.log('PASS: 21 landmarks and outside review cameras, measured roof winding/finite geometry, USGS terrain, stacked Studio/Messenger, walking/camera collision, Worcester clock/DST/solar position, all module syntax.');

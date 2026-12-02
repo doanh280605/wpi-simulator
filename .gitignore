@@ -16,6 +16,7 @@ data/*.tgz
 /data/noaa-*.html
 /tools/geolibs/
 /research/photos/
+/research/contact-sheets/
 /research/pages/
 /research/imagery/
 __pycache__/

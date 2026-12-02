@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {build} from 'esbuild';
+import path from 'node:path';
+const source=`
+import * as T from './vendor/three.module.js';
+import {architecture} from './src/architecture.js';
+import {makeTerrainHeight} from './src/terrain.js';
+import * as historic from './src/landmarks/historic.js';
+import * as east from './src/landmarks/east.js';
+import * as west from './src/landmarks/west.js';
+import {buildInnovationStudio} from './src/landmarks/innovation-studio.js';
+import {buildUnityHall} from './src/landmarks/unity-hall.js';
+import {buildGordonLibrary} from './src/landmarks/gordon-library.js';
+import {landmarkMaterials} from './src/landmarks/realism-kit.js';
+export {T,architecture,makeTerrainHeight,historic,east,west,buildInnovationStudio,buildUnityHall,buildGordonLibrary,landmarkMaterials};`;
+const result=await build({stdin:{contents:source,resolveDir:process.cwd()},bundle:true,platform:'node',format:'esm',write:false,alias:{three:path.resolve('vendor/three.module.js')}});
+const m=await import('data:text/javascript;base64,'+Buffer.from(result.outputFiles[0].text).toString('base64'));
+const data=JSON.parse(await readFile('data/world.json','utf8')),terrain=JSON.parse(await readFile('data/terrain.json','utf8'));
+const height=m.makeTerrainHeight(terrain,data.buildings);
+for(const mod of [m.historic,m.east,m.west])Object.entries(mod).find(([key])=>key.startsWith('prepare'))[1](data.buildings);
+const scene=new m.T.Scene(),ctx=m.architecture(scene),custom={'87658299':m.buildInnovationStudio,'988097287':m.buildUnityHall,'87658319':m.buildGordonLibrary};
+const styles={...m.historic.historicStyles,...m.east.eastStyles,...m.west.westStyles},replaced=new Set([...Object.keys(custom),'977042892']);
+for(const b of data.buildings){if(custom[b.id])custom[b.id](ctx,b,data);else if(!replaced.has(b.id)){if(m.east.buildEastCustom(ctx,b,data)||m.west.buildWestCustom(ctx,b,data))replaced.add(b.id);else ctx.building(b,styles[b.id]||{});}}
+const landmarks=data.landmarks.map(l=>({...l,...data.buildings.find(b=>b.id===l.id)}));
+m.historic.decorateHistoric(ctx,landmarks.filter(l=>!replaced.has(l.id)));m.east.decorateEast(ctx,landmarks.filter(l=>!replaced.has(l.id)));m.west.decorateWest(ctx,landmarks);ctx.finish();
+let triangles=0;scene.traverse(mesh=>{if(!mesh.isMesh)return;for(const [name,attribute] of Object.entries(mesh.geometry.attributes))assert(attribute.array.every(Number.isFinite),mesh.name+' '+name+' contains invalid coordinates');triangles+=(mesh.geometry.index?.count||mesh.geometry.attributes.position.count)/3;});assert(triangles>100000);
+const testScene=new m.T.Scene(),test=m.architecture(testScene);
+test.building({id:'aperture-test',landmark:true,points:[[0,0],[10,0],[10,10],[0,10]],ground:0,height:6,roofHeight:0,openings:[{x:5,z:0,bottom:1,top:4,width:2}]},{roofKind:'flat',noWindows:true});test.finish();testScene.updateMatrixWorld(true);
+const ray=new m.T.Raycaster(new m.T.Vector3(5,2.5,-3),new m.T.Vector3(0,0,1),0,4);
+const hits=ray.intersectObjects(testScene.children,true);assert(hits.some(h=>h.object.material===m.landmarkMaterials.glass),'Recessed pane must remain visible through its wall opening');assert(!hits.some(h=>h.object.material===m.landmarkMaterials.masonry),'Aperture must remove the opaque front wall');
+assert.equal(data.treeProfiles.length,251);for(const t of data.treeProfiles)assert(t.height>0&&t.radius>0&&[t.x,t.z,t.height,t.radius].every(Number.isFinite));
+const audit=JSON.parse(await readFile('research/full-image-audit.json','utf8'));assert.equal(audit.downloadedFiles,500);assert.equal(audit.images.length,470);assert.equal(new Set(audit.images.map(i=>i.imageId)).size,470);assert(audit.images.every(i=>i.visualReview?.observations&&i.reviewStatus));
+console.log('PASS: complete architecture finite ('+triangles+' triangles), actual recessed opening raycast, 251 survey-sized mapped trees, 500-file/470-image visual review coverage.');

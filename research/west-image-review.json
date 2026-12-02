@@ -1,0 +1,671 @@
+{
+  "group": "west",
+  "reviewedImages": 77,
+  "contactSheetsViewed": [
+    "research/contact-sheets/west-01.jpg",
+    "research/contact-sheets/west-02.jpg",
+    "research/contact-sheets/west-03.jpg",
+    "research/contact-sheets/west-04.jpg",
+    "research/contact-sheets/west-05.jpg",
+    "research/contact-sheets/west-06.jpg",
+    "research/contact-sheets/west-07.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 1,
+      "status": "historic",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Black-and-white side tower/arched entry; limestone surround, narrow vertical windows, crenellated tower.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 2,
+      "status": "historic",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Black-and-white frontal view confirms one broad brick gable, inset Gothic portal and low left tower.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 9,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Empty basketball court, red bleachers, white roof trusses; no exterior geometry evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 10,
+      "status": "historic",
+      "buildings": [
+        "Alumni Stadium",
+        "Sports & Recreation Center"
+      ],
+      "observations": "2022 aerial, green field/red oval track and broad recreation roof; use 2026 aerial for current turf and markings.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 11,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Wrestling event in gym with balcony and red court surroundings.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 12,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Panoramic indoor basketball event/bleachers, not exterior massing.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 13,
+      "status": "use/current",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Full frontal current photograph: shallow white gable canopy, central tall glazing, twin brick/louver towers, glass entrance under white beam.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 14,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Indoor court and white balcony; no exterior evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 15,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Basketball court/event photo; roof trusses and seating only.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 16,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Empty finished basketball floor with red bleachers and white structural balcony.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 17,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Tight swimming action crop; no reliable building silhouette or facade evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 18,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Cross-country athletes outdoors; no campus architecture visible.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 19,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Basketball action with white-railed upper gallery; source-page presence does not prove exact venue.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 20,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Wrestler/official portrait crop; no useful exterior geometry.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 21,
+      "status": "interior",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Basketball action and bleachers/upper windows; exterior massing is not visible.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 22,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Basketball athlete crop with dark gym background; no exterior information.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 23,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Basketball action at court level; no exterior information.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 24,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "Gensler west/stair-corner exterior: three-storey brick residence above two glazed floors, full-height corner stair glazing, thin dark roof edge.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 25,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "Gensler southeast exterior matching user image: glass plinth has two full curtain planes, frit above clear ground band, upper north wing cantilevers beyond glass.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 26,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Maker laboratory: white structural columns, exposed ceiling, tall perimeter glazing; only exterior-visible silhouettes used.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 27,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Study space behind curtain wall, exposed ceiling, wood slat partition and thin perimeter mullions.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 28,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "Night exterior thumbnail confirms full-height glass stair corner and flat charcoal roof fascia.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 29,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Gensler marketing/report cover; not a WPI building photograph.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 30,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "San Jacinto College project thumbnail; unrelated campus.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 41,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Architect portrait; no campus geometry evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 42,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Unidentified confidential-project lobby thumbnail; not identified as WPI.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 43,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Grand stair/atrium and exposed steel/wood partitions; front pavilion includes double-height open volume.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 44,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Teaching lab interior: red teaching-room partition and exposed ceiling; not facade/massing evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 45,
+      "status": "interior",
+      "buildings": [
+        "Innovation Studio"
+      ],
+      "observations": "Maker workshop interior with wood-slat room divider, structural columns and visible roof beams.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 46,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "End-on exterior: fine frit stripes, thin black panel grid, clear ground strip, residence cantilever above side passage.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 47,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "The Garage project thumbnail; unrelated interior.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 48,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "Resized version of Gensler west/stair-corner photograph; same massing evidence as image24.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 49,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Experience Index promotional cover/person; not WPI architecture.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 53,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "UC Davis housing project thumbnail; wrong campus.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 59,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 63,
+      "status": "use/current",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Color frontal photograph: broad stepped brick gable, limestone Gothic recessed entry, paired timber doors, left crenellated tower.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 65,
+      "status": "use/current",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Symmetrical twin-gable brick front, low glazed central link/portico, broad staircase and limestone base.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 67,
+      "status": "use/current",
+      "buildings": [
+        "Innovation Studio",
+        "Messenger Hall"
+      ],
+      "observations": "WPI west corner view: corner stair glazing and projecting residence over lower glass two-storey volume.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 69,
+      "status": "use/current",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Oblique frontal photograph: broad shallow white gable and tall side brick louver shafts.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 70,
+      "status": "use/current",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Courtyard exterior: stone octagonal/castellated central entry tower, Tudor timber-and-plaster wing, steep slate gables, tall grouped chimney shafts.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 75,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Frontal quad view clarifies broad southern glazed wing, lower middle connector, taller narrow entrance/stair pavilion.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 158,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 159,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 176,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 177,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 195,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Robotics event/participants; cropped event setting gives no exterior massing.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 196,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Faculty award group portrait; no architecture evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 197,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Indoor podium/event before carved wall; cannot identify exterior from this image.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 198,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Jazz professor in book-lined office; no exterior evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 199,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Alternate crop of jazz professor in office; no exterior evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 200,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Robotics competition through field enclosure; exterior not visible.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 204,
+      "status": "interior",
+      "buildings": [],
+      "observations": "Math-event seating in large room; no reliable exterior geometry evidence.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 207,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Robotics field/event crop; no useful facade geometry.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 208,
+      "status": "interior",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Carved timber heraldic panels/shields; interior finish only.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 209,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Tight swimming action crop; no exterior geometry.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 211,
+      "status": "use/current",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Close stone entry turret and Tudor wing: crenellated octagonal parapet, diamond leaded windows, steep small gabled porch.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 212,
+      "status": "interior",
+      "buildings": [],
+      "observations": "ROTC indoor ceremony/podium; no exterior information and venue not inferred from page.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 215,
+      "status": "interior",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Piano/person in music room; exterior geometry not visible.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 227,
+      "status": "irrelevant",
+      "buildings": [],
+      "observations": "Agreement-signing group portrait before branded backdrop; no architecture.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 278,
+      "status": "use/current",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Color frontal photograph: broad stepped brick gable, limestone Gothic recessed entry, paired timber doors, left crenellated tower. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 279,
+      "status": "use/current",
+      "buildings": [
+        "Alden Memorial"
+      ],
+      "observations": "Color frontal photograph: broad stepped brick gable, limestone Gothic recessed entry, paired timber doors, left crenellated tower. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 282,
+      "status": "use/current",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Symmetrical twin-gable brick front, low glazed central link/portico, broad staircase and limestone base. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 283,
+      "status": "use/current",
+      "buildings": [
+        "Bartlett Center"
+      ],
+      "observations": "Symmetrical twin-gable brick front, low glazed central link/portico, broad staircase and limestone base. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 288,
+      "status": "use/current",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Oblique frontal photograph: broad shallow white gable and tall side brick louver shafts. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 289,
+      "status": "use/current",
+      "buildings": [
+        "Harrington Auditorium"
+      ],
+      "observations": "Oblique frontal photograph: broad shallow white gable and tall side brick louver shafts. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 290,
+      "status": "use/current",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Courtyard exterior: stone octagonal/castellated central entry tower, Tudor timber-and-plaster wing, steep slate gables, tall grouped chimney shafts. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 291,
+      "status": "use/current",
+      "buildings": [
+        "Higgins House"
+      ],
+      "observations": "Courtyard exterior: stone octagonal/castellated central entry tower, Tudor timber-and-plaster wing, steep slate gables, tall grouped chimney shafts. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 300,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Frontal quad view clarifies broad southern glazed wing, lower middle connector, taller narrow entrance/stair pavilion. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 301,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Frontal quad view clarifies broad southern glazed wing, lower middle connector, taller narrow entrance/stair pavilion. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 332,
+      "status": "use/current",
+      "buildings": [
+        "Alumni Stadium",
+        "Sports & Recreation Center"
+      ],
+      "observations": "2026 aerial: fresh green synthetic turf, white football and yellow soccer lines, goat midfield mark, red track, recreation field-facing windows and broad white roof.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 333,
+      "status": "use/current",
+      "buildings": [
+        "Alumni Stadium",
+        "Sports & Recreation Center"
+      ],
+      "observations": "2026 aerial: fresh green synthetic turf, white football and yellow soccer lines, goat midfield mark, red track, recreation field-facing windows and broad white roof. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 373,
+      "status": "use/current",
+      "buildings": [
+        "Alumni Stadium",
+        "Sports & Recreation Center"
+      ],
+      "observations": "2026 aerial: fresh green synthetic turf, white football and yellow soccer lines, goat midfield mark, red track, recreation field-facing windows and broad white roof. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 374,
+      "status": "use/current",
+      "buildings": [
+        "Alumni Stadium",
+        "Sports & Recreation Center"
+      ],
+      "observations": "2026 aerial: fresh green synthetic turf, white football and yellow soccer lines, goat midfield mark, red track, recreation field-facing windows and broad white roof. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 401,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 402,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 417,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    },
+    {
+      "imageId": 418,
+      "status": "use/current",
+      "buildings": [
+        "Sports & Recreation Center"
+      ],
+      "observations": "Large quad-facing photograph: two glazed pavilions with wide flat canopies and lower middle brick/window connector. Resized/re-encoded copy of the same source composition.",
+      "reviewMethod": "Viewed contact sheet; building-bearing originals additionally inspected where listed in studio-visual-review.md"
+    }
+  ]
+}

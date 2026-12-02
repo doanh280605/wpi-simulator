@@ -1,0 +1,2416 @@
+{
+  "group": "east",
+  "uniqueImages": 104,
+  "files": 108,
+  "sheets": [
+    "research/contact-sheets/east-01.jpg",
+    "research/contact-sheets/east-02.jpg",
+    "research/contact-sheets/east-03.jpg",
+    "research/contact-sheets/east-04.jpg",
+    "research/contact-sheets/east-05.jpg",
+    "research/contact-sheets/east-06.jpg",
+    "research/contact-sheets/east-07.jpg",
+    "research/contact-sheets/east-08.jpg",
+    "research/contact-sheets/east-09.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 31,
+      "sha256": "3675099c56be12a8288592d5b87c980b060b632fb3a2c9a25872408527600201",
+      "file": "research/photos/0b0be8d58c39a81e.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/73685/250x250/NewCampusSpaces-Garage-HERO-508px_1606330541_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 32,
+      "sha256": "f3c545e42157d78b8cec9ef1207633e0359dca8266dadc0a579f0ad0e01d4db0",
+      "file": "research/photos/daa58cc4a0f921dc.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/73873/250x250/FacultyWorkplace_ChristineLynn_508px_1617047164_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 33,
+      "sha256": "721be9248120ba6198cc4a78c997ceb504eeccbf13bdc70fecfab3eecf0f7860",
+      "file": "research/photos/76eca2c063e21df4.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80252/01_WPIUnityHall_2000px_1674489176.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 34,
+      "sha256": "27963af311d564d974f8cd376fce8a216f1d424862a7ddde7b08a307d114cc99",
+      "file": "research/photos/979493de9aecf380.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80253/02_WPIUnityHall_2000px_1674489232.jpg"
+      ],
+      "contexts": [
+        "WPI campus",
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 35,
+      "sha256": "4af6cb267d226572ddfc123074939fa74410783b5ca01da2e871b96c350ec20f",
+      "file": "research/photos/a83ba17b975d3c5f.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80256/05_WPIUnityHall_2000px_1674489383.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 36,
+      "sha256": "11fe0a5b732f6dee18d2579cf33900087c1c393938e47362bcde84f99e44c45c",
+      "file": "research/photos/1cebdd454a720ef6.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80257/06_WPIUnityHall_2000px_1674489429.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 37,
+      "sha256": "5086c2da0d804d877afb1d793c6fc3e2c5350b446f892907ab96db2bd95764be",
+      "file": "research/photos/e4841eaafd9836cc.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80258/07_WPIUnityHall_2000px_1674489475.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 38,
+      "sha256": "b7aadc1e6a3d739133b4ce0a5d092e6eb7853212596240d840cb4b046ecf2882",
+      "file": "research/photos/8c2b88d5771a2061.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80259/01_WPIUnityHall_1024x576_1674490104.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 39,
+      "sha256": "fe9db41d990d44f6eb29cf9ec6ea3c8d7783299fd3a0c55f56146d5a04f4336b",
+      "file": "research/photos/595404043024d2ee.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/80280/08_WPIUnityHall_2000px_1674575248.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 40,
+      "sha256": "36e7383c3b2dba4d2010a3900ac970425272fd688be12e0d1459713f38a5c454",
+      "file": "research/photos/0c0976b047e05ad7.jpg",
+      "urls": [
+        "https://static1.gensler.com/uploads/image/86777/250x250/project-columbia-college-chicago-master-plan-508x508_1689626692.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 50,
+      "sha256": "9cdf5a15e671696f67c3e14aa82b88948aa400e65277060d45502afd6bcbe288",
+      "file": "research/photos/8088733945e7adc6.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/73749/250x250/CampusEsports-HERO-508px_1610492389_508x508.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 51,
+      "sha256": "51b38eee9a59c9e85dd90be9fd6cdbf744e23f817717f4d75eed8cb171ca4b25",
+      "file": "research/photos/32313818985e2faa.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/80254/03_WPIUnityHall_2000px_1674489290.jpg"
+      ],
+      "contexts": [
+        "WPI campus",
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 52,
+      "sha256": "6c5092c939073edb21b61950b75b57a9a49bdd199f6f3f6ec0bfea4a0dc2673b",
+      "file": "research/photos/d556e2c33057c462.jpg",
+      "urls": [
+        "https://static2.gensler.com/uploads/image/80255/04_WPIUnityHall_2000px_1674489334.jpg"
+      ],
+      "contexts": [
+        "https://www.gensler.com/projects/wpi-unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 55,
+      "sha256": "19ffd90c2a6f6c632913c295713d8f4effcae9b4ef45e2ccb94ce81b3a32ec27",
+      "file": "research/photos/361ba76571a7eec4.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2016/04/29/power-plant.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/power-house"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 56,
+      "sha256": "f588fa4cb61234613f20d1563b83c88bdccb893a815f57a991a06a09013eb57a",
+      "file": "research/photos/99075844b86015ba.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2016/07/28/Fuller%20Labs-locations-500x300.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 57,
+      "sha256": "5500bc2df951f76d1efadec92387d201ba61db4bfd894e05c397ddc851a0bbf5",
+      "file": "research/photos/c7d17c608c748d0c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2016/07/28/Gordon%20Library-locations-500x300.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 58,
+      "sha256": "9792ffdbf621ecd4bb97b9c90be97f1cc808cd6776bc50f3da1205c095ff6e19",
+      "file": "research/photos/8d78b52549058cf8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2016/07/28/Kaven%20Hall-locations-500x300.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/kaven-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 71,
+      "sha256": "11812776fdfa25452975b29e6e982a36d87b120a5e240610e70c4b5667f49897",
+      "file": "research/photos/b65af3ba826fa4f2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Higgins%20Labs.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 73,
+      "sha256": "17c89b09c97c87a1df4b6c0a693860f332463881e70af20fed23abfe10f52c9f",
+      "file": "research/photos/d6cb3b646896f3c3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Rubin%20Campus%20Center.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 79,
+      "sha256": "dbba80793ff14ad42a3ffa58ab2b62b393f02fd4ad48c51ba42ec539811e0a0c",
+      "file": "research/photos/dd4369c29c91c240.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2021/08/12/Kaven%20Hall%201.jpg"
+      ],
+      "contexts": [
+        "WPI campus"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 80,
+      "sha256": "161061e926b6a53581d70bc09b0933b0e247ddd5b5d6c035ae2eea41fb7a0676",
+      "file": "research/photos/53e8e1f82052d164.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2021/12/21/new%20academic%20building.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 95,
+      "sha256": "4e0f1cc10fc7d6ecc61ee3cf1664d21c1f9d2cee53358e606cd25b284b39a221",
+      "file": "research/photos/8b4e35b95716bde5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-09/Rubin-Campus-Center.jpg"
+      ],
+      "contexts": [
+        "WPI campus"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 96,
+      "sha256": "bbc23aa6a4710350c1c9f9eec10fbd7f54d310c97e0ca76a437bcdb682c1a43c",
+      "file": "research/photos/9cde90b180a41f79.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/20191276-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 97,
+      "sha256": "03384754a1b8be5ac6df22398c68eceac363d306ef1940504d83544a332f5bd4",
+      "file": "research/photos/466e2da29ee9a116.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/areas_of_research-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 98,
+      "sha256": "593b09052e19da5c74f1e2eb6b346da24d3c817f49c12a327243dbf470a30ed1",
+      "file": "research/photos/5d545e8812525e83.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/bridgecrossing-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 99,
+      "sha256": "dff8d1da2996b9ea70ef52e4ecfab4ea470d1026766209eb96b181ded2df61aa",
+      "file": "research/photos/a96a26dc5a01f659.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/campus_ra_quad-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 100,
+      "sha256": "c9be60a3e2aa3db34b5045b045497b06489894935a096cee78184c56898de81e",
+      "file": "research/photos/a2c170d2bf76ab6c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/dsc-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 101,
+      "sha256": "f4c173354b93b3fb2bc87d0e6dfeb81d5346e0c77a2d8c97e8d423cf775365df",
+      "file": "research/photos/aba91692d7cc1b04.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/gettyimages-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 102,
+      "sha256": "afa0bec8ea255a20f92652ad277505126d2594da4f010819325df584fabca6a0",
+      "file": "research/photos/c66be8b8e639a56c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/gradadmissions-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 103,
+      "sha256": "dafad939de3ce57f83110cfb577ebc8e884133d15c56b0a0d88664cc73e61c67",
+      "file": "research/photos/22e9f19283a5d14e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/graduate-studies-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 104,
+      "sha256": "8a2c856dfe04f14de053239bd289aa584cd640c3d62b4e68973d822b3f7d8243",
+      "file": "research/photos/66940dcb510c60e3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/housing-dining-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 105,
+      "sha256": "920f7f3ca9a236f8dba5b548881e821850edbd9ce2e2aa882da9c7d86918adbd",
+      "file": "research/photos/a1133b67caec054a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/institutes_centers_research-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 106,
+      "sha256": "a4731ac0743b5abfbf059739c0e6034f5f04d97996d4484fc3d0cf7f34109f0b",
+      "file": "research/photos/b7d135dd391a4c1d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/lifelong-project-impact-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 107,
+      "sha256": "75ae97e78b090f70b3fd5cc5768d618b7671e3d32bac09bb63ea097aabbd8be5",
+      "file": "research/photos/1ec27f17fb54901e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/mjb_0033-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 108,
+      "sha256": "e7f2e39252d21476447718da5b49ee8c013ce7215210cfcdc260514ea5054556",
+      "file": "research/photos/d9ca38aa654250d3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/mjb_5344-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 109,
+      "sha256": "a977ea3f3d1bc6856f413408480ca9a3cb69826f3ba7f840f963a665a5a30afc",
+      "file": "research/photos/89ec81873251edc7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/panoramiccampus-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 110,
+      "sha256": "2552e1303423ecd20837f0a0499e2df5d439cab3527b3bb180d6512c0f4e54aa",
+      "file": "research/photos/322a6c4a528526b6.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/pbl-peerpage-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 111,
+      "sha256": "3472fb2852489d38be6de8e94a663447174b8eb41eba9c1df17d6a0b0960bb5f",
+      "file": "research/photos/4c143f2f56be9048.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/pbl-studentpage.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 112,
+      "sha256": "52e9a812f88e4fb371d353219aae5360e289657a2e42e97b0b23e8eeef374033",
+      "file": "research/photos/a14783cea70c45de.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/precollegiateoutreach-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 113,
+      "sha256": "362129d3d379c5688b3133955a4f95a3b637c54d10265dc4d4c6f5c86f2c4d1e",
+      "file": "research/photos/b39dce8432c42a99.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/sportsandrec-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 114,
+      "sha256": "67e8c5606411632afdd1710b8743a94178e7493aae9aec4ad2e448ceed8cd870",
+      "file": "research/photos/1085577bfa479ca6.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/sportsrec-landing-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 115,
+      "sha256": "d95fed6a9adfaad2b4929acad3a582d5c304ed038aea1e9bb4f68cd13fccc8b4",
+      "file": "research/photos/d3104c16287817f9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/stemeducationcenter-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 116,
+      "sha256": "4e4acc2ca28502db108f25fc1f0ef8748e2cf6033956c5757cf0802e19764209",
+      "file": "research/photos/1bfc09f007885ddf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/undergrad-studies-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 117,
+      "sha256": "cbccb1683f948ec5d6cc5fef0cad486fba87071186eb7665df7d8fc515080d6a",
+      "file": "research/photos/bbbb9b893e4c1aa0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-10/undergrad-why-wpi-315x175.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 123,
+      "sha256": "35c5197c74162997f17ad390926e5e38fe6d77cbf998d819fd2a2284d8d949d3",
+      "file": "research/photos/7e5f90b961668977.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-04/art-studio-rendering_0.png"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 124,
+      "sha256": "df9d6901cc73db90873e0ff1041c9e2fc744ab96519643ff5e36935324468581",
+      "file": "research/photos/10e95610cc0bb236.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-04/cafe-rendering.png"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 125,
+      "sha256": "1f0113f03e29e82ea00b069a7ffaece21a6e0043f86d87e326eb697f6ad3eaac",
+      "file": "research/photos/a4b2012b5adcf335.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-04/service-desk.png"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 131,
+      "sha256": "bb573fb7226a567146fb2d07288b2121573caa8c6952f03d0e2594c0b19f93df",
+      "file": "research/photos/64cbfe21e1089575.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-11/Hero-Image%2C-Gordon-Library-Human-Made-via-Photoshop%2C-Nov-2026.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 133,
+      "sha256": "ca4c992e4ad02cb4d966982917004ef72809c7d807fe81bc9451d862d13cfca2",
+      "file": "research/photos/60ece22ea52a33a5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/inline-image/News/Daily-Herd/Gordon-carpet-install-1-300x225.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 134,
+      "sha256": "270b5c85b99434e324ad61be8df58a33312534dffb9985ac42f2e5e96ffa4835",
+      "file": "research/photos/de0afe12de45756c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/inline-image/News/Daily-Herd/Higgins_laboratories.jpg"
+      ],
+      "contexts": [
+        "WPI campus"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 172,
+      "sha256": "fb7090286ac75ca4a9b247d769fd07991e9b7dbdc2ad5565f4327f6d424ea81c",
+      "file": "research/photos/9abc3564ab76faea.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2026-04/renovation_reading-room.png?itok=5DStawvQ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 173,
+      "sha256": "5cde2f346df8a5ac129874765ebfe4f2b6d4ac4d080bc86b4d9860992277aecb",
+      "file": "research/photos/61cefc5c5728cb71.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2026-04/renovation_reading-room.webp?itok=5DStawvQ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 190,
+      "sha256": "5d3b895db87aaa7f1578ffef5a4ca33ae4f57c2779c956f3dc68380066601c38",
+      "file": "research/photos/70ba75c581857301.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2026-04/renovation_reading-room.png?itok=nH07kx4r"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 191,
+      "sha256": "1329b6a24e2c468488bdd0bd68447a991fdf5704f54a86446cc96a699a7879a1",
+      "file": "research/photos/8f769f3af3a97b2c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2026-04/renovation_reading-room.webp?itok=nH07kx4r"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 201,
+      "sha256": "3a313c49365983d6eefadf966e8cc4efef38610f3334a58e3313e5a4fd4008ad",
+      "file": "research/photos/35a6727d4e2f87de.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/07/20/Steve%20Ferdon2.jpg?itok=jmdTfjFj"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 203,
+      "sha256": "97f0383c31a1e7e50c7007ca227d947a66183f50c47e7ddfd1ca2319824c1663",
+      "file": "research/photos/269d0c06a2987233.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/10/03/Solar_Grants_Main.jpg?itok=ghHkpUaq"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/olin-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 210,
+      "sha256": "2cc98496d19dab64694cd592c4856b30866e22239e1b7a89fde7c387194d17c1",
+      "file": "research/photos/0c57324632ad6bec.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2019/05/07/hanlon%20fdr.jpg?itok=aQeuYJg_"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 214,
+      "sha256": "e42a1a353b026e6b34a161eba5fd06840a993cbb272ec52152d70dce0c433c77",
+      "file": "research/photos/5cdbea7a478ef045.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2021/03/29/CS.jpg?itok=NkwS7Sed"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 217,
+      "sha256": "7dd257cb8a0d3cd12098d8176943d9977abe0c06d7ed513a9d0111fdf2b87b0e",
+      "file": "research/photos/1b80336afe178ad9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2022/07/14/MJB_8073%20Girls%20Talk%20Math.JPG?itok=BKlVaUrg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 218,
+      "sha256": "a4c2de5cc49d1a9f36c270291dd8f6df3cba75b81d2b37c71694013744ae063e",
+      "file": "research/photos/e40950e97c72117f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2022/11/16/MJB_3980-2.jpg?itok=zJwKRpUa"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 219,
+      "sha256": "2b1fec8057f29817ad99edf4a82fa8fb19bc9486fb01c4809c7537d7f353b0cf",
+      "file": "research/photos/e44859c9c643fc5d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-01/V.%20Menta%20press-release%20photo%5B16%5D.jpg?itok=8FEDzkjV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 220,
+      "sha256": "13495cd026fbacdc551c8b6835044e792283d7f90f95762ef03276479379507b",
+      "file": "research/photos/0829975491a324b8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-08/GettyImages-496684559%5B48%5D.jpg?itok=a20Y1OKz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 221,
+      "sha256": "ec22620aaa13f7d7d1b1f52261e09b0ee41efb414a8e5a9c668b6029343f7888",
+      "file": "research/photos/f9d79087092bf3ff.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-09/Bot_In_Ceiling%28lightON%29.jpg?itok=g7E7Xkm0"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 222,
+      "sha256": "f7685531e636a436a03332c0c35d649cc9182045ec836cb413806d5dbce68d54",
+      "file": "research/photos/8a3d3dcbc0205766.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-10/A%26SWeek_AICriticalConversation-Fall_08_09-19-2023.jpg?itok=Wn5ozb99"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 223,
+      "sha256": "70f52435f9ba50168c1fd2a47b724f8ea48d6c2caec988992f2cbc5af0ca77eb",
+      "file": "research/photos/9c97779ba6245c78.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-10/NatureConference_CrackingtheCode_fa23_mjb_030.jpg?itok=5w2UXGPo"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 224,
+      "sha256": "a90b97786324ec037937cbf7b27a962ef9d4934a8c84fab1ad18a82bc6574b3a",
+      "file": "research/photos/7bd2d6367706cce7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2023-11/gaming_header.jpg?itok=9Z9kGuJa"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 225,
+      "sha256": "e4f6e9216fc6bc1a1042ae4fe380b690fa6371275a3618295b39ab27899f6401",
+      "file": "research/photos/c35cceab77e979f3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2024-05/DSC_0924.JPG?itok=nemy_2xp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 228,
+      "sha256": "7778dc9887a7f2d432e055fe4aaaae2fe9f86e5a24a53e4e5bcbfa01376e13f4",
+      "file": "research/photos/6943e02b3fbffac4.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2024-09/DSC_1213-2.jpg?itok=-01N6ZVO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 229,
+      "sha256": "5a872bb69aa865f34bbcc56abaacafb34d7a23c47871217e8e33fd43b2d3b51f",
+      "file": "research/photos/e36bdc461a29a177.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2025-06/Mathisen-and-Dehner.png?itok=d9kCKW52"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 255,
+      "sha256": "260e22408f633dfecec007f8f3660a7810256e3f9831da8dc4d06b68ad3e167b",
+      "file": "research/photos/f4a4b8b39c33063f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-11/Hero-Image%2C-Gordon-Library-Human-Made-via-Photoshop%2C-Nov-2026.jpg?itok=gHdU5zDd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 256,
+      "sha256": "98a5b3e9c42b905a6e38fc2b2e882d8eb9f506ee5512aaef6aff1d80f98317dd",
+      "file": "research/photos/2b13549c0303b6fa.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-11/Hero-Image%2C-Gordon-Library-Human-Made-via-Photoshop%2C-Nov-2026.webp?itok=gHdU5zDd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 257,
+      "sha256": "3ade9fad5d3adc7bf4632c50d4341e6e11709e6110bf9500380d52b4b9c1abeb",
+      "file": "research/photos/86fecc41c7773349.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/04/29/power-plant.jpg?itok=5CQF6O9g",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/04/29/power-plant.jpg?itok=Cz2_cZVo"
+      ],
+      "contexts": [
+        "WPI campus"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 258,
+      "sha256": "3ddfe59c0c16f7d7aeb100d28d1117080a41f2ee07816e77bcfbea9294f94c1d",
+      "file": "research/photos/c800cf24e5db4dee.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/04/29/power-plant.webp?itok=Cz2_cZVo"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/power-house"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 259,
+      "sha256": "ddb22e3fb20e4f057f959ce79e538b10182f20b224dea7d0c0fdad19448ca529",
+      "file": "research/photos/7c34689595a044d4.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Fuller%20Labs-locations-500x300.jpg?itok=CnlzneHO",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Fuller%20Labs-locations-500x300.jpg?itok=xMNRrHXc"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 260,
+      "sha256": "d46a5401cfd6beb868f354461e0b3dd9d7f7ac3ed7d30fbe21ba2e914b750f66",
+      "file": "research/photos/41101c2e116fb4c8.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Fuller%20Labs-locations-500x300.webp?itok=CnlzneHO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/fuller-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 262,
+      "sha256": "5cc91195b7826f84e9c752c377eb417b4eba25b553d0c7d297da89dffe1ec386",
+      "file": "research/photos/8b567b8e5e35a4b1.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gordon%20Library-locations-500x300.jpg?itok=6J8irwAt",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gordon%20Library-locations-500x300.jpg?itok=Uh_6E1G5"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 263,
+      "sha256": "17f67833f09a41af8d84c516a666953dc7a21c31dc6567e5a6c6d22c21377909",
+      "file": "research/photos/41a92a111ca7a403.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gordon%20Library-locations-500x300.webp?itok=6J8irwAt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/george-c-gordon-library"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 264,
+      "sha256": "34a7c4ccc3fa0e22ea5cd7b1d9a167da9724d1b71ccc8b2bb59f604a9f973472",
+      "file": "research/photos/681a58a81b8c3f98.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Kaven%20Hall-locations-500x300.jpg?itok=2NucODWm",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Kaven%20Hall-locations-500x300.jpg?itok=ywQt0l06"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/kaven-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 265,
+      "sha256": "f27cab7854bb2d6740eef9f07be6aa287ef1d757796112a7413a078f568e723a",
+      "file": "research/photos/275c4fc04bcf4bab.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Kaven%20Hall-locations-500x300.webp?itok=2NucODWm"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/kaven-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 292,
+      "sha256": "9f670f8a1ebc0a9b83a2a160d0089f4164b599bd90ff4affe9ee58913abc0cb5",
+      "file": "research/photos/ea7cb39e1a81284a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Higgins%20Labs.jpg?itok=cSNIVfZd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 293,
+      "sha256": "cc7baa2a93920d17febd131538199f0c8df947f4ed5f24320a1eb895a6a99b02",
+      "file": "research/photos/f7a6c4dfdd9456c9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Higgins%20Labs.webp?itok=cSNIVfZd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/higgins-laboratories"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 296,
+      "sha256": "4d850f6d688382adee0260f4358b67aed112776fbdbd483efb774400350aa42c",
+      "file": "research/photos/f9278fe5a05f5fc4.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Rubin%20Campus%20Center.jpg?itok=jPcR97cp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 297,
+      "sha256": "c86eb95f5b7b54af0e069864a3a2d4265b482aa9dd51302d31a6b2067b039f2f",
+      "file": "research/photos/e302a17563583117.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Rubin%20Campus%20Center.webp?itok=jPcR97cp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 308,
+      "sha256": "695c945238e5e66e7a464418f342be65b5ea043ac8466a3782e02a28402cd07c",
+      "file": "research/photos/093e639e00e2976c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2021/12/21/new%20academic%20building.jpg?itok=y97bnFxS"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 309,
+      "sha256": "b80101c9a9d116457891bf9540b3eca8ada3a81f35365acd02c46d887b5fdb5f",
+      "file": "research/photos/f62c778e1b5fa512.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2021/12/21/new%20academic%20building.webp?itok=y97bnFxS"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/unity-hall"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 330,
+      "sha256": "c3e3325556c21ab990360f6f764b92664b06d328dd9208fad88e01d92db15b5c",
+      "file": "research/photos/b71478c46a58c029.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/45-Institute-House.png?itok=5PKdMBG1"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 331,
+      "sha256": "ea424c9da349760875cfef34845e03c3127806cb1b5c29a831bcffc93ca221b7",
+      "file": "research/photos/45182dbba5633706.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/45-Institute-House.webp?itok=5PKdMBG1"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 371,
+      "sha256": "8315098446c05a0e32ad2ab2a783e1ecfbbdcd86da07c16d97924a4d9f2346a6",
+      "file": "research/photos/7b502e9e21672b8e.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/45-Institute-House.png?itok=kjAtu3Hx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 372,
+      "sha256": "8ed3e08fd4df5d9a1341ab4b98a258e6bfb7eee55e393c38359cea59de3f62db",
+      "file": "research/photos/941a912f2e8da790.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/45-Institute-House.webp?itok=kjAtu3Hx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 415,
+      "sha256": "6889730370a554a84494135bb789259e1a32b0e3c4c9e639f9131bbe9160f59a",
+      "file": "research/photos/d662ff03394a61c8.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2026-04/renovation_reading-room.png?itok=DGfAOjO3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 416,
+      "sha256": "680eb0b0e7283b4d592578b48a93ad13a24be3787147935abb1d40a37fa937f7",
+      "file": "research/photos/0955d15b6560cba3.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2026-04/renovation_reading-room.webp?itok=DGfAOjO3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 431,
+      "sha256": "d5d3c1a604ebd98dba17c807a7fcd03c390c1c49652cd5d585e39ea0e15aebfb",
+      "file": "research/photos/e3637b8ec0653241.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2026-04/renovation_reading-room.png?itok=7jZK0Hrx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 432,
+      "sha256": "861a9e87764034b58494b10e142ad239c32e6a9d805f77a3bcd12c46e0e6b522",
+      "file": "research/photos/cbc212efaa62e4b5.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2026-04/renovation_reading-room.webp?itok=7jZK0Hrx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/library/summer-2026-renovation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 460,
+      "sha256": "9bd9a6b7b224d4ec5bb09a82519eded04eca7ba21cb9ed68b05c94fde204b531",
+      "file": "research/photos/2d3d0897f55320be.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-11/Hero-Image%2C-Gordon-Library-Human-Made-via-Photoshop%2C-Nov-2026.jpg?itok=wDPFkZQr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 461,
+      "sha256": "0ba584ad2b73ce4426d6e9aee5e45cffaea43ddfbb7b68fb284210586f412eb1",
+      "file": "research/photos/4e22fd8895b323c9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-11/Hero-Image%2C-Gordon-Library-Human-Made-via-Photoshop%2C-Nov-2026.webp?itok=wDPFkZQr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 462,
+      "sha256": "517d0a928e6d1f215d676634b25b0a5f1d840230c4144c28e77c8d0dee877afa",
+      "file": "research/photos/99d76a68ed5fe3b5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/cke_media_resize_medium/public/2026-11/library-alumni-and-student.JPG?itok=k1NFXuKe"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 463,
+      "sha256": "c57d46d2aa2658aa298a5627fedd89165328a829fcf9696529aa5cbb1f24c6cd",
+      "file": "research/photos/fa14256e06aa5db8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2018/09/04/foisie%20office%20page.jpg?itok=WviJYmLA"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 464,
+      "sha256": "5f591216098d82828a8d67d640883cb49ea7f7f2de851f99b06b8b3361254afd",
+      "file": "research/photos/e327f4518c0737e9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2020/03/05/PBL_MainPage_Hero.jpg?itok=gkDVJLlw"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 465,
+      "sha256": "60895fa0f5afb773c4b9ebbbbc55a16c32169e334056cccd1223d00a32954660",
+      "file": "research/photos/f551d796199049bf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2022/03/15/2.jpg?itok=-fW4H-YY"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 466,
+      "sha256": "b726760d1d3ee958b5ce3f6ad54f8e79422a08975f4a0504238e609681cc0e04",
+      "file": "research/photos/823f8a1c14c62c8c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2024-03/Campus_RA_Quad_06_2023-08-17.jpg?itok=XbRuQiNI"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 467,
+      "sha256": "76168dddf7a185a865fb4f33c41048f8fa9c20f2686948eb123d16e49918fc53",
+      "file": "research/photos/3552e9ce879d0bbf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2024-03/MJB_3159_Foisie_makerspace-%281%29cc_1.jpg?itok=w9MQfvVT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 468,
+      "sha256": "f1a1f99448bef6c931f20be953383c5c4da3bc2147b75e3d23a3bcdf495a766c",
+      "file": "research/photos/66bc50a9e5967d89.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2024-06/WPI-Student-Startups-Innovation.jpg?itok=VkIwPdPu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 469,
+      "sha256": "895fc09fb88cf9cd62003a8173470796aed565b02b7db6e2dfebd08ef1887df7",
+      "file": "research/photos/9eefb034f2d761aa.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2024-07/CHIPSlab_fa23_mjb_13-%281%29_1.jpg?itok=IfNmSejz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 470,
+      "sha256": "a02b46fd1d146f21a8db079c9fc1f6b058c5826f66b76d83ab23cf4043c07de6",
+      "file": "research/photos/26636463b132ca62.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/mega_menu_snapshot/public/2025-05/I%26E-Hero.png?itok=V68wolsQ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/alden-memorial",
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories",
+        "https://www.wpi.edu/about/locations/bartlett-center",
+        "https://www.wpi.edu/about/locations/boynton-hall",
+        "https://www.wpi.edu/about/locations/fuller-laboratories",
+        "https://www.wpi.edu/about/locations/george-c-gordon-library",
+        "https://www.wpi.edu/about/locations/goddard-hall",
+        "https://www.wpi.edu/about/locations/harrington-auditorium",
+        "https://www.wpi.edu/about/locations/higgins-house",
+        "https://www.wpi.edu/about/locations/higgins-laboratories",
+        "https://www.wpi.edu/about/locations/innovation-studio",
+        "https://www.wpi.edu/about/locations/kaven-hall",
+        "https://www.wpi.edu/about/locations/olin-hall",
+        "https://www.wpi.edu/about/locations/power-house",
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/salisbury-laboratories",
+        "https://www.wpi.edu/about/locations/sports-recreation-center",
+        "https://www.wpi.edu/about/locations/stratton-hall",
+        "https://www.wpi.edu/about/locations/unity-hall",
+        "https://www.wpi.edu/about/locations/washburn-shops",
+        "https://www.wpi.edu/about/wpi-history",
+        "https://www.wpi.edu/academics/engineering/research/facilities",
+        "https://www.wpi.edu/c/journeycontinues",
+        "https://www.wpi.edu/library/summer-2026-renovation",
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community",
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer",
+        "https://www.wpi.edu/news/mysteries-castle",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects",
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013",
+        "https://www.wpi.edu/news/turning-hands-time",
+        "https://www.wpi.edu/student-experience/sports-recreation"
+      ],
+      "assigned": "east",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    }
+  ]
+}

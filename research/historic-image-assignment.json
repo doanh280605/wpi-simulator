@@ -1,0 +1,1472 @@
+{
+  "group": "historic",
+  "uniqueImages": 102,
+  "files": 106,
+  "sheets": [
+    "research/contact-sheets/historic-01.jpg",
+    "research/contact-sheets/historic-02.jpg",
+    "research/contact-sheets/historic-03.jpg",
+    "research/contact-sheets/historic-04.jpg",
+    "research/contact-sheets/historic-05.jpg",
+    "research/contact-sheets/historic-06.jpg",
+    "research/contact-sheets/historic-07.jpg",
+    "research/contact-sheets/historic-08.jpg",
+    "research/contact-sheets/historic-09.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 3,
+      "sha256": "afbf4dd9a03b2bd3675b9b6c84097542e410c8e86c414fd7dc1ff3dca915945d",
+      "file": "research/photos/52582e94fb5c0e16.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-atwater-kent-2-640x480.jpg"
+      ],
+      "contexts": [
+        "Atwater Kent Laboratories",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 4,
+      "sha256": "747808eb2bfda6f2674261b1dcd8c42991f5bad3fa9ade431ffa5eff08e85e9c",
+      "file": "research/photos/11cd693f294e2fdf.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-boynton-1-640x480.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 5,
+      "sha256": "6a6e8210b8be643e5058a05c1e8770a7dc7099a16d6a54c615a86a8334448a42",
+      "file": "research/photos/6038a7671de6d122.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-boynton-3-640x480.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 6,
+      "sha256": "ad0fc9ae88669e5defa3da4b8d771d72ac89066c7c14667c76b2f0075805e0cb",
+      "file": "research/photos/4ce8bc70f20e99ff.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-boynton-6-640x480.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 7,
+      "sha256": "77f6f037c0b9b3fd78af84d9cfc46e7de8821940303b58f812d697a246b8d3a2",
+      "file": "research/photos/49479ea5ec5e49d1.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-washburn-4-640x480.jpg"
+      ],
+      "contexts": [
+        "WPI campus",
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 8,
+      "sha256": "a3c2832a6de2fef4959149f2e1f2c3dbd2534862f42b55c4d6bd99e456363f1d",
+      "file": "research/photos/62bbffeb72382135.jpg",
+      "urls": [
+        "https://150.wpi.edu/files/2014/10/inlogo-washburn-8-640x480.jpg"
+      ],
+      "contexts": [
+        "WPI campus",
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 54,
+      "sha256": "0aed9118ead5a91bbad19080bfcfcb727e8d566005b8eb99c65f060007ec676a",
+      "file": "research/photos/5d5c9c997028ac10.jpg",
+      "urls": [
+        "https://www.stantec.com/content/dam/stantec/images/projects/0037/worcester-polytechnic-institute-stratton-hall-renovation-250971.jpg"
+      ],
+      "contexts": [
+        "Stratton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 60,
+      "sha256": "333dc308695d779862633ee3ec06b24b5530f54e94152ed41f6897971e23904b",
+      "file": "research/photos/90511162c5118991.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2018/06/11/Exterior.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 64,
+      "sha256": "31dd74a56233c2fbf0ab666655dad095fcdfa29dcb557e0beddf7cff9b132e05",
+      "file": "research/photos/8754b3baec4778e5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Atwater%20Kent%20Labs.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 66,
+      "sha256": "196e101fb2636abedbaed37768a59dd1c4b471ce61f04900ff2b7564dc98ca48",
+      "file": "research/photos/28c3ecba7d43dc9e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Boynton%20Hall.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/boynton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 68,
+      "sha256": "c9c0f3eb5a775e12c4ed7a09a3a3b5a5118f96177498da172d9444f1a9bda94a",
+      "file": "research/photos/7848c195acf43132.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Goddard%20Hall.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/goddard-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 72,
+      "sha256": "45bc6bebef0c2fec031fc7e217d79ecf9096afdfb1348b1253560406b95ba93c",
+      "file": "research/photos/5c0df31d14a3feff.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Olin%20Hall.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/olin-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 74,
+      "sha256": "269f074e00d133914ac76e13093620858df4268bd762bc852cd045be5158737c",
+      "file": "research/photos/3841602842dc63ee.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Salisbury%20Labs%201.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/salisbury-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 76,
+      "sha256": "45b2a7a090677cc415abbe8d2b9de3bb17789027a65ec88d957adc2b984f74de",
+      "file": "research/photos/c44698b22bc586b9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Stratton%20Hall.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/stratton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 77,
+      "sha256": "119604bbfa76e8282fa91400449d130f8467e2de059b3de94930ae3e25cd83fe",
+      "file": "research/photos/54ead6adbd83cf70.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/09/24/Washburn%20Labs.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 78,
+      "sha256": "54dda02a81531a120b19f2a5161318aa866d25889a7ec56e977c744f1db69539",
+      "file": "research/photos/498860b69ac822ea.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2020/09/01/MJB_6542_Large.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 81,
+      "sha256": "756aab3c56d9e7f2d66ef0f6a79dc09138729eb7016fa57b16f78568bf695efb",
+      "file": "research/photos/bb03711af3b1d653.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2023-06/StrattonRendering_1000x576.png"
+      ],
+      "contexts": [
+        "Stratton Hall",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 82,
+      "sha256": "90068b18fe0b087605e80e5f947d32f6279eaa1ca08ddab238d347335fb22142",
+      "file": "research/photos/3588e1cd024f594e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2023-06/campus_beauty_spring_2023_DSC09399.jpg"
+      ],
+      "contexts": [
+        "Boynton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 83,
+      "sha256": "0f26526bd53906c8b2e040b6d6987b64c764b154a706d68eedd375c90d6f5e61",
+      "file": "research/photos/0e55592887d9b58c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2023-07/MJB_8223.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 84,
+      "sha256": "c725b52323be30b6e4ff96454c4b0725ad70a593fbcf26dc4294d225f2946e25",
+      "file": "research/photos/815413a60958c6a0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2023-11/02.jpg"
+      ],
+      "contexts": [
+        "Washburn Shops / Stoddard Laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 85,
+      "sha256": "bd55cbef54fcd121d1c111da18756834cb3bbd5355e72cb7a18dae1ef91491e4",
+      "file": "research/photos/d413681dcd03f079.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-01/ETerm.png"
+      ],
+      "contexts": [
+        "Salisbury Laboratories",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 86,
+      "sha256": "eaeed0cda33631845c1f81962599c0aaadf6f4e55e737a31edbcb70172b4c8da",
+      "file": "research/photos/16db0c1c74ab1cc8.jpeg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/IMG_1018.jpeg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 87,
+      "sha256": "e8a446637fda326c9569eebe69eb02283cbf88fb0608b844f8aa24b3f09a22c0",
+      "file": "research/photos/4d7605b10677c517.jpeg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/IMG_1021.jpeg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 88,
+      "sha256": "70c6116e246995cbab4c9cfbc71c39d4e980e1c9cab6d0e70332dececc3a7ea9",
+      "file": "research/photos/747e1cd6b5c67d79.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/MJB_0377.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 89,
+      "sha256": "8e21a7209b81eccc2bdbc219fbfb45bb09c5889e80a2cf5db49f36dfcecff10d",
+      "file": "research/photos/cb90e061ab1cc651.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/MJB_2670.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 90,
+      "sha256": "7a5d6a316ff1cd8ff522704e19e263b589df8c2b7f62ce62d95644b718267494",
+      "file": "research/photos/4c10be9a2eb11c62.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/MJB_8801.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 91,
+      "sha256": "fcaa905642a72c312ec954cfaf0883407fe960090bec39e74e0815eaeafce198",
+      "file": "research/photos/05ad4cafbe152b0d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_01.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 92,
+      "sha256": "68695b9bab19e6d1b8a50f29f97967e5b58f9eac4b56c1eea19df4b90511a65d",
+      "file": "research/photos/c983d8b06c5b4094.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_03_0.jpg"
+      ],
+      "contexts": [
+        "Stratton Hall",
+        "WPI campus",
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 93,
+      "sha256": "a6b90e691450460945fca360d4412381722a2d47944414e3d277d592fd846bba",
+      "file": "research/photos/ac141f1a0d714c92.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-06/Stratton_renov_sp24_mjb_09.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 94,
+      "sha256": "ae1f53a4fc859ff9eb77c03416d1dda7c56f91cb82694790ed0be658df7860f9",
+      "file": "research/photos/96885258347c2a4c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2024-08/REU_showcase_su24_mjb_02-%281%29.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 120,
+      "sha256": "2778e7f35dffea6e3f9edf3c3737e1f805c67e51bd11b1c3723d9d28c2fd8fcf",
+      "file": "research/photos/d0f2f81e96ea17bf.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2025-10/UA_04_Stratton.png"
+      ],
+      "contexts": [
+        "Stratton Hall",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 122,
+      "sha256": "cea2c1b14ea15a72d133225c40a141005ffae5197100c35322ac22bcbf2b506a",
+      "file": "research/photos/25bf13d4913ee239.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-03/Boynton-Hall-in-winter-snow-view.png"
+      ],
+      "contexts": [
+        "Boynton Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 126,
+      "sha256": "b294dfeb78e4c598e7731a7a6ddaaf671d3ef600294d9fe023f932b394e2688d",
+      "file": "research/photos/af92903750d14d01.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-05/Goddard-Macro%2C-Triple-Export-5-Resized.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 170,
+      "sha256": "285c68a532a2b0f15cc221a60ea15802103d754b8a7a8ffac18515fc30300e5e",
+      "file": "research/photos/13d13a5edea49f00.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=tffXcZGP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 171,
+      "sha256": "2df8e5e0d94f6606d67d31ee74ea5a322a540efe3983ed9674b7f3bb62961243",
+      "file": "research/photos/ba3d5d9096a8fb43.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=tffXcZGP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 188,
+      "sha256": "021ca9daaaa951f724448204f8b97f006cc0c3170809032650315a12872b0100",
+      "file": "research/photos/2aa1af6952219951.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=YYSL5tdz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 189,
+      "sha256": "6d012c2bf177c8b77b68f61b683a89ab19bad99b3257d681b1591de147e81658",
+      "file": "research/photos/0d9d8f2e680069f3.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=YYSL5tdz"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 192,
+      "sha256": "6cc39b52e0eb6ea19cae7fb6aa4920e25c13386e6a295ff0ad306f4eed58c237",
+      "file": "research/photos/6c73151a2ddfacc1.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_383x383/public/2016/09/01/nrpalumbo.jpg?itok=bBI-kLp6"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 193,
+      "sha256": "92c6144ec4ea21cb498b81890d2ae711c2984d44d9a24865f8c3536e66c82592",
+      "file": "research/photos/a47882a464d157fb.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_383x383/public/2016/09/01/nrpalumbo.webp?itok=bBI-kLp6"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 194,
+      "sha256": "feac45a1f2e10f6310aeb5f02ce438bebf866c9dbb00c93141368257c8d53e3b",
+      "file": "research/photos/97d829e9e7b365d3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_383x383/public/2024-05/adheppe.jpg?itok=a2YA_foB"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 202,
+      "sha256": "471f8ab022b8bff38e0eb50f7484cff7916b532aa86dd9d68f8fd878cd4cd4ad",
+      "file": "research/photos/0c696e99ac10430e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2017/07/20/Vijay%20Alreja2.jpg?itok=XVEwimKY"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 205,
+      "sha256": "b7f0c014c4e8d10a26d26564474b991cb53c40ce344fd77a32a94dc1e0b0083e",
+      "file": "research/photos/bee224893dabf218.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2018/03/12/Charging%20Ahead%20Main.jpg?itok=S_wz2UhF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 206,
+      "sha256": "18fa2620af3170ba0e42febd83d63686a1214ba473ea4b0bf1a6df7dd4c7758b",
+      "file": "research/photos/8d6537b7c425b5ad.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2018/03/19/Timko%20Food%20to%20Fuel%20Main.jpg?itok=vFRrtm5H"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/goddard-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 213,
+      "sha256": "1171a1b3373237b7173010b4a5474b4dfdf14570aa233a1ef9473146943213a9",
+      "file": "research/photos/fb982bcf3dfd3aef.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2021/03/18/battlbots.jpg?itok=DMzdmwIn"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 216,
+      "sha256": "f350493719741b4a23c74a9b9c495f16327add8e7fd07b2ccf09633e72d37786",
+      "file": "research/photos/b03b520880c095e9.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2022/06/28/PressRealeaseJune6%20%281%29.jpg?itok=PwVqW0ob"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/boynton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 226,
+      "sha256": "ba5de4609d32dcf798c343dbbb6c1934841bdf5abcb4aac45f3db4f148bf13fc",
+      "file": "research/photos/6bcb3f9c3bc02b9b.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=DYlZi4pf"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/rubin-campus-center",
+        "https://www.wpi.edu/about/locations/stratton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 230,
+      "sha256": "24070a33e557ba7683f310ffba0dcfd0432e940d9a6bb6b06edb9939ed6192b9",
+      "file": "research/photos/b91559c5c6fc04ce.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_458x275/public/2025-09/This-Old-House-Washburn-Shops1000x576.jpg?itok=KESbbGkY"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 231,
+      "sha256": "90e4bde022614b22555d920b4ba08bacb410c31340a5e702cbefba6b485af383",
+      "file": "research/photos/955b41dad95488ca.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2023-06/StrattonRendering_1000x576.png?itok=y3ynVfHN"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 232,
+      "sha256": "017054124f1b71f97d715d2ebbb176013ce17af6f235af8878b6de9d2f50d2d7",
+      "file": "research/photos/2073851eb533464b.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2023-06/StrattonRendering_1000x576.webp?itok=y3ynVfHN"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 233,
+      "sha256": "e5c82f7a748c4143e190028cd292b7fe0eaf4f6da28bc518c0c5b4a54a8d9167",
+      "file": "research/photos/fb106ed1d5e7cfd8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2023-07/MJB_8223.jpg?itok=R0xvdBWM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 234,
+      "sha256": "1c13af106278edd1f5148dd5f4bf15725f5d09f3e93e8c45e642feb7440c3e9e",
+      "file": "research/photos/5410f059db83d4be.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2023-07/MJB_8223.webp?itok=R0xvdBWM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 235,
+      "sha256": "34ea6381d1e39639fba5474d55724a09f82146e472dd2b0515a30a7342b1bd30",
+      "file": "research/photos/3767a2d1907e937e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=OYV2K_ly"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 236,
+      "sha256": "32f4456394b3a89983bf70d40d8d9c621b406a4a5ca1be0f5fbb761f1e9b4133",
+      "file": "research/photos/450fac91655f75f4.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=OYV2K_ly"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 237,
+      "sha256": "7fe4bea0ec4203fea892cdde904b839a4de1fafae297298a5a6fa792e0962dba",
+      "file": "research/photos/c0105276f062c745.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2024-08/REU_showcase_su24_mjb_02-%281%29.jpg?itok=QwA_lIUd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 238,
+      "sha256": "d26e2c3faf5389f0ddba979e84deeb605a5a1c0315ecad0762e51cea1a755967",
+      "file": "research/photos/b7db97aea4de1798.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2024-08/REU_showcase_su24_mjb_02-%281%29.webp?itok=QwA_lIUd"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 245,
+      "sha256": "b1ddfa93b87d3468667c1f270f3b13ea9df9298fa2d2c9b391135cbd7ad168a1",
+      "file": "research/photos/cf447bae1da67a9e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-05/Goddard-Macro%2C-Triple-Export-5-Resized.jpg?itok=JBFZbNKb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 246,
+      "sha256": "da43d193d3ca93c1cd52dd6e9064a1f584bd39e7c22964acb6ed583f3febef3f",
+      "file": "research/photos/036ea004189bf277.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-05/Goddard-Macro%2C-Triple-Export-5-Resized.webp?itok=JBFZbNKb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 272,
+      "sha256": "80bfe75cc7b119d2e52b9e14034ff6a3261eb3f7d817baad715f02cafc65a158",
+      "file": "research/photos/13da983e4d237cd5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2017/02/21/DSC_1637_digital_1.jpg?itok=anAey62T"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 273,
+      "sha256": "966c52a4c799568d9b99fe4358af57aff68beeabb0006d96201b9268941b99fd",
+      "file": "research/photos/afd804f11318960b.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2017/02/21/DSC_1637_digital_1.webp?itok=anAey62T"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 276,
+      "sha256": "7b7530e9136cc3ff2fa36138470be89a14a5794edce59de34ed9c7c37765b162",
+      "file": "research/photos/b4ad4ac77fcd952b.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/07/08/goddard1.jpg?itok=VivDV9Bw"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 277,
+      "sha256": "254e41f8b3029f241142f2ccbae10e8b6e6d9d21d4a1beeaa91a80b5590fe1e0",
+      "file": "research/photos/08ccd924f7b4cf30.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/07/08/goddard1.webp?itok=VivDV9Bw"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 280,
+      "sha256": "69065544e849fc51ca2b9fcee3955501574cc2e2d844ef1b9a23e231aa3974dc",
+      "file": "research/photos/efd066d7cff01c29.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Atwater%20Kent%20Labs.jpg?itok=00iWd6bl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 281,
+      "sha256": "93e80a0146493d065dcc66459a65c258c55e36e654a09c2ec3f2543ccecdc7a3",
+      "file": "research/photos/f17d99c60cc6968d.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Atwater%20Kent%20Labs.webp?itok=00iWd6bl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/atwater-kent-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 284,
+      "sha256": "ae092987db93f3f33b1aca556609bcca05b904de18586a31c20da3f55e0b0ac0",
+      "file": "research/photos/bd40a3a566af3dcf.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Boynton%20Hall.jpg?itok=KZ9UP1uJ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/boynton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 285,
+      "sha256": "e03408da07fda39ab3fced9732a9ee48398dfeaf865c9deb73cba64c4094402f",
+      "file": "research/photos/4f14aa0edab07202.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Boynton%20Hall.webp?itok=KZ9UP1uJ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/boynton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 286,
+      "sha256": "c9ed476b2c7ea0db5f39acde3c4f8064572d9c1e926c2dcc75d4f17954bc5e31",
+      "file": "research/photos/23919a6f4ef2dac3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Goddard%20Hall.jpg?itok=KZEU_Utu",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Goddard%20Hall.jpg?itok=SRfvJneN"
+      ],
+      "contexts": [
+        "Goddard Hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 287,
+      "sha256": "83d1a9be1e395056a431829ff21761d1b6162567ee78142bea6c19a8df5cb610",
+      "file": "research/photos/af1fc229bc2650dc.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Goddard%20Hall.webp?itok=SRfvJneN"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/goddard-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 294,
+      "sha256": "bc12f618d222ecfd14134d7c9a8a5bdc49dd594121851ee8a11a508e19c3fa6b",
+      "file": "research/photos/13035f5ea945f5fb.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.jpg?itok=7ANVC55y",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.jpg?itok=j5AHeiQq"
+      ],
+      "contexts": [
+        "Olin Hall",
+        "WPI campus"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 295,
+      "sha256": "4e291222f54f630557d2afd13e093a071d76bf5480cd3ee5e14cf86c0e51183e",
+      "file": "research/photos/1c3948ab8351550c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Olin%20Hall.webp?itok=j5AHeiQq"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/olin-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 298,
+      "sha256": "c413121f25b600669aa8c2f781faab4ab08f80021ca5b9dc18409689555a9a26",
+      "file": "research/photos/313dbb7eafc82c5e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.jpg?itok=-upxl1pW",
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.jpg?itok=XCl_1u0M"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/salisbury-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 299,
+      "sha256": "cc3b2c7cc471762b7974ac462bab14c28d4671e7e0158578d0c01dc0dd770bc5",
+      "file": "research/photos/f43ecb9d46181a0c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Salisbury%20Labs%201.webp?itok=-upxl1pW"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/salisbury-laboratories"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 302,
+      "sha256": "bb4884ea0400320dc498a985f87d922a394cce086a07274f51d52510b8a59520",
+      "file": "research/photos/eda1e1d064874a6b.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Stratton%20Hall.jpg?itok=vQVi9uds"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/stratton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 303,
+      "sha256": "d3ae504b130f36f259cb10eb88a506865bd3ac1e880d87099bb90131af4f5d7e",
+      "file": "research/photos/ecfb2daacfc22040.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Stratton%20Hall.webp?itok=vQVi9uds"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/stratton-hall"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 304,
+      "sha256": "84314bc182f1a8b3848dda9dfa9e9faab72e49638d482605a67f387a7fef43ca",
+      "file": "research/photos/e9bd836acf1e3bf8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Washburn%20Labs.jpg?itok=8W2sgqpu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 305,
+      "sha256": "5728888063d67cb641bfebcf396a09cf958ceaa8fc694e2598baea961119868a",
+      "file": "research/photos/884e7c5c1fd700e3.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/09/24/Washburn%20Labs.webp?itok=8W2sgqpu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/locations/washburn-shops"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 307,
+      "sha256": "a1a090aaa7631304e5ef4231feb97e8bb69715f23887a3ef17bc70eaf63d5783",
+      "file": "research/photos/1ba671ceb2a36174.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/12/17/washburn%20shops%20500%20x%20300.jpg?itok=dTzpzeQD",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/12/17/washburn%20shops%20500%20x%20300.jpg?itok=cHIjIZAI"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 334,
+      "sha256": "1068de7cc2c92eb12730259bd86930df260e9ed894395c384e23bec089d99fc1",
+      "file": "research/photos/969af3a37ae8ebe0.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/Olin-Hall.png?itok=yM2Ohceb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 335,
+      "sha256": "76fc4282bb9ff4d200c011e0205a081dedc2c085b319b65171cc4300e031882c",
+      "file": "research/photos/db1ac0e565511314.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-11/Olin-Hall.webp?itok=yM2Ohceb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 343,
+      "sha256": "3772a0f99a02e5d7a13266d5a68cc7ac85292673b6223484fcfaefe72b9af145",
+      "file": "research/photos/02e4218d64be9d2a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2017/02/21/DSC_1637_digital_1.jpg?itok=oCzhSfeM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 344,
+      "sha256": "f43861254999b959a12b9d5bfc3968b40a787e4c4fc24028b34a70e93a05a4b4",
+      "file": "research/photos/a600632089899696.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2017/02/21/DSC_1637_digital_1.webp?itok=oCzhSfeM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 347,
+      "sha256": "3bbd9df9cf0628b0be31131f13e7adf0caebd6cf8678be207ea2e743a3ff2a77",
+      "file": "research/photos/a1fb121462bb3a75.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/07/08/goddard1.jpg?itok=qHztNFL4"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 348,
+      "sha256": "a4f2a7cc978535b733404e09da7817a16b583448e574874b8e51f8a09bd3edac",
+      "file": "research/photos/9c1dd49b198bd724.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/07/08/goddard1.webp?itok=qHztNFL4"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 350,
+      "sha256": "0ff919b3ace38f8b6dc7211b32b2607b4effe837f85726e2a30dae1c6783d77b",
+      "file": "research/photos/d9c9db3d503af242.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/12/17/washburn%20shops%20500%20x%20300.webp?itok=cHIjIZAI"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 375,
+      "sha256": "331fa6741719c85f412b2c89578d70a14c9c4a0c8de54684a98903b14c5d4043",
+      "file": "research/photos/44d0bb5596884673.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/Olin-Hall.png?itok=fXQdlZjO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 376,
+      "sha256": "e63c698e6836db1e644dd39648c38e93702a85f6b7281e05f69de4a7a3f2e028",
+      "file": "research/photos/d7090f1dd7517ef0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-11/Olin-Hall.webp?itok=fXQdlZjO"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/announcements/more-buildings-renovations-supporting-wpis-dynamic-collaborative-community"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 413,
+      "sha256": "d49863e78870697649579c393b262cd3b1cbe2ac554ddd3add5347c931e6f078",
+      "file": "research/photos/5daa1f597d744b5c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=AK2_LILt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 414,
+      "sha256": "93707f0735f1aef3ab162adea72fa7118a5aa1a9c604b9840a9994b0cc4ddcf5",
+      "file": "research/photos/93f7e0deda01d0ee.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=AK2_LILt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 429,
+      "sha256": "a704f5a3d49b22639798fceb909604d48695b1fe72fdb66d32f40b3c7bdcb3e6",
+      "file": "research/photos/de5ea466bada7446.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=HPzBZ9c7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 430,
+      "sha256": "bf46d8efe4a49039177bdcb4028a9e91592ab831f51103ed89291585fde24a1a",
+      "file": "research/photos/f4362ef2c4a4d5c3.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=HPzBZ9c7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 433,
+      "sha256": "3dc5950df96c1e0a548479a9a5f0aff9e6e2106b08edcb529b017548f06cab03",
+      "file": "research/photos/772c72a90b46bf51.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_766x766/public/2016/09/01/nrpalumbo.jpg?itok=oNH9F25m"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 434,
+      "sha256": "76c997d8401634fc16f3ea46a9334d023dd0620e00243eb5567a4a37e1f0db57",
+      "file": "research/photos/50aa7b3fba29eaf1.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_766x766/public/2016/09/01/nrpalumbo.webp?itok=oNH9F25m"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 435,
+      "sha256": "95f647ef9042e90b451df24761b51088c8075f8b2c694813711c02b90e00e4d5",
+      "file": "research/photos/fb38b4770741c275.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_766x766/public/2024-05/adheppe.jpg?itok=-8nlETb_"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 436,
+      "sha256": "c633845fcbc2169fbd9fe37f8a3eeadee6d21adc036d4259a2ef56b6ed87da64",
+      "file": "research/photos/257e545c6702df30.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2023-06/StrattonRendering_1000x576.png?itok=B0GlsxDG"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 437,
+      "sha256": "a9c35a2a9a672f77e340cbfa43d2b95306e1fb71809d4a1b8ac5513a4c2b628c",
+      "file": "research/photos/5b1f50de38b584af.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2023-06/StrattonRendering_1000x576.webp?itok=B0GlsxDG"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 438,
+      "sha256": "e9cf740a4a7de114e15119eda96a0ab05856682c82f96c28793e1a18b3866cc7",
+      "file": "research/photos/a67d97f5a9ee4b0a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2023-07/MJB_8223.jpg?itok=XkfKLPQf"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 439,
+      "sha256": "3f760b5ce491b3c597de8b0505a73711600ce81116337309aaec7ed1a69b30d8",
+      "file": "research/photos/b4356eb23ed3e8c2.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2023-07/MJB_8223.webp?itok=XkfKLPQf"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 440,
+      "sha256": "9a56f99eb5727ee83729dd395faf3aacfdd0a355c5379f446669f8d23996faf6",
+      "file": "research/photos/dbe17c6c19d28e09.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2024-06/Stratton_renov_sp24_mjb_03_0.jpg?itok=cdeX7FgX"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 441,
+      "sha256": "18c3b847f3b5daa9942e9476caf70916c5c5e6824d4f48ba5882dd1131bc3bde",
+      "file": "research/photos/269cb11106ed157c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2024-06/Stratton_renov_sp24_mjb_03_0.webp?itok=cdeX7FgX"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 442,
+      "sha256": "4baf291ed6384f8294f24ded9b86ef0a93735f91673a79e3366ad3026497e48e",
+      "file": "research/photos/84e58de9fe1593e6.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2024-08/REU_showcase_su24_mjb_02-%281%29.jpg?itok=zw1ffiG8"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 443,
+      "sha256": "048dbb62551761826ddf6245c5e7f846147c92b33356cf1154703f004c3c8f89",
+      "file": "research/photos/cb3e76fb30f3d210.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2024-08/REU_showcase_su24_mjb_02-%281%29.webp?itok=zw1ffiG8"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/renderings-reality-stratton-hall-renovation-nearly-complete-facilities-dept-enters-busy-summer",
+        "https://www.wpi.edu/news/summer-projects"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 450,
+      "sha256": "a43c262c2f12094b23edcd899710da23e751936e8bf6c2e1aa9d84b5fd690472",
+      "file": "research/photos/4a5edd7125de4008.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-05/Goddard-Macro%2C-Triple-Export-5-Resized.jpg?itok=wqknLRm2"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 451,
+      "sha256": "1fc4493fcca3bb62db780156df975b6c7aac2ab656619ca4208fc9b5a6a0e2cd",
+      "file": "research/photos/dba5045514fffe1a.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-05/Goddard-Macro%2C-Triple-Export-5-Resized.webp?itok=wqknLRm2"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "historic",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    }
+  ]
+}

@@ -2,6 +2,9 @@
 
 - `photo-manifest.json`: 500 successful image downloads, 470 distinct hashes, source/context URLs, dimensions and failed requests.
 - `photos/`: local reference photographs, about 81 MB. These remain on the modeling workstation and are excluded from Git and the game build.
+- `visual-audit.md`: complete 21-landmark findings, model inspection sheet and remaining reference limits.
+- `full-image-audit.json`: actual visual classification of every successfully downloaded image, including duplicates and exclusions. `*-image-review.json` retains per-reviewer observations.
+- `*-visual-review.md`: photo-based changes, observed render issues and unresolved facade coverage.
 - `index.html`: searchable local photo browser. Open it after acquiring photographs.
 - `aerial-provenance.json`: 324 spring-2025 MassGIS orthophoto tile URLs and checksums. Originals are in `data/raw/`.
 - `lidar-provenance.json`: 398 USGS EPT node hashes; 14,035,575 clipped campus laser returns. Originals and the clipped point table are in `data/raw/`.
@@ -23,7 +26,9 @@ python3 tools/acquire_geodata.py aerial
 python3 tools/collect_references.py
 python3 tools/bake_map.py
 python3 tools/bake_measurements.py
+python3 tools/bake_trees.py
 npm run check
+node tools/check-architecture.mjs
 npm run build
 ```
 

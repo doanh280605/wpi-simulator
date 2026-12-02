@@ -1,0 +1,2665 @@
+{
+  "group": "general",
+  "uniqueImages": 187,
+  "files": 209,
+  "sheets": [
+    "research/contact-sheets/general-01.jpg",
+    "research/contact-sheets/general-02.jpg",
+    "research/contact-sheets/general-03.jpg",
+    "research/contact-sheets/general-04.jpg",
+    "research/contact-sheets/general-05.jpg",
+    "research/contact-sheets/general-06.jpg",
+    "research/contact-sheets/general-07.jpg",
+    "research/contact-sheets/general-08.jpg",
+    "research/contact-sheets/general-09.jpg",
+    "research/contact-sheets/general-10.jpg",
+    "research/contact-sheets/general-11.jpg",
+    "research/contact-sheets/general-12.jpg",
+    "research/contact-sheets/general-13.jpg",
+    "research/contact-sheets/general-14.jpg",
+    "research/contact-sheets/general-15.jpg",
+    "research/contact-sheets/general-16.jpg"
+  ],
+  "images": [
+    {
+      "imageId": 61,
+      "sha256": "5f00e83dba4599fbf111d9fdd3158f0beb57dd19cd0f4a909bdb301d34c417d8",
+      "file": "research/photos/0f7746c569a9e30f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2018/06/11/clock%20header.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 62,
+      "sha256": "14c59ccee16cb795d2e0f4296574f5e41ff9bb768ecd2d25b7310ae96524c949",
+      "file": "research/photos/0f6e0b2c721455cd.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2019/06/21/wpi_100513_007.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 118,
+      "sha256": "fe15fe017e547ed07e447fcca31f739007f089ee594fc1c3e5c4ac806c5cee8c",
+      "file": "research/photos/a5512975b4f1f6f2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2025-05/CoteLab_82_2025-04-14-%281%29.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 119,
+      "sha256": "9455698480f97d7ca451c003b0c4654f3e0d31fd9258ef89783100874af14aaf",
+      "file": "research/photos/2575b4943fb7453d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2025-09/DeanofStudentsoffice_1024_mjb_08.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 121,
+      "sha256": "786401d2457a78858ca4128d0ac266ff08788ad287b3a813115684b6fc36d898",
+      "file": "research/photos/6e3c06af96226822.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-02/WPI_Campus-Life_Fall-Semester_Student-Life_ERB_Nov2025-00498.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 127,
+      "sha256": "432434eec67539e59f4ec75c921de08a51a35d77c69f38ed40584d602aa451c0",
+      "file": "research/photos/0899ea0e5b881c2e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-05/YanWang_ME_batteryrecycling_win23_40.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 128,
+      "sha256": "ed111b3f15204a93cd831089927ab98b52b2e38c1df2c1b0b8dda80864808951",
+      "file": "research/photos/fb45e357f93b81e7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-07/GettyImages-1968499698.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 129,
+      "sha256": "a111d8b2004bd500e081684202ee42e92ce06dc27be6995d7d482a8791effd6d",
+      "file": "research/photos/011724100116561d.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-09/2026-SEP-STEMGrant%5B2%5D.png"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 130,
+      "sha256": "edc05715e313fe01412572aa9f42ecfb91abf34e08fd78a9347b0c15ff81253e",
+      "file": "research/photos/d9720ff32aa703e3.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/2026-09/mingjing-photo-small.png"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 132,
+      "sha256": "aca1f5a8b79a647fe3d237434834342ebc4979a94d38df71a7758502fb29e00c",
+      "file": "research/photos/cc51c598aeae020c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/inline-image/Gears.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 135,
+      "sha256": "98f6e48dfaf5bbbee24cecbdf16d0600dcc1de87ab3462991d07d4f6b63edbcf",
+      "file": "research/photos/ae8e471698788822.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/inline-image/News/Daily-Herd/horse-and-fence-1024x685.jpg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 136,
+      "sha256": "64924c2e9d2ac74e0d1e0eafdd30f78cdd4a53372ad8b429c574fe7bac5419c6",
+      "file": "research/photos/162f67c574d25a1e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2018/06/11/Care.jpg?itok=a0mMj-0y",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Care.jpg?itok=NFkv5n3H"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 137,
+      "sha256": "5a1bf07db0add9dc9d69a2935dc1fc764a732635b83183c7fcbed463e99d1a29",
+      "file": "research/photos/84ef74617129d73e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2018/06/11/Exterior.jpg?itok=CJmP50CJ",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Exterior.jpg?itok=qXF3KImP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 138,
+      "sha256": "78acf89656a39ef1678d48c96ae90d21dfcb0b53300a969452a1de9b5b11e4b9",
+      "file": "research/photos/f8c1cea0f5e96ccc.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2018/06/11/Interior.jpg?itok=vd_39w_e",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Interior.jpg?itok=iKJ_leW-"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 139,
+      "sha256": "510d6db6193a8dc0129ecfa037afd693a39a8d117d2f25e9dfea19ce7011f4d7",
+      "file": "research/photos/cd7c1f330407b085.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2018/06/11/Kennedy.jpg?itok=UPaPa6Po",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Kennedy.jpg?itok=2YZRcj_h"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 140,
+      "sha256": "9b2fbde2e04226435f5e08f9b10933f00625374a061338caee725be286a05620",
+      "file": "research/photos/abb68159cb2424cc.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2018/06/11/Oil.jpg?itok=1C7oagcD",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Oil.jpg?itok=YCl6QfVV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 141,
+      "sha256": "514e7ef56cef091154747e33142fc034fce1bcdb9408e249e3ee91c54b00f484",
+      "file": "research/photos/1436feade0db4e11.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_7922_Higginshouse.jpg?itok=boFnP4pY",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7922_Higginshouse.jpg?itok=qF2W4Wqn"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 142,
+      "sha256": "fb12e4d9cde25edfa7933e7ee2a5a9a42abdd64c732062129ba482cf8a774bd0",
+      "file": "research/photos/06ed0acc59c9b735.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_7950_Higginshouse.jpg?itok=TjV5ZF5b",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7950_Higginshouse.jpg?itok=mIF0mf77"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 143,
+      "sha256": "0b2af0fc7dc37938ec326567eaaefc1e0b6346ef30335837b5b4421f62549a45",
+      "file": "research/photos/0d70befbf3a96496.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_7992_Higginshouse.jpg?itok=u037zeya",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7992_Higginshouse.jpg?itok=JRP8TK1v"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 144,
+      "sha256": "e68651b39b0930eaeb0aa57a59c254441e500d9d6d845ecd1b2c6238d662ccf5",
+      "file": "research/photos/21460b689a7509da.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8006_Higginshouse.jpg?itok=ERLZx2_z",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8006_Higginshouse.jpg?itok=NwnGCuGx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 145,
+      "sha256": "735665653b7062b9a93a999b1a6e88ae43819866a5f803dda27fe0de8fb01b2b",
+      "file": "research/photos/d35f9385c2fc8f18.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8011_Higginshouse.jpg?itok=zjeZRC09",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8011_Higginshouse.jpg?itok=KFt2k3vy"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 146,
+      "sha256": "a2cf7677839a7ffbc59e4bb690a2e4aa1f84125de53fbd37875b7008aaa59d8a",
+      "file": "research/photos/fd96f65dcf6f306e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8035_Higginshouse.jpg?itok=mCy0V6ku",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8035_Higginshouse.jpg?itok=xaMpjrj2"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 147,
+      "sha256": "33c57b09f090d93b504d9c806eebb285f62916b50638d2327ba76bf935691c0a",
+      "file": "research/photos/daae86ad50790f29.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8058_Higginshouse.jpg?itok=oA3vwjBK",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8058_Higginshouse.jpg?itok=UnzdDh23"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 148,
+      "sha256": "474f6f4418836cbd31b18262788854a3018da1092b4af87b19f4bce3ec46c400",
+      "file": "research/photos/8a06bf2d8f24c82d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8080_Higginshouse.jpg?itok=A3sYn7kQ",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8080_Higginshouse.jpg?itok=49cwCk5D"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 149,
+      "sha256": "b18cbeff85f65f28fc2fa428b5b5cceeaa923098e8de029cf8f177bb90189240",
+      "file": "research/photos/c69fa7c05d06ee0a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2019/06/21/MJB_8097_Higginshouse.jpg?itok=wSo3zrkX",
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8097_Higginshouse.jpg?itok=JKsEU3cM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 150,
+      "sha256": "e2a76cc8edd5486ba9fb8c638cecae42b58a8a7371e6dfdb2af2ff66c7031843",
+      "file": "research/photos/fd922ab8b051f850.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/Homecoming_fa23_mjb_046.JPG?itok=MGEOYNUg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 151,
+      "sha256": "28355271b15dee5cf4835e60a84009201deb5e98d61d1f3318c619d344c9ae3f",
+      "file": "research/photos/233e4a106b5628d5.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/Homecoming_fa23_mjb_046.webp?itok=MGEOYNUg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 152,
+      "sha256": "cb1ff60b339ac845abe0c65e2f1ea3b36b7fcde1cbb5b619fb53d8364caf2d55",
+      "file": "research/photos/b41b4b16fae9077d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/MJB_9882.JPG?itok=BjYkyNfF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 153,
+      "sha256": "2fd5cc694edd37971f1737b58a12de4c70c5c2b2f8c64e8ecf7f2d952a004b34",
+      "file": "research/photos/cc3cf9c979164c7f.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/MJB_9882.webp?itok=BjYkyNfF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 154,
+      "sha256": "092ea3c051b8a99f21a5f8d9c5cf5eb79c16c3fedf9fad83d1e52786e1b55cd5",
+      "file": "research/photos/1296ff05f685c978.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/RecFest_UG_08_08-31-2023.jpg?itok=E1u6Hmrt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 155,
+      "sha256": "5b70d1305678ea60ada16c630528cfd39028feb781082c5c07e82c5cec973a68",
+      "file": "research/photos/14741c4a30a4fd72.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/RecFest_UG_08_08-31-2023.webp?itok=E1u6Hmrt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 156,
+      "sha256": "0f87d19190638f9f6b7d458dc309873ffc4410c83c71cc9baddd104f9333420a",
+      "file": "research/photos/fac27f9f169bed47.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/class_photo_nso_2023_quad_students_jmb-DSC00441-2.jpg?itok=q076GtHe"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 157,
+      "sha256": "eb69b06f78f7b315362dde054b924dc65257cc96ac4bbc5384ebd84911f78719",
+      "file": "research/photos/3dbe2406d86a24e0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1000x576/public/2023-11/class_photo_nso_2023_quad_students_jmb-DSC00441-2.webp?itok=q076GtHe"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 160,
+      "sha256": "aaf7ff6070b065147f75e1da0c82fdf224d6ee94d73acf95e5b45398a7885dbb",
+      "file": "research/photos/ea9b8feb1282203c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2018/06/11/clock%20header.jpg?itok=VRtylQfg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 161,
+      "sha256": "aba24d6eb40a48d2da5a8fc7f4595cebee3a015686d6d87220a00c297ba402ba",
+      "file": "research/photos/abb6c6551e8e91e9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2018/06/11/clock%20header.webp?itok=VRtylQfg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 162,
+      "sha256": "ad4a33687915cf0ec824997759c10c1e5966510680256fe2484bea43a3ca1f48",
+      "file": "research/photos/bc2de73dcc384c6f.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2019/06/21/wpi_100513_007.jpg?itok=OaAfXtl9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 163,
+      "sha256": "64e18961ba11a991df998cef944426d3a579634840fd744ab7e093ba1180443d",
+      "file": "research/photos/8991351908bad383.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2019/06/21/wpi_100513_007.webp?itok=OaAfXtl9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 164,
+      "sha256": "28f5fe9f8ae0e945793c8912ef8828ec3694f3618a58f6d9026c46ee7e94fe53",
+      "file": "research/photos/f5ad2ab292f8884c.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2019/12/17/WPI%20History.jpg?itok=ckTH4Q1o"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 165,
+      "sha256": "702f48eb2a80820864148284a49c6051903c6303c3ba57b3cff4ab01de59ee58",
+      "file": "research/photos/e9bf9224908cd883.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2019/12/17/WPI%20History.webp?itok=ckTH4Q1o"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 166,
+      "sha256": "60024de5b12ef00bef049ab7e7dc94db169a71cb62e0a973bcfd173891c4758c",
+      "file": "research/photos/b8ebf5a02b040f52.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=feklORql"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 167,
+      "sha256": "9077a5c10c968e54672ac3f6b53a6dbb739075329f9c7e68fc2c43af26c57c7d",
+      "file": "research/photos/b4de559e0cdf613e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=feklORql"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 168,
+      "sha256": "876f9c5d13ee387fa21eb2050653b2681507bcb0ddf75426705ce92d71717720",
+      "file": "research/photos/88b39c528e9ab79c.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2024-02/InTheSummer-%281%29_0.png?itok=XF1VpVWs"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 169,
+      "sha256": "c8956a7a4878570262f01232ed27a76c2bfe17ffcd464ace27ade63ade457c7e",
+      "file": "research/photos/fe059a71e24605c7.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1024x462/public/2024-02/InTheSummer-%281%29_0.webp?itok=XF1VpVWs"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 174,
+      "sha256": "17aae525c8e1ff539d1c2801efa662d790cfa987b9d4e60298acee0bb397e738",
+      "file": "research/photos/6d125f4b3b15fcee.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1440x650/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=_WM2m_tV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 175,
+      "sha256": "03fa02be2fdf5b118ab57d269327eec3a020ddd2de27a7469806e9ed0ee0d0a2",
+      "file": "research/photos/0e74575af47d1c5b.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_1440x650/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=_WM2m_tV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 178,
+      "sha256": "a1e5478e00bd3457c50c82163263418b6c0a275bc6529cac57070bfdc09e492b",
+      "file": "research/photos/3604d4955202fbd3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2018/06/11/clock%20header.jpg?itok=Zl5Dib79"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 179,
+      "sha256": "e9c3afb45e4626d4828d3a0d2e1fda4d7d24ab12aab5757dfde5e994b4f67a82",
+      "file": "research/photos/e026e370e442fb9d.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2018/06/11/clock%20header.webp?itok=Zl5Dib79"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 180,
+      "sha256": "5ce76545e09590b528a97a730b65cc68eaf426da0bec85b4ffaf134f9dd9ba3c",
+      "file": "research/photos/bf3ab613ef6de2e2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2019/06/21/wpi_100513_007.jpg?itok=Qb7SYOgN"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 181,
+      "sha256": "83137b0a1b5c12127b580ffbb8a3b815aea6ffeae9a1fe889cc7e1f242a69b07",
+      "file": "research/photos/3d7778b476a393b1.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2019/06/21/wpi_100513_007.webp?itok=Qb7SYOgN"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 182,
+      "sha256": "e300f5546c59f050e8772b4f71076bc8b4e6d9a51b5290751ab26d88e552a49b",
+      "file": "research/photos/759ad69da9b2e733.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2019/12/17/WPI%20History.jpg?itok=CnZmhxWT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 183,
+      "sha256": "75d2cbcd38146b894765481c815e2d946d4df0d6010ebaf50ccc77401d7f67b6",
+      "file": "research/photos/6a64f7df0e43ae84.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2019/12/17/WPI%20History.webp?itok=CnZmhxWT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 184,
+      "sha256": "6094fc8d7b7958edfee749070d15d1b154e170dc288093530a6fdbf25a9ab77a",
+      "file": "research/photos/8918f6c127f72068.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=Rh36igNZ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 185,
+      "sha256": "f93285e02521b3cb24088f516515a59904089db264949c35f15373fa674cac2a",
+      "file": "research/photos/352b85e53caf6833.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=Rh36igNZ"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 186,
+      "sha256": "1d04c0aca461267957a6672380e570d94ced31c89934058a004df56213adde56",
+      "file": "research/photos/a9ad93e482e2fc39.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2024-02/InTheSummer-%281%29_0.png?itok=-CoFcykP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 187,
+      "sha256": "e5dd509d5949eaf1545e9c18ecb58f01167d876884a21627f131c914ac968e9b",
+      "file": "research/photos/c4007c7b1ec003ef.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_375x215/public/2024-02/InTheSummer-%281%29_0.webp?itok=-CoFcykP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 239,
+      "sha256": "c53feea92dc00a03465c6815fc1ec0cb695a19e676b7e17a2e8b72dc67fd39d4",
+      "file": "research/photos/1b0f436811e5e0d5.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2025-05/CoteLab_82_2025-04-14-%281%29.jpg?itok=X62TBaZy"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 240,
+      "sha256": "cb9c34a9408534b0458b1addc990f6b37bd3e80177be1c9535b3ae0834e4f980",
+      "file": "research/photos/aa5de38182047f8a.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2025-05/CoteLab_82_2025-04-14-%281%29.webp?itok=X62TBaZy"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 241,
+      "sha256": "6de2f21182effe7f055a38195f40d3e337af728bf4d116ce6c25798c23f3a43e",
+      "file": "research/photos/d538d9feea18d252.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2025-09/DeanofStudentsoffice_1024_mjb_08.jpg?itok=w0RDB37p"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 242,
+      "sha256": "918cf231600ea17b13d13ebdca26eb13de1f214e533bd6ac8589af402eade8cf",
+      "file": "research/photos/a11340ecb6de20a7.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2025-09/DeanofStudentsoffice_1024_mjb_08.webp?itok=w0RDB37p"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 243,
+      "sha256": "3f9f6c059cadfb45af8c36f394cb8b8089029eda1460a4e845793b5d22aae919",
+      "file": "research/photos/7ec1f75f14b93d58.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-02/WPI_Campus-Life_Fall-Semester_Student-Life_ERB_Nov2025-00498.jpg?itok=2VhLHOWT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 244,
+      "sha256": "dcc2b497deebbf5cb23c2d625d6d39af06fb4b031322c522d1d1a17ceb53c739",
+      "file": "research/photos/7aac80eb8ea3ae8e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-02/WPI_Campus-Life_Fall-Semester_Student-Life_ERB_Nov2025-00498.webp?itok=2VhLHOWT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 247,
+      "sha256": "fd0c0c52b7729a56dca1990a793a3af906bd3bfadd26a8fbb9e97161e3f64022",
+      "file": "research/photos/35166738ec905f16.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-05/YanWang_ME_batteryrecycling_win23_40.jpg?itok=2cOMdVrp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 248,
+      "sha256": "035a0a196f6476f5c092bb41f7601897a7f592362672d0e08fcb082a47317e92",
+      "file": "research/photos/b88284c7af28b930.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-05/YanWang_ME_batteryrecycling_win23_40.webp?itok=2cOMdVrp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 249,
+      "sha256": "df1cf6577f32dfa48343e010fb57925836dcf4d28ef790cef84cf20781b7a4d5",
+      "file": "research/photos/b29e41df55264aab.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-07/GettyImages-1968499698.jpg?itok=2rQOyls9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 250,
+      "sha256": "247d809e7374512d65f94e8a5fef3489b9d4f799069f85b0bea9f62785155456",
+      "file": "research/photos/8a3a333e7997ac3e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-07/GettyImages-1968499698.webp?itok=2rQOyls9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 251,
+      "sha256": "a534bf308a125d9362f86487d69066fbadf1e5d75897fd96b181c9c7f648d336",
+      "file": "research/photos/f016f7626788ba8f.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-09/2026-SEP-STEMGrant%5B2%5D.png?itok=_6kmvJNl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 252,
+      "sha256": "e0bef1e69661b3c3837c6d5fd1a410576db241f7beb2854a408000ba64a7cfe2",
+      "file": "research/photos/4bd7cbbd0dd8c418.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-09/2026-SEP-STEMGrant%5B2%5D.webp?itok=_6kmvJNl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 253,
+      "sha256": "4a59dfda3799e915d7a482ce3cf475e6974f8cbdcff2db72368c716afe52e8c8",
+      "file": "research/photos/25ea0f3bcaf06e87.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-09/mingjing-photo-small.png?itok=9BZ_DpFR"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 254,
+      "sha256": "d8a3a4417ecc03a83729ff845c9804b95e78248daa9a53f1e1c9f70fd853caa3",
+      "file": "research/photos/b9b6bb18cbcf5622.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_467x250/public/2026-09/mingjing-photo-small.webp?itok=9BZ_DpFR"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 261,
+      "sha256": "f34780e5f6a3d73821cd8e399c1bdd9da3c5b87cb0fe06d4a2b3e012e9325dbc",
+      "file": "research/photos/ae7409964839bed7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/07/28/Gateway%201-locations-500x300.jpg?itok=iLmkM6vR",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/07/28/Gateway%201-locations-500x300.jpg?itok=qkYgeKOu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 266,
+      "sha256": "6f8054c4a2af5e18351d093457316549526331831123634c4c0eb74034457fe1",
+      "file": "research/photos/093e63b88c80bda2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300.jpg?itok=WxZ32YQD",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300.jpg?itok=BHbMSaAG"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 267,
+      "sha256": "ac1ddb9c0c12555e34bc6d1d220f5004c26255c57dc40ada8c4befb1b7d82cc7",
+      "file": "research/photos/663430a3280bfe96.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300_1.jpg?itok=Hoo9BQSY",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_1.jpg?itok=2Ct41iqg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 268,
+      "sha256": "efd403031655f72a72d8ba459af7b76d14ee8dbdd4d8ebe05ef06bfcbbbfbded",
+      "file": "research/photos/bc402a64bd2fe493.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300_2.jpg?itok=RRwm0BDh",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_2.jpg?itok=mQWnj9ar"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 269,
+      "sha256": "87632c2c2d471e69b02ab540c4a4f4b697cb9047104b535b40beee492e542671",
+      "file": "research/photos/7afb9eff5100155b.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300_3.jpg?itok=R9-yyt3H",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_3.jpg?itok=DiabxeYr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 270,
+      "sha256": "9851fed250525433a70e06dccb6c3ebf19c25aa01cdee2befe34e91fd97c2eaf",
+      "file": "research/photos/f9b3bb392bd8f42d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300_4.jpg?itok=5hdv_SbN",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_4.jpg?itok=YmQZl_fD"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 271,
+      "sha256": "92b45c62884ac8487e0431c5edd89afe9fe9e41aad5b61e10c82491a5f332f74",
+      "file": "research/photos/347aa75b71244aba.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2016/08/10/engineering-facilities-blaocks-500x300_5.jpg?itok=RuyGmbEc",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_5.jpg?itok=JLPZkOf3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 274,
+      "sha256": "bb84f729875f17609c0dbd46c6b9571cef0065087ea0bfa55affa1fb6cb91ddc",
+      "file": "research/photos/f130ef412625eeab.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2017/07/13/Two%20Towers%20Tradition2.jpg?itok=RPQJ1q9-"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 275,
+      "sha256": "7bec07b517ab9ba92324e96b26c1bd4d001cba82ba06f5c2a077dda80cbbf3e6",
+      "file": "research/photos/0130ae1dd1ab4bbf.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2017/07/13/Two%20Towers%20Tradition2.webp?itok=RPQJ1q9-"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 306,
+      "sha256": "072d95d23de2acb8e0f5d3d03a54c0cab2bba0837c53212238b5922276f9d8d5",
+      "file": "research/photos/2898220097a4efcd.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2019/12/17/gompei-traditions-inlilne-1000-576.jpg?itok=Iyw7Krwy",
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/12/17/gompei-traditions-inlilne-1000-576.jpg?itok=Eavwmo9Z"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 1
+    },
+    {
+      "imageId": 310,
+      "sha256": "e00082efe19997d1aeb17a6d4db5ba2981a93831d65a681b00a9fbcfd12f1fa6",
+      "file": "research/photos/7f9d105c60eb9fc3.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/01.jpg?itok=VAdpBB-G"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 311,
+      "sha256": "7b72142535a77391b208727e0c3471f672567c74a5750920d9606b2eeff346c1",
+      "file": "research/photos/05907ea2e1201638.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/01.webp?itok=VAdpBB-G"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 312,
+      "sha256": "7a6aab712271618befb10b61980616413d805ddccc5ca4563794b41625997c5d",
+      "file": "research/photos/d71af112fe754f2e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/02.jpg?itok=OeUsDYUS"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 313,
+      "sha256": "aaad67db80edecdb11bef55939d41f6e92f7cbb2aeec02bc5d01010c0e8c7908",
+      "file": "research/photos/642f95ca4697dffc.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/02.webp?itok=OeUsDYUS"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 314,
+      "sha256": "065cfa7873fe3734322ade0a87016ffebf7ccc724d4267de989f61b85bb40d49",
+      "file": "research/photos/a24ce628563864f2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/04.jpg?itok=Ypez-_67"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 315,
+      "sha256": "65b02a70e272d8dbc6e77f7fdca64b76fddc9ca719af1231fa60bd44acc89166",
+      "file": "research/photos/dcd985727cce894a.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2023-11/04.webp?itok=Ypez-_67"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 316,
+      "sha256": "b40e74ea1d1527d4ce74a54c4f2f6bfbf9a86d33a1566a697fb1abc219c663de",
+      "file": "research/photos/91c6b3057cdfb8bb.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/ETerm.png?itok=g5xsUd-K"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 317,
+      "sha256": "ca04bd9d3ca4bf4e9f5b063d9ac426a50a11987b61229a04ea46a239fcdbb7a3",
+      "file": "research/photos/1abc3c8d0d4c784e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/ETerm.webp?itok=g5xsUd-K"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 318,
+      "sha256": "7e47f518054b489204ed9f85975105b44a8d668a9453a53cd436f13ee76a2182",
+      "file": "research/photos/5474e21dbd7cb690.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/IPBL.png?itok=nqIxX7go"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 319,
+      "sha256": "c476d85364c2b02a928a561213d6e72b6f411b9fe087cfe557cab2374a712a5d",
+      "file": "research/photos/10109d5ccb7ebe23.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/IPBL.webp?itok=nqIxX7go"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 320,
+      "sha256": "9fbb12b39d5131fbd32f12e2bd1733d11332aff23974cecc153541cc186227e8",
+      "file": "research/photos/fd6b04d26bb9f7c6.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/POP-Next-Step_0.png?itok=jU7li1wj"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 321,
+      "sha256": "f82741f5618465c79004bdfe695e67131ba3f7141f1690bf5b64c20888823b49",
+      "file": "research/photos/822bdd646ea5d073.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/POP-Next-Step_0.webp?itok=jU7li1wj"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 322,
+      "sha256": "7a549ee095e47b27284eaf93042a0ada42fd0440025a444790c505ca4fb853ea",
+      "file": "research/photos/e88dc9df25aa4bd0.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/SummerPrograms_2.png?itok=NPmGJqRr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 323,
+      "sha256": "59be8c6c5d11b0c4607bcc0959f9a8459d893be8a0ae9c217cc16064a7824e60",
+      "file": "research/photos/18095ccc8315a6f5.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/SummerPrograms_2.webp?itok=NPmGJqRr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 324,
+      "sha256": "a56b7c421752aba8404964bac67629ae450b0177b0ba893138774b8d6def3256",
+      "file": "research/photos/cdaaee1ecc702143.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/SummerResearchShowcase.png?itok=Di6WasWl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 325,
+      "sha256": "517d8515b4fa594632eabae3a8937eaaffdb19c37ecfcf93384d8f5352729d1b",
+      "file": "research/photos/509eb2ca22613a40.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-01/SummerResearchShowcase.webp?itok=Di6WasWl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 326,
+      "sha256": "f324d4f0eec4cd35a806baab60ae31977a5ce25be7e18889af5b0dc13d533142",
+      "file": "research/photos/520f407bb6453841.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-03/SummerSportsCamp.png?itok=2xLiWBO9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 327,
+      "sha256": "752520f79c0ab607555eb7d514033513df217a8525735799c664454611552f36",
+      "file": "research/photos/dd646970b201a510.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2024-03/SummerSportsCamp.webp?itok=2xLiWBO9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 328,
+      "sha256": "1cc6566b33781472d0516e27c333c3f4fc020c26e8646f60122fbf8d52693d77",
+      "file": "research/photos/99bf51c789744057.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-03/WPI_HoCoParade_927_mm90-%281%29.jpg?itok=iIjP3o0L"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 329,
+      "sha256": "a1b5c3e474d9538ca913f5cd7c6745b320f4c88fa89e6e21a6922fc59c95b0cc",
+      "file": "research/photos/9d4ec4185f20177f.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/1x_500x300/public/2026-03/WPI_HoCoParade_927_mm90-%281%29.webp?itok=iIjP3o0L"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 336,
+      "sha256": "aad37da57f47a19bc398098a3da79476ea7ed83bf4ac716f72102f143485a942",
+      "file": "research/photos/6a79419ede8d49e0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/07/28/Gateway%201-locations-500x300.webp?itok=qkYgeKOu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 337,
+      "sha256": "5c7d0e65449d82ba211bcec14a4f319a0ce3324a1b0ed3d7f5baa1d130ef01a4",
+      "file": "research/photos/40ce888ff3419f82.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300.webp?itok=BHbMSaAG"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 338,
+      "sha256": "0c088a7ef883699b534cbe48ec48341ae6daa350f901c1d07f62f9a7642f3ada",
+      "file": "research/photos/f1827f7b8007cf8e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_1.webp?itok=2Ct41iqg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 339,
+      "sha256": "ebb66eb21aa78d95e1e8a84e844f89e15278309447405f0aceceb639f9608d0e",
+      "file": "research/photos/f2187a9d11a620d9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_2.webp?itok=mQWnj9ar"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 340,
+      "sha256": "810d65dd630d76cfc4262f319a2b229a41e5c3dbfb6a175d3b098c7c19927de2",
+      "file": "research/photos/837dfc1b38307397.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_3.webp?itok=DiabxeYr"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 341,
+      "sha256": "f9ed2d8f34c8f3afa567b7b13c171aa4a55808a00e673322745e928c6f8ae78b",
+      "file": "research/photos/c64e1f8ca702a448.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_4.webp?itok=YmQZl_fD"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 342,
+      "sha256": "2f957ca0330c33e5f144c565b7a8b822586db58ad254eb55c9d35bf1f5363f3c",
+      "file": "research/photos/d586a7aa0d16bcf9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2016/08/10/engineering-facilities-blaocks-500x300_5.webp?itok=JLPZkOf3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/academics/engineering/research/facilities"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 345,
+      "sha256": "c30b3c303f5b7bbd2133783145d07d3871580c696e74dbd7a68b1d31cbb457ad",
+      "file": "research/photos/161c580ec2c3c101.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2017/07/13/Two%20Towers%20Tradition2.jpg?itok=mZxJnZKI"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 346,
+      "sha256": "89225b81156cb4c233f0ce0b7702a6cc5a97222c233bd6e451d18b285ca8b3a6",
+      "file": "research/photos/ac25b05bc7b766b0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2017/07/13/Two%20Towers%20Tradition2.webp?itok=mZxJnZKI"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 349,
+      "sha256": "b2cde176bd4901c3a30e47eb9eb777fa56e5023e4808d13d7b3ee53c76403929",
+      "file": "research/photos/faea803e976a9cb6.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2019/12/17/gompei-traditions-inlilne-1000-576.webp?itok=Eavwmo9Z"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 351,
+      "sha256": "602b6937b7fcd372943c8e5f58917354093509d63d0c5e7f7e231f9d45758249",
+      "file": "research/photos/9be4b7d15f3879f0.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/01.jpg?itok=7rgZf6SK"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 352,
+      "sha256": "a7850cc1a07a0db84dfcdd458155a99147b96bce45d6f26592f6018ac01e3a96",
+      "file": "research/photos/711a61b0ca1e13ed.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/01.webp?itok=7rgZf6SK"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 353,
+      "sha256": "e8639565a2f57dee17f2d62e0c51ceb3475aa39d14c0b7ac7d1f33476b7f8a0a",
+      "file": "research/photos/a18b7af367675c20.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/02.jpg?itok=9dUqGigt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 354,
+      "sha256": "b25df9064f5323d8ac82366ea7715898126924dea2cd161ca62cae5c13ab4266",
+      "file": "research/photos/75292d72a5e72ef0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/02.webp?itok=9dUqGigt"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 355,
+      "sha256": "baa18e9c58b00ac17a9e41b3d42f9a85d914b2d2dfff8d6834e9fb599052ea01",
+      "file": "research/photos/f96c33a98fef7da8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/04.jpg?itok=7f1I4tVF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 356,
+      "sha256": "14b128b89b96eafa28b3109e4249d215ed77a143d5335daa8f3f3aac653592f0",
+      "file": "research/photos/6c7fa7a6a021441f.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2023-11/04.webp?itok=7f1I4tVF"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 357,
+      "sha256": "24d401717f143ce5ea1d49b98250dc32aeca71dab0162b152e83edde414f5580",
+      "file": "research/photos/de4824467d14ad73.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/ETerm.png?itok=N-37MBLT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 358,
+      "sha256": "0368197eebd363e2c1f10220866195cc7b2af4f0e029418846684a42cec82876",
+      "file": "research/photos/ebebbd3c24d56a30.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/ETerm.webp?itok=N-37MBLT"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 359,
+      "sha256": "f47a0ee904c2a9e53e390bbad68027e1d3b9a461e3ef18c132477028d2824fc0",
+      "file": "research/photos/f66380246b40d84c.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/IPBL.png?itok=aOrGwv_H"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 360,
+      "sha256": "79342e649306114c3bb40f5e89d88a459adbeea25751349c9f0594418963a559",
+      "file": "research/photos/2025149db210de50.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/IPBL.webp?itok=aOrGwv_H"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 361,
+      "sha256": "8d353897496506709e0a73aa9a5549cba06db8650c40a47b7530f18cfdef3a1b",
+      "file": "research/photos/effff73c2612ea9a.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/POP-Next-Step_0.png?itok=48AJLVTV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 362,
+      "sha256": "d5512608b331bd4b5925ff73958d4e9466814a730174acdd13850ad7bff49cff",
+      "file": "research/photos/d94752c32888e3d8.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/POP-Next-Step_0.webp?itok=48AJLVTV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 363,
+      "sha256": "6a01081f09d6def4ba9ef1e619f71f5e9e6aee75c208aeb96e52ef3ef92fd716",
+      "file": "research/photos/b8597806afed92af.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/SummerPrograms_2.png?itok=GsTzwrEu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 364,
+      "sha256": "2834d71c99a8c5373c4875e29ce2ef0548d469a8f5198950bf0d645c7720ffe0",
+      "file": "research/photos/19198ecbe4d7d8f4.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/SummerPrograms_2.webp?itok=GsTzwrEu"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 365,
+      "sha256": "4b7c6a4394c35346a8ccb4c6933b32c9969e15dc688aa29c95e03a6d803bf6b1",
+      "file": "research/photos/cbc77ac305f8579c.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/SummerResearchShowcase.png?itok=2mhRW0Ws"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 366,
+      "sha256": "eea88623dca0c89cedbcde5e9dc8544f5cfd59fda561195ab37e145933edc0e9",
+      "file": "research/photos/d6c28f95e42b919d.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-01/SummerResearchShowcase.webp?itok=2mhRW0Ws"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 367,
+      "sha256": "f98360b30041fa1121be2a4f7d999dd3a12034efdd86ae79d794866e27561916",
+      "file": "research/photos/b40a6a99d146c902.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-03/SummerSportsCamp.png?itok=oKK0cmqg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 368,
+      "sha256": "d359227bee018a0152fc7ce5c5272ab8b25cdaea55a59844341bf8e8b8833060",
+      "file": "research/photos/3c17e8baff66cf1c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2024-03/SummerSportsCamp.webp?itok=oKK0cmqg"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 369,
+      "sha256": "ebb63683e839de7cf6052c36b5ddcb9c662bf9b6e1d976020c44928454c1cdb4",
+      "file": "research/photos/2f736175c296839d.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-03/WPI_HoCoParade_927_mm90-%281%29.jpg?itok=8MvudcH7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 370,
+      "sha256": "dc110218c139fad66c9148c4b25b998a1e223ac7919d69197d7f427027a20753",
+      "file": "research/photos/36ad7012ce6f1439.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_1000x600/public/2026-03/WPI_HoCoParade_927_mm90-%281%29.webp?itok=8MvudcH7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 377,
+      "sha256": "8dd2ad08b49256f0503db022815ebc8fb788df7578f0acd568a93e79b6384be9",
+      "file": "research/photos/615d19eb2a0b666b.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Care.webp?itok=NFkv5n3H"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 378,
+      "sha256": "51252e09781b60eec9979a058b787317b886734212a47bbd826f06e02d016943",
+      "file": "research/photos/fd155fc3acd25bd0.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Exterior.webp?itok=qXF3KImP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 379,
+      "sha256": "5dedee5d1cde93b0a9975ba2dfc21017ace97aa91d32b3714ed492a0a37bd1c6",
+      "file": "research/photos/3b6265c583dd4755.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Interior.webp?itok=iKJ_leW-"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 380,
+      "sha256": "93e24f8d9e7ea892f01d4bdde64049b402fe924f918232e7ee115a0740f44ede",
+      "file": "research/photos/a1bfeaf9504a330e.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Kennedy.webp?itok=2YZRcj_h"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 381,
+      "sha256": "6f833b3aede0ea8dc94f3e696a9ce0cc6cbffd1c6f419e0c5f764760ad8274fa",
+      "file": "research/photos/93e441d9eba16d1d.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2018/06/11/Oil.webp?itok=YCl6QfVV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 382,
+      "sha256": "725bcc984a770a3a6d59e8b4d0f574823bb0c7faabeea78c50f4252e38befdb0",
+      "file": "research/photos/42d4ed3f8c7e3da1.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7922_Higginshouse.webp?itok=qF2W4Wqn"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 383,
+      "sha256": "a9ba26d49e738bc7f95e917c5860e1f730b9253bcb6d0db1a28772b71bf9a707",
+      "file": "research/photos/334385509c489c3f.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7950_Higginshouse.webp?itok=mIF0mf77"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 384,
+      "sha256": "da5850ef37f09aa779aa1e6698207b17932506faecf2637f2886ad43ecb97ec3",
+      "file": "research/photos/b37247d5d34a87f9.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_7992_Higginshouse.webp?itok=JRP8TK1v"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 385,
+      "sha256": "6d9681083a38ced13e437d7f7286f438d40c450a06482233f667355f6aed1739",
+      "file": "research/photos/5a0809e47abfd1c1.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8006_Higginshouse.webp?itok=NwnGCuGx"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 386,
+      "sha256": "c1c4ee742fb0ee5206e480ef7aa5e12c2d9502726a981f13f9a2ba4e47853f88",
+      "file": "research/photos/cb140c2a1b308030.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8011_Higginshouse.webp?itok=KFt2k3vy"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 387,
+      "sha256": "5e9df5bd18c9ee5e68642730643796612dd3712e3b4ab03819487e8fa73b260e",
+      "file": "research/photos/fd86026380003ff5.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8035_Higginshouse.webp?itok=xaMpjrj2"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 388,
+      "sha256": "acbd08f113c054d1bf9396b3d918773764e4fcfc5d16cf2bcf3b0442e0866f07",
+      "file": "research/photos/1882213de465fef8.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8058_Higginshouse.webp?itok=UnzdDh23"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 389,
+      "sha256": "cebb92ff62217a24281a22bcabe71b7e2075e31a8207d5edbcf956946188559d",
+      "file": "research/photos/0b48e8de5253ea44.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8080_Higginshouse.webp?itok=49cwCk5D"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 390,
+      "sha256": "95c18937cd3b2f997fa80476cc95186d542b44df8a051b67dd585180b0c37b85",
+      "file": "research/photos/d00205fdb1386b4a.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2019/06/21/MJB_8097_Higginshouse.webp?itok=JKsEU3cM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 391,
+      "sha256": "62ce61d5a3cb384c39c4a1462548727e6623849c843b15f450502912bf8c181b",
+      "file": "research/photos/a026f6d75b26578e.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/Homecoming_fa23_mjb_046.JPG?itok=ahIBioGX"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 392,
+      "sha256": "2b951e60d19f4bac792bb9cce47a577b8d9c46d005ee8207b6583a6da616c623",
+      "file": "research/photos/e1f92be651266f27.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/Homecoming_fa23_mjb_046.webp?itok=ahIBioGX"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 393,
+      "sha256": "93baa20b27890af241510b2cee03441834209d44075609f35e2c16bf57c5ed60",
+      "file": "research/photos/cdf56b71f3e643e8.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/MJB_9882.JPG?itok=EtK09nco"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 394,
+      "sha256": "0783ddab6163f105e9053e67e0a1885a91a102cb5295a8df3e494a342c3da027",
+      "file": "research/photos/c07f96e32624a54d.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/MJB_9882.webp?itok=EtK09nco"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 395,
+      "sha256": "36f105e2ad2a47b70a9294421d7b45b38abb8f5b3cc23162ac67def8cfb3b5ce",
+      "file": "research/photos/7840f3aa8819a78a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/RecFest_UG_08_08-31-2023.jpg?itok=6C2c3m5W"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 396,
+      "sha256": "354f5d94fd8c98b8cf47adfd50a5012ba1c64fcea460fd3038318bebc38eb003",
+      "file": "research/photos/7aa49641528dd010.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/RecFest_UG_08_08-31-2023.webp?itok=6C2c3m5W"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 397,
+      "sha256": "eb73d6bcf91f3f89f84746f6b3f1c68e4a530b2231eabbc02e02fa3e95d2606c",
+      "file": "research/photos/3130f86f5bd039b7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/class_photo_nso_2023_quad_students_jmb-DSC00441-2.jpg?itok=M3NyE4T7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 398,
+      "sha256": "0c030de91ea8e2e4e7840c94dcc740c0321cc09b13c9813abd08867752272efe",
+      "file": "research/photos/c6e84bbddddafb30.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2000x1152/public/2023-11/class_photo_nso_2023_quad_students_jmb-DSC00441-2.webp?itok=M3NyE4T7"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 399,
+      "sha256": "3c13ff45378774cbbdd7b852fa9c7cab0e99bfdf7ef1cdbf10188decc429b8b0",
+      "file": "research/photos/ae1c68680d1e04c7.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2048x924/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=gyYkVFDa"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 400,
+      "sha256": "3aa1a0ce0882f4232efeef0a46da7ad5a5506727de05349329813265eecbbdeb",
+      "file": "research/photos/c864778909a95e0c.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2048x924/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=gyYkVFDa"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 403,
+      "sha256": "bd2b2779402b7e0394513e987344c808cdf141eedcd7bab4f1033451d469e8ad",
+      "file": "research/photos/6dab0fe38b03afd2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2018/06/11/clock%20header.jpg?itok=n8EODJ2I"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 404,
+      "sha256": "c3484c020a5638df0dcbd15b7206e6a59b4cdf76b0040c83e02ed34682c5199e",
+      "file": "research/photos/52c0a9cffbbeb980.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2018/06/11/clock%20header.webp?itok=n8EODJ2I"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 405,
+      "sha256": "1883016cb7d7188b736ce3e326cc5c9d0ff72fd6e2dd66186caaaaad64010a9f",
+      "file": "research/photos/fb3056a1bc89c733.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2019/06/21/wpi_100513_007.jpg?itok=V28fA2Vs"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 406,
+      "sha256": "4b79b19ddf693cc5d0ddbee89d71e7bfe7c8a3b134943b029b7fa4e7feccd85b",
+      "file": "research/photos/c0d5e36e152089e5.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2019/06/21/wpi_100513_007.webp?itok=V28fA2Vs"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 407,
+      "sha256": "786bf618ca05238983005b87eedece57d733a9781fca970dd67a6f9f4648a151",
+      "file": "research/photos/83fc1f9c5eb5c83b.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2019/12/17/WPI%20History.jpg?itok=HQe1jLHp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 408,
+      "sha256": "8d475d82088f37a25f854f70974e19addf7ac1a77ce70c25da29c98aa015b14a",
+      "file": "research/photos/be433d7026c0e409.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2019/12/17/WPI%20History.webp?itok=HQe1jLHp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 409,
+      "sha256": "26b909701d65d63bf09dcac4a28ae4955c95b793785e1fad09ef425bf231a40d",
+      "file": "research/photos/daca1f066f8db352.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=pF-GItNV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 410,
+      "sha256": "e80b682f3a25d3822169f66db75fc557e263d91f575625cffe249635a93fd9d4",
+      "file": "research/photos/f767a0bccf6be852.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=pF-GItNV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 411,
+      "sha256": "ceb08a1d816b23ac3532b56a6d6f1c9af15ab6cc1255ab5e5e661828606d8fda",
+      "file": "research/photos/1edfacd2ffc8829d.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2024-02/InTheSummer-%281%29_0.png?itok=zPsErScD"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 412,
+      "sha256": "c07759ce65893c943bce0dc83bad37373eeabbdb714bc34ca3ba5269ab26393e",
+      "file": "research/photos/1e58c6470a92d6ea.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_2880x1300/public/2024-02/InTheSummer-%281%29_0.webp?itok=zPsErScD"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 419,
+      "sha256": "57517d1d0c300742e3061048fcadef438ef8893da8e9682bda898e1e78d9734e",
+      "file": "research/photos/0bc1b28c0f572a15.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2018/06/11/clock%20header.jpg?itok=ovCvbKzM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 420,
+      "sha256": "e0c513aaa2a1523eb813151ec1e32864b81570a24b2f544c91d64d83420e71bf",
+      "file": "research/photos/1e14e3b5fa31f630.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2018/06/11/clock%20header.webp?itok=ovCvbKzM"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 421,
+      "sha256": "922f687c6601318208ef1eb5c949e1f4ae06b67fd8104af031ead9297cf7f1d7",
+      "file": "research/photos/c2e13f6b7db52ce2.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2019/06/21/wpi_100513_007.jpg?itok=UJmuVVSi"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 422,
+      "sha256": "c0593dba4864f2f1ffad4464519fd10a7880172f03c7f25c71f7079548f4c17b",
+      "file": "research/photos/82fcc2758d721f51.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2019/06/21/wpi_100513_007.webp?itok=UJmuVVSi"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 423,
+      "sha256": "ee31116779ea86223e9393cfe2a2d88e2fc6f6d65e7f2108236ad130828f10c6",
+      "file": "research/photos/954c664f6b769593.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2019/12/17/WPI%20History.jpg?itok=hxrF3iM_"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 424,
+      "sha256": "df572fe600086a7a1578935c4d05cdbc1fd25ba61485f5afa25be68da31ffa0c",
+      "file": "research/photos/f5af9b2fb64bf6e4.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2019/12/17/WPI%20History.webp?itok=hxrF3iM_"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/about/wpi-history"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 425,
+      "sha256": "cccc02857742a15bc84836b0c67d7e5cac1088ea6d0fbb344135378f8e4ae2fb",
+      "file": "research/photos/5cfee49b157e0c13.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2023-12/POP-Journey-Continues-v2_0.jpg?itok=LV14ThIl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 426,
+      "sha256": "db6a2ddbf0747cd3769e5531bbfb33183a5f8cae1a2d4ef8eea2a159165a2a38",
+      "file": "research/photos/bf25ec5e8f564d03.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2023-12/POP-Journey-Continues-v2_0.webp?itok=LV14ThIl"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/c/journeycontinues"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 427,
+      "sha256": "2188698e741601d1874034f0e0c54ac180f8b74d106c1e2fb9ba925b3a5b6294",
+      "file": "research/photos/557a9117c5df86af.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2024-02/InTheSummer-%281%29_0.png?itok=GU0BNzzb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 428,
+      "sha256": "b6c9d46fd71fa53510c4469a976407c2a27a9c19cbf6d4fbc0eddaa7e07e2e72",
+      "file": "research/photos/542d81ab60963cb8.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_750x430/public/2024-02/InTheSummer-%281%29_0.webp?itok=GU0BNzzb"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/annual-events/wpi-in-the-summer"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 444,
+      "sha256": "056f2d7d64c3037c74313cd204304085f7b6e693b58e2ce7755f8e9020e09fc7",
+      "file": "research/photos/58c99eb9bc539707.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2025-05/CoteLab_82_2025-04-14-%281%29.jpg?itok=Qvx11ZUp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 445,
+      "sha256": "e38a58312068b4e5f9d6965612cefc9264bf0e616ff6195df1a659c98541e16d",
+      "file": "research/photos/541d03d170b76154.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2025-05/CoteLab_82_2025-04-14-%281%29.webp?itok=Qvx11ZUp"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 446,
+      "sha256": "81a098534c8d2b39af53d9ba4037109a31b8483be95e5e8529ca0031a571cb3d",
+      "file": "research/photos/cbe7bb012c233d42.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2025-09/DeanofStudentsoffice_1024_mjb_08.jpg?itok=JHgw7yiV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 447,
+      "sha256": "0672a867c8f64ca2286713aeeda032d7103cb0814e94fc052c525e42837a3e42",
+      "file": "research/photos/ea0f943e97a5850a.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2025-09/DeanofStudentsoffice_1024_mjb_08.webp?itok=JHgw7yiV"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 448,
+      "sha256": "e18c36f5a90fe1fdb67ef6ce0b7b7a926662a45b0722298512c0f63045256b94",
+      "file": "research/photos/1b57433990e76864.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-02/WPI_Campus-Life_Fall-Semester_Student-Life_ERB_Nov2025-00498.jpg?itok=WYFaRGu9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 449,
+      "sha256": "c4386fd78effe65bd81460cd189beefaf30113fcab441da541be05e8983620b1",
+      "file": "research/photos/38858c6d3a87fa90.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-02/WPI_Campus-Life_Fall-Semester_Student-Life_ERB_Nov2025-00498.webp?itok=WYFaRGu9"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 452,
+      "sha256": "9d271f5d99827132fe2a7412ff9b8bf7019859a7838ffda074718ebcd26aa2ed",
+      "file": "research/photos/f31ea511cad9c26a.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-05/YanWang_ME_batteryrecycling_win23_40.jpg?itok=DcZZR_F0"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 453,
+      "sha256": "1e1a380037811ddf8261bd317ca272c03ecf95cdfa0a9e4c3e3c877ab80cca91",
+      "file": "research/photos/0f9ee5e83518a353.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-05/YanWang_ME_batteryrecycling_win23_40.webp?itok=DcZZR_F0"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 454,
+      "sha256": "927e1dd7d825206d1c25d5f7b16c8a7eb9450237ee4c62b83da67ae8720af02d",
+      "file": "research/photos/8ae8b0a770797723.jpg",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-07/GettyImages-1968499698.jpg?itok=jV4KJRD3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 455,
+      "sha256": "d4815b4cb3afade9c77a2c244651e30504e9951292c1cbe9cddddffa85741582",
+      "file": "research/photos/e214a28508f8b9d3.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-07/GettyImages-1968499698.webp?itok=jV4KJRD3"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/mysteries-castle"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 456,
+      "sha256": "4c6ce4d95ab570b1c6cf249e5edfa385f7340f3d897a190cb77680d8b539d9b2",
+      "file": "research/photos/492e0ab434de4ef3.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-09/2026-SEP-STEMGrant%5B2%5D.png?itok=99zCm8gP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 457,
+      "sha256": "45892ad578c386013dd1d25362e5336e68dd22af66ada34df463b2d7c6fbd094",
+      "file": "research/photos/126180e5b004c257.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-09/2026-SEP-STEMGrant%5B2%5D.webp?itok=99zCm8gP"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/towers-tuesday-november-5-2013"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 458,
+      "sha256": "165a43dfafcaca36d3ea8eb3da210720e266bd2b134b7771e5e8c21e961b66a8",
+      "file": "research/photos/87b60a795056e6ec.png",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-09/mingjing-photo-small.png?itok=c8dKbi-V"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    },
+    {
+      "imageId": 459,
+      "sha256": "9658b50a75dacc82f887375ad6f4664d7c00dde02221264a52c5b27705f92d38",
+      "file": "research/photos/d250f1f3c43b4c08.webp",
+      "urls": [
+        "https://www.wpi.edu/sites/default/files/styles/2x_934x500/public/2026-09/mingjing-photo-small.webp?itok=c8dKbi-V"
+      ],
+      "contexts": [
+        "https://www.wpi.edu/news/turning-hands-time"
+      ],
+      "assigned": "general",
+      "reviewStatus": "pending",
+      "duplicates": 0
+    }
+  ]
+}

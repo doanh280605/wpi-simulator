@@ -1,3 +1,21 @@
+# Current verification — full architectural image review, 2026-12-02
+
+All 500 downloaded files / 470 distinct image hashes have visual review records. All 41 contact sheets were actually viewed, useful originals enlarged, and duplicates/interiors/historical/unrelated images classified. See `research/visual-audit.md` and `research/full-image-audit.json`. All 21 final packaged models were captured without runtime or WebGL errors. Their camera/render records and model inspection sheet are in `research/render-review.json` and `research/model-review-sheet.jpg`. All primary cameras are verified outside footprints. All 21 landmarks were revisited; source coverage and unsurveyed dimensions remain explicit.
+
+The integrated model replaces jagged landmark laser meshes with photo-authored roof forms, physical window apertures and building-specific entrances. Studio/Messenger, Unity and Gordon have dedicated hollow wall/glass builders. Survey terrain is preserved through the sloping Library/Unity approaches; mapped trees use survey-sized canopies instead of random extra scatter. Reference photos are excluded from Git and deployment.
+
+`npm run check` passes syntax, finite/winding geometry, movement/camera collision, Worcester DST/solar checks, every safe landmark approach, complete image-review coverage and a raycast through a real recessed window opening. All models are built together in the geometry check.
+
+Fresh Safari browser QA passed loading stages 0/18/34/52/68/90/100 with WPI Simulator title, Play-only menu, live Worcester clock, no-button mouse-look, circular upper-left minimap, clean HUD, menu pause, mounting/parking and 21 safe landmark approaches. Captured runtime/console errors: none. WebGL error: 0.
+
+At the visible title scene, DPR 1.5: 682,184 triangles / 110 draws; 60 requestAnimationFrame intervals averaged **16.85 ms**, p95 **18 ms**. This is display cadence on this computer, not a minimum-system guarantee. The driver-synchronized render batch measured 0.23 ms; it is not substituted for frame cadence. Gameplay QA observed 683,360 triangles / 154 draws with foliage visible. Architectural inspection captures can explicitly hide foliage to expose the facade; this diagnostic setting does not ship.
+
+Current limits: stylized authored architecture, uneven exterior-photo coverage, inferred hidden elevations and fine details, ordinary surrounding buildings more procedural, 2021 LiDAR predates Unity/new renovations. No photorealistic or surveyed-accuracy claim. Multiplayer code is unchanged from its previous real WebRTC verification. No interiors or mobile controls.
+
+---
+
+# Earlier verification history (superseded geometry and source limits)
+
 # Verification
 
 ## Interface revision: loading, HUD and mouse-look

@@ -209,6 +209,7 @@ async function init(){
     renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
     world=await createWorld(scene,progress);localAvatar=avatar(profile.color,profile.skin);localAvatar.root.visible=false;scene.add(localAvatar.root);
     const spawn=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=spawn.x;player.z=spawn.z;
+    world.update(0,player,camera);world.prepareReflections(renderer);
     mapImage=paintMap(world.data,1536,true);miniCtx=$('minimap').getContext('2d');await progress(100,'Ready');
     state.ready=true;clearTimeout(loadTimer);update(1/60,performance.now());renderer.render(scene,camera);
     document.body.classList.remove('loading');$('loading-screen').hidden=true;$('title-screen').hidden=false;$('play').disabled=false;requestAnimationFrame(renderFrame);
