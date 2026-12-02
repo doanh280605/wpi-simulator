@@ -1,11 +1,13 @@
 {
-  "provider": "netlify-drop",
+  "provider": "netlify",
   "url": "https://lambent-faloodeh-5885de.netlify.app/",
-  "claim_url": "https://app.netlify.com/drop/lambent-faloodeh-5885de/claim",
-  "status": "temporary-unclaimed",
-  "expiration": "One hour after the 2026-12-02 publication; see the live claim-page countdown.",
+  "dashboard_url": "https://app.netlify.com/projects/lambent-faloodeh-5885de/overview",
+  "status": "published",
+  "access": "public",
+  "deploy_id": "6b0fc410a0d143ddbd3cf9e2",
+  "published_display_time": "2026-12-01 23:09 America/Los_Angeles",
   "static_directory": "dist",
   "archive": "Boynton-Hill-Web.zip",
   "source_site_manifest": ".openai/hosting.json",
-  "source_site_note": "Retained unpublished Sites allocation; outbound Git access blocked in this session."
+  "source_site_note": "Retained unpublished Sites allocation from initial setup. Active hosting is the user's claimed Netlify project."
 }

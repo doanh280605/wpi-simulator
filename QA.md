@@ -10,6 +10,8 @@ Native Play-button click in Safari confirmed `document.pointerLockElement === ca
 
 These changes cover the interface and input handling. Campus models, terrain, foliage and scene lighting were preserved. Static archive and standalone were regenerated from the revised source.
 
+Published the revised static ZIP to the user's existing claimed Netlify project. Netlify confirmed the new production deployment `6b0fc410a0d143ddbd3cf9e2`, published at 11:09 PM Pacific on December 1. Opened the public site in Brave, verified the Play-only main menu, then clicked Play and observed the circular upper-left minimap, settings button, absence of the old HUD/hints, and the browser's active pointer-lock confirmation.
+
 ## Initial prototype verification
 
 Validated 2026-12-02 in desktop Brave on the local computer, using the actual rendered standalone build. The live Netlify build was subsequently opened, its assets and data loaded, and keyboard walking exercised.
@@ -41,4 +43,4 @@ The revised Boynton facade was visually compared with WPI's actual ground-level 
 - Multiplayer was tested on one computer/network. Cross-network NAT/firewall reliability and room-host departure handling need broader user testing. No TURN relay is provisioned. No phone testing or touch controls, as requested.
 - No building interiors. No official WPI affiliation. No campus-map directory submission was made.
 - Terminal networking and socket binding are blocked by the session sandbox. The automatic permission review rejected elevated Git access. Consequently a terminal-served/headless boot run and Sites source push were unavailable; native browser QA and a Netlify Drop upload were used.
-- Netlify Drop is a verified, password-protected, temporary deployment until the user claims it. Durable hosting requires the user's Netlify account/terms step.
+- The initial Netlify Drop upload was temporary. The user subsequently claimed the project; the current interface revision is published to that same public Netlify site.

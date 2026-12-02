@@ -19,13 +19,13 @@ The loading screen is an unbranded blue-to-lavender gradient with a progress lin
 
 ## Hosting
 
-The tested preview is https://lambent-faloodeh-5885de.netlify.app/ . Until claimed, Netlify protects it with the password shown on the Drop page and expires it one hour after publication.
+Live site: https://lambent-faloodeh-5885de.netlify.app/ . Hosting is managed in the user's claimed Netlify project. The interface revision was published and opened successfully on 2026-12-02.
 
-Claim page: https://app.netlify.com/drop/lambent-faloodeh-5885de/claim . The owner must log in or create a Netlify account and accept its terms themselves. Netlify offers a free plan. The game files remain available locally after the preview expires.
+Project dashboard: https://app.netlify.com/projects/lambent-faloodeh-5885de/overview . Use its file-upload control to publish future static ZIPs to this same site. Existing open browser tabs need a refresh to load a new release.
 
 **Boynton-Hill-Web.zip** contains the complete static deployment. Upload that ZIP or the contents of `dist/` to a static host. No server, database, paid API key, or build service is required for the hosted game. Friends share the room invite after opening the same hosted version. Keep the host's tab open. Restrictive NAT/firewall configurations can prevent direct peer connections; the interface reports failure without blocking solo play.
 
-`.openai/hosting.json` retains the allocated, unpublished Sites identity. Sites source synchronization could not run because this session blocks outbound Git networking and elevated permissions; the working preview uses Netlify Drop instead. Never treat the unused Sites expected URL as a deployed site.
+`.openai/hosting.json` retains the allocated, unpublished Sites identity from initial setup. The original Sites source synchronization was blocked by the session's network policy; active hosting uses the existing Netlify project. Deployment details are recorded in HOSTING.json.
 
 ## Develop
 
