@@ -1,0 +1,1664 @@
+{
+  "coordinateSystem": {
+    "name": "WPI local transverse Mercator",
+    "proj": "+proj=tmerc +lat_0=42.274 +lon_0=-71.808 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "axes": "x east, z south, y up",
+    "origin": [
+      42.274,
+      -71.808
+    ],
+    "vertical": "NAVD88 metres, relative display zero",
+    "authoringScale": [
+      1.0015134522820093,
+      1.0045635237880457
+    ],
+    "authoringFrame": "Legacy campus subframe; all scene objects and camera share the migration matrix",
+    "datumLimit": "OSM/orthophoto horizontal datum and capture uncertainty remain; no survey accuracy claim"
+  },
+  "source": {
+    "fixture": "Dark metal curved arm and downward bell shade; observed in WPI Stratton/Earle 2026 panoramas",
+    "positions": "All authored supplemental estimates beside final paving, not surveyed fixture coordinates",
+    "colour": "Warm white, approximate 2700K",
+    "policy": "At most six nearby non-shadowing real lights; shared distant emissive bulbs and ground pools; solar dusk fade"
+  },
+  "lamps": [
+    {
+      "id": "campus-lamp-1",
+      "x": 23.227,
+      "z": 86.59,
+      "aim": [
+        24.622,
+        88.024
+      ],
+      "height": 3.8,
+      "zone": "Boynton bikes",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-2",
+      "x": 43.719,
+      "z": 76.584,
+      "aim": [
+        43.99,
+        74.603
+      ],
+      "height": 3.8,
+      "zone": "Boynton front walk",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-3",
+      "x": 63.51,
+      "z": 79.295,
+      "aim": [
+        63.776,
+        77.313
+      ],
+      "height": 3.8,
+      "zone": "Boynton entrance",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-4",
+      "x": 82.567,
+      "z": 75.74,
+      "aim": [
+        81.164,
+        74.315
+      ],
+      "height": 3.8,
+      "zone": "Boynton east walk",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-5",
+      "x": 5.603,
+      "z": 66.931,
+      "aim": [
+        3.626,
+        66.624
+      ],
+      "height": 3.8,
+      "zone": "Earle east landing",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-6",
+      "x": -8.712,
+      "z": 63.426,
+      "aim": [
+        -8.394,
+        61.451
+      ],
+      "height": 3.8,
+      "zone": "Earle west landing",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-7",
+      "x": -100.289,
+      "z": 51.718,
+      "aim": [
+        -98.546,
+        52.698
+      ],
+      "height": 3.8,
+      "zone": "Quad bikes",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-8",
+      "x": -61.388,
+      "z": -143.925,
+      "aim": [
+        -62.377,
+        -145.663
+      ],
+      "height": 3.8,
+      "zone": "west bikes",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-9",
+      "x": -184.09,
+      "z": 45.058,
+      "aim": [
+        -185.28,
+        44.201
+      ],
+      "height": 3.8,
+      "zone": "Studio bikes",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-10",
+      "x": 115.624,
+      "z": -67.244,
+      "aim": [
+        113.643,
+        -67.516
+      ],
+      "height": 3.8,
+      "zone": "Library bikes",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-11",
+      "x": 86.118,
+      "z": 26.097,
+      "aim": [
+        88.08,
+        26.487
+      ],
+      "height": 3.8,
+      "zone": "Washburn entrance",
+      "placement": "authored estimate",
+      "source": "Supplemental entrance/bike-area placement; authored estimate; exact paving-edge clearance checked",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-12",
+      "x": -4.472,
+      "z": 132.319,
+      "aim": [
+        -8.922,
+        131.65
+      ],
+      "height": 3.8,
+      "zone": "route/9601815",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-13",
+      "x": 9.312,
+      "z": 43.053,
+      "aim": [
+        4.866,
+        42.362
+      ],
+      "height": 3.8,
+      "zone": "route/9601815",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-14",
+      "x": -112.858,
+      "z": -6.003,
+      "aim": [
+        -111.46,
+        -3.687
+      ],
+      "height": 3.8,
+      "zone": "route/87658290",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-15",
+      "x": -127.151,
+      "z": 2.62,
+      "aim": [
+        -125.753,
+        4.936
+      ],
+      "height": 3.8,
+      "zone": "route/87658290",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-16",
+      "x": -141.443,
+      "z": 11.242,
+      "aim": [
+        -140.046,
+        13.559
+      ],
+      "height": 3.8,
+      "zone": "route/87658290",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-17",
+      "x": -155.732,
+      "z": 19.868,
+      "aim": [
+        -154.337,
+        22.184
+      ],
+      "height": 3.8,
+      "zone": "route/87658290",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-18",
+      "x": -170.033,
+      "z": 28.477,
+      "aim": [
+        -168.638,
+        30.794
+      ],
+      "height": 3.8,
+      "zone": "route/87658290",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-19",
+      "x": -158.786,
+      "z": -4.575,
+      "aim": [
+        -160.923,
+        -3.373
+      ],
+      "height": 3.8,
+      "zone": "route/87658296",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-20",
+      "x": 28.252,
+      "z": -67.875,
+      "aim": [
+        27.433,
+        -69.427
+      ],
+      "height": 3.8,
+      "zone": "route/87658340",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-21",
+      "x": 42.294,
+      "z": -75.287,
+      "aim": [
+        41.48,
+        -76.83
+      ],
+      "height": 3.8,
+      "zone": "route/87658340",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-22",
+      "x": 18.019,
+      "z": -25.419,
+      "aim": [
+        14.485,
+        -25.945
+      ],
+      "height": 3.8,
+      "zone": "route/152166611",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.717
+    },
+    {
+      "id": "campus-lamp-23",
+      "x": 28.879,
+      "z": -97.081,
+      "aim": [
+        25.168,
+        -97.636
+      ],
+      "height": 3.8,
+      "zone": "route/152166611",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-24",
+      "x": 190.052,
+      "z": -74.124,
+      "aim": [
+        191.767,
+        -75.051
+      ],
+      "height": 3.8,
+      "zone": "route/152167063",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-25",
+      "x": 216.927,
+      "z": -119.043,
+      "aim": [
+        219.221,
+        -118.867
+      ],
+      "height": 3.8,
+      "zone": "route/152167066",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-26",
+      "x": 215.291,
+      "z": -104.004,
+      "aim": [
+        217.573,
+        -103.714
+      ],
+      "height": 3.8,
+      "zone": "route/152167066",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-27",
+      "x": 213.239,
+      "z": -88.904,
+      "aim": [
+        215.519,
+        -88.608
+      ],
+      "height": 3.8,
+      "zone": "route/152167066",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-28",
+      "x": 210.857,
+      "z": -74.013,
+      "aim": [
+        213.112,
+        -73.562
+      ],
+      "height": 3.8,
+      "zone": "route/152167066",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-29",
+      "x": 188.988,
+      "z": -107.849,
+      "aim": [
+        189.829,
+        -105.983
+      ],
+      "height": 3.8,
+      "zone": "route/152167067",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-30",
+      "x": 122.414,
+      "z": -81.558,
+      "aim": [
+        121.469,
+        -83.377
+      ],
+      "height": 3.8,
+      "zone": "route/152167068",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-31",
+      "x": 134.471,
+      "z": -87.824,
+      "aim": [
+        133.526,
+        -89.643
+      ],
+      "height": 3.8,
+      "zone": "route/152167068",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-32",
+      "x": 146.526,
+      "z": -94.095,
+      "aim": [
+        145.579,
+        -95.914
+      ],
+      "height": 3.8,
+      "zone": "route/152167068",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-33",
+      "x": 37.36,
+      "z": -137.144,
+      "aim": [
+        33.796,
+        -137.656
+      ],
+      "height": 3.8,
+      "zone": "route/152167069",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-34",
+      "x": 40.268,
+      "z": -120.429,
+      "aim": [
+        41.998,
+        -123.575
+      ],
+      "height": 3.8,
+      "zone": "route/152167069",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-35",
+      "x": 56.243,
+      "z": -111.644,
+      "aim": [
+        57.975,
+        -114.794
+      ],
+      "height": 3.8,
+      "zone": "route/152167069",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-36",
+      "x": 92.448,
+      "z": -6.24,
+      "aim": [
+        95.979,
+        -5.543
+      ],
+      "height": 3.8,
+      "zone": "route/152167069",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-37",
+      "x": 96.01,
+      "z": 13.024,
+      "aim": [
+        92.475,
+        12.348
+      ],
+      "height": 3.8,
+      "zone": "route/152167069",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-38",
+      "x": 34.112,
+      "z": 33.219,
+      "aim": [
+        36.882,
+        33.627
+      ],
+      "height": 3.8,
+      "zone": "route/152167493",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-39",
+      "x": 36.264,
+      "z": 18.611,
+      "aim": [
+        39.023,
+        19.018
+      ],
+      "height": 3.8,
+      "zone": "route/152167493",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-40",
+      "x": 40.534,
+      "z": -10.607,
+      "aim": [
+        43.305,
+        -10.201
+      ],
+      "height": 3.8,
+      "zone": "route/152167493",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-41",
+      "x": 110.081,
+      "z": -100.722,
+      "aim": [
+        111.135,
+        -99.088
+      ],
+      "height": 3.8,
+      "zone": "route/152168585",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-42",
+      "x": 111.407,
+      "z": -36.529,
+      "aim": [
+        109.475,
+        -36.794
+      ],
+      "height": 3.8,
+      "zone": "route/152168588",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-43",
+      "x": 113.546,
+      "z": -52.112,
+      "aim": [
+        111.615,
+        -52.377
+      ],
+      "height": 3.8,
+      "zone": "route/152168588",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-44",
+      "x": 57.954,
+      "z": 47.853,
+      "aim": [
+        58.478,
+        44.089
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-45",
+      "x": 30.488,
+      "z": 50.929,
+      "aim": [
+        26.867,
+        49.774
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-46",
+      "x": 41.063,
+      "z": 98.675,
+      "aim": [
+        38.186,
+        101.158
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.899
+    },
+    {
+      "id": "campus-lamp-47",
+      "x": 67.767,
+      "z": 123.461,
+      "aim": [
+        68.124,
+        119.677
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-48",
+      "x": 87.305,
+      "z": 120.485,
+      "aim": [
+        85.869,
+        116.967
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-49",
+      "x": 103.361,
+      "z": 109.932,
+      "aim": [
+        100.956,
+        106.99
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-50",
+      "x": 110.264,
+      "z": 91.36,
+      "aim": [
+        113.269,
+        93.685
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-51",
+      "x": 119.342,
+      "z": 76.842,
+      "aim": [
+        122.85,
+        78.301
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-52",
+      "x": 127.537,
+      "z": 59.641,
+      "aim": [
+        130.556,
+        61.949
+      ],
+      "height": 3.8,
+      "zone": "route/153999661",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-53",
+      "x": 195.52,
+      "z": 33.058,
+      "aim": [
+        197.449,
+        33.346
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-54",
+      "x": 198.121,
+      "z": 15.668,
+      "aim": [
+        200.05,
+        15.957
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-55",
+      "x": 200.721,
+      "z": -1.721,
+      "aim": [
+        202.651,
+        -1.433
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-56",
+      "x": 203.322,
+      "z": -19.111,
+      "aim": [
+        205.252,
+        -18.822
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-57",
+      "x": 205.923,
+      "z": -36.5,
+      "aim": [
+        207.854,
+        -36.211
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-58",
+      "x": 208.524,
+      "z": -53.89,
+      "aim": [
+        210.453,
+        -53.601
+      ],
+      "height": 3.8,
+      "zone": "route/512322044",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-59",
+      "x": 148.613,
+      "z": -156.401,
+      "aim": [
+        149.544,
+        -158.115
+      ],
+      "height": 3.8,
+      "zone": "route/512632200",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-60",
+      "x": 163.666,
+      "z": -148.409,
+      "aim": [
+        164.534,
+        -150.155
+      ],
+      "height": 3.8,
+      "zone": "route/512632200",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-61",
+      "x": 178.867,
+      "z": -140.854,
+      "aim": [
+        179.735,
+        -142.601
+      ],
+      "height": 3.8,
+      "zone": "route/512632200",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-62",
+      "x": 194.053,
+      "z": -133.281,
+      "aim": [
+        194.926,
+        -135.025
+      ],
+      "height": 3.8,
+      "zone": "route/512632200",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-63",
+      "x": -164.7,
+      "z": -29.535,
+      "aim": [
+        -165.905,
+        -22.702
+      ],
+      "height": 3.8,
+      "zone": "route/582347875",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.701
+    },
+    {
+      "id": "campus-lamp-64",
+      "x": -204.0,
+      "z": -79.78,
+      "aim": [
+        -204.621,
+        -81.628
+      ],
+      "height": 3.8,
+      "zone": "route/585793300",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-65",
+      "x": -191.737,
+      "z": -87.684,
+      "aim": [
+        -191.38,
+        -85.767
+      ],
+      "height": 3.8,
+      "zone": "route/585793300",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-66",
+      "x": -178.066,
+      "z": -84.135,
+      "aim": [
+        -177.646,
+        -86.039
+      ],
+      "height": 3.8,
+      "zone": "route/585793300",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-67",
+      "x": -166.613,
+      "z": -93.228,
+      "aim": [
+        -164.98,
+        -92.175
+      ],
+      "height": 3.8,
+      "zone": "route/850325838",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-68",
+      "x": -158.124,
+      "z": -105.967,
+      "aim": [
+        -156.53,
+        -104.857
+      ],
+      "height": 3.8,
+      "zone": "route/850325838",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-69",
+      "x": -174.494,
+      "z": -51.929,
+      "aim": [
+        -176.516,
+        -52.264
+      ],
+      "height": 3.8,
+      "zone": "route/850325839",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-70",
+      "x": -171.437,
+      "z": -70.414,
+      "aim": [
+        -173.459,
+        -70.748
+      ],
+      "height": 3.8,
+      "zone": "route/850325839",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-71",
+      "x": 158.506,
+      "z": -90.674,
+      "aim": [
+        156.804,
+        -89.723
+      ],
+      "height": 3.8,
+      "zone": "route/850329330",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-72",
+      "x": 166.987,
+      "z": -75.484,
+      "aim": [
+        165.285,
+        -74.533
+      ],
+      "height": 3.8,
+      "zone": "route/850329330",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-73",
+      "x": 169.301,
+      "z": -127.082,
+      "aim": [
+        168.406,
+        -128.815
+      ],
+      "height": 3.8,
+      "zone": "route/850329331",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-74",
+      "x": 134.248,
+      "z": -155.193,
+      "aim": [
+        134.841,
+        -153.336
+      ],
+      "height": 3.8,
+      "zone": "route/850329332",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-75",
+      "x": 126.346,
+      "z": -145.221,
+      "aim": [
+        124.795,
+        -146.403
+      ],
+      "height": 3.8,
+      "zone": "route/850329332",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-76",
+      "x": -172.434,
+      "z": 54.666,
+      "aim": [
+        -172.263,
+        56.609
+      ],
+      "height": 3.8,
+      "zone": "route/959563291",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-77",
+      "x": 110.512,
+      "z": -116.048,
+      "aim": [
+        110.273,
+        -117.983
+      ],
+      "height": 3.8,
+      "zone": "route/977042867",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-78",
+      "x": 116.372,
+      "z": -127.306,
+      "aim": [
+        115.553,
+        -125.427
+      ],
+      "height": 3.8,
+      "zone": "route/977042868",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.755
+    },
+    {
+      "id": "campus-lamp-79",
+      "x": -152.843,
+      "z": -24.129,
+      "aim": [
+        -153.651,
+        -22.3
+      ],
+      "height": 3.8,
+      "zone": "route/977042890",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.868
+    },
+    {
+      "id": "campus-lamp-80",
+      "x": 97.765,
+      "z": -49.32,
+      "aim": [
+        95.835,
+        -49.603
+      ],
+      "height": 3.8,
+      "zone": "route/978508238",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-81",
+      "x": 96.17,
+      "z": -65.358,
+      "aim": [
+        98.099,
+        -65.076
+      ],
+      "height": 3.8,
+      "zone": "route/978508238",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-82",
+      "x": 101.853,
+      "z": -76.886,
+      "aim": [
+        99.821,
+        -77.162
+      ],
+      "height": 3.8,
+      "zone": "route/978508239",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-83",
+      "x": 110.045,
+      "z": -21.179,
+      "aim": [
+        111.985,
+        -20.979
+      ],
+      "height": 3.8,
+      "zone": "route/979697273",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-84",
+      "x": -189.259,
+      "z": 56.442,
+      "aim": [
+        -188.997,
+        58.373
+      ],
+      "height": 3.8,
+      "zone": "route/979697276",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-85",
+      "x": -129.277,
+      "z": 34.023,
+      "aim": [
+        -131.024,
+        35.747
+      ],
+      "height": 3.8,
+      "zone": "route/980366317",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-86",
+      "x": -117.818,
+      "z": 45.632,
+      "aim": [
+        -119.565,
+        47.356
+      ],
+      "height": 3.8,
+      "zone": "route/980366317",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-87",
+      "x": 42.468,
+      "z": -54.977,
+      "aim": [
+        44.13,
+        -54.755
+      ],
+      "height": 3.8,
+      "zone": "route/981021216",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-88",
+      "x": 89.212,
+      "z": -27.85,
+      "aim": [
+        91.099,
+        -28.342
+      ],
+      "height": 3.8,
+      "zone": "route/988032256",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-89",
+      "x": -191.226,
+      "z": -117.333,
+      "aim": [
+        -189.279,
+        -117.206
+      ],
+      "height": 3.8,
+      "zone": "route/996757362",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-90",
+      "x": -181.432,
+      "z": -103.656,
+      "aim": [
+        -182.762,
+        -102.23
+      ],
+      "height": 3.8,
+      "zone": "route/996757362",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-91",
+      "x": -199.082,
+      "z": -101.473,
+      "aim": [
+        -200.227,
+        -99.895
+      ],
+      "height": 3.8,
+      "zone": "route/996757364",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-92",
+      "x": -210.872,
+      "z": 33.009,
+      "aim": [
+        -208.848,
+        33.326
+      ],
+      "height": 3.8,
+      "zone": "route/999081399",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-93",
+      "x": -219.092,
+      "z": 23.435,
+      "aim": [
+        -218.792,
+        21.508
+      ],
+      "height": 3.8,
+      "zone": "route/999081401",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-94",
+      "x": 104.962,
+      "z": 23.863,
+      "aim": [
+        105.26,
+        21.932
+      ],
+      "height": 3.8,
+      "zone": "route/1019764625",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-95",
+      "x": 97.019,
+      "z": 40.347,
+      "aim": [
+        97.387,
+        38.432
+      ],
+      "height": 3.8,
+      "zone": "route/1019764626",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-96",
+      "x": 155.974,
+      "z": 66.294,
+      "aim": [
+        157.904,
+        66.575
+      ],
+      "height": 3.8,
+      "zone": "route/1019764629",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-97",
+      "x": 100.165,
+      "z": -90.518,
+      "aim": [
+        99.809,
+        -88.602
+      ],
+      "height": 3.8,
+      "zone": "route/1024331128",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-98",
+      "x": 159.267,
+      "z": -105.976,
+      "aim": [
+        160.189,
+        -104.258
+      ],
+      "height": 3.8,
+      "zone": "route/1039759705",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-99",
+      "x": -215.726,
+      "z": 94.278,
+      "aim": [
+        -217.652,
+        93.975
+      ],
+      "height": 3.8,
+      "zone": "route/1039759709",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-100",
+      "x": 187.408,
+      "z": 56.032,
+      "aim": [
+        187.676,
+        54.1
+      ],
+      "height": 3.8,
+      "zone": "route/1044615601",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.713
+    },
+    {
+      "id": "campus-lamp-101",
+      "x": 170.62,
+      "z": 10.355,
+      "aim": [
+        170.904,
+        8.426
+      ],
+      "height": 3.8,
+      "zone": "route/1044615609",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-102",
+      "x": 154.616,
+      "z": 8.006,
+      "aim": [
+        154.899,
+        6.077
+      ],
+      "height": 3.8,
+      "zone": "route/1044615609",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-103",
+      "x": -149.969,
+      "z": 44.917,
+      "aim": [
+        -152.392,
+        44.555
+      ],
+      "height": 3.8,
+      "zone": "route/1046330903",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-104",
+      "x": -98.075,
+      "z": -9.377,
+      "aim": [
+        -99.261,
+        -11.23
+      ],
+      "height": 3.8,
+      "zone": "route/1071727304",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-105",
+      "x": 143.233,
+      "z": 2.291,
+      "aim": [
+        142.938,
+        4.314
+      ],
+      "height": 3.8,
+      "zone": "route/1106425213",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-106",
+      "x": 106.306,
+      "z": 2.345,
+      "aim": [
+        106.022,
+        4.376
+      ],
+      "height": 3.8,
+      "zone": "route/1110665659",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.817
+    },
+    {
+      "id": "campus-lamp-107",
+      "x": 4.907,
+      "z": 14.046,
+      "aim": [
+        8.44,
+        14.573
+      ],
+      "height": 3.8,
+      "zone": "route/1218105650",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.717
+    },
+    {
+      "id": "campus-lamp-108",
+      "x": 6.79,
+      "z": 1.423,
+      "aim": [
+        10.322,
+        1.95
+      ],
+      "height": 3.8,
+      "zone": "route/1218105650",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.717
+    },
+    {
+      "id": "campus-lamp-109",
+      "x": 8.672,
+      "z": -11.2,
+      "aim": [
+        12.206,
+        -10.673
+      ],
+      "height": 3.8,
+      "zone": "route/1218105650",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.716
+    },
+    {
+      "id": "campus-lamp-110",
+      "x": 172.677,
+      "z": 65.11,
+      "aim": [
+        172.58,
+        63.312
+      ],
+      "height": 3.8,
+      "zone": "route/1231256995",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-111",
+      "x": 141.872,
+      "z": 56.345,
+      "aim": [
+        140.914,
+        59.236
+      ],
+      "height": 3.8,
+      "zone": "route/1231256995",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-112",
+      "x": 109.602,
+      "z": 50.901,
+      "aim": [
+        109.245,
+        52.665
+      ],
+      "height": 3.8,
+      "zone": "route/1231256995",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-113",
+      "x": 202.352,
+      "z": -114.052,
+      "aim": [
+        203.205,
+        -112.298
+      ],
+      "height": 3.8,
+      "zone": "route/1424525694",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-114",
+      "x": -142.293,
+      "z": -188.234,
+      "aim": [
+        -147.458,
+        -191.969
+      ],
+      "height": 3.8,
+      "zone": "route/1424525695",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-115",
+      "x": -153.36,
+      "z": -172.927,
+      "aim": [
+        -158.746,
+        -176.822
+      ],
+      "height": 3.8,
+      "zone": "route/1424525695",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-116",
+      "x": -164.427,
+      "z": -157.621,
+      "aim": [
+        -170.035,
+        -161.675
+      ],
+      "height": 3.8,
+      "zone": "route/1424525695",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    },
+    {
+      "id": "campus-lamp-117",
+      "x": -175.494,
+      "z": -142.314,
+      "aim": [
+        -181.323,
+        -146.528
+      ],
+      "height": 3.8,
+      "zone": "route/1424525695",
+      "placement": "authored estimate",
+      "source": "Supplemental route lighting; OSM route and final pavement edge. Gooseneck dark metal/downward shade observed in July 2026 Stratton and Earle panoramas. Position not surveyed.",
+      "clearanceMetres": 0.9
+    }
+  ]
+}

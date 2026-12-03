@@ -1,0 +1,61 @@
+{
+  "toleranceMetres": 0.08,
+  "meaning": "Polygon junction connectivity, including walkable drives/roads. 8cm tolerance covers boundary quantisation, not a new guessed path. Walking remains free on terrain.",
+  "reviewedApproaches": [
+    {
+      "view": "stratton",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "north",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "court",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "quad",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "freeman",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "beech",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "fountain",
+      "nearestPavingMetres": 0.0,
+      "component": 0
+    },
+    {
+      "view": "library",
+      "nearestPavingMetres": 0.948,
+      "component": 0
+    },
+    {
+      "view": "unity",
+      "nearestPavingMetres": 4.432,
+      "component": 0
+    },
+    {
+      "view": "bikes",
+      "nearestPavingMetres": 2.63,
+      "component": 0
+    }
+  ],
+  "allReviewedApproachesOnSameComponent": true,
+  "sourceRouteWays": 1137,
+  "outdoorWays": 1098,
+  "indoorExcluded": 39,
+  "kavenGraphEndpointsPreserved": true
+}

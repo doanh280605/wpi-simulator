@@ -1,0 +1,139 @@
+{
+  "crs": {
+    "name": "WPI local transverse Mercator",
+    "proj": "+proj=tmerc +lat_0=42.274 +lon_0=-71.808 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "axes": "x east, z south, y up",
+    "origin": [
+      42.274,
+      -71.808
+    ],
+    "vertical": "NAVD88 metres, relative display zero",
+    "authoringScale": [
+      1.0015134522820093,
+      1.0045635237880457
+    ],
+    "authoringFrame": "Legacy campus subframe; all scene objects and camera share the migration matrix",
+    "datumLimit": "OSM/orthophoto horizontal datum and capture uncertainty remain; no survey accuracy claim"
+  },
+  "controls": [
+    {
+      "lat": 42.271,
+      "lon": -71.814,
+      "projected": [
+        -494.99,
+        333.218
+      ],
+      "affine": [
+        -494.9663,
+        333.2358
+      ],
+      "residualMetres": 0.029640006747632404
+    },
+    {
+      "lat": 42.271,
+      "lon": -71.808,
+      "projected": [
+        0.0,
+        333.236
+      ],
+      "affine": [
+        0.0,
+        333.2358
+      ],
+      "residualMetres": 0.0002000000000066393
+    },
+    {
+      "lat": 42.271,
+      "lon": -71.802,
+      "projected": [
+        494.99,
+        333.218
+      ],
+      "affine": [
+        494.9663,
+        333.2358
+      ],
+      "residualMetres": 0.029640006747632404
+    },
+    {
+      "lat": 42.274,
+      "lon": -71.814,
+      "projected": [
+        -494.966,
+        -0.017
+      ],
+      "affine": [
+        -494.9663,
+        -0.0
+      ],
+      "residualMetres": 0.017002646852769393
+    },
+    {
+      "lat": 42.274,
+      "lon": -71.808,
+      "projected": [
+        0.0,
+        -0.0
+      ],
+      "affine": [
+        0.0,
+        -0.0
+      ],
+      "residualMetres": 0.0
+    },
+    {
+      "lat": 42.274,
+      "lon": -71.802,
+      "projected": [
+        494.966,
+        -0.017
+      ],
+      "affine": [
+        494.9663,
+        -0.0
+      ],
+      "residualMetres": 0.017002646852769393
+    },
+    {
+      "lat": 42.2795,
+      "lon": -71.814,
+      "projected": [
+        -494.923,
+        -610.95
+      ],
+      "affine": [
+        -494.9663,
+        -610.9323
+      ],
+      "residualMetres": 0.04677798627558292
+    },
+    {
+      "lat": 42.2795,
+      "lon": -71.808,
+      "projected": [
+        0.0,
+        -610.933
+      ],
+      "affine": [
+        0.0,
+        -610.9323
+      ],
+      "residualMetres": 0.0006999999999379725
+    },
+    {
+      "lat": 42.2795,
+      "lon": -71.802,
+      "projected": [
+        494.923,
+        -610.95
+      ],
+      "affine": [
+        494.9663,
+        -610.9323
+      ],
+      "residualMetres": 0.04677798627558292
+    }
+  ],
+  "maxAffineResidualMetres": 0.04677798627558292,
+  "coverage": "Entire existing data pack, terrain grid, authored surface source; runtime scene matrix includes all facade details, vegetation, furniture, camera and people; no y scaling"
+}

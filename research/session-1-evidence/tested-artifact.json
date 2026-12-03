@@ -1,0 +1,64 @@
+{
+  "release": {
+    "id": "27b979fa51efb58c",
+    "schema": 3,
+    "world": "./data/world-93de7f9314ea7b67.json",
+    "terrain": "./data/terrain-4b6d08131363b835.json",
+    "script": "assets/campus-cdebb27a7265ab92.js",
+    "css": "assets/campus-2720c0870b74761c.css"
+  },
+  "files": {
+    "Boynton-Hill-Web.zip": {
+      "bytes": 3958977,
+      "sha256": "e9e1be3c8d36f84cb24bb7b0d39168b6e2832f7dfbe6b2cb4cd247396581a79a"
+    },
+    "Boynton-Hill.html": {
+      "bytes": 14772677,
+      "sha256": "7f17d8afd9533ba03beb42f13a4af4e0f571a1c2bef0e4e8776c5e9626d67241"
+    },
+    "dist/_headers": {
+      "bytes": 318,
+      "sha256": "65158885b10a8da6fe690bfe185fdd55fd4bac831acf072b7cb5bbabeacea1a2"
+    },
+    "dist/assets/campus-2720c0870b74761c.css": {
+      "bytes": 11517,
+      "sha256": "2720c0870b74761c892612e0570fc523e11a6d41193bc73ea93aa6ffc0f4c212"
+    },
+    "dist/assets/campus-cdebb27a7265ab92.js": {
+      "bytes": 702248,
+      "sha256": "cdebb27a7265ab928cfa1282ba9acbea1b5be97b0f4ea2d6f83d449c3bb4ed3f"
+    },
+    "dist/assets/favicon.svg": {
+      "bytes": 227,
+      "sha256": "27947c307365f780b6d106286b63709316885263ca9bd8c3db5d4f8480b3cfe7"
+    },
+    "dist/assets/friends-ff9d547180150833.js": {
+      "bytes": 86910,
+      "sha256": "ff9d547180150833200532522f776f41c998f8f9d729b18ecf078c74e58967e4"
+    },
+    "dist/data/terrain-4b6d08131363b835.json": {
+      "bytes": 1084496,
+      "sha256": "4b6d08131363b835c4b6acb5620feb2e2e5d61390e07105f6b1b26c619ea06af"
+    },
+    "dist/data/world-93de7f9314ea7b67.json": {
+      "bytes": 12884744,
+      "sha256": "93de7f9314ea7b67a35d6f455be0ec02a994a2bb7e1d43147a04fc2b740a0514"
+    },
+    "dist/index.html": {
+      "bytes": 2915,
+      "sha256": "f3ced2161d0e673f15fcc27a20773f49cf88e3a87c3dc11d88906a3001b4c3bb"
+    },
+    "dist/licenses/PEERJS-LICENSE.txt": {
+      "bytes": 1108,
+      "sha256": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397"
+    },
+    "dist/licenses/THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "dist/release.json": {
+      "bytes": 243,
+      "sha256": "2fbb7353848c8833cb740fc46988f9ba80d671807894263c5650145f85d8adf8"
+    }
+  }
+}

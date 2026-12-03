@@ -12,6 +12,7 @@ let saved={};try{saved=JSON.parse(localStorage.getItem('boynton-hill-profile')||
 const profile={name:typeof saved.name==='string'?saved.name.slice(0,24):'Visitor',color:saved.color||'#923d3b',skin:saved.skin||'#c2916e'};
 const SPAWN={x:26,z:83};
 const keys=new Set(),player={...SPAWN,rotation:0},camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.15,1800);
+scene.add(camera); // Camera shares the complete authored-to-projected migration.
 let renderer,world,localAvatar,mapImage,miniCtx,nearestBike,closestLandmark,lastPlace=0,lastFrame=performance.now(),elapsed=0,lookYaw=.2,lookPitch=.19,cameraDistance=6.0,toastTimer,frameTimes=[],nearestPerson,wavePending=false;
 const remotes=new Map(),remoteBikes=new Map();
 const flat=new THREE.Vector3(),target=new THREE.Vector3(),desired=new THREE.Vector3();
@@ -43,7 +44,7 @@ const room=new CampusRoom(event=>{
   if(event.type==='player'&&world){
     const p=event.player;
     let remote=remotes.get(p.id);
-    if(!remote){const model=avatar(p.color);scene.add(model.root);const label=document.createElement('div');label.className='player-name';$('player-labels').append(label);remote={model,label,target:p,lastX:p.x,lastZ:p.z,wave:false};model.root.position.set(p.x,world.height(p.x,p.z),p.z);remotes.set(p.id,remote);}
+    if(!remote){const model=avatar(p.color);scene.add(model.root);const label=document.createElement('div');label.className='player-name';$('player-labels').append(label);remote={model,label,target:p,lastX:p.x,lastZ:p.z,wave:false};model.root.position.set(p.x,Number.isFinite(p.y)?p.y:world.height(p.x,p.z),p.z);remotes.set(p.id,remote);}
     remote.target=p;remote.label.textContent=p.name;
   }
   if(event.type==='leave'){const r=remotes.get(event.id);if(r){scene.remove(r.model.root);r.label.remove();remotes.delete(event.id);}const b=remoteBikes.get(event.id);if(b){scene.remove(b);remoteBikes.delete(event.id);}}
@@ -123,6 +124,7 @@ const rideModel=bicycle();rideModel.visible=false;scene.add(rideModel);
 function update(dt,time){
   elapsed+=dt;
   if(state.playing&&!$('panel').open){
+    player.y=localAvatar.root.position.y;
     let forward=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown'));
     let side=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
     const norm=Math.hypot(side,forward);let moved=0;
@@ -135,10 +137,10 @@ function update(dt,time){
     if(moved>.0001){const angle=Math.atan2(-dx,-dz);player.rotation+=Math.atan2(Math.sin(angle-player.rotation),Math.cos(angle-player.rotation))*(1-Math.exp(-dt*12));}
     localAvatar.update(dt,moved,!!state.riding,wavePending);wavePending=false;
   }else {velocity.x=velocity.z=0;localAvatar.update(dt,0,false,false);}
-  localAvatar.root.position.set(player.x,world.height(player.x,player.z),player.z);localAvatar.root.rotation.y=player.rotation;
+  localAvatar.root.position.set(player.x,world.height(player.x,player.z,localAvatar.root.position.y),player.z);localAvatar.root.rotation.y=player.rotation;
   rideModel.visible=state.playing&&!!state.riding;rideModel.position.copy(localAvatar.root.position);rideModel.rotation.y=player.rotation;
   if(state.riding)for(const w of rideModel.userData.wheels)w.rotation.x+=dt*3;
-  const head=world.height(player.x,player.z)+1.55;
+  const head=localAvatar.root.position.y+1.55;
   if(state.playing){
     const ahead=2.5;
     target.set(player.x-Math.sin(lookYaw)*ahead,head+.65,player.z-Math.cos(lookYaw)*ahead);
@@ -159,12 +161,12 @@ function update(dt,time){
   world.update(dt,player,camera);
   for(const [id,r] of remotes){
     const p=r.target,root=r.model.root,ox=root.position.x,oz=root.position.z;
-    root.position.x=THREE.MathUtils.damp(root.position.x,p.x,12,dt);root.position.z=THREE.MathUtils.damp(root.position.z,p.z,12,dt);root.position.y=world.height(root.position.x,root.position.z);root.rotation.y=p.rotation;
+    root.position.x=THREE.MathUtils.damp(root.position.x,p.x,12,dt);root.position.z=THREE.MathUtils.damp(root.position.z,p.z,12,dt);root.position.y=Number.isFinite(p.y)?THREE.MathUtils.damp(root.position.y,p.y,12,dt):world.height(root.position.x,root.position.z,root.position.y);root.rotation.y=p.rotation;
     r.model.update(dt,Math.hypot(root.position.x-ox,root.position.z-oz),!!p.riding,r.wave);r.wave=false;
     if(p.riding){let b=remoteBikes.get(id);if(!b){b=bicycle(p.color);remoteBikes.set(id,b);scene.add(b);}b.visible=true;b.position.copy(root.position);b.rotation.y=root.rotation.y;}else if(remoteBikes.has(id))remoteBikes.get(id).visible=false;
-    flat.copy(root.position);flat.y+=2.4;flat.project(camera);r.label.style.left=((flat.x+1)*innerWidth/2)+'px';r.label.style.top=((-flat.y+1)*innerHeight/2)+'px';r.label.hidden=!state.playing||flat.z>1||flat.z<0||Math.abs(flat.x)>1||Math.abs(flat.y)>1;
+    flat.copy(root.position);flat.y+=2.4;flat.applyMatrix4(scene.matrixWorld).project(camera);r.label.style.left=((flat.x+1)*innerWidth/2)+'px';r.label.style.top=((-flat.y+1)*innerHeight/2)+'px';r.label.hidden=!state.playing||flat.z>1||flat.z<0||Math.abs(flat.x)>1||Math.abs(flat.y)>1;
   }
-  room.update({x:player.x,z:player.z,rotation:player.rotation,name:profile.name,color:profile.color,riding:!!state.riding},time);
+  room.update({x:player.x,y:localAvatar.root.position.y,z:player.z,rotation:player.rotation,name:profile.name,color:profile.color,riding:!!state.riding},time);
   if(time-lastPlace>220){lastPlace=time;updateHUD();}
 }
 function updateHUD(){
@@ -206,7 +208,7 @@ async function init(){
   try {
     if(!document.createElement('canvas').getContext('webgl2'))throw new Error('This experience needs WebGL 2. Try a current desktop browser with graphics acceleration enabled.');
     renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'high-performance',preserveDrawingBuffer:true});
-    renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.95;
+    renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
     world=await createWorld(scene,progress);localAvatar=avatar(profile.color,profile.skin);localAvatar.root.visible=false;scene.add(localAvatar.root);
     const spawn=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=spawn.x;player.z=spawn.z;
     world.update(0,player,camera);world.prepareReflections(renderer);
@@ -215,9 +217,9 @@ async function init(){
     document.body.classList.remove('loading');$('loading-screen').hidden=true;$('title-screen').hidden=false;$('play').disabled=false;requestAnimationFrame(renderFrame);
     // Explicit QA handles: deterministic player placement, camera snapshots and GPU timings.
     if(location.hostname==='127.0.0.1'||location.hostname==='localhost'||location.protocol==='file:')window.campusDebug={
-      state,player,world,scene,renderer,camera,room,begin,interact,closePanel,
+      state,player,world,scene,renderer,camera,room,localAvatar,begin,interact,closePanel,
       look(){return {yaw:lookYaw,pitch:lookPitch,locked:document.pointerLockElement===canvas};},
-      goto(x,z){const p=world.collision.safeSpot(x,z);player.x=p.x;player.z=p.z;update(1/60,performance.now());renderer.render(scene,camera);},
+      goto(x,z){const p=world.collision.safeSpot(x,z);player.x=p.x;player.z=p.z;localAvatar.root.position.y=world.height(p.x,p.z);update(1/60,performance.now());updateHUD();renderer.render(scene,camera);},
       aim(x,y,z){camera.lookAt(x,y,z);renderer.render(scene,camera);},
       setCamera(x,y,z,tx,ty,tz){state.frozen=true;camera.position.set(x,y,z);camera.lookAt(tx,ty,tz);renderer.render(scene,camera);},
       step(n=1){for(let i=0;i<n;i++){update(1/60,performance.now()+i*16.67);renderer.render(scene,camera);}},

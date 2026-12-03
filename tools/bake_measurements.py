@@ -12,13 +12,16 @@ from PIL import Image,ImageDraw
 from shapely.geometry import Polygon,shape,Point,MultiPoint
 from shapely.ops import transform,triangulate
 from shapely import contains_xy
+from campus_crs import CRS_LOCAL,TO_WGS84,FROM_WGS84,metadata
+from pyproj import Transformer
 
 KX=111320*math.cos(math.radians(42.274));KZ=110574
 im=Image.open(ROOT/'data/massgis-dem.tiff')
 dem=np.array(im);sx,sy,_=im.tag_v2[33550];tx,ty=im.tag_v2[33922][3:5]
 def ground(x,z):
-    u=np.clip((np.asarray(x)/KX-71.808-tx)/sx-.5,0,im.width-1.001)
-    v=np.clip((ty-(42.274-np.asarray(z)/KZ))/sy-.5,0,im.height-1.001)
+    lon,lat=TO_WGS84.transform(np.asarray(x),-np.asarray(z))
+    u=np.clip((lon-tx)/sx-.5,0,im.width-1.001)
+    v=np.clip((ty-lat)/sy-.5,0,im.height-1.001)
     ix=u.astype(int);iz=v.astype(int);fx=u-ix;fz=v-iz
     return ((dem[iz,ix]*(1-fx)+dem[iz,ix+1]*fx)*(1-fz)
       +(dem[iz+1,ix]*(1-fx)+dem[iz+1,ix+1]*fx)*fz)
@@ -33,21 +36,25 @@ terrain=dict(width=small.width,height=small.height,
  values=[round(float(v),2) for v in np.array(small).ravel()],
  source='USGS / MassGIS 2021 Central-Eastern Massachusetts QL1 LiDAR bare-earth DEM; 480×456 offline resample',
  url='https://arcgisserver.digital.mass.gov/arcgisserver/rest/services/LiDAR/ELEVATION_LIDAR_INT_2013to2021/ImageServer')
+# Retain the common authoring subframe for the regular DEM resample. Its maximum
+# affine departure from the exact campus projection is recorded in the audit.
+terrain['coordinateSystem']=metadata()
+sx_frame,sz_frame=metadata()['authoringScale'];terrain['bounds']=[v*(sz_frame if i%2 else sx_frame) for i,v in enumerate(terrain['bounds'])]
 (ROOT/'data/terrain.json').write_text(json.dumps(terrain,separators=(',',':')))
 
 w=json.loads((ROOT/'data/world.json').read_text())
 cloud=np.load(ROOT/'data/raw/campus-lidar.npz')['points']
 total=len(cloud);classes={str(int(c)):int(n) for c,n in zip(*np.unique(cloud[:,3],return_counts=True))}
 a=cloud[cloud[:,3]==6];del cloud
-lon=a[:,0]/6378137*180/math.pi
-lat=np.arctan(np.sinh(a[:,1]/6378137))*180/math.pi
-a[:,0]=(lon+71.808)*KX;a[:,1]=-(lat-42.274)*KZ
+east,north=Transformer.from_crs(3857,CRS_LOCAL,always_xy=True).transform(a[:,0],a[:,1]);a[:,0]=east;a[:,1]=-north
 cells={}
 for i,(x,z) in enumerate(np.floor(a[:,:2]/30).astype(int)):
     cells.setdefault((x,z),[]).append(i)
 cells={k:np.asarray(v) for k,v in cells.items()}
 features=json.loads((ROOT/'data/massgis-buildings.geojson').read_text())['features']
-polys=[transform(lambda x,y:((x+71.808)*KX,-(y-42.274)*KZ),shape(f['geometry'])) for f in features]
+def project_geo(x,y):
+ east,north=FROM_WGS84.transform(x,y);return east,-np.asarray(north)
+polys=[transform(project_geo,shape(f['geometry'])) for f in features]
 rows=[];measured=0;meshes=0
 # These roof types were checked against official exterior photographs. Roof-level
 # statistics on a complex building are not interpreted as a giant pitched roof.

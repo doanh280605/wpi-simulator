@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {surfaceHeight} from './walking-surfaces.js';
 
 // Original repeating material studies; reference photographs are never textures.
 // UVs are metres in the campus coordinate frame, so joints retain a real scale.
@@ -37,6 +38,12 @@ export function surfaceMaterial(kind){
 }
 
 export function surfaceTriangles(surface,maxEdge=3){
+ if(surface.meshTriangles){
+  const bytes=Uint8Array.from(atob(surface.meshTriangles),c=>c.charCodeAt(0)),values=new Float32Array(bytes.buffer),out=[],[sx,sz]=surface.meshScale||[1,1];
+  if(values.length%6||!values.every(Number.isFinite))throw new Error('Campus paving geometry is invalid. Reload to download the current campus.');
+  for(let i=0;i<values.length;i+=6)out.push([[values[i]/sx,values[i+1]/sz],[values[i+2]/sx,values[i+3]/sz],[values[i+4]/sx,values[i+5]/sz]]);
+  return out;
+ }
  // Quantisation can bring a closing point back onto its first point. Earcut's
  // duplicate-end removal must use the same flattened indexing as the faces.
  const rings=[surface.ring,...surface.holes].map(r=>r.filter((p,i)=>!i||p[0]!==r[i-1][0]||p[1]!==r[i-1][1]).slice());
@@ -53,19 +60,20 @@ export function surfaceTriangles(surface,maxEdge=3){
 
 export function buildSurfaces(scene,data,height){
  const group=new THREE.Group();group.name='Campus paving';const batches=new Map();
- const bucket=(kind,x,z)=>{const key=kind+','+Math.floor(x/100)+','+Math.floor(z/100);if(!batches.has(key))batches.set(key,{kind,p:[],uv:[]});return batches.get(key);};
+ const bucket=(kind,x,z,s)=>{const key=kind+','+Math.floor(x/100)+','+Math.floor(z/100)+(s.support?','+s.support.id:'');if(!batches.has(key))batches.set(key,{kind,p:[],uv:[],surface:s});return batches.get(key);};
  const color={asphalt:'#85877f',concrete:'#b7b7ac',brick:'#9d6a51',pavers:'#99998b',gravel:'#aca28b',mulch:'#66523d',grass:'#839355'};
  const materials={};const getMaterial=kind=>materials[kind]||(materials[kind]=surfaceMaterial(kind));
  const angle=-.15;
  for(const s of data.groundSurfaces||[]){
   const tile=tiles[s.material]||3,offset=s.material==='grass'?.012:s.material==='mulch'?.018:.045;
   for(const triangle of surfaceTriangles(s,(x,z)=>x> -230&&x<240&&z> -260&&z<170?4:12)){
-   const b=bucket(s.material,triangle.reduce((a,p)=>a+p[0]/3,0),triangle.reduce((a,p)=>a+p[1]/3,0));
-   for(const [x,z] of triangle){b.p.push(x,height(x,z)+offset,z);const r=s.material==='pavers'?Math.PI/4:0,c=Math.cos(angle+r),n=Math.sin(angle+r);b.uv.push((c*x+n*z)/tile,(-n*x+c*z)/tile);}
+   const b=bucket(s.material,triangle.reduce((a,p)=>a+p[0]/3,0),triangle.reduce((a,p)=>a+p[1]/3,0),s);
+   for(const [x,z] of triangle){b.p.push(x,surfaceHeight(s,x,z,height)+offset,z);const r=s.material==='pavers'?Math.PI/4:0,c=Math.cos(angle+r),n=Math.sin(angle+r);b.uv.push((c*x+n*z)/tile,(-n*x+c*z)/tile);}
   }
  }
  for(const b of batches.values()){
-  const normals=[];for(let i=0;i<b.p.length;i+=3){const x=b.p[i],z=b.p[i+2],nx=height(x-.5,z)-height(x+.5,z),nz=height(x,z-.5)-height(x,z+.5),len=Math.hypot(nx,1,nz);normals.push(nx/len,1/len,nz/len);}
+  const h=(x,z)=>surfaceHeight(b.surface,x,z,height);
+  const normals=[];for(let i=0;i<b.p.length;i+=3){const x=b.p[i],z=b.p[i+2],nx=h(x-.5,z)-h(x+.5,z),nz=h(x,z-.5)-h(x,z+.5),len=Math.hypot(nx,1,nz);normals.push(nx/len,1/len,nz/len);}
   const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(b.p,3));geo.setAttribute('uv',new THREE.Float32BufferAttribute(b.uv,2));geo.setAttribute('normal',new THREE.Float32BufferAttribute(normals,3));
   const mesh=new THREE.Mesh(geo,getMaterial(b.kind));mesh.receiveShadow=true;mesh.name='Paving · '+b.kind;group.add(mesh);
  }
@@ -78,7 +86,7 @@ export function buildSurfaces(scene,data,height){
  const edgePos=[],edgeColor=[];
  function quad(p,color){const c=new THREE.Color(color);for(const i of [0,1,2,0,2,3]){edgePos.push(...p[i]);edgeColor.push(c.r,c.g,c.b);}}
  for(const s of data.groundSurfaces||[]){
-  if(!['asphalt','concrete','pavers','brick'].includes(s.material))continue;
+  if(s.support||!['asphalt','concrete','pavers','brick'].includes(s.material))continue;
   for(const ring of [s.ring,...s.holes])for(let i=0;i<ring.length;i++){
    const a=ring[i],b=ring[(i+1)%ring.length],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz);if(len<.05)continue;
    const mx=(a[0]+b[0])/2,mz=(a[1]+b[1])/2;if(mx< -210||mx>215||mz< -255||mz>145)continue;

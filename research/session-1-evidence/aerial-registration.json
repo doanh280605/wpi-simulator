@@ -1,0 +1,99 @@
+{
+  "coordinateSystem": {
+    "name": "WPI local transverse Mercator",
+    "proj": "+proj=tmerc +lat_0=42.274 +lon_0=-71.808 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "axes": "x east, z south, y up",
+    "origin": [
+      42.274,
+      -71.808
+    ],
+    "vertical": "NAVD88 metres, relative display zero",
+    "authoringScale": [
+      1.0015134522820093,
+      1.0045635237880457
+    ],
+    "authoringFrame": "Legacy campus subframe; all scene objects and camera share the migration matrix",
+    "datumLimit": "OSM/orthophoto horizontal datum and capture uncertainty remain; no survey accuracy claim"
+  },
+  "sourceCRS": "EPSG:6348 from each original GMLJP2 envelope",
+  "projectionOperation": "Inverse of unknown + axis order change (2D) + Inverse of NAD83(2011) to WGS 84 (1) + UTM zone 19N",
+  "projectionAccuracyMetres": 2.0,
+  "outputBounds": [
+    -420,
+    -400,
+    250,
+    175
+  ],
+  "pixelMetres": 0.2,
+  "coverageFraction": 0.9997761453601557,
+  "sources": [
+    {
+      "file": "19TBG670830.jp2",
+      "sha256": "e40437c3b25b2b4303b29a63e42163c03b45915961c7c8e883b96a5522e09536",
+      "bytes": 20306041,
+      "crs": "urn:ogc:def:crs:EPSG::6348",
+      "bounds": [
+        267000.0,
+        4683000.0,
+        268500.0,
+        4684500.0
+      ],
+      "pixelMetres": [
+        0.15,
+        0.15
+      ],
+      "capture": "spring 2025, statewide March 18\u2013April 23; per-tile exact day not supplied"
+    },
+    {
+      "file": "19TBG670845.jp2",
+      "sha256": "a79d6864c82a07b95c2d46679ef146e4d003e94e625f585eebda923a5febf7a2",
+      "bytes": 20309114,
+      "crs": "urn:ogc:def:crs:EPSG::6348",
+      "bounds": [
+        267000.0,
+        4684500.0,
+        268500.0,
+        4686000.0
+      ],
+      "pixelMetres": [
+        0.15,
+        0.15
+      ],
+      "capture": "spring 2025, statewide March 18\u2013April 23; per-tile exact day not supplied"
+    },
+    {
+      "file": "19TBG685830.jp2",
+      "sha256": "e85b16b0e57837a873b7ba5929f4843cdb4e6b81f5ab0be9638769c113b852f2",
+      "bytes": 20310381,
+      "crs": "urn:ogc:def:crs:EPSG::6348",
+      "bounds": [
+        268500.0,
+        4683000.0,
+        270000.0,
+        4684500.0
+      ],
+      "pixelMetres": [
+        0.15,
+        0.15
+      ],
+      "capture": "spring 2025, statewide March 18\u2013April 23; per-tile exact day not supplied"
+    },
+    {
+      "file": "19TBG685845.jp2",
+      "sha256": "f6ed70b839a7726579d5976aea87b2167fb966a4dd68bc648931131568de186c",
+      "bytes": 20310530,
+      "crs": "urn:ogc:def:crs:EPSG::6348",
+      "bounds": [
+        268500.0,
+        4684500.0,
+        270000.0,
+        4686000.0
+      ],
+      "pixelMetres": [
+        0.15,
+        0.15
+      ],
+      "capture": "spring 2025, statewide March 18\u2013April 23; per-tile exact day not supplied"
+    }
+  ]
+}

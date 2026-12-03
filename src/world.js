@@ -14,20 +14,25 @@ import * as westModels from './landmarks/west.js';
 import {buildInnovationStudio,studioReview} from './landmarks/innovation-studio.js';
 import {buildUnityHall,unityReview} from './landmarks/unity-hall.js';
 import {buildGordonLibrary,gordonReview} from './landmarks/gordon-library.js';
+import {loadDataPack} from './data-pack.js';
+import {authoringPack} from './coordinate-frame.js';
+import {makeWalkingHeight} from './walking-surfaces.js';
+import {createCampusLamps} from './campus-lamps.js';
+import {buildBridgeEdges} from './bridge-surfaces.js';
+import {createCampusSteps} from './campus-steps.js';
 
 export async function createWorld(scene,progress) {
   await progress(18,'Loading map');
-  let data,terrain;
-  if(window.__CAMPUS_DATA__){data=window.__CAMPUS_DATA__.world;terrain=window.__CAMPUS_DATA__.terrain;}
-  else {
-    const [mapResponse,terrainResponse]=await Promise.all([fetch('./data/world.json'),fetch('./data/terrain.json')]);
-    if(!mapResponse.ok)throw new Error('The campus map could not load. Please reload.');
-    data=await mapResponse.json();terrain=terrainResponse.ok?await terrainResponse.json():null;
-  }
+  const projected=await loadDataPack(window.__CAMPUS_DATA__);
+  const {world:data,terrain,scale}=authoringPack(projected);
+  scene.scale.set(scale[0],1,scale[1]);
   const height=makeTerrainHeight(terrain,data.buildings);
+  const walkingHeight=makeWalkingHeight(data,height);
   historicModels.prepareHistoricBuildings?.(data.buildings);eastModels.prepareEastBuildings?.(data.buildings);westModels.prepareWestBuildings?.(data.buildings);
   await progress(34,'Loading terrain');
   buildGround(scene,data,height);
+  const steps=createCampusSteps(scene,data,height);
+  const supportHeight=(x,z,previousY=null)=>steps.height(x,z,walkingHeight(x,z,previousY));
   const styles={...historicStyles,...eastStyles,...westStyles};
   const context=architecture(scene);
   const photoModels={'87658299':buildInnovationStudio,'988097287':buildUnityHall,'87658319':buildGordonLibrary};
@@ -49,12 +54,13 @@ export async function createWorld(scene,progress) {
     context.box(x-.7,y+.25,z,.09,.5,.4,'dark',ry);context.box(x+.7,y+.25,z,.09,.5,.4,'dark',ry);
   }
   const architectureGroup=context.finish();
-  const collision=createCollision(data.buildings,EXTENT);
+  const collision=createCollision(data.buildings,EXTENT,buildBridgeEdges(scene,data,height));
   await progress(68,'Loading trees');
   const foliage=createFoliage(scene,data,height,collision);
+  const lamps=createCampusLamps(scene,data,height);
   const bikes=[];
   for(const [x,z,angle] of [[23,86,.6],[26,87,.6],[-101,51,1.4],[-98,52,1.4],[-60,-141,0],[-185,44,1.4],[115,-67,0]]){
-    const p=collision.safeSpot(x,z),mesh=bicycle();mesh.position.set(p.x,height(p.x,p.z),p.z);mesh.rotation.y=angle;scene.add(mesh);bikes.push({mesh,x:p.x,z:p.z,occupied:false});
+    const p=collision.safeSpot(x,z),mesh=bicycle();mesh.position.set(p.x,supportHeight(p.x,p.z),p.z);mesh.rotation.y=angle;scene.add(mesh);bikes.push({mesh,x:p.x,z:p.z,occupied:false});
   }
   const sky=new THREE.Mesh(new THREE.SphereGeometry(1500,24,16),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{top:{value:new THREE.Color('#7fadb9')},bottom:{value:new THREE.Color('#e4dac2')}},vertexShader:'varying vec3 vPos; void main(){vPos=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform vec3 top;uniform vec3 bottom;varying vec3 vPos;void main(){float t=smoothstep(-.06,.65,normalize(vPos).y);gl_FragColor=vec4(mix(bottom,top,t),1.);#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}'}));
   // Put shader includes on their own lines for every supported WebGL compiler.
@@ -85,7 +91,7 @@ export async function createWorld(scene,progress) {
       sky.material.uniforms.top.value.copy(nightTop).lerp(dayTop,daylight);
       sky.material.uniforms.bottom.value.copy(nightHorizon).lerp(dayHorizon,daylight);
       scene.fog.color.copy(sky.material.uniforms.bottom.value);
-      ambient.intensity=THREE.MathUtils.lerp(.42,1.1,daylight);
+      ambient.intensity=THREE.MathUtils.lerp(.90,1.35,daylight);
       ambient.color.set(daylight>.5?'#dfe8ee':'#9cadcf');
       ambient.groundColor.set(daylight>.5?'#84817a':'#55596c');
       sun.intensity=2.15*THREE.MathUtils.smoothstep(degrees,-1,25);
@@ -94,11 +100,12 @@ export async function createWorld(scene,progress) {
       const el=document.getElementById('campus-clock');if(el){el.textContent=clock.label;el.dateTime=clock.iso;el.title='Worcester, Massachusetts · Eastern Time';}
     }
     const x=Math.round(p.x*4)/4,z=Math.round(p.z*4)/4,y=height(x,z);
+    lamps.update(dt,p,clock.altitude*180/Math.PI);
     sun.position.set(x+clock.direction[0]*180,y+clock.direction[1]*180,z+clock.direction[2]*180);sun.target.position.set(x,y,z);
     if(envRenderer&&(reflectionDirty||now-reflectionTime>600000))prepareReflections(envRenderer);
   }
   await progress(90,'Preparing scene');
   const reviews={'Innovation Studio':studioReview,'Unity Hall':unityReview,'George C. Gordon Library':gordonReview};
   for(const group of [historicModels.historicReview,eastModels.eastReview,westModels.westReview])for(const [id,view] of Object.entries(group||{})){const l=data.landmarks.find(l=>l.id===id);if(l)reviews[l.name]={views:[view]};}
-  return {data,height,collision,bikes,update,sun,architectureGroup,foliage,prepareReflections,reviews,terrainSource:terrain?.source||'Approximate terrain',clock:()=>clock,setReferenceTime(value=null){referenceTime=value===null?null:new Date(value).getTime();lastClock=0;reflectionDirty=true;}};
+  return {data,projectedData:projected.world,height:supportHeight,terrainHeight:height,steps,collision,bikes,update,sun,lamps,architectureGroup,foliage,prepareReflections,reviews,terrainSource:terrain.source,clock:()=>clock,setReferenceTime(value=null){referenceTime=value===null?null:new Date(value).getTime();lastClock=0;reflectionDirty=true;}};
 }

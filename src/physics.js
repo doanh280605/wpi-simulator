@@ -11,7 +11,8 @@ export function segmentDistance(x,z,a,b) {
   const t=l?Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/l)):0;
   return Math.hypot(x-a[0]-t*dx,z-a[1]-t*dz);
 }
-export function createCollision(buildings,bounds) {
+export function createCollision(buildings,bounds,barriers=[]) {
+  buildings=buildings.flatMap(b=>b.collisionVolumes?b.collisionVolumes.map(v=>({...b,...v})):b);
   const cells=new Map(),size=24;
   for(const b of buildings) {
     const xs=b.points.map(p=>p[0]),zs=b.points.map(p=>p[1]);
@@ -23,6 +24,7 @@ export function createCollision(buildings,bounds) {
   }
   function blocked(x,z,r=.46,y=null) {
     if(x<bounds[0]+2||x>bounds[2]-2||z<bounds[1]+2||z>bounds[3]-2) return true;
+    if(y!==null)for(const edge of barriers)if(y>=edge.bottom-.25&&y<edge.top&&segmentDistance(x,z,edge.a,edge.b)<r+.04)return true;
     const bs=cells.get(Math.floor(x/size)+','+Math.floor(z/size))||[];
     for(const b of bs) {
       if(y!==null && (y>b.ground+(b.roofTop||b.height)+1 || y<b.ground+(b.minHeight||0)-.1)) continue;
@@ -35,8 +37,8 @@ export function createCollision(buildings,bounds) {
   function move(p,dx,dz) {
     const steps=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.32));
     for(let i=0;i<steps;i++) {
-      if(!blocked(p.x+dx/steps,p.z))p.x+=dx/steps;
-      if(!blocked(p.x,p.z+dz/steps))p.z+=dz/steps;
+      if(!blocked(p.x+dx/steps,p.z,.46,p.y??null))p.x+=dx/steps;
+      if(!blocked(p.x,p.z+dz/steps,.46,p.y??null))p.z+=dz/steps;
     }
   }
   function safeSpot(x,z) {

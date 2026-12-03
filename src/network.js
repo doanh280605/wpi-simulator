@@ -36,7 +36,7 @@ export class CampusRoom {
     c.on('close',()=>{this.connections.delete(c.peer);if(!this.isHost&&this.active){this.states.clear();this.event('reset',{});this.event('status',{text:'The host left. Create or join another room.'});this.connected=false;}});
     c.on('error',()=>this.event('status',{text:'A player disconnected.'}));
   }
-  valid(p){return p&&typeof p.id==='string'&&p.id.length<40&&[p.x,p.z,p.rotation].every(v=>typeof v==='number'&&Number.isFinite(v))&&Math.abs(p.x)<550&&Math.abs(p.z)<650;}
+  valid(p){return p&&typeof p.id==='string'&&p.id.length<40&&[p.x,p.z,p.rotation].every(v=>typeof v==='number'&&Number.isFinite(v))&&Math.abs(p.x)<550&&Math.abs(p.z)<650&&(p.y===undefined||(Number.isFinite(p.y)&&Math.abs(p.y)<150));}
   receive(m) {
     if(m.type==='state'&&this.valid(m.player)&&m.player.id!==this.id){const p={...m.player,name:String(m.player.name||'Visitor').slice(0,24),color:/^#[0-9a-f]{6}$/i.test(m.player.color)?m.player.color:'#923d3b',lastSeen:performance.now()};this.states.set(p.id,p);this.event('player',{player:p});}
     if(m.type==='chat'&&typeof m.text==='string')this.event('chat',{name:String(m.name||'Visitor').slice(0,24),text:m.text.slice(0,180)});

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {build} from 'esbuild';
+import path from 'node:path';
+import {authoringPack} from '../src/coordinate-frame.js';
+import {createCollision} from '../src/physics.js';
+const result=await build({stdin:{contents:"export {makeTerrainHeight} from './src/terrain.js';export {surfaceHeight,makeWalkingHeight} from './src/walking-surfaces.js';export {createCampusSteps} from './src/campus-steps.js';export {surfaceTriangles} from './src/ground-surfaces.js';export * as THREE from 'three';",resolveDir:process.cwd()},bundle:true,format:'esm',platform:'node',write:false,alias:{three:path.resolve('vendor/three.module.js')}});
+const {makeTerrainHeight,surfaceHeight,makeWalkingHeight,createCampusSteps,surfaceTriangles,THREE}=await import('data:text/javascript;base64,'+Buffer.from(result.outputFiles[0].text).toString('base64'));
+const data=authoringPack({world:JSON.parse(await readFile('data/world.json')),terrain:JSON.parse(await readFile('data/terrain.json'))}),terrain=makeTerrainHeight(data.terrain,data.world.buildings),walk=makeWalkingHeight(data.world,terrain);
+const bridge=data.world.groundSurfaces.find(s=>s.support?.id==='153999662'),a=bridge.support.points[0],b=bridge.support.points[1],x=(a[0]+b[0])/2,z=(a[1]+b[1])/2,deck=surfaceHeight(bridge,x,z,terrain)+.045,road=terrain(x,z)+.045;
+assert(deck-road>1,'Earle Bridge must remain above the lower road');assert.equal(walk(x,z,road),road,'Underpass walkers must not jump onto the deck');assert(Math.abs(walk(x,z,deck)-deck)<1e-8);
+const unity=data.world.buildings.find(b=>b.id==='988097287'),skybridge=unity.collisionVolumes.find(v=>v.minHeight>0),centre=skybridge.points.reduce((a,p)=>[a[0]+p[0]/skybridge.points.length,a[1]+p[1]/skybridge.points.length],[0,0]),collision=createCollision([unity],[-500,-610,500,350]);
+assert(!collision.blocked(...centre,.1,unity.ground+1),'Outdoor ground below Unity skybridge must remain open');
+assert(collision.blocked(...centre,.1,unity.ground+14),'The actual upper bridge volume remains solid');
+const scene=new THREE.Scene(),steps=createCampusSteps(scene,data.world,terrain),mesh=scene.getObjectByName('Mapped outdoor steps');assert(steps.flights.length>30);assert(Array.from(mesh.geometry.attributes.position.array).every(Number.isFinite));
+const normals=mesh.geometry.attributes.normal,positions=mesh.geometry.attributes.position;
+for(let i=0;i<normals.count;i++)assert(normals.getY(i)>=-.001,'Stair tread winding must face up');
+mesh.updateMatrixWorld(true);const ray=new THREE.Raycaster(),sampleStride=Math.max(3,Math.floor(positions.count/300/3)*3);let stairSamples=0;
+for(let i=0;i<positions.count-2;i+=sampleStride){if(normals.getY(i)<.99)continue;const x=(positions.getX(i)+positions.getX(i+1)+positions.getX(i+2))/3,z=(positions.getZ(i)+positions.getZ(i+1)+positions.getZ(i+2))/3;ray.set(new THREE.Vector3(x,1000,z),new THREE.Vector3(0,-1,0));const hits=ray.intersectObject(mesh,false);if(!hits.length)continue;const support=steps.height(x,z,terrain(x,z)+.045);assert(Math.abs(support-hits[0].point.y)<.003,'Feet must agree with actual rendered stair raycast');stairSamples++;}assert(stairSamples>50);
+console.log('PASS: Earle deck/road level separation, consistent walking support, '+steps.flights.length+' finite stair segments with upward treads.');
+
+let checked=0;for(const s of data.world.groundSurfaces.filter(s=>s.meshTriangles))for(const [i,t]of surfaceTriangles(s).entries()){if(i%137)continue;const x=t.reduce((n,p)=>n+p[0]/3,0),z=t.reduce((n,p)=>n+p[1]/3,0);if(x< -499||x>499||z< -609||z>349)continue;const interpolated=t.reduce((n,p)=>n+terrain(...p)/3,0);assert(Math.abs(interpolated-terrain(x,z))<.003,'Paving triangle must share the terrain plane');checked++;}assert(checked>1000);console.log('PASS: '+checked+' distributed paving samples share the visible terrain plane and walking height.');

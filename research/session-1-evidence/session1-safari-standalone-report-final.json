@@ -1,0 +1,41 @@
+{
+  "name": "session1-safari-standalone-game-gates",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+  "pack": "27b979fa51efb58c",
+  "inlineScriptSHA256": "cdebb27a7265ab928cfa1282ba9acbea1b5be97b0f4ea2d6f83d449c3bb4ed3f",
+  "firstReadyMs": 1913,
+  "errors": [],
+  "checks": {
+    "playOnly": true,
+    "clock": true,
+    "mouseLook": true,
+    "pausedInMenu": true,
+    "mount": true,
+    "park": true,
+    "walk": true,
+    "safeLandmarks": true,
+    "search": true,
+    "validPack": true,
+    "invalidMapFails": true,
+    "invalidResponseReloads": true,
+    "failedDownloadVisible": true,
+    "lampCycle": true,
+    "lightBudget": true,
+    "bridge": true,
+    "sceneMigration": true
+  },
+  "pass": true,
+  "bench": {
+    "ms": 0.30000000000009097,
+    "calls": 267,
+    "triangles": 951175,
+    "webglError": 0,
+    "pixelRatio": 1.5
+  },
+  "cadence": {
+    "meanFrameMs": 16.833333333333332,
+    "p95FrameMs": 18,
+    "visible": true
+  },
+  "resources": []
+}

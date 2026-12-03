@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {buildSurfaces,surfaceMaterial} from './ground-surfaces.js';
-export const EXTENT=[-500,-610,500,350];
+import {TERRAIN_SEGMENTS,TERRAIN_EXTENT} from './ground-grid.js';
+export const EXTENT=TERRAIN_EXTENT;
 export function makeTerrainHeight(data,buildings) {
   const grid=data?.values,nx=data?.width,nz=data?.height;
   const bounds=data?.bounds||EXTENT;
@@ -20,7 +21,14 @@ export function makeTerrainHeight(data,buildings) {
   for(const b of buildings)if(b.baseBuilding){const base=buildings.find(a=>a.id===b.baseBuilding);if(base)b.ground=base.ground;}
   // Preserve the surveyed hillside. A single median pad used to carve false
   // trenches at Unity's bridge and the Library's second-floor Quad entrance.
-  return (x,z)=>raw(x,z)-zero;
+  return (x,z)=>{
+    // Match PlaneGeometry's a/b/d, b/c/d diagonals exactly. People, paving,
+    // light pools and the visible ground now agree between grid vertices.
+    const [x0,z0,x1,z1]=EXTENT,n=TERRAIN_SEGMENTS,u=THREE.MathUtils.clamp((x-x0)/(x1-x0)*n,0,n-.000001),v=THREE.MathUtils.clamp((z-z0)/(z1-z0)*n,0,n-.000001),ix=Math.floor(u),iz=Math.floor(v),fx=u-ix,fz=v-iz;
+    const ax=x0+ix/n*(x1-x0),az=z0+iz/n*(z1-z0),bx=ax+(x1-x0)/n,bz=az+(z1-z0)/n;
+    const a=raw(ax,az),b=raw(ax,bz),d=raw(bx,az),c=raw(bx,bz);
+    return (fx+fz<=1?a+(b-a)*fz+(d-a)*fx:c+(b-c)*(1-fx)+(d-c)*(1-fz))-zero;
+  };
 }
 export function paintMap(data,size=2048,forMap=false) {
   const c=document.createElement('canvas');c.width=c.height=size;
@@ -37,7 +45,7 @@ export function paintMap(data,size=2048,forMap=false) {
   function poly(p){g.beginPath();p.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}
   for(const a of data.areas) {
     g.fillStyle=({parking:forMap?'#9e9e96':'#6e7068',water:'#7eaaa4',pitch:'#667c4b',track:'#a3684e',wood:'#647444',forest:'#647444',grass:forMap?'#c0bd9f':'#929259',garden:'#8b874e',park:forMap?'#bfc2a3':'#7a874d'})[a.type]||'#828450';
-    poly(a.points);g.fill();
+    poly(a.points);for(const hole of a.holes||[]){g.moveTo(px(hole[0][0]),pz(hole[0][1]));for(const p of hole)g.lineTo(px(p[0]),pz(p[1]));g.closePath();}g.fill('evenodd');
   }
   if(forMap&&!data.groundSurfaces)for(const p of data.paths) {
     if(p.type==='corridor')continue;
@@ -47,6 +55,8 @@ export function paintMap(data,size=2048,forMap=false) {
     g.strokeStyle=walk?'#b9ae8e':'#b5b29e';g.beginPath();p.points.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.stroke();
     g.lineWidth=p.width/(maxx-minx)*size;g.strokeStyle=p.surface==='brick'?'#a56a52':p.surface==='paving_stones'?'#aaa498':walk?(p.surface==='asphalt'?'#989485':'#c6bc9e'):'#71766f';g.stroke();
   }
+  // The terrain stays continuous beneath the aligned paving mesh. The map
+  // paints the exact final polygons; no separate inferred route ribbons.
   if(forMap)for(const s of data.groundSurfaces||[]){
     g.fillStyle=({asphalt:'#71766f',concrete:'#d0cbb9',pavers:'#aaa498',brick:'#a56a52',gravel:'#b8ad93',mulch:'#79684e',grass:'#b4b995'})[s.material];
     g.beginPath();for(const r of [s.ring,...s.holes]){r.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}g.fill('evenodd');
@@ -56,7 +66,7 @@ export function paintMap(data,size=2048,forMap=false) {
 }
 export function buildGround(scene,data,height) {
   const [x0,z0,x1,z1]=EXTENT;
-  const geo=new THREE.PlaneGeometry(x1-x0,z1-z0,383,383);geo.rotateX(-Math.PI/2);geo.translate((x0+x1)/2,0,(z0+z1)/2);
+  const geo=new THREE.PlaneGeometry(x1-x0,z1-z0,TERRAIN_SEGMENTS,TERRAIN_SEGMENTS);geo.rotateX(-Math.PI/2);geo.translate((x0+x1)/2,0,(z0+z1)/2);
   const pos=geo.attributes.position;
   for(let i=0;i<pos.count;i++)pos.setY(i,height(pos.getX(i),pos.getZ(i))-.05);
   geo.computeVertexNormals();
@@ -66,14 +76,14 @@ export function buildGround(scene,data,height) {
   // Survey meshes and paving triangulations have different diagonals. Mask the
   // soil below vector paving so it cannot protrude through roads on a grade.
   const maskCanvas=document.createElement('canvas');maskCanvas.width=maskCanvas.height=4096;const mg=maskCanvas.getContext('2d');mg.fillStyle='#000';mg.fillRect(0,0,4096,4096);mg.fillStyle='#fff';
-  for(const s of data.groundSurfaces||[]){if(s.material==='grass')continue;mg.beginPath();for(const ring of [s.ring,...s.holes]){ring.forEach(([x,z],i)=>{const px=(x-x0)/(x1-x0)*4096,pz=(z-z0)/(z1-z0)*4096;i?mg.lineTo(px,pz):mg.moveTo(px,pz);});mg.closePath();}mg.fill('evenodd');}
+  for(const s of data.groundSurfaces){if(s.support||s.material==='grass')continue;mg.beginPath();for(const ring of [s.ring,...s.holes]){ring.forEach(([x,z],i)=>{const px=(x-x0)/(x1-x0)*4096,pz=(z-z0)/(z1-z0)*4096;i?mg.lineTo(px,pz):mg.moveTo(px,pz);});mg.closePath();}mg.fill('evenodd');}
   const pavingMask=new THREE.CanvasTexture(maskCanvas);pavingMask.minFilter=pavingMask.magFilter=THREE.LinearFilter;pavingMask.generateMipmaps=false;
   mat.onBeforeCompile=s=>{
     s.uniforms.groundGrain={value:grain};
     s.uniforms.groundPavingMask={value:pavingMask};
     s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec2 groundXZ;').replace('#include <uv_vertex>','#include <uv_vertex>\ngroundXZ=position.xz;');
     s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D groundGrain;uniform sampler2D groundPavingMask;varying vec2 groundXZ;');
-    s.fragmentShader=s.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\nif(texture2D(groundPavingMask,vMapUv).r>.5)discard;float grainValue=dot(texture2D(groundGrain,groundXZ/2.).rgb,vec3(.2,.7,.1))/.18;diffuseColor.rgb*=clamp(grainValue,.78,1.22);');
+    s.fragmentShader=s.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\nfloat grainValue=dot(texture2D(groundGrain,groundXZ/2.).rgb,vec3(.2,.7,.1))/.18;diffuseColor.rgb*=mix(clamp(grainValue,.78,1.22),1.,step(.5,texture2D(groundPavingMask,vMapUv).r));');
   };
   const mesh=new THREE.Mesh(geo,mat);mesh.receiveShadow=true;mesh.name='Terrain';scene.add(mesh);
   buildSurfaces(scene,data,height);

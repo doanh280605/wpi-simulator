@@ -10,7 +10,12 @@ const fixture={ring:[[0,0],[10,0],[10,10],[0,10]],holes:[[[3,3],[7,3],[7,7],[3,7
 const sum=triangles=>triangles.reduce((a,t)=>a+Math.abs(signedArea(t)),0);
 assert(Math.abs(sum(surfaceTriangles(fixture,1))-84)<1e-6,'Tessellation must preserve holes and area');
 const world=JSON.parse(await readFile('data/world.json','utf8')),edits=JSON.parse(await readFile('data/core-surface-overrides.json','utf8'));
-assert.equal(world.groundSource.stats.indoorWaysExcluded,40);assert.equal(world.groundSource.stats.closedAreasRecovered,4);
+assert.equal(world.groundSource.stats.indoorWaysExcluded,39);assert.equal(world.groundSource.stats.closedAreasRecovered,4);
+assert.equal(world.paths.find(p=>p.id==='996757366').outdoor,true,'An outdoor level tag must not discard the route');
+assert.equal(world.paths.find(p=>p.id==='997304051').outdoor,false,'Indoor corridors stay excluded');
+assert(world.groundSurfaces.some(s=>s.support?.id==='153999662'),'Earle Bridge needs separate deck support');
+assert.equal(world.campusBoundary.relation.id,'12130031');
+assert(world.campusBoundary.polygons.length>0);
 assert.equal(edits.pathOverrides['9601815'].width,7.2);assert.equal(edits.pathOverrides['1218105650'].material,'pavers');
 assert.equal(world.groundMarkings.length,1);assert.deepEqual(world.groundMarkings[0].points[0],world.groundMarkings[0].points.at(-1));
 let triangles=0,totalArea=0;

@@ -18,4 +18,4 @@ class Handler(SimpleHTTPRequestHandler):
             (OUT/(name+'.png')).write_bytes(data);(OUT/(name+'.json')).write_text(json.dumps(item,indent=2))
             self.send_response(200);self.end_headers();self.wfile.write(b'ok')
         except Exception as e:self.send_error(400,str(e))
-ThreadingHTTPServer(('127.0.0.1',4173),Handler).serve_forever()
+if __name__=='__main__':ThreadingHTTPServer(('127.0.0.1',4173),Handler).serve_forever()

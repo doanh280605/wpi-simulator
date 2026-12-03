@@ -1,0 +1,6307 @@
+{
+  "release": {
+    "id": "27b979fa51efb58c",
+    "schema": 3,
+    "world": "./data/world-93de7f9314ea7b67.json",
+    "terrain": "./data/terrain-4b6d08131363b835.json",
+    "script": "assets/campus-cdebb27a7265ab92.js",
+    "css": "assets/campus-2720c0870b74761c.css"
+  },
+  "nativeBrowsers": true,
+  "records": [
+    {
+      "name": "session1-brave-hosted-noon-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 247690504,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3199999988079071,
+        "calls": 193,
+        "triangles": 924991,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 8.473333333333327,
+        "p95FrameMs": 9.299999999999272,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a1aa1c223a180114b654f2b875f313dab97069996918f43efb03d8dbc7cb7bb3"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 267113820,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3199999988079071,
+        "calls": 193,
+        "triangles": 924991,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 8.333333333333334,
+        "p95FrameMs": 9.299999999999272,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "483f7b7d8757d6910940598f9fbbc0ddd4cf90551011e2438a6e7e93994b4368"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 299798400,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 194,
+        "triangles": 934265,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 8.3375,
+        "p95FrameMs": 9.299999999999272,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a773ea5a932a4c07ff7909822cef4215e2cad4d0b7cf4b8bed98712054e3cd13"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 365692655,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.24000000059604645,
+        "calls": 194,
+        "triangles": 934265,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 8.326666666666673,
+        "p95FrameMs": 9.299999999999272,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "8d6b023e31c9e352b29573ed63974a8d1c430a1c008707648b25dc45bf6fa4c1"
+    },
+    {
+      "name": "session1-brave-hosted-noon-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 231468134,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2800000011920929,
+        "calls": 132,
+        "triangles": 904077,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e92b4dcf215b94b3d3fd8c02d37afcc17745277d575dceca8c5c82bf26d981c7"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 277457462,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3199999988079071,
+        "calls": 132,
+        "triangles": 904077,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "0eb0f5b2ebea0a669a8b5343b5d79eb94afe55b05ef2c11ded2970ab413c8662"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 309131046,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.17999999821186066,
+        "calls": 133,
+        "triangles": 913351,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "00704bb4400b070d44b22d9bc50c79d701f4b5056a1dfba525ed2c3c3603f4ec"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 374991957,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.1800000011920929,
+        "calls": 133,
+        "triangles": 913351,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "d464cb790826028ca345c9ddbf785e70426ffffb261bd7a497b0ea0d46294299"
+    },
+    {
+      "name": "session1-brave-hosted-noon-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 243378048,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.34000000059604646,
+        "calls": 222,
+        "triangles": 923823,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "9205dbf10e151c76cb40338719e4c31621b4ee895aa99f84074767f03b573653"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 287577784,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.42000000178813934,
+        "calls": 222,
+        "triangles": 923823,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "f64a2907c99766d73c86b6cf0589c480e00d78c84beb8efb317c1455db848152"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 296975983,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.24000000059604645,
+        "calls": 223,
+        "triangles": 933097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "5eac4774c2a08f5ed558b9587e08298cd0e4ec634e003c04cc138aac4b3353fb"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 384123095,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2600000023841858,
+        "calls": 223,
+        "triangles": 933097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "5b5f584191514c4b87397748617616e7eae83876d0ccf713c0eaf6c945eabaca"
+    },
+    {
+      "name": "session1-brave-hosted-noon-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 253890794,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 251,
+        "triangles": 942047,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e4a73f39d63116d3d91db8c3f0cf0d94715672ee305205aa27e758fa53332bc8"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 297149662,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 251,
+        "triangles": 942047,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e232e102ded8b0ed4e4dea679ff90447363160e51a655692772efccb429ca1dc"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 305342201,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2800000011920929,
+        "calls": 252,
+        "triangles": 951321,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "7a79a78c25b10df765d40e7dc84a5c9e815e41c5f6b613cccb839009cebe8828"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 392480657,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2800000011920929,
+        "calls": 252,
+        "triangles": 951321,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "9fd689a9c07ce4635a685e4a5ed6211035696612398a1de3a9f2b8a4cb6f8fd7"
+    },
+    {
+      "name": "session1-brave-hosted-noon-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 263338503,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3,
+        "calls": 154,
+        "triangles": 925930,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "93eccddc25b3ad438f47c5be26d50d5f2f01849c2ad1167463e08a038ef73dfe"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 306549224,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3199999988079071,
+        "calls": 154,
+        "triangles": 925930,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "cad7184284024248c44c9d091fec509fd2377f2ad1c911b53bf33e8734bc4e32"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 313091395,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 1,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 155,
+        "triangles": 935204,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "8cc16a1ba8e26def17bd16db0eee934e09b1271a1e931c17c40911273733b38e"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 400156491,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 1,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.1800000011920929,
+        "calls": 155,
+        "triangles": 935204,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "bb98c2cb74aef1cb901234cbb3bbac9df11b48a027079ca0c57c49f433a40bc5"
+    },
+    {
+      "name": "session1-brave-hosted-noon-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 273109434,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.35999999940395355,
+        "calls": 208,
+        "triangles": 934678,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "3180ff681ed80ab7b156284b8284397fa97322f1cb40a924a607a6963799df1b"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 227709991,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3800000011920929,
+        "calls": 208,
+        "triangles": 934678,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "4f6d189a107accf07ac4abcd2a21c0f70ab130a52ecee8ec1b8e62da882f590b"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 320579193,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 209,
+        "triangles": 943952,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "dbd82eb91f8a85e1befe02558d62f6971daa14f2a0a8e4aa39410434492f9edf"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 407436781,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2399999976158142,
+        "calls": 209,
+        "triangles": 943952,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "6d7d215d5bce266518cc3b63629674dc5150edfaae7a3894e5df415693668b52"
+    },
+    {
+      "name": "session1-brave-hosted-noon-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 282464540,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.27999999821186067,
+        "calls": 177,
+        "triangles": 917212,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "2c650863c390ec6780230780bb4bdaf49f4dcaf30119b1a4d1ce68fbae848cc0"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 237043980,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 177,
+        "triangles": 917212,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a46bd4040253d21eb27bc65514e0f129d9f3d6ec3dfc70462d893e9a576691b0"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 328175463,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 178,
+        "triangles": 926486,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "5e93da8b600e62438276a182308dc1937066836ecf776143fae5aa306c2e56bf"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 414821419,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 178,
+        "triangles": 926486,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "080ece1fd2ba923350f591611280a44b77dc7d26aa05693a0296df55cfd64a3a"
+    },
+    {
+      "name": "session1-brave-hosted-noon-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 291250146,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2600000023841858,
+        "calls": 133,
+        "triangles": 903308,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a3ffbe877c1efccf3b0c875ab5c02f7c348c740ceaf0102b0a0c0812c218b11f"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 245341554,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.24000000059604645,
+        "calls": 133,
+        "triangles": 903308,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "8607e66facaadbc1baf6f1d1bb00e3c86dfa2f432a40595deb2cf493ec0d44cf"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 335484601,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.1800000011920929,
+        "calls": 134,
+        "triangles": 912582,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e2a76be93dd5347051a5681f06ab267d4eb0e52e3e8491a7133df6ea1e20bc3d"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 422450581,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.1600000023841858,
+        "calls": 134,
+        "triangles": 912582,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "b4198cf2f2ee05b6f930387fe581e68dfe7e2bf50a51af97ad6967c0762cd891"
+    },
+    {
+      "name": "session1-brave-hosted-noon-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 302975688,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 122,
+        "triangles": 916186,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "ba42112ebb6c4d79fe42ca63ecb9b6ee6858a0686c616a36514698e33b10719c"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 255444956,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2599999994039536,
+        "calls": 122,
+        "triangles": 916186,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "4d4d5f9f6bae692e850902fe38aa8fc599d257d79770659d8ce492bae63bb20d"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 344584511,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.15999999940395354,
+        "calls": 123,
+        "triangles": 925460,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "d3580cf40423d5f1df11fdb4fa0d6a45381b0f726472988ca9dbc0faa1e60e80"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 431603015,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.17999999821186066,
+        "calls": 123,
+        "triangles": 925460,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a49e795d0434064fd333162e39f692935982d8bbb1adae3122c13dd713a6fb14"
+    },
+    {
+      "name": "session1-brave-hosted-noon-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 227893214,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4799999982118607,
+        "calls": 317,
+        "triangles": 946921,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "061d085e3683d68e33ae0b4f45a4d40c4bc4d5693947690e62540181cb34b96c"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 264216987,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.5,
+        "calls": 317,
+        "triangles": 946921,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "30b8742563e24c3f04c29c2c6da96ab53c24e0e304137ed54550f90025dbba84"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 351941241,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.35999999940395355,
+        "calls": 318,
+        "triangles": 956195,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "7234b1c84d74b890fc6d53c481f56d23d872a3bdc9a6501d32205ec61ae7bbb9"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 419175541,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.32000000178813937,
+        "calls": 318,
+        "triangles": 956195,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "64520fbdeb5bfaa9aa996148dda477338bd416b7c430157619cb397ef1d75736"
+    },
+    {
+      "name": "session1-brave-hosted-noon-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 236407649,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3199999988079071,
+        "calls": 183,
+        "triangles": 936299,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "7dc69ac8389cdd4290d7e4f3cffa08b241d74416bb5c47cc2bc9f32b059ba60b"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 272476737,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.32000000178813937,
+        "calls": 183,
+        "triangles": 936299,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "722736c00c53400b160e7308a395f08c0065287f559ef91dd85ff39c7cd5b201"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 359047571,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 184,
+        "triangles": 945573,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "b07cc7e311881378f595bec67a920c4b7a7dccc9108a9f836987cb022e93d5ca"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 426191511,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.22000000178813933,
+        "calls": 184,
+        "triangles": 945573,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "24b03496975acb9f72cc19ab5a8e7567ef1f563102be48f52402d5be88469b31"
+    },
+    {
+      "name": "session1-brave-hosted-noon-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 247446991,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 103,
+        "triangles": 894833,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "11e0014c8353f008a7b0de921680dc06722779c20b7e1dc37bc45247ada0d962"
+    },
+    {
+      "name": "session1-brave-hosted-afternoon-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 285242909,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.27999999821186067,
+        "calls": 103,
+        "triangles": 894833,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "3a59188754cace7541956d1f806a4cf6b2bad2bef5547a12eaf9cc31a2ac4950"
+    },
+    {
+      "name": "session1-brave-hosted-dusk-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 367795117,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.3731277314615626,
+        "lampFactor": 0.7512882281859067,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.15999999940395354,
+        "calls": 104,
+        "triangles": 904107,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "672be181dbbbba6c1bbb5e15d7ebb3b815a31ed8d78d72be8ebe8d56d9417618"
+    },
+    {
+      "name": "session1-brave-hosted-predawn-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 434899973,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.14000000059604645,
+        "calls": 104,
+        "triangles": 904107,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "ba000fa7fc0ec1d056e4ee45cb487c4e7f19b9bb7776d6d2740392597a183492"
+    },
+    {
+      "name": "session1-brave-hosted-building-1",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 258123668,
+      "errors": [],
+      "landmark": "Boynton Hall",
+      "camera": {
+        "name": "Boynton lawn front and clock tower",
+        "position": [
+          48,
+          0.8242871447419032,
+          111
+        ],
+        "target": [
+          53.5,
+          12.8,
+          60
+        ]
+      },
+      "bench": {
+        "ms": 0.40000000099341076,
+        "calls": 244,
+        "triangles": 946518,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "0da6402abed21c731849c1b0037a5ed0bc4eb3f04c9206e4cffac94d9ddc30d2"
+    },
+    {
+      "name": "session1-brave-hosted-building-2",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 238399850,
+      "errors": [],
+      "landmark": "Washburn Shops / Stoddard Laboratories",
+      "camera": {
+        "name": "Washburn west Quad facade and rear cupola",
+        "position": [
+          40,
+          4.5351708697299395,
+          14
+        ],
+        "target": [
+          54,
+          10.6,
+          -8
+        ]
+      },
+      "bench": {
+        "ms": 0.29999999701976776,
+        "calls": 166,
+        "triangles": 911865,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "879dd692e51f75879ff677a04873d67b916ea95f2ca56399a07a15fe3fc1bd3d"
+    },
+    {
+      "name": "session1-brave-hosted-building-3",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 246929861,
+      "errors": [],
+      "landmark": "Salisbury Laboratories",
+      "camera": {
+        "name": "Salisbury west courtyard and arched portal",
+        "position": [
+          23,
+          0.8450000000000001,
+          -75
+        ],
+        "target": [
+          53,
+          8.2,
+          -73
+        ]
+      },
+      "bench": {
+        "ms": 0.2666666656732559,
+        "calls": 140,
+        "triangles": 919636,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "03d6ed272efd5c4f29f68e993a52efa7583c9a79dfb3a6e688217f3aa365907c"
+    },
+    {
+      "name": "session1-brave-hosted-building-4",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 254273607,
+      "errors": [],
+      "landmark": "Atwater Kent Laboratories",
+      "camera": {
+        "name": "Atwater Kent south arch and west glazing",
+        "position": [
+          39,
+          6.49,
+          -102
+        ],
+        "target": [
+          75,
+          9.3,
+          -119
+        ]
+      },
+      "bench": {
+        "ms": 0.1999999980131785,
+        "calls": 103,
+        "triangles": 904703,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "d0805a8499edfb25d0bcb7cd8d7e78f9de7680abe7bb847ef0d520fb16997b70"
+    },
+    {
+      "name": "session1-brave-hosted-building-5",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 261260377,
+      "errors": [],
+      "landmark": "Stratton Hall",
+      "camera": {
+        "name": "Stratton northwest copper and glass connection",
+        "position": [
+          6,
+          1.845,
+          -41
+        ],
+        "target": [
+          25,
+          8.5,
+          -4
+        ]
+      },
+      "bench": {
+        "ms": 0.2666666656732559,
+        "calls": 179,
+        "triangles": 927421,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "04076f37c309a286e7c1a3edb38849bf7838b054e69a7676f294e44bf3f5d4f5"
+    },
+    {
+      "name": "session1-brave-hosted-building-6",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 267352075,
+      "errors": [],
+      "landmark": "Olin Hall",
+      "camera": {
+        "name": "Olin south Georgian pediment",
+        "position": [
+          1,
+          4.7,
+          -53
+        ],
+        "target": [
+          1,
+          7.8,
+          -79
+        ]
+      },
+      "bench": {
+        "ms": 0.23333333432674408,
+        "calls": 157,
+        "triangles": 913857,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "d7b2ddedf772844a59baa5be2d54ac9c3d24969b22216f8d6e365a7a5002f02c"
+    },
+    {
+      "name": "session1-brave-hosted-building-7",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 273360117,
+      "errors": [],
+      "landmark": "Goddard Hall",
+      "camera": {
+        "name": "Goddard west parking-side sparse window stacks",
+        "position": [
+          -44,
+          -1.3,
+          -215
+        ],
+        "target": [
+          -7,
+          8.3,
+          -201
+        ]
+      },
+      "bench": {
+        "ms": 0.2666666656732559,
+        "calls": 168,
+        "triangles": 939756,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "c3dd9f2f91f7eb70f2e8dc610b0e0dc62b8ea21a79b04a98e33e85fa0bab4e39"
+    },
+    {
+      "name": "session1-brave-hosted-building-8",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 281723769,
+      "errors": [],
+      "landmark": "Fuller Laboratories",
+      "camera": {
+        "name": "Fuller southwest glass stair",
+        "position": [
+          110,
+          9.47,
+          -63
+        ],
+        "target": [
+          132,
+          7.8,
+          -116
+        ]
+      },
+      "bench": {
+        "ms": 0.23333333432674408,
+        "calls": 113,
+        "triangles": 894837,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "7fde8d8e51f8d55f3465663c187b78795aadc38a2e409b9d76ccf0817fbe6cfe"
+    },
+    {
+      "name": "session1-brave-hosted-building-9",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 287542433,
+      "errors": [],
+      "landmark": "Kaven Hall",
+      "camera": {
+        "name": "Kaven courtyard entrance",
+        "position": [
+          211.4,
+          1.2,
+          -117.1
+        ],
+        "target": [
+          184.8,
+          7,
+          -102.5
+        ]
+      },
+      "bench": {
+        "ms": 0.4333333323399226,
+        "calls": 382,
+        "triangles": 961053,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "126eb240657ec1cbec7c7aa498b108262699cc296fbf4b49e1ee8bf9446bbf53"
+    },
+    {
+      "name": "session1-brave-hosted-building-10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 294028178,
+      "errors": [],
+      "landmark": "Higgins Laboratories",
+      "camera": {
+        "name": "Higgins southwest front",
+        "position": [
+          -80,
+          2.2,
+          0
+        ],
+        "target": [
+          -20,
+          9,
+          -20
+        ]
+      },
+      "bench": {
+        "ms": 0.2666666656732559,
+        "calls": 181,
+        "triangles": 941993,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "507297a682eb254fd4c7521c7a609120b43a0d7ee40605451d49d0e2635bae57"
+    },
+    {
+      "name": "session1-brave-hosted-building-11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 300135265,
+      "errors": [],
+      "landmark": "Higgins House",
+      "camera": {
+        "name": "Higgins courtyard turret",
+        "position": [
+          -52.6,
+          2.2,
+          -197.9
+        ],
+        "target": [
+          -69,
+          5.8,
+          -171.5
+        ]
+      },
+      "bench": {
+        "ms": 0.4333333323399226,
+        "calls": 246,
+        "triangles": 930225,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "11fbd7c27ea478ad842aa0fd607ef95e5d40deab464128c41c44b906bc0cdd1a"
+    },
+    {
+      "name": "session1-brave-hosted-building-12",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 303829615,
+      "errors": [],
+      "landmark": "George C. Gordon Library",
+      "camera": {
+        "name": "Quad entrance \u2014 photo angle",
+        "position": [
+          95,
+          10.2,
+          -50
+        ],
+        "target": [
+          114,
+          13.2,
+          -24.5
+        ]
+      },
+      "bench": {
+        "ms": 0.23333333432674408,
+        "calls": 106,
+        "triangles": 917364,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "081adfbf7c52c0535cab97746f45f59919c8a11bf6f0140b04802b7831fff75f"
+    },
+    {
+      "name": "session1-brave-hosted-building-13",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 311668503,
+      "errors": [],
+      "landmark": "Unity Hall",
+      "camera": {
+        "name": "Street glass spine",
+        "position": [
+          212,
+          2.1,
+          25
+        ],
+        "target": [
+          187,
+          11,
+          28
+        ]
+      },
+      "bench": {
+        "ms": 0.4333333323399226,
+        "calls": 321,
+        "triangles": 957729,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "2ae99b23a7c4f4deae2847f561c92c45041a08e40f0233f752b82a384a2d040f"
+    },
+    {
+      "name": "session1-brave-hosted-building-14",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 317598193,
+      "errors": [],
+      "landmark": "Bartlett Center",
+      "camera": {
+        "name": "Bartlett west portico",
+        "position": [
+          -128,
+          2.2,
+          21.2
+        ],
+        "target": [
+          -76.7,
+          6,
+          29.2
+        ]
+      },
+      "bench": {
+        "ms": 0.5,
+        "calls": 287,
+        "triangles": 958275,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "4556500f1da795efe6f48ce13fe613522bd7eba2c86081605b9e59c65a59e26f"
+    },
+    {
+      "name": "session1-brave-hosted-building-15",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 325414955,
+      "errors": [],
+      "landmark": "Innovation Studio",
+      "camera": {
+        "name": "User photo south-east plaza",
+        "position": [
+          -47.5,
+          2.2,
+          -1.2
+        ],
+        "target": [
+          -69.5,
+          10.3,
+          -40
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 158,
+        "triangles": 919363,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "57844204f9eaf79670a143c224790eefd60cdc37eaaaf6e0fe0568b1379a0966"
+    },
+    {
+      "name": "session1-brave-hosted-building-16",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 311277877,
+      "errors": [],
+      "landmark": "Power House",
+      "camera": {
+        "name": "Power House southwest approach",
+        "position": [
+          28,
+          3.8446017236481405,
+          43
+        ],
+        "target": [
+          52,
+          3.4,
+          18
+        ]
+      },
+      "bench": {
+        "ms": 0.3000000019868215,
+        "calls": 173,
+        "triangles": 919867,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "e5d5eb065db963e3ef444112b02fad3ba40bf6baf285baa4c3cfca20a3236aa9"
+    },
+    {
+      "name": "session1-brave-hosted-building-17",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 320316649,
+      "errors": [],
+      "landmark": "Alumni Stadium",
+      "camera": {
+        "name": "Alumni Stadium south end",
+        "position": [
+          -360,
+          2.2,
+          68.2
+        ],
+        "target": [
+          -311.8,
+          1,
+          -1.9
+        ]
+      },
+      "bench": {
+        "ms": 0.3000000019868215,
+        "calls": 235,
+        "triangles": 959136,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "dfee2c74472773dc08165a79195ca0841f1270a1933e7e7a67353e6cb80c7c51"
+    },
+    {
+      "name": "session1-brave-hosted-building-18",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 328828159,
+      "errors": [],
+      "landmark": "Sports & Recreation Center",
+      "camera": {
+        "name": "Recreation quad facade",
+        "position": [
+          -96.2,
+          2.2,
+          2.3
+        ],
+        "target": [
+          -184,
+          8.2,
+          -23
+        ]
+      },
+      "bench": {
+        "ms": 0.23333333432674408,
+        "calls": 93,
+        "triangles": 898145,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "5911fb8e5a15dc385fe17ed7dde4f64a5cdd6ed5f65d00bebe6e60b630d0d768"
+    },
+    {
+      "name": "session1-brave-hosted-building-19",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 335259806,
+      "errors": [],
+      "landmark": "Harrington Auditorium",
+      "camera": {
+        "name": "Harrington south glazing",
+        "position": [
+          -148.1,
+          2.2,
+          6.7
+        ],
+        "target": [
+          -142.2,
+          7.2,
+          -30.7
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 179,
+        "triangles": 926202,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "0ccfa8bf3086db9aaee52db504bd6b2d397524a9ccc60062b99957d325dd9bd4"
+    },
+    {
+      "name": "session1-brave-hosted-building-20",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 341077560,
+      "errors": [],
+      "landmark": "Alden Memorial",
+      "camera": {
+        "name": "Alden north Gothic entrance",
+        "position": [
+          -24.4,
+          2.2,
+          24
+        ],
+        "target": [
+          -34.3,
+          9.4,
+          74.4
+        ]
+      },
+      "bench": {
+        "ms": 0.23333332935969034,
+        "calls": 79,
+        "triangles": 900097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "e1170d978322a228f703ddeaca9f4ad1e53c55214ee4e89fb81b25ce0920e376"
+    },
+    {
+      "name": "session1-brave-hosted-building-21",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2762,
+      "jsHeapBytes": 346821339,
+      "errors": [],
+      "landmark": "Rubin Campus Center",
+      "camera": {
+        "name": "Rubin south entry bay",
+        "position": [
+          -40,
+          5.2,
+          -52
+        ],
+        "target": [
+          -28.6,
+          7.5,
+          -73.65
+        ]
+      },
+      "bench": {
+        "ms": 0.23333333432674408,
+        "calls": 131,
+        "triangles": 908585,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "82e9679e4cdb5a63d3c9c111a300aa040d4fd3cc2ec669a3c1389c553ed2a967"
+    },
+    {
+      "name": "session1-brave-hosted-game-gates",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 444275502,
+      "errors": [],
+      "checks": {
+        "playOnly": true,
+        "clock": true,
+        "mouseLook": true,
+        "pausedInMenu": true,
+        "mount": true,
+        "park": true,
+        "walk": true,
+        "safeLandmarks": true,
+        "search": true,
+        "validPack": true,
+        "invalidMapFails": true,
+        "invalidResponseReloads": true,
+        "failedDownloadVisible": true,
+        "lampCycle": true,
+        "lightBudget": true,
+        "bridge": true,
+        "sceneMigration": true
+      },
+      "pass": true,
+      "bench": {
+        "ms": 0.27000000029802323,
+        "calls": 267,
+        "triangles": 951175,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 10.041666666666675,
+        "p95FrameMs": 9.300000000000182,
+        "visible": true
+      },
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/campus-2720c0870b74761c.css",
+          "transferSize": 11817,
+          "encodedBodySize": 11517
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/friends-ff9d547180150833.js",
+          "transferSize": 87210,
+          "encodedBodySize": 86910
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+          "transferSize": 702548,
+          "encodedBodySize": 702248
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/world-93de7f9314ea7b67.json",
+          "transferSize": 12885044,
+          "encodedBodySize": 12884744
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/terrain-4b6d08131363b835.json",
+          "transferSize": 1084796,
+          "encodedBodySize": 1084496
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/favicon.svg",
+          "transferSize": 527,
+          "encodedBodySize": 227
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/release.json",
+          "transferSize": 543,
+          "encodedBodySize": 243
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/terrain-4b6d08131363b835.json",
+          "transferSize": 1084796,
+          "encodedBodySize": 1084496
+        }
+      ],
+      "pngSHA256": "2705e18d77ab7d069fbe5b76c4e3c6d8af9af65a3bd2b1c5983a25607cd40812"
+    },
+    {
+      "name": "session1-brave-hosted-network",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 275973187,
+      "errors": [],
+      "pass": true,
+      "transport": "WebRTC DataChannel; BroadcastChannel disabled",
+      "remoteY": 1.25,
+      "pngSHA256": "722736c00c53400b160e7308a395f08c0065287f559ef91dd85ff39c7cd5b201"
+    },
+    {
+      "name": "session1-brave-hosted-lamp-off-comparison",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 444863043,
+      "errors": [],
+      "pngSHA256": "29d81ebe7a36559aea1d78acb900c41c6a73350cb95f92dcab7a34d1c1cc8bc2"
+    },
+    {
+      "name": "session1-brave-hosted-lamp-on-comparison",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2493.5,
+      "jsHeapBytes": 453071501,
+      "errors": [],
+      "activeLights": 5,
+      "pngSHA256": "894abb16275aef814141e33d4c5920bfd2d72a7e9c8c61a8982af67dc3108c82"
+    },
+    {
+      "name": "session1-brave-http-upgrade-stratton",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "36f0a28d8b2848fceafc70f7b4bcc57366fc746299e80c359e0d92707c1f3007"
+    },
+    {
+      "name": "session1-brave-http-upgrade-north",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "b96186bb4526f5f4b080f7d0986c0d32607cfdc09902c0deed15a96b1513a76a"
+    },
+    {
+      "name": "session1-brave-http-upgrade-court",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "24db8707f9bf943776165e3ee2a23e7676c3a4ede3aedddcd37399fcc600f49b"
+    },
+    {
+      "name": "session1-brave-http-upgrade-quad",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "4cb0f1e7653e83e3a7567be07ecdc9ec8f216b10064f2b61b0e211f44b3bf222"
+    },
+    {
+      "name": "session1-brave-http-upgrade-freeman",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "2f91ce5b686f4b026bc06f25ae60679ba761a0c51162ca41c35383d7e7a1fb55"
+    },
+    {
+      "name": "session1-brave-http-upgrade-beech",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "ab16d28c7700abfa7c6a93604e08cc72b217d5f6cee3a56bb8b84a801ef049f7"
+    },
+    {
+      "name": "session1-brave-http-upgrade-fountain",
+      "report": {
+        "browser": "brave",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 5361413,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 11817
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 87210
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/brave-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "9d0b25d134e0949ac5bb2b17f4ff9d0290a92c1f04e6bd7e79606bb30225e8d3"
+    },
+    {
+      "name": "session1-safari-hosted-noon-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 1,
+        "calls": 193,
+        "triangles": 924991,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 17.133333333333333,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "4e4de74930e9fbcc5d254f63bf24f8b84ebc248b51dfce8acc91dc679ac64144"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.6,
+        "calls": 193,
+        "triangles": 924991,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 16.566666666666666,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "722c26cec1a5eb9710977c1a58c592e82bc6379c823ad6c38b401af8d7466960"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 194,
+        "triangles": 934265,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 16.658333333333335,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "038d8bcbf7a9e4fcaee8ea9b376a1cebb01841f59603be8d313360926f4104ce"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-stratton",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "stratton",
+      "camera": {
+        "position": [
+          8,
+          0.9016470320045767,
+          17
+        ],
+        "target": [
+          15,
+          -23
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 194,
+        "triangles": 934265,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 16.716666666666665,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "5494d1749d0d481ef97fb52dd7e73642b9c796b6e3389c930e470683073b59cf"
+    },
+    {
+      "name": "session1-safari-hosted-noon-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3999999999992724,
+        "calls": 132,
+        "triangles": 904077,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "972cd44ad84fc76fd3519bf8f92e6bbea70aca99962d8cd7b8f3bf1cbbb0daba"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 132,
+        "triangles": 904077,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "9e57ef99ba40cbb9ba7f7d37489d61d4d70c013f961634f96dfa06259d12ec0d"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 133,
+        "triangles": 913351,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "dad748bd72de313fb20ea7046c3d6e774c498b461658cb0f99d5ccbb6ce14fc2"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-north",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "north",
+      "camera": {
+        "position": [
+          22,
+          0.782403047364512,
+          -82
+        ],
+        "target": [
+          29,
+          -115
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 133,
+        "triangles": 913351,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "6f298f0c6f1777027606b8f53a10168e96b2f0b3fda80073c9732a097078385a"
+    },
+    {
+      "name": "session1-safari-hosted-noon-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3999999999985448,
+        "calls": 222,
+        "triangles": 923823,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "5f45ec379e55c81f730b98f69556552d92265dbb7837c1c852637556735da4da"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 222,
+        "triangles": 923823,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e7f0a1a8c51180ce67d1a6a2f1ec2bd9edc11ae0de85a454d3f414eef46342b0"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3999999999985448,
+        "calls": 223,
+        "triangles": 933097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "98110ebd3f49494bbc88c1fdbe5379ff5345e9c58c80e1315f77e6e0ea70f05c"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-court",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "court",
+      "camera": {
+        "position": [
+          38,
+          3.8501216084505083,
+          31
+        ],
+        "target": [
+          43,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 4,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 223,
+        "triangles": 933097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "bd384fa20677a1956758d5ecc1c768c9480a420fbeca2b2874d8ff7c30e26438"
+    },
+    {
+      "name": "session1-safari-hosted-noon-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.6000000000007276,
+        "calls": 251,
+        "triangles": 942047,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "6e9ca3c372502deb0a6dca29f88efc162e11a60161d5769b90a957d31f56a683"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.6,
+        "calls": 251,
+        "triangles": 942047,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "eb4c8f4e2ec5630310cd08d48b379d17f1a9defb7b6130390de6bc1e70d9ad75"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 252,
+        "triangles": 951321,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "d01acd1a903d4e390863037d41e7c6edbe761a570cdb1a94d0f32d7ea4da5ed7"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-quad",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "quad",
+      "camera": {
+        "position": [
+          -148,
+          1.845,
+          21
+        ],
+        "target": [
+          -111,
+          -5
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 252,
+        "triangles": 951321,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "0ecfe1d498580099c9523f403c322d06a98b2fe7de9df468752d91171a98e403"
+    },
+    {
+      "name": "session1-safari-hosted-noon-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4000000000007276,
+        "calls": 154,
+        "triangles": 925930,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e02b2dcce788ab42a3e3a7d4c645a9e03e158a7e70e126a39d01d6e52c0796bc"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 154,
+        "triangles": 925930,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "d3918abfe72c58303880e8b5957abdb954da1589e594fde6d2c39142dfca24b2"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 1,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 155,
+        "triangles": 935204,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "534bd022dd4838c3c33c7a31fb85964abcab9badc5d930a5e6609c9b765130bb"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-freeman",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "freeman",
+      "camera": {
+        "position": [
+          43,
+          1.8559126894448081,
+          -48
+        ],
+        "target": [
+          60,
+          -43
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 1,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4000000000014552,
+        "calls": 155,
+        "triangles": 935204,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "70ff902ea9128bdeb81219bbbfd8f81425aa1e68e5711bc97e4d0ae827b4a7db"
+    },
+    {
+      "name": "session1-safari-hosted-noon-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 208,
+        "triangles": 934678,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "113c5f8a389a6350fdc9911cf98b25df563dfd584421de8c3dd7fce71005bbac"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 208,
+        "triangles": 934678,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "7e8ae953949cdb6fe888644370e1d4065b8fad2e1dd85cce4b0b0f67e9ea2b4c"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.3999999999985448,
+        "calls": 209,
+        "triangles": 943952,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "9fbc8aeaf469b3870b8aaf908d1dbb81458f29b36191f9be92921d38dd5436f7"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-beech",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "beech",
+      "camera": {
+        "position": [
+          -53,
+          0.8647054403594167,
+          47
+        ],
+        "target": [
+          -33,
+          26
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.19999999999854481,
+        "calls": 209,
+        "triangles": 943952,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e0e96ba9e977c411439e34688a472aa8ef9e384c4937e958d8d1b9e5f87d8da7"
+    },
+    {
+      "name": "session1-safari-hosted-noon-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 177,
+        "triangles": 917212,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "6582f2a3da6cb2d88ca74319efc32167a432202ad9f5cd610d4800b66f498482"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 177,
+        "triangles": 917212,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "e386ceb6482b5c50d531f3668df1970547205233fa1a13a2ddb1e73f3a8a430a"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 178,
+        "triangles": 926486,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "7365045c7a83e562f56523edd8ed7b49593c46b3fe69991ea4e8bbdd18db0623"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-fountain",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "fountain",
+      "camera": {
+        "position": [
+          19,
+          1.845,
+          -42
+        ],
+        "target": [
+          18,
+          -58
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 178,
+        "triangles": 926486,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "fd8dd4f9281a743ee8c12c92896e576820543ff3ca4a79f45d88932968284639"
+    },
+    {
+      "name": "session1-safari-hosted-noon-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.20000000000145518,
+        "calls": 133,
+        "triangles": 903308,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "14913467c38aeb8cc03f2d890fcbc358765afb5ae00932b4ba9a5e39f9e672e7"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 133,
+        "triangles": 903308,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "f6cfd3cfcb5a96ec81b186ab37f2fabe3ee95bc34c03ebecad2a2d51d7a54df3"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 134,
+        "triangles": 912582,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "c51bbedcd8e1672bc5875ef89d551b4d5ecc6035e5eb3a79af37a699ca0ce8ac"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-library",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "library",
+      "camera": {
+        "position": [
+          100,
+          1.5609506603040313,
+          -65
+        ],
+        "target": [
+          125,
+          -70
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 134,
+        "triangles": 912582,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a20892aeaf0980991e15093075f1cbb49f1e02cdd60b75d5891bec83f6f27c50"
+    },
+    {
+      "name": "session1-safari-hosted-noon-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 122,
+        "triangles": 916186,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "eeb92187d904a74755e0aecadf1d71741030595246ccb8b6828ef2e0ddc889bd"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 122,
+        "triangles": 916186,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "c13a06b5acee5826f2da099dc337ea3eefb751fa9063caa676b523d60fb983ec"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 123,
+        "triangles": 925460,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "363e76f0057f588c22c2722ab1b08bddf11bfcfca999f06014ed2052455e1bf0"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-unity",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "unity",
+      "camera": {
+        "position": [
+          95,
+          2.841328004425862,
+          55
+        ],
+        "target": [
+          130,
+          35
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 123,
+        "triangles": 925460,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "db86dcff7a20142e97173fea75564c68db9f66b62725306fcb8ec746c4643cf4"
+    },
+    {
+      "name": "session1-safari-hosted-noon-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 317,
+        "triangles": 946921,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "15cbe74191b30962b0237ca9e05a436e7736242fa0e5900cdcdbb7df8d4f7f81"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.6,
+        "calls": 317,
+        "triangles": 946921,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "c0028dbaedaf158e858b2667b6db8a063ab7d0abecd0274f33f6c34f138fe821"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 318,
+        "triangles": 956195,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "09785da2f050241cca7ee6baec30d4dac5f7cb2278756751d3f96a72e3e23dc4"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-bikes",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "bikes",
+      "camera": {
+        "position": [
+          24,
+          1.4111278877780375,
+          95
+        ],
+        "target": [
+          26,
+          83
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 318,
+        "triangles": 956195,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "0c9f60b1d6023a87b721b55580c90892e55688470a800d3553ab8f2cbe18b7f4"
+    },
+    {
+      "name": "session1-safari-hosted-noon-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 183,
+        "triangles": 936299,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "16fc3fdf8c7f7459cd7cc69f86e06803c5e99453b65c59fa2ec6cf987c4468c0"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 183,
+        "triangles": 936299,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "0d9bfca5d61bc0d9257a3c35236e93e468e53e367c699352670988b7a66b137f"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 184,
+        "triangles": 945573,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "537a3a351a739b0f39cbb108ea451219f1fc831c89701380ae3350b050edac6c"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-earle",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "earle",
+      "camera": {
+        "position": [
+          -5,
+          -2.6247959593577255,
+          70
+        ],
+        "target": [
+          8,
+          64
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 3,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 184,
+        "triangles": 945573,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a2c6113af1f348ebf002a8a1752f92d8b32f4ef0b7f6f06a9c07917263745837"
+    },
+    {
+      "name": "session1-safari-hosted-noon-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "noon",
+      "date": "2026-10-15T16:00:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 38.89326497420306,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.2,
+        "calls": 103,
+        "triangles": 894833,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "f37d1f1c5492beff3837941b736636cefb8acdfbaebefbc48b58f435bc6ec230"
+    },
+    {
+      "name": "session1-safari-hosted-afternoon-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "afternoon",
+      "date": "2026-10-15T20:30:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": 16.01839468845796,
+        "lampFactor": 0,
+        "activeLights": 0,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 103,
+        "triangles": 894833,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "a5f6327d91f2e92e5a5d2a37386eec3116a6416566e7bdc7ba8456eb61077672"
+    },
+    {
+      "name": "session1-safari-hosted-dusk-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "dusk",
+      "date": "2026-10-15T22:15:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -2.373127731461562,
+        "lampFactor": 0.7512882281859066,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.4,
+        "calls": 104,
+        "triangles": 904107,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "239c0d1a258f44ed3416127cc766ec996821d242749ba6b631aaa3fa80392659"
+    },
+    {
+      "name": "session1-safari-hosted-predawn-library-steps",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "time": "predawn",
+      "date": "2026-10-15T09:00:00Z",
+      "view": "library-steps",
+      "camera": {
+        "position": [
+          116,
+          -1.2218256693390959,
+          -76
+        ],
+        "target": [
+          135,
+          -90
+        ]
+      },
+      "lighting": {
+        "solarAltitude": -22.600106037903466,
+        "lampFactor": 1,
+        "activeLights": 6,
+        "exposure": 1.12
+      },
+      "bench": {
+        "ms": 0.19999999999854481,
+        "calls": 104,
+        "triangles": 904107,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {},
+      "memory": {
+        "geometries": 636,
+        "textures": 20
+      },
+      "pngSHA256": "fdc80813db4234efb781c4944437b3bbac3be24b950f9df772bdb5eeb7506ebd"
+    },
+    {
+      "name": "session1-safari-hosted-building-1",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Boynton Hall",
+      "camera": {
+        "name": "Boynton lawn front and clock tower",
+        "position": [
+          48,
+          0.8242871447419032,
+          111
+        ],
+        "target": [
+          53.5,
+          12.8,
+          60
+        ]
+      },
+      "bench": {
+        "ms": 0.33333333333303017,
+        "calls": 244,
+        "triangles": 946518,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "96d32a644d0138a6a925a38a206002c8c4c70b4c7890b1e35ac0366da71bedb0"
+    },
+    {
+      "name": "session1-safari-hosted-building-2",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Washburn Shops / Stoddard Laboratories",
+      "camera": {
+        "name": "Washburn west Quad facade and rear cupola",
+        "position": [
+          40,
+          4.5351708697299395,
+          14
+        ],
+        "target": [
+          54,
+          10.6,
+          -8
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333336365,
+        "calls": 166,
+        "triangles": 911865,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "034cd42c1b9b56803acb52f28ba2d0dd234885553cc28be475cc9f275017b1d7"
+    },
+    {
+      "name": "session1-safari-hosted-building-3",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Salisbury Laboratories",
+      "camera": {
+        "name": "Salisbury west courtyard and arched portal",
+        "position": [
+          23,
+          0.8450000000000001,
+          -75
+        ],
+        "target": [
+          53,
+          8.2,
+          -73
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666666666,
+        "calls": 140,
+        "triangles": 919636,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "c21e6654ecbb92a9220ed06871e2557653ce9a3ee5374e8e8bc9f7c23d12e699"
+    },
+    {
+      "name": "session1-safari-hosted-building-4",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Atwater Kent Laboratories",
+      "camera": {
+        "name": "Atwater Kent south arch and west glazing",
+        "position": [
+          39,
+          6.49,
+          -102
+        ],
+        "target": [
+          75,
+          9.3,
+          -119
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 103,
+        "triangles": 904703,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "7c68fbca7a82aa08d4e2aa0a8a6d4e4c5d6798b3cd8b354c8959cb692676affb"
+    },
+    {
+      "name": "session1-safari-hosted-building-5",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Stratton Hall",
+      "camera": {
+        "name": "Stratton northwest copper and glass connection",
+        "position": [
+          6,
+          1.845,
+          -41
+        ],
+        "target": [
+          25,
+          8.5,
+          -4
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 179,
+        "triangles": 927421,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "caee219cbe864f16937e40c156dd9c124a26053478b16e622e58f3ca71a77dda"
+    },
+    {
+      "name": "session1-safari-hosted-building-6",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Olin Hall",
+      "camera": {
+        "name": "Olin south Georgian pediment",
+        "position": [
+          1,
+          4.7,
+          -53
+        ],
+        "target": [
+          1,
+          7.8,
+          -79
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666663635,
+        "calls": 157,
+        "triangles": 913857,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "2b64aee806a2f728e9ce15a5e9100b61efe8432fd734a2e6326ddc2827536584"
+    },
+    {
+      "name": "session1-safari-hosted-building-7",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Goddard Hall",
+      "camera": {
+        "name": "Goddard west parking-side sparse window stacks",
+        "position": [
+          -44,
+          -1.3,
+          -215
+        ],
+        "target": [
+          -7,
+          8.3,
+          -201
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333336365,
+        "calls": 168,
+        "triangles": 939756,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "102a94ce9ed0ba6a47ba4b3f6f0d6ee4d2165b75e6d397a67b0b618e11ed7554"
+    },
+    {
+      "name": "session1-safari-hosted-building-8",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Fuller Laboratories",
+      "camera": {
+        "name": "Fuller southwest glass stair",
+        "position": [
+          110,
+          9.47,
+          -63
+        ],
+        "target": [
+          132,
+          7.8,
+          -116
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666666666,
+        "calls": 113,
+        "triangles": 894837,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "8c93fd257c5b5f957d88ac025dec23bc53de763337bf701a50aad7a5d9dd76a7"
+    },
+    {
+      "name": "session1-safari-hosted-building-9",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Kaven Hall",
+      "camera": {
+        "name": "Kaven courtyard entrance",
+        "position": [
+          211.4,
+          1.2,
+          -117.1
+        ],
+        "target": [
+          184.8,
+          7,
+          -102.5
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666666666,
+        "calls": 382,
+        "triangles": 961053,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "cafb77ee83e26174c77aec7685d7246e91952b9fd364a4c2890e0f9fffca6441"
+    },
+    {
+      "name": "session1-safari-hosted-building-10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Higgins Laboratories",
+      "camera": {
+        "name": "Higgins southwest front",
+        "position": [
+          -80,
+          2.2,
+          0
+        ],
+        "target": [
+          -20,
+          9,
+          -20
+        ]
+      },
+      "bench": {
+        "ms": 0.33333333333303017,
+        "calls": 181,
+        "triangles": 941993,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "2cbce129aa558b802b8f7ec0a9432337b663ae42313f9af4fcb86346a7b4ccdd"
+    },
+    {
+      "name": "session1-safari-hosted-building-11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Higgins House",
+      "camera": {
+        "name": "Higgins courtyard turret",
+        "position": [
+          -52.6,
+          2.2,
+          -197.9
+        ],
+        "target": [
+          -69,
+          5.8,
+          -171.5
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666666666,
+        "calls": 246,
+        "triangles": 930225,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "26278407b486c49eedf8c56013f8dc5fde50fcbb4eee74a147832f10810b3fab"
+    },
+    {
+      "name": "session1-safari-hosted-building-12",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "George C. Gordon Library",
+      "camera": {
+        "name": "Quad entrance \u2014 photo angle",
+        "position": [
+          95,
+          10.2,
+          -50
+        ],
+        "target": [
+          114,
+          13.2,
+          -24.5
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 106,
+        "triangles": 917364,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "8e8a97c3156df730934aadfc2d21fdf75968a70d72eb69d8a2084c4df5d16bf5"
+    },
+    {
+      "name": "session1-safari-hosted-building-13",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Unity Hall",
+      "camera": {
+        "name": "Street glass spine",
+        "position": [
+          212,
+          2.1,
+          25
+        ],
+        "target": [
+          187,
+          11,
+          28
+        ]
+      },
+      "bench": {
+        "ms": 0.33333333333303017,
+        "calls": 321,
+        "triangles": 957729,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "297d97938a6cde5b271ab7a1f8820968de7c3402d4a4e7f1eb693c78108d5b4f"
+    },
+    {
+      "name": "session1-safari-hosted-building-14",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Bartlett Center",
+      "camera": {
+        "name": "Bartlett west portico",
+        "position": [
+          -128,
+          2.2,
+          21.2
+        ],
+        "target": [
+          -76.7,
+          6,
+          29.2
+        ]
+      },
+      "bench": {
+        "ms": 0.6666666666666666,
+        "calls": 287,
+        "triangles": 958275,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "f839528d123eab4adb89eb57a2dd433367ddcabdd64d684c202fae16d79e36c0"
+    },
+    {
+      "name": "session1-safari-hosted-building-15",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Innovation Studio",
+      "camera": {
+        "name": "User photo south-east plaza",
+        "position": [
+          -47.5,
+          2.2,
+          -1.2
+        ],
+        "target": [
+          -69.5,
+          10.3,
+          -40
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 158,
+        "triangles": 919363,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "4fe6d55c895934963d83e329213068c17c70d69966690704b215ebb5798f3d4c"
+    },
+    {
+      "name": "session1-safari-hosted-building-16",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Power House",
+      "camera": {
+        "name": "Power House southwest approach",
+        "position": [
+          28,
+          3.8446017236481405,
+          43
+        ],
+        "target": [
+          52,
+          3.4,
+          18
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 173,
+        "triangles": 919867,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "ad345a0be9f72dc48639db12bc9f01175405274b719f3c5bf83993446a4c0799"
+    },
+    {
+      "name": "session1-safari-hosted-building-17",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Alumni Stadium",
+      "camera": {
+        "name": "Alumni Stadium south end",
+        "position": [
+          -360,
+          2.2,
+          68.2
+        ],
+        "target": [
+          -311.8,
+          1,
+          -1.9
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 235,
+        "triangles": 959136,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "acab780bfca5d1226fa06339b3e5e093993174d46b6d427edbd9ff3c3b261bf5"
+    },
+    {
+      "name": "session1-safari-hosted-building-18",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Sports & Recreation Center",
+      "camera": {
+        "name": "Recreation quad facade",
+        "position": [
+          -96.2,
+          2.2,
+          2.3
+        ],
+        "target": [
+          -184,
+          8.2,
+          -23
+        ]
+      },
+      "bench": {
+        "ms": 0,
+        "calls": 93,
+        "triangles": 898145,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "627d95fbb215833ebaa7dbf0c738625ab383cb5f9a3c6c1c36a3a52f6385e3cf"
+    },
+    {
+      "name": "session1-safari-hosted-building-19",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Harrington Auditorium",
+      "camera": {
+        "name": "Harrington south glazing",
+        "position": [
+          -148.1,
+          2.2,
+          6.7
+        ],
+        "target": [
+          -142.2,
+          7.2,
+          -30.7
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 179,
+        "triangles": 926202,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "043759ce7c69142949f889fde37435cedb951bfb463327bbfd5153fd84079ebe"
+    },
+    {
+      "name": "session1-safari-hosted-building-20",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Alden Memorial",
+      "camera": {
+        "name": "Alden north Gothic entrance",
+        "position": [
+          -24.4,
+          2.2,
+          24
+        ],
+        "target": [
+          -34.3,
+          9.4,
+          74.4
+        ]
+      },
+      "bench": {
+        "ms": 0.3333333333333333,
+        "calls": 79,
+        "triangles": 900097,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "d2694e0baaa542950ea1ea7155ca35e66df38532d5d9e4dcdfc314e337cc48bc"
+    },
+    {
+      "name": "session1-safari-hosted-building-21",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 1949,
+      "errors": [],
+      "landmark": "Rubin Campus Center",
+      "camera": {
+        "name": "Rubin south entry bay",
+        "position": [
+          -40,
+          5.2,
+          -52
+        ],
+        "target": [
+          -28.6,
+          7.5,
+          -73.65
+        ]
+      },
+      "bench": {
+        "ms": 0.33333333333303017,
+        "calls": 131,
+        "triangles": 908585,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "pngSHA256": "669d96ba9bf1800b238caa167cd23bbbc39d13d8e1f48726fefb13ce755dca68"
+    },
+    {
+      "name": "session1-safari-hosted-game-gates",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "checks": {
+        "playOnly": true,
+        "clock": true,
+        "mouseLook": true,
+        "pausedInMenu": true,
+        "mount": true,
+        "park": true,
+        "walk": true,
+        "safeLandmarks": true,
+        "search": true,
+        "validPack": true,
+        "invalidMapFails": true,
+        "invalidResponseReloads": true,
+        "failedDownloadVisible": true,
+        "lampCycle": true,
+        "lightBudget": true,
+        "bridge": true,
+        "sceneMigration": true
+      },
+      "pass": true,
+      "bench": {
+        "ms": 0.4,
+        "calls": 267,
+        "triangles": 951175,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 16.566666666666666,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/campus-2720c0870b74761c.css",
+          "transferSize": 11817,
+          "encodedBodySize": 11517
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/friends-ff9d547180150833.js",
+          "transferSize": 87210,
+          "encodedBodySize": 86910
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+          "transferSize": 702548,
+          "encodedBodySize": 702248
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/world-93de7f9314ea7b67.json",
+          "transferSize": 12885044,
+          "encodedBodySize": 12884744
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/terrain-4b6d08131363b835.json",
+          "transferSize": 1084796,
+          "encodedBodySize": 1084496
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/release.json",
+          "transferSize": 543,
+          "encodedBodySize": 243
+        },
+        {
+          "url": "http://127.0.0.1:4173/dist/data/terrain-4b6d08131363b835.json",
+          "transferSize": 1084796,
+          "encodedBodySize": 1084496
+        }
+      ],
+      "pngSHA256": "71369ddd998a3f8a8963bb3b15ebcc3aa110e9e76c7e736d3755b5e045c435bf"
+    },
+    {
+      "name": "session1-safari-hosted-network",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "pass": true,
+      "transport": "WebRTC DataChannel; BroadcastChannel disabled",
+      "remoteY": 1.25,
+      "pngSHA256": "4e4de74930e9fbcc5d254f63bf24f8b84ebc248b51dfce8acc91dc679ac64144"
+    },
+    {
+      "name": "session1-safari-hosted-lamp-off-comparison",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "pngSHA256": "d5d0553fb12f5a233d766aaaf202db9ca625abdb00dcea0d50df7574f023060a"
+    },
+    {
+      "name": "session1-safari-hosted-lamp-on-comparison",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "scriptURL": "http://127.0.0.1:4173/dist/assets/campus-cdebb27a7265ab92.js",
+      "firstReadyMs": 2858,
+      "errors": [],
+      "activeLights": 5,
+      "pngSHA256": "e78748dc5b3c07a9eb32d952bbd3d3e8fe2d2dcc438dca8916600925036c3fb5"
+    },
+    {
+      "name": "session1-safari-http-upgrade-stratton",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "3ea002934f183e6563092263d1e1108fe1884e1272fb5029304ae5ed411924ab"
+    },
+    {
+      "name": "session1-safari-http-upgrade-north",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "b6728f7e990942b1329b27578e04dd63b1cbe4a812f7abf5b51d5426cd968d65"
+    },
+    {
+      "name": "session1-safari-http-upgrade-court",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "1ee8facfda20beac07c4e689bdff82f156968a135b28e4d091f638e9260a5553"
+    },
+    {
+      "name": "session1-safari-http-upgrade-quad",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "a1346edfc89137b430bd6435415200d9b4aea42b37c636321881cb77dde62d70"
+    },
+    {
+      "name": "session1-safari-http-upgrade-freeman",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "4ad35c7185571df6275e728bb06c07069dc2515c780247ae3e572fa57e00dc3d"
+    },
+    {
+      "name": "session1-safari-http-upgrade-beech",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "5ef9797d292f0286722481e56fa15b2b907b6f3b7193a8d86c1a7da35041780f"
+    },
+    {
+      "name": "session1-safari-http-upgrade-fountain",
+      "report": {
+        "browser": "safari",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+        "previous": {
+          "paths": 1137,
+          "surfaces": 0,
+          "ready": true
+        },
+        "cachedOldMap": {
+          "transferSize": 0,
+          "encodedBodySize": 0,
+          "surfaces": 0
+        },
+        "upgraded": {
+          "ready": true,
+          "pack": "27b979fa51efb58c",
+          "schema": 3,
+          "surfaces": 364,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/?navigation=1796256550114",
+              "transferSize": 3215
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-2720c0870b74761c.css",
+              "transferSize": 300
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/friends-ff9d547180150833.js",
+              "transferSize": 0
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/assets/campus-cdebb27a7265ab92.js",
+              "transferSize": 702548
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/world-93de7f9314ea7b67.json",
+              "transferSize": 12885044
+            },
+            {
+              "url": "http://127.0.0.1:4173/session1/safari-warm/app/data/terrain-4b6d08131363b835.json",
+              "transferSize": 1084796
+            }
+          ]
+        },
+        "pass": true
+      },
+      "pngSHA256": "93b189e289273496e0e67a89ea3cc52189d5e135984ca4578eedf2550a5c1a6b"
+    },
+    {
+      "name": "session1-safari-standalone-game-gates",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.4 Safari/605.1.15",
+      "pack": "27b979fa51efb58c",
+      "inlineScriptSHA256": "cdebb27a7265ab928cfa1282ba9acbea1b5be97b0f4ea2d6f83d449c3bb4ed3f",
+      "firstReadyMs": 1913,
+      "errors": [],
+      "checks": {
+        "playOnly": true,
+        "clock": true,
+        "mouseLook": true,
+        "pausedInMenu": true,
+        "mount": true,
+        "park": true,
+        "walk": true,
+        "safeLandmarks": true,
+        "search": true,
+        "validPack": true,
+        "invalidMapFails": true,
+        "invalidResponseReloads": true,
+        "failedDownloadVisible": true,
+        "lampCycle": true,
+        "lightBudget": true,
+        "bridge": true,
+        "sceneMigration": true
+      },
+      "pass": true,
+      "bench": {
+        "ms": 0.30000000000009097,
+        "calls": 267,
+        "triangles": 951175,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 16.833333333333332,
+        "p95FrameMs": 18,
+        "visible": true
+      },
+      "resources": []
+    },
+    {
+      "name": "session1-brave-standalone-game-gates",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "pack": "27b979fa51efb58c",
+      "inlineScriptSHA256": "cdebb27a7265ab928cfa1282ba9acbea1b5be97b0f4ea2d6f83d449c3bb4ed3f",
+      "firstReadyMs": 1586.3999999910593,
+      "jsHeapBytes": 286000000,
+      "errors": [],
+      "checks": {
+        "playOnly": true,
+        "clock": true,
+        "mouseLook": true,
+        "pausedInMenu": true,
+        "mount": true,
+        "park": true,
+        "walk": true,
+        "safeLandmarks": true,
+        "search": true,
+        "validPack": true,
+        "invalidMapFails": true,
+        "invalidResponseReloads": true,
+        "failedDownloadVisible": true,
+        "lampCycle": true,
+        "lightBudget": true,
+        "bridge": true,
+        "sceneMigration": true
+      },
+      "pass": true,
+      "bench": {
+        "ms": 0.28999999910593033,
+        "calls": 267,
+        "triangles": 951175,
+        "webglError": 0,
+        "pixelRatio": 1.5
+      },
+      "cadence": {
+        "meanFrameMs": 11.25,
+        "p95FrameMs": 9.300000000000182,
+        "visible": true
+      },
+      "resources": []
+    }
+  ],
+  "review": "All final contact sheets visually inspected; source PNG hashes retained; PNG originals remain in ignored labs/review-captures."
+}

@@ -1,12 +1,10 @@
 """Bake public OSM XML into small local-metre game geometry. No runtime API calls."""
 import json, math, pathlib, xml.etree.ElementTree as ET
+from campus_crs import project as proj,metadata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LAT0, LON0 = 42.274, -71.808
 KX, KZ = 111320 * math.cos(math.radians(LAT0)), 110574
-
-def proj(lat, lon):
-    return [round((lon-LON0)*KX, 2), round(-(lat-LAT0)*KZ, 2)]
 
 def area(p):
     return abs(sum(a[0]*b[1]-b[0]*a[1] for a,b in zip(p,p[1:]+p[:1])))*.5
@@ -49,6 +47,6 @@ for i,(id,name) in enumerate(zip(ids,names)):
     p=b['points']; xs=[p[0] for p in p];zs=[p[1] for p in p]
     b['landmark']=i+1
     landmarks.append(dict(id=id,name=name,priority=i+1,x=round((min(xs)+max(xs))*.5,2),z=round((min(zs)+max(zs))*.5,2),width=round(max(xs)-min(xs),2),depth=round(max(zs)-min(zs),2),height=b.get('height',0),points=p))
-world=dict(origin=[LAT0,LON0],bounds=[42.271,-71.814,42.2795,-71.802],buildings=buildings,paths=paths,areas=areas,trees=trees,landmarks=landmarks,source='© OpenStreetMap contributors, ODbL; downloaded 2026-12-02')
+world=dict(coordinateSystem=metadata(),origin=[LAT0,LON0],bounds=[42.271,-71.814,42.2795,-71.802],buildings=buildings,paths=paths,areas=areas,trees=trees,landmarks=landmarks,source='© OpenStreetMap contributors, ODbL; downloaded 2026-12-02')
 (ROOT/'data/world.json').write_text(json.dumps(world,separators=(',',':')))
 print(json.dumps({'buildings':len(buildings),'paths':len(paths),'areas':len(areas),'trees':len(trees),'landmarks':landmarks},indent=2))

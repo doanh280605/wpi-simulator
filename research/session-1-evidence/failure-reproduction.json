@@ -1,0 +1,8 @@
+{
+  "browser": "Safari native visible window",
+  "fixture": "labs/session1-mismatch.html",
+  "renderer": "95a7ddc current pre-session renderer",
+  "input": "1137 paths with groundSurfaces removed, matching old data contract",
+  "observation": "Game ready=true; academic spine visibly grass-only; no load failure. Minimap still showed inferred routes. Paving group contained edge/marking helper meshes but no material surface batches.",
+  "httpCacheReproduction": "Completed in native Safari and Brave: previous 1,137-path/zero-surface map retained with HTTP transferSize=0, then current hashed JavaScript loaded schema 3 / pack 27b979fa51efb58c / 364 surfaces. Seven upgraded approaches per browser were captured and visually reviewed; records in browser-verification.json."
+}

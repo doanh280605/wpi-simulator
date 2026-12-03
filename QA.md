@@ -1,3 +1,17 @@
+# Session 1 verification — 2026-12-02
+
+Current release: schema **3**, pack **27b979fa51efb58c**, script **campus-cdebb27a7265ab92.js**. This section supersedes the earlier ground-rendering limits below. Native Safari 26.4 and Brave 156 passed hosted cold-load, actual retained-old-HTTP-cache upgrade, embedded file standalone, gameplay/data-validation, bikes, collision, mouse look, Worcester clock/DST and live WebRTC state/chat/wave checks. BroadcastChannel was disabled for network tests; optional remote height 1.25 arrived correctly. Invalid embedded packs visibly fail instead of showing grass. All 162 final-artifact records and image hashes are in [browser evidence](research/session-1-evidence/browser-verification.json).
+
+Visually reviewed 48 ground/lighting images and 21 landmark approaches per browser, plus seven upgraded approaches and matched lamp-off/on comparisons. Seven required ground views show continuous paving in both browsers; Library/Unity, bridge, stairs and bike approaches were also captured. Local reference overlays and 15 ground controls were reviewed: largest sampled edge residual 0.8 m, approximate measurement uncertainty ±0.4 m, datum transformation advertised absolute accuracy 2 m. This is not a campuswide survey claim.
+
+The final visible Stratton samples at DPR 1.5 / 1800×1200 averaged **8.33–8.47 ms** in Brave (p95 9.3 ms) and **16.57–17.13 ms** in Safari (p95 18 ms), across noon/afternoon/dusk/pre-dawn. Day/night: 193/194 draws, 924,991/934,265 triangles. No captured console/runtime errors; WebGL error 0. All 117 authored lamp placements have at least 0.65 m paving clearance; at most six 23 m non-shadow point lights operate. Lamps are off in daylight and fade on at dusk; matched images demonstrate real paving/person illumination.
+
+`npm run check`, build and `node tools/check-release.mjs` pass. Checks include 1,602 paving/terrain height samples, actual stair mesh raycasts versus walking support, bridge/deck separation, Unity lower-passage collision, projected-frame round trips, schema recovery/failure and hashed deployment files. Paving uses 197,512 triangles. Remaining inferred widths/hidden edges, 2021 DEM limitations, authored lamp positions and Session 2 character/building work are documented in [the handoff](research/session-1-handoff.md).
+
+Deployment and final public byte verification are recorded in HOSTING.json and the handoff.
+
+---
+
 ## Ground surfaces verification —2026-12-02
 
 Published to the existing Netlify production site at01:53Pacific, deploy `6b0fea8ad07cae1d8f7cf6d0`. The public page and JavaScript match the local build byte-for-byte; hosted data contains344 surfaces/28 edits. In Brave, Play entered actual pointer lock, the live Worcester clock showed04:54AM Eastern, keyboard walking was exercised, and Escape opened settings. GitHub release `ground-surfaces-2026-12-02` contains the static ZIP, standalone and comparison sheet.

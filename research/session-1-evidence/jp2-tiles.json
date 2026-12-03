@@ -1,0 +1,58 @@
+{
+  "indexCRS": "EPSG:26986, from original .prj",
+  "indexURL": "https://s3.dualstack.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/images/coq2025_jp2/COQ2025INDEX_POLY.zip",
+  "tiles": [
+    {
+      "TILE_NAME": "19TBG670830",
+      "ZONE": "19",
+      "URL": "https://s3.dualstack.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/images/coq2025_jp2/oq25_19TBG670830.zip",
+      "SHAPE_AREA": "2.24865764327e+06",
+      "SHAPE_LEN": "5.99820992402e+03",
+      "bbox": [
+        173140.08799999952,
+        890490.0111000016,
+        174683.02839999646,
+        892032.9514999986
+      ]
+    },
+    {
+      "TILE_NAME": "19TBG670845",
+      "ZONE": "19",
+      "URL": "https://s3.dualstack.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/images/coq2025_jp2/oq25_19TBG670845.zip",
+      "SHAPE_AREA": "2.24865915205e+06",
+      "SHAPE_LEN": "5.99821193633e+03",
+      "bbox": [
+        173096.04039999843,
+        891988.9103999995,
+        174638.99379999936,
+        893531.8638000004
+      ]
+    },
+    {
+      "TILE_NAME": "19TBG685830",
+      "ZONE": "19",
+      "URL": "https://s3.dualstack.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/images/coq2025_jp2/oq25_19TBG685830.zip",
+      "SHAPE_AREA": "2.24869608817e+06",
+      "SHAPE_LEN": "5.99826119896e+03",
+      "bbox": [
+        174638.99379999936,
+        890534.0392000005,
+        176181.9469999969,
+        892076.9924000017
+      ]
+    },
+    {
+      "TILE_NAME": "19TBG685845",
+      "ZONE": "19",
+      "URL": "https://s3.dualstack.us-east-1.amazonaws.com/download.massgis.digital.mass.gov/images/coq2025_jp2/oq25_19TBG685845.zip",
+      "SHAPE_AREA": "2.24869751100e+06",
+      "SHAPE_LEN": "5.99826309662e+03",
+      "bbox": [
+        174594.94640000165,
+        892032.9514999986,
+        176137.9123999998,
+        893575.9175999984
+      ]
+    }
+  ]
+}

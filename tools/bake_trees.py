@@ -4,13 +4,14 @@ import json,sys,math
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'tools/geolibs'))
 import numpy as np
 from PIL import Image
+from campus_crs import CRS_LOCAL,TO_WGS84
+from pyproj import Transformer
 w=json.loads((ROOT/'data/world.json').read_text());points=np.load(ROOT/'data/raw/campus-lidar.npz')['points'];points=points[points[:,3]==5]
 kx=111320*math.cos(math.radians(42.274));kz=110574
-points[:,0]=(points[:,0]/6378137*180/math.pi+71.808)*kx
-points[:,1]=-(np.arctan(np.sinh(points[:,1]/6378137))*180/math.pi-42.274)*kz
+east,north=Transformer.from_crs(3857,CRS_LOCAL,always_xy=True).transform(points[:,0],points[:,1]);points[:,0]=east;points[:,1]=-north
 im=Image.open(ROOT/'data/massgis-dem.tiff');grid=np.array(im);sx,sy,_=im.tag_v2[33550];tx,ty=im.tag_v2[33922][3:5]
 def ground(x,z):
- u=int(np.clip((x/kx-71.808-tx)/sx,0,im.width-1));v=int(np.clip((ty-(42.274-z/kz))/sy,0,im.height-1));return float(grid[v,u])
+ lon,lat=TO_WGS84.transform(x,-z);u=int(np.clip((lon-tx)/sx,0,im.width-1));v=int(np.clip((ty-lat)/sy,0,im.height-1));return float(grid[v,u])
 profiles=[]
 for x,z in w['trees']:
  mask=(np.abs(points[:,0]-x)<6)&(np.abs(points[:,1]-z)<6);near=points[mask];d=(near[:,0]-x)**2+(near[:,1]-z)**2;base=ground(x,z);near=near[(d<36)&(near[:,2]>base+2.5)&(near[:,2]<base+30)]

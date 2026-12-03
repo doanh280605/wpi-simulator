@@ -39,20 +39,24 @@ Local address: http://127.0.0.1:4173 . The server adds no-cache headers. Three.j
 ```sh
 npm run check
 npm run build
-node tools/make_qa.mjs
+node tools/check-release.mjs
+node tools/make_session1_qa.mjs
+python3 tools/package.py --game-only
 ```
 
 `npm run check` validates paving polygon holes, upward winding, finite tessellation and the ground triangle budget. It also builds every architectural model, checks finite geometry, raycasts an actual recessed wall opening, and verifies complete reference-review coverage.
 
-The build produces hashed static assets, a compressed data copy, and the self-contained playable HTML. `labs/qa.html` is a local-only browser QA harness, excluded from deployment. It checks real game initialization, mounting/parking, safe landmark approaches, frame cadence, console errors, and live room state/chat/wave exchange.
+The build produces content-hashed static assets and a validated schema-3 data pack, plus the self-contained playable HTML. Entry pages and release metadata revalidate; hashed assets/data are immutable. An incomplete or mismatched map reloads once, then displays an error. The static ZIP compresses the pack; the host handles HTTP compression. `labs/session1-hosted.html`, `labs/session1-standalone.html` and `labs/session1-upgrade.html` are local-only browser QA harnesses, excluded from deployment. They check real game initialization, mounting/parking, safe landmark approaches, frame cadence, console errors, and live room state/chat/wave exchange.
 
 Map and measurement scripts bake OSM XML, the MassGIS DEM, and classified USGS survey returns to `data/world.json` and `data/terrain.json`. See `research/README.md` for reproducible acquisition commands. Runtime never calls map or elevation APIs. Source data is a 2026-12-02 snapshot. Reacquire raw source inputs before rebaking if they are absent.
+
+Ground rebake order: `python3 tools/bake_surfaces.py`, `python3 tools/bake_lamps.py`, `python3 tools/bake_ground_mesh.py`, then build/check/package. Shared terrain-grid triangles keep paving, walking support, stairs and light pools aligned. Do not skip the mesh bake: schema 3 requires it. All authored scene content shares the projected coordinate transform. See [Session 1 handoff](research/session-1-handoff.md) for verification and source uncertainty.
 
 ## Data and credits
 
 - © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Data API bbox: `-71.814,42.271,-71.802,42.2795`. Derived geometry is in `data/world.json`.
 - [USGS/MassGIS LiDAR](https://www.mass.gov/info-details/massgis-data-lidar-terrain-data): 14,035,575 local returns from the spring-2021 survey; 480×456 bare-earth elevation grid, measured roof surfaces and explicit construction exclusions.
-- [MassGIS 2025 imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery): 324 local aerial tiles for plan and roof checking.
+- [MassGIS 2025 imagery](https://www.mass.gov/info-details/massgis-data-2025-aerial-imagery): 324 local aerial tiles plus four original 15 cm EPSG:6348 JP2 tiles for registered pavement-edge checks.
 - [Reference library](research/README.md): 500 reviewed image files / 470 distinct image hashes, [complete visual audit](research/visual-audit.md), source provenance, and the requested [Harvard source review](research/harvard-review.md).
 - [WPI Canto panoramas](https://wpi.canto.com/v/dam/album/K109T): six additional originals actually viewed for current paving, curbs and entrance references; [sourced ground review](research/ground-reference-review.md) and [before/after comparisons](research/ground-review-sheet.jpg).
 - [WPI campus directory](https://www.wpi.edu/sites/default/files/2026-08/WPI_CampusDirectory_2026_Print.pdf) for campus layout and real building names.

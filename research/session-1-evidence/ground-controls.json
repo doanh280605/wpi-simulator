@@ -1,0 +1,379 @@
+{
+  "fitApplied": false,
+  "controls": [
+    {
+      "name": "Quad NW",
+      "role": "audit control",
+      "predicted": [
+        -164.328,
+        -6.253
+      ],
+      "observed": [
+        -164.066,
+        -6.4
+      ],
+      "normal": [
+        -0.8715158160865847,
+        0.4903673952364026
+      ],
+      "edgeResidualMetres": 0.3,
+      "signedResidualMetres": -0.3,
+      "contrast": 16.3,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Quad NE",
+      "role": "audit control",
+      "predicted": [
+        -135.263,
+        8.565
+      ],
+      "observed": [
+        -135.108,
+        8.822
+      ],
+      "normal": [
+        -0.5165802808279838,
+        -0.8562387596107066
+      ],
+      "edgeResidualMetres": 0.3,
+      "signedResidualMetres": -0.3,
+      "contrast": 22.2,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Quad SE",
+      "role": "audit control",
+      "predicted": [
+        -132.485,
+        36.491
+      ],
+      "observed": [
+        -133.054,
+        37.053
+      ],
+      "normal": [
+        -0.7114103604353404,
+        0.7027768486975501
+      ],
+      "edgeResidualMetres": 0.8,
+      "signedResidualMetres": 0.8,
+      "contrast": 20.07,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Quad south",
+      "role": "audit control",
+      "predicted": [
+        -153.822,
+        43.624
+      ],
+      "observed": [
+        -153.822,
+        43.624
+      ],
+      "normal": [
+        -0.9890358030125035,
+        -0.14767593019653638
+      ],
+      "edgeResidualMetres": 0.0,
+      "signedResidualMetres": 0.0,
+      "contrast": 37.3,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Beech west",
+      "role": "audit control",
+      "predicted": [
+        -50.981,
+        37.78
+      ],
+      "observed": [
+        -51.031,
+        37.694
+      ],
+      "normal": [
+        0.4966413937809979,
+        0.8679558318159212
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 25.54,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Beech south",
+      "role": "audit control",
+      "predicted": [
+        -26.995,
+        51.613
+      ],
+      "observed": [
+        -26.995,
+        51.613
+      ],
+      "normal": [
+        0.013571429518912098,
+        -0.9999079039095617
+      ],
+      "edgeResidualMetres": 0.0,
+      "signedResidualMetres": 0.0,
+      "contrast": 56.17,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Spine south",
+      "role": "audit control",
+      "predicted": [
+        14.307,
+        -5.402
+      ],
+      "observed": [
+        14.208,
+        -5.416
+      ],
+      "normal": [
+        0.9890651972463755,
+        0.14747893271917972
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 90.23,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Spine north",
+      "role": "audit control",
+      "predicted": [
+        26.912,
+        -91.714
+      ],
+      "observed": [
+        26.813,
+        -91.729
+      ],
+      "normal": [
+        0.9890124941087927,
+        0.14783195357129453
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 52.78,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Boynton drive",
+      "role": "audit control",
+      "predicted": [
+        74.15,
+        73.253
+      ],
+      "observed": [
+        74.303,
+        73.512
+      ],
+      "normal": [
+        0.5096838753130386,
+        0.8603617537093818
+      ],
+      "edgeResidualMetres": 0.3,
+      "signedResidualMetres": 0.3,
+      "contrast": 69.48,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Boynton east lawn",
+      "role": "audit control",
+      "predicted": [
+        50.465,
+        76.598
+      ],
+      "observed": [
+        50.479,
+        76.499
+      ],
+      "normal": [
+        -0.135429898629687,
+        0.99078693095799
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 48.72,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "West street curb",
+      "role": "independent check",
+      "predicted": [
+        -246.44,
+        -193.989
+      ],
+      "observed": [
+        -246.44,
+        -193.989
+      ],
+      "normal": [
+        0.8109946529896982,
+        0.5850535640624018
+      ],
+      "edgeResidualMetres": 0.0,
+      "signedResidualMetres": 0.0,
+      "contrast": 72.42,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Fuller north walk",
+      "role": "audit control",
+      "predicted": [
+        142.128,
+        -156.797
+      ],
+      "observed": [
+        142.128,
+        -156.797
+      ],
+      "normal": [
+        0.9954954725939514,
+        0.09480909262800372
+      ],
+      "edgeResidualMetres": 0.0,
+      "signedResidualMetres": 0.0,
+      "contrast": 50.7,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Stadium west",
+      "role": "independent check",
+      "predicted": [
+        -281.577,
+        -105.844
+      ],
+      "observed": [
+        -281.518,
+        -105.925
+      ],
+      "normal": [
+        0.5904470045599147,
+        -0.8070764119996471
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": 0.1,
+      "contrast": 56.66,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Higgins House drive",
+      "role": "independent check",
+      "predicted": [
+        -324.661,
+        -234.581
+      ],
+      "observed": [
+        -324.682,
+        -234.483
+      ],
+      "normal": [
+        0.2098623803952787,
+        -0.977730935019869
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 20.75,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    },
+    {
+      "name": "Kaven east walk",
+      "role": "audit control",
+      "predicted": [
+        214.795,
+        -93.629
+      ],
+      "observed": [
+        214.894,
+        -93.616
+      ],
+      "normal": [
+        -0.9903515370056007,
+        -0.13857789560620482
+      ],
+      "edgeResidualMetres": 0.1,
+      "signedResidualMetres": -0.1,
+      "contrast": 74.67,
+      "method": "RGB step across edge, 0.1m search; original raster resampled to 0.2m; visually review for shadow/vegetation ambiguity",
+      "searchLimitMetres": 3,
+      "verified": true,
+      "visualReview": "Red prediction and cyan detected edge inspected on original-image contact sheet; ground paving/curb, no roof fit",
+      "measurementUncertaintyMetres": 0.4
+    }
+  ],
+  "summary": {
+    "auditedFeatures": 15,
+    "independentChecks": 3,
+    "maxSampledEdgeResidualMetres": 0.8,
+    "meanSampledEdgeResidualMetres": 0.16,
+    "sampleRMSEMetres": 0.25560386016907755,
+    "uncertainty": "Edge-local comparison, approximately \u00b10.4m measurement uncertainty plus source datum/age limits. Not absolute survey error or an all-campus guarantee. Three untouched check points; Fuller and Kaven are audit controls after correction.",
+    "excludedAmbiguousCandidates": [
+      "Library diagonal under tree canopy; automatic 2.3m candidate is not a trustworthy measured pavement edge",
+      "Higgins House east driveway under branches; replaced with clear south lawn curb, without fitting geometry",
+      "Initial Kaven 2018 OSM line ran on lawn; corrected from actual 2025 sidewalk",
+      "Fuller north flared landing was wider than default ribbon; added traced polygon"
+    ]
+  }
+}
