@@ -8,7 +8,9 @@ The final visible Stratton samples at DPR 1.5 / 1800×1200 averaged **8.33–8.4
 
 `npm run check`, build and `node tools/check-release.mjs` pass. Checks include 1,602 paving/terrain height samples, actual stair mesh raycasts versus walking support, bridge/deck separation, Unity lower-passage collision, projected-frame round trips, schema recovery/failure and hashed deployment files. Paving uses 197,512 triangles. Remaining inferred widths/hidden edges, 2021 DEM limitations, authored lamp positions and Session 2 character/building work are documented in [the handoff](research/session-1-handoff.md).
 
-Deployment and final public byte verification are recorded in HOSTING.json and the handoff.
+Published the existing tested ZIP to the existing Netlify project at **17:38 Pacific on December 2**, deploy `6b10c82ae8f96e43aacf395d`. No rebuild or new project. All nine non-HTML public files match the frozen SHA-256 values exactly. `/` and `/index.html` contain only one additional 326-byte Netlify hosting comment; removing exactly that comment restores the tested HTML byte-for-byte. Raw/normalized hashes and all eleven responses’ cache/content/security headers are recorded in [public verification](research/session-1-evidence/public-verification.json). Entry HTML/release metadata revalidate; assets/data are immutable. All thirteen frozen local artifacts remain unchanged.
+
+Final public smoke checks passed in native Brave 156 and Safari 26.4: rendered Play-only menu, native pointer capture, visible W-key walking/camera/minimap movement, Escape releasing capture and opening Settings, then return to the main menu. Safari requires two Escapes while its pointer-lock banner is present. Live Worcester clocks read 8:41/8:53 PM; warm lamp illumination and continuous paving were visible. Safari’s initially occluded window required a fresh window/fullscreen activation before live rendering; that tool delay is not a load-time measurement. These smoke checks supplement the full packaged verification above; they do not claim a new public full-suite run. Deployment details are in HOSTING.json and the handoff.
 
 ---
 

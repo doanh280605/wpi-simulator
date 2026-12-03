@@ -9,7 +9,7 @@ Session 1 implements phases 1–3 of `next-session-plan.md`. The release fixes o
 - Script `assets/campus-cdebb27a7265ab92.js`; world `data/world-93de7f9314ea7b67.json`; terrain `data/terrain-4b6d08131363b835.json`.
 - Source commit `bafb61e2f3e34f28e3cf11863b72c17b7e3c50c4` is pushed to `main`.
 - Standalone/static release: https://github.com/doanh280605/wpi-simulator/releases/tag/session-1-2026-12-02
-- `session-1-evidence/tested-artifact.json` freezes all exact file hashes, standalone and static ZIP. GitHub reports matching asset digests. Netlify publication ID and public verification will be recorded below after deployment.
+- `session-1-evidence/tested-artifact.json` freezes all exact file hashes, standalone and static ZIP. GitHub reports matching asset digests. Netlify deploy `6b10c82ae8f96e43aacf395d` is published; final public verification is recorded below and in `session-1-evidence/public-verification.json`.
 
 ## What changed
 
@@ -63,8 +63,12 @@ python3 tools/package.py --game-only
 
 Do not reacquire/rebake all survey or building sources unnecessarily. `python3 tools/audit_ground_plan.py --reuse` reuses the registered mosaic. Do not overwrite visually reviewed control flags without repeating that review. Native QA buttons exercise actual packaged code; `python3 tools/collect_session1_evidence.py` freezes only matching final-script captures. Keep raw photos, JP2s, QA harnesses and tools out of the deployment. Publish the tested ZIP to the existing Netlify project.
 
-## Outstanding publication step
+## Completed publication and public verification
 
-Session 1 is not yet complete: Netlify still serves the previous release. Source and tested standalone/static assets are published on GitHub with matching API-reported SHA-256 digests (`github-release-verification.json`). After all native browser checks completed, both browsers became inaccessible with `cgWindowNotFound`; resetting the CUA connection did not restore access. The user was asked to wake/unlock the Mac and leave Brave visible.
+Published the unchanged tested `Boynton-Hill-Web.zip` through the existing Netlify project’s overview file control on December 2, 2026 at **17:38 America/Los_Angeles**. Netlify reported Currently published Production, deploy **`6b10c82ae8f96e43aacf395d`**, five new files uploaded. No rebuild or new project was used. The exact source remains `bafb61e2f3e34f28e3cf11863b72c17b7e3c50c4`; the deployment metadata commit follows it.
 
-When access returns, upload the existing `Boynton-Hill-Web.zip` to the existing Netlify project using its overview file control. Do not rebuild or create a new project. Observe the published deploy ID, compare every public artifact hash/cache header with `tested-artifact.json`, exercise public Play/walking/Escape in Safari and Brave, update HOSTING/QA/this handoff, commit/push metadata, then complete the goal. The source commit is `bafb61e`; the subsequent metadata commit records this pending step.
+All thirteen frozen local artifacts, including the ZIP and standalone, still match `tested-artifact.json`. All nine non-HTML public files match their frozen bytes/SHA-256 exactly. The two HTML entry paths (`/` and `/index.html`) differ solely by one **326-byte Netlify-inserted non-rendered hosting comment**. Removing exactly that observed comment restores the tested HTML bytes and hash. Raw response HTML is retained as `session-1-evidence/public-index-response.json`; raw/normalized hashes, sizes, response dates/request IDs and cache/content/security headers for all eleven public responses are recorded in `session-1-evidence/public-verification.json`. HTML and release metadata use `no-cache`; asset/data responses use one-year immutable caching; licenses retain Netlify’s default revalidation. `_headers` is deployment configuration rather than a served artifact; every configured rule was checked on the public responses.
+
+Native Brave 156 and Safari 26.4 public smoke checks passed: Play-only menu, native pointer capture, visible W-key movement with changing camera/minimap, Escape release/Settings, rendered night paving and warm lamp illumination, and return to the main menu. Worcester clocks read 8:41 PM and 8:53 PM respectively. Safari’s pointer-lock banner requires one Escape to dismiss it, then a second to release capture/open Settings. Initial Safari window visibility/tool issues were resolved by a fresh window and temporary fullscreen activation; final checks completed in normal window mode. Those tool delays are not load-time measurements. The public smoke checks supplement, rather than repeat, the full packaged browser/cache/visual/WebRTC coverage above.
+
+HOSTING.json, QA.md and this handoff now describe the published Session 1 release. Session 1 publication is complete; Session 2 remains separately scoped above.
