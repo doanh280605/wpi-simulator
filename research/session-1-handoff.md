@@ -7,7 +7,9 @@ Session 1 implements phases 1–3 of `next-session-plan.md`. The release fixes o
 - Existing production project: https://lambent-faloodeh-5885de.netlify.app/
 - Data schema 3; pack `27b979fa51efb58c`.
 - Script `assets/campus-cdebb27a7265ab92.js`; world `data/world-93de7f9314ea7b67.json`; terrain `data/terrain-4b6d08131363b835.json`.
-- `session-1-evidence/tested-artifact.json` freezes all exact file hashes, standalone and static ZIP. Publication ID, source commit and public verification will be recorded below after deployment.
+- Source commit `bafb61e2f3e34f28e3cf11863b72c17b7e3c50c4` is pushed to `main`.
+- Standalone/static release: https://github.com/doanh280605/wpi-simulator/releases/tag/session-1-2026-12-02
+- `session-1-evidence/tested-artifact.json` freezes all exact file hashes, standalone and static ZIP. GitHub reports matching asset digests. Netlify publication ID and public verification will be recorded below after deployment.
 
 ## What changed
 
@@ -60,3 +62,9 @@ python3 tools/package.py --game-only
 ```
 
 Do not reacquire/rebake all survey or building sources unnecessarily. `python3 tools/audit_ground_plan.py --reuse` reuses the registered mosaic. Do not overwrite visually reviewed control flags without repeating that review. Native QA buttons exercise actual packaged code; `python3 tools/collect_session1_evidence.py` freezes only matching final-script captures. Keep raw photos, JP2s, QA harnesses and tools out of the deployment. Publish the tested ZIP to the existing Netlify project.
+
+## Outstanding publication step
+
+Session 1 is not yet complete: Netlify still serves the previous release. Source and tested standalone/static assets are published on GitHub with matching API-reported SHA-256 digests (`github-release-verification.json`). After all native browser checks completed, both browsers became inaccessible with `cgWindowNotFound`; resetting the CUA connection did not restore access. The user was asked to wake/unlock the Mac and leave Brave visible.
+
+When access returns, upload the existing `Boynton-Hill-Web.zip` to the existing Netlify project using its overview file control. Do not rebuild or create a new project. Observe the published deploy ID, compare every public artifact hash/cache header with `tested-artifact.json`, exercise public Play/walking/Escape in Safari and Brave, update HOSTING/QA/this handoff, commit/push metadata, then complete the goal. The source commit is `bafb61e`; the subsequent metadata commit records this pending step.

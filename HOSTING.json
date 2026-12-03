@@ -15,5 +15,15 @@
   "source_commit": "95a7ddc",
   "archive_sha256": "0219a221dcf3a8e435a4dfa2f0978c7e296c2664c5c12a30634c14e0c708fdfb",
   "source_data_release_url": "https://github.com/doanh280605/wpi-simulator/releases/tag/reference-data-2026-12-02",
-  "verified_game_bundle": "assets/campus-1ebcb45e3b.js"
+  "verified_game_bundle": "assets/campus-1ebcb45e3b.js",
+  "pending_release": {
+    "name": "session-1-2026-12-02",
+    "source_commit": "bafb61e2f3e34f28e3cf11863b72c17b7e3c50c4",
+    "data_pack": "27b979fa51efb58c",
+    "schema": 3,
+    "archive_sha256": "e9e1be3c8d36f84cb24bb7b0d39168b6e2832f7dfbe6b2cb4cd247396581a79a",
+    "release_url": "https://github.com/doanh280605/wpi-simulator/releases/tag/session-1-2026-12-02",
+    "status": "verified locally and published on GitHub; Netlify upload pending browser access",
+    "blocker": "Native Brave and Safari return cgWindowNotFound; browser access host unavailable. Wake/unlock Mac and keep Brave visible, then upload the existing tested ZIP and verify public hashes/gameplay."
+  }
 }
