@@ -19,9 +19,9 @@ The loading screen shows WPI Simulator over a blue-to-lavender gradient with a p
 
 ## Hosting
 
-Live site: https://lambent-faloodeh-5885de.netlify.app/ . Hosting is managed in the user's claimed Netlify project. The interface revision was published and opened successfully on 2026-12-02.
+Live site: https://wpisimulator.netlify.app/ . Unity daylight inspection: https://wpisimulator.netlify.app/unity-daylight.html . Hosting is managed in the user's claimed Netlify project. The current release preparation contains Unity revision06’s short wall stop and Harvard-based vegetation adaptation. Exact publication status and artifact identity are recorded in HOSTING.json.
 
-Project dashboard: https://app.netlify.com/projects/lambent-faloodeh-5885de/overview . Use its file-upload control to publish future static ZIPs to this same site. Existing open browser tabs need a refresh to load a new release.
+Project dashboard: https://app.netlify.com/projects/wpisimulator/overview . Use its file-upload control to publish future static ZIPs to this same site. Existing open browser tabs need a refresh to load a new release.
 
 **Boynton-Hill-Web.zip** contains the complete static deployment. Upload that ZIP or the contents of `dist/` to a static host. No server, database, paid API key, or build service is required for the hosted game. Friends share the room invite after opening the same hosted version. Keep the host's tab open. Restrictive NAT/firewall configurations can prevent direct peer connections; the interface reports failure without blocking solo play.
 
@@ -67,3 +67,10 @@ Ground rebake order: `python3 tools/bake_surfaces.py`, `python3 tools/bake_lamps
 The source repository is https://github.com/doanh280605/wpi-simulator .
 
 This is a stylized prototype, not a surveyed architectural reconstruction or an official WPI product. Measured roofs and OSM geometry are distinguished from photo-derived massing and simplified architectural details. See `DESIGN.md` and `QA.md`.
+
+
+Unity hosted update, 2026-12-04: the current deployment is the exact self-contained package at `research/unity-hosted-2026-12-03/Unity-Hall-Hosted.zip`, not the older root ZIP/dist exports. It includes a real-clock main page and explicit daylight test page, both starting beside Unity. See `HOSTING.json` and `research/unity-hosted-2026-12-03/HANDOFF.md` for identity, tests and source gaps.
+
+## Unity revision06 vegetation review
+
+Source comparisons, Harvard algorithm mapping and uncertainty: [review](research/unity-vegetation-2026-12-07/REVIEW.md). Build with `node tools/build-unity-world.mjs --vegetation`; run `node tools/check-unity-vegetation.mjs` for the focused geometry/root/glass checks. Jump with Space; jumping and air strafing remain enabled.

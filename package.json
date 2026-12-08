@@ -7,7 +7,8 @@
     "dev": "python3 tools/serve.py",
     "build": "node tools/build.mjs",
     "check": "node tools/check.mjs && node tools/check-architecture.mjs && node tools/check-surfaces.mjs && node tools/check-ground-runtime.mjs",
-    "check:release": "node tools/check-release.mjs"
+    "check:release": "node tools/check-release.mjs",
+    "check:student": "node tools/check-student.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.2"

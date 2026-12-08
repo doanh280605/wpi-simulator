@@ -1,0 +1,53 @@
+# Campus reconstruction rules
+
+These rules apply to later Codex sessions working in this repository. New explicit user instructions override older project instructions. Keep chat replies short and direct; no emojis.
+
+## Read before work
+
+1. Read `research/unity-wall-stop-handoff-2026-12-07/HANDOFF-PROMPT.md` for the current wall correction. The earlier `research/unity-handoff-2026-12-04/HANDOFF-PROMPT.md` remains background for preserved geometry/jumping requirements.
+2. Read `research/unity-sketch-review-2026-12-04/README.md`, `new-photo-observations-r06.json` and the drawings linked from `review.html`. Revision06 is the current wall-stop correction; revision05 is the published but rejected wall-extent baseline. Dimensions and hidden endpoints remain unmeasured.
+3. Read `research/campus-sketch-plan-2026-12-04/MASTER-EXECUTION-PLAN.md` for the campus scope, issue register and release gates. Its current sequence finishes Unity before the remaining campus sketch/review/build phases.
+4. Read `research/harvard-workflow-transfer.md` and the relevant pinned upstream implementations. Historical handoffs and unpublished models do not override current user corrections.
+
+## Current authorization
+
+The user approved revision05 on December 5, 2026, then authorized revision06's wall-stop correction. The correction is implemented locally; its source comparisons and checks are in `research/unity-wall-stop-handoff-2026-12-07/implementation-r06/review.html`. R37 was traced to `SR01-retaining-core` and the extended PV04 deck/backing, rather than the separate concrete T01. `site-object-layout.json::wallStop` controls the shared wall/cap/guard/court/backing/collision bound. Endpoints remain estimated.
+
+The latest user explicitly requested Harvard-based tree/bush improvements plus GitHub push and deployment of the corrected artifact. This authorizes the current revision06 wall-stop + vegetation playtest release to the existing GitHub repository and Netlify project. Vegetation evidence is `research/unity-vegetation-2026-12-07/REVIEW.md`; preserve the 251 baseline tree records and eight existing local roots/dimensions. No other building work is authorized. Check `HOSTING.json` for publication status and tested hash. The older no-release hold is superseded only for this artifact; later changes require a new release instruction.
+
+## Mandatory reconstruction method
+
+Use the actual Harvard evidence workflow, adapted to WPI datasets, with the user's additional sketch review gate:
+
+**Acquire dated sources → identify/register → measure/fit → cross-check independent evidence → draw/review → implement shared geometry → validate likeness and movement → release when authorized.**
+
+- Reproduce the pinned Harvard implementation's actual logic and algorithms where applicable, not just its stage names. Maintain a traceability table: upstream commit/file/symbol, algorithm and invariants, WPI input adapter, shared implementation, validation evidence, and status (reused, adapted, proposed or missing). Explain and validate necessary departures; do not silently substitute a different algorithm or claim parity from unrelated passing tests.
+- Every building must consume the same reusable core for equivalent operations. Building-specific evidence, opening schedules and supported architectural parameters are data/extensions of that contract, not independent reconstruction pipelines. For reviewed buildings, replace guessed procedural opening fallbacks with explicit reviewed schedules or visibly recorded unknowns. Cambridge constants, coordinates and building details are not reusable WPI measurements.
+- Preserve original files, source IDs, dates, hashes, capture direction, coordinate system, units and vertical datum. Separate footprints, roofprints and roof surfaces. Old LiDAR cannot establish new construction.
+- Assign each wall/return a stable face ID, plan endpoints, outward normal, source image/control points and confidence. Register/rectify perspective before extracting dimensions. Do not rotate, mirror or duplicate a facade to fit an inconvenient photograph.
+- Record each feature as measured, photo-observed, user-directed, estimated or unknown. A user-directed diagram is binding design intent, not a surveyed measurement. Discuss genuine source/design conflicts before changing the affected architectural decision. Continue unaffected authorized work.
+- Derive opening schedules, levels, roofs, walls, routes and materials from evidence. Use additional official/public sources when useful; Google Earth is a visual cross-check, not a substitute for a measured window schedule. Never fill unknowns with invented architectural detail.
+- Make editable plans/elevations/sections with a common scale and datum, face labels, orientation, site joins and an uncertainty list. Preserve revisions and record user decisions. After every completed sketch update, open/refresh `review.html` in the browser and verify the visible revision. Show the actual sketch, not an AI concept image.
+- The current user-reviewed sketch decisions control implementation. Do not silently alter them in code. If new evidence changes a decision, revise the sketch/decision log and obtain the required review first. Preserve genuine unknowns instead of inventing precision.
+- Compile visible surfaces, apertures, walking supports and collision from the same data contract. Cut wall geometry behind openings; construct reveals, frames and glass at their actual depths. Reuse existing validated adapters instead of creating a separate bespoke pipeline per building.
+- Encode negative spatial evidence in the shared contract: wall endpoints, protected open volumes and source-camera visibility. Verify both required wall presence and absence of unsupported opaque geometry/colliders; passing opening-count or walking checks does not prove a photographed view is unobstructed.
+- Validate measurement fits with independent check points/observations, then compare output with original photographs through matching cameras. A render resembling an earlier render is not evidence; passing code checks alone does not establish realism.
+- Keep source → feature → drawing revision → model input → acceptance evidence traceability. Rendering, movement and performance are separate acceptance requirements.
+
+## Unity rules that must not regress
+
+- Revision05: the MAIN stone retaining run is **perpendicular to the road**, superseding older parallel wording. Close the local court/building joint. Keep the short court; do not pave an apron along the entire building.
+- Revision06: the concrete retaining wall is SHORT and confined to the uphill side, ending at the photo-visible left/uphill endpoint. No wall, backing/fill or collider may screen the open planted undercroft or its building-side two-floor glass. The road-side stone wall and local court joint are separate assemblies; a closed joint never authorizes a full-height foreground screen. Keep source-supported hill contact and library-side continuation only within their established bounds.
+- Brick return LEFT of bridge: **4 top / 3 offset middle / 4 bottom windows**. Top and bottom axes correspond; middle windows lie between them. Do not force every row onto identical axes or copy the pattern onto unseen faces.
+- Building wall below bridge: **two full-glass floors, one main horizontal floor division**, behind an open planted slope. Do not glaze across the open passage or invent a paved corridor through the garden.
+- Maintain consistent regular window modules where evidenced; distinguish corner slots, storefronts, curtain walls and roof screens. No buried windows, arbitrary slits, or temporary construction wrap as finished material.
+- Three upper picnic table groups in one straight row, one separate return-side group, solid stone bench beside the dirt shortcut, visible glazed-canopy structure, lamps outside the main canopy corridor.
+- Surface priority is **road > paved path > dirt shortcut**. Clip lower-priority surfaces at higher-priority boundaries; do not merely hide overlap with arbitrary vertical offsets. Keep real grade-separated bridge surfaces separate. Dirt ends at the asphalt.
+
+## Verification and delivery
+
+- Preserve unrelated dirty work, dated evidence and frozen artifacts. Inspect current Git state; do not reset, overwrite or deploy an old build as the new model.
+- Use bounded checks appropriate to changed geometry and movement. Show matched photo comparisons and affected route traces once geometry work is authorized; avoid repeated full rebuild loops without a specific unresolved issue.
+- Jumping/air strafing is a requested WPI feature, not a verified Harvard feature. Follow the handoff's movement acceptance criteria; never fake it by animating only the avatar while its collision remains grounded.
+- No publication based solely on historical permission or this handoff. Release the concrete reviewed/tested artifact under the user's current release instruction and record its hash and URL.
+- Update the handoff and decision record when a reviewed architectural rule changes, so future sessions inherit the correction.
