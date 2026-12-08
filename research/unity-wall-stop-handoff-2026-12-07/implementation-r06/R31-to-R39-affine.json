@@ -1,0 +1,14 @@
+{
+  "scale": 1.1594924964200737,
+  "translation": [
+    1.2107726474721743,
+    -10.086100289717148
+  ],
+  "medianGreyResidual": 0.007682998279921582,
+  "method": "Image-only similarity fit, scipy least_squares with soft_l1 on grayscale samples (stride 3 in quarter-resolution images); scale plus XY translation; no architectural fitting",
+  "sources": {
+    "research/unity-sketch-review-2026-12-04/references/R31-yBTH77.png": "5041532afa0540b5c6abc2bd6dca3cbd7bb60897cbb889ef986bce84679187cc",
+    "research/unity-sketch-review-2026-12-04/references/R39-v9rKJJ.png": "1fc46f3565d627fca807ce969a1be4a97ee12fd030f8ce1d4f0fd3e74f18070a"
+  },
+  "independentMetricCheck": "None; same photographic exposure, used only to transfer existing estimated intrinsics"
+}

@@ -1,0 +1,736 @@
+--- before/src/unity-site-objects.js
++++ after/src/unity-site-objects.js
+@@ -1,6 +1,11 @@
+ import * as THREE from 'three';
+ import {unityPoint} from './landmarks/unity-hall.js';
+-import S from '../data/unity/site-object-layout.json' with {type:'json'};
++import sourcePlan from '../data/unity/site-object-layout.json' with {type:'json'};
++import {boundSiteAssembly,splitPlanAtU} from './building-pipeline/site-bounds.js';
++// WPI adapter selects the reviewed assemblies; the shared compiler knows no
++// building names, IDs or Cambridge/WPI site-layout keys.
++const bounded=sourcePlan.wallStop?boundSiteAssembly({wall:sourcePlan.southRetaining,court:sourcePlan.paving.find(p=>p.id===sourcePlan.wallStop.court),rule:sourcePlan.wallStop}):null;
++const S=bounded?{...sourcePlan,southRetaining:bounded.wall,paving:sourcePlan.paving.map(p=>p.id===bounded.court.id?bounded.court:p),compiledBounds:bounded.bounds}:sourcePlan;
+ 
+ // FG01 is an explicit finished cut interpretation of the connector photo.
+ // It never rewrites the historical DEM. Its 150mm west transition is INSIDE
+@@ -21,7 +26,9 @@
+  // The public downhill connection meets the outer terrace margin. Spread
+  // that fill over the lawn instead of making a steep 750mm berm across it.
+  // Keep the inner retaining edge and the separate west approach unchanged.
+- }const outer=(1-smooth(-44.5,-43.5,u))*(1-smooth(-7,-5,v)),blend=s.id==='PV04'&&v>S.southRetaining.terraceEdgeV?F.southTerrace.southBlendWidthMetres:.75+3.25*outer;return inside?1:1-smooth(0,blend,distance);};
++ }const outer=(1-smooth(-44.5,-43.5,u))*(1-smooth(-7,-5,v)),blend=s.id==='PV04'&&v>S.southRetaining.terraceEdgeV?F.southTerrace.southBlendWidthMetres:.75+3.25*outer;
++ const backingBound=s.id==='PV04'&&S.wallStop?1-smooth(S.compiledBounds.wallEnd[0],S.wallStop.uphillMaxU,u):1;
++ return (inside?1:1-smooth(0,blend,distance))*backingBound;};
+  const terraceWeight=(u,v)=>Math.max(...S.paving.filter(s=>s.id!=='PV02').map(s=>terraceWeightFor(u,v,s)));
+  const wallU=v=>{let i=1;while(i<path.length-1&&v>path[i][1])i++;const a=path[i-1],b=path[i],m=(b[0]-a[0])/(b[1]-a[1]);return {u:a[0]+(v-a[1])*m,m};};
+  const weight=(u,v)=>{if(v<F.vBounds[0]||v>F.vBounds[1])return 0;const w=wallU(v),d=(u-w.u)/Math.sqrt(1+w.m*w.m);if(d<F.signedDistanceBounds[0]||d>F.signedDistanceBounds[1])return 0;return smooth(F.signedDistanceBounds[0],F.signedDistanceFull[0],d)*(1-smooth(F.signedDistanceFull[1],F.signedDistanceBounds[1],d))*smooth(F.vBounds[0],F.vFull[0],v)*(1-smooth(F.vFull[1],F.vBounds[1],v));};
+@@ -45,7 +52,10 @@
+  const pos=source.attributes.position,uv=source.attributes.uv,oldIndex=source.index,positions=Array.from(pos.array),uvs=uv?Array.from(uv.array):[],indices=[];let addedTriangles=0;
+  const vertex=i=>({x:pos.getX(i),z:pos.getZ(i),uv:uv?[uv.getX(i),uv.getY(i)]:null});
+  const midpoint=(a,b)=>({x:(a.x+b.x)/2,z:(a.z+b.z)/2,uv:uv?[(a.uv[0]+b.uv[0])/2,(a.uv[1]+b.uv[1])/2]:null});
+- const emit=(a,b,c,depth)=>{if(depth){const ab=midpoint(a,b),bc=midpoint(b,c),ca=midpoint(c,a);emit(a,ab,ca,depth-1);emit(ab,b,bc,depth-1);emit(ca,bc,c,depth-1);emit(ab,bc,ca,depth-1);return;}for(const p of[a,b,c]){indices.push(positions.length/3);positions.push(p.x,finishedHeight.soilHeight?.(p.x,p.z)??finishedHeight(p.x,p.z)-.05,p.z);if(uv)uvs.push(...p.uv);}addedTriangles++;};
++ const emit=(a,b,c,depth)=>{if(depth){const ab=midpoint(a,b),bc=midpoint(b,c),ca=midpoint(c,a);emit(a,ab,ca,depth-1);emit(ab,b,bc,depth-1);emit(ca,bc,c,depth-1);emit(ab,bc,ca,depth-1);return;}
++  const polygon=[a,b,c].map(p=>[...siteLocal(p.x,p.z),p.x,p.z,...(p.uv??[])]),pieces=S.wallStop?splitPlanAtU(polygon,[S.compiledBounds.wallEnd[0],S.wallStop.uphillMaxU]):[polygon];
++  for(const p of pieces)for(let j=1;j+1<p.length;j++){for(const q of[p[0],p[j],p[j+1]]){const [u,v,x,z,...texture]=q;indices.push(positions.length/3);positions.push(x,finishedHeight.soilHeight?.(x,z)??finishedHeight(x,z)-.05,z);if(uv)uvs.push(...texture);}addedTriangles++;}
++ };
+  const count=oldIndex?.count??pos.count;
+  for(let k=0;k<count;k+=3){const ids=[0,1,2].map(j=>oldIndex?oldIndex.getX(k+j):k+j),p=ids.map(vertex),q=p.map(p=>siteLocal(p.x,p.z));
+   // Only triangles intersecting the small source-derived wall strip are refined.
+@@ -96,7 +106,7 @@
+    float v=.94+.10*fract(sin(dot(floor(q),vec2(12.98,78.23)))*43758.54);
+    diffuseColor.rgb*=mix(.69,v,joint);`);
+  };
+- const add=(g,m,id)=>{const mesh=new THREE.Mesh(g,materials[m]);mesh.name=id;mesh.userData.feature=id;mesh.userData.sourcePlan='site-objects/site-object-layout.json';mesh.receiveShadow=true;mesh.castShadow=m!=='paving'&&m!=='wire';group.add(mesh);counts.meshes++;counts.triangles+=(g.index?.count??g.attributes.position.count)/3;return mesh;};
++ const add=(g,m,id)=>{const mesh=new THREE.Mesh(g,materials[m]);mesh.name=id;mesh.userData.feature=mesh.userData.featureId=g.userData.feature=id;mesh.userData.sourcePlan='data/unity/site-object-layout.json';if(/^SR01|^PV04/.test(id))mesh.userData.boundFeature=S.compiledBounds?.feature;mesh.receiveShadow=true;mesh.castShadow=m!=='paving'&&m!=='wire';group.add(mesh);counts.meshes++;counts.triangles+=(g.index?.count??g.attributes.position.count)/3;return mesh;};
+  function box(u,v,y,w,h,d,m,id,angle=0){if(!(w>0&&h>0&&d>0))return;const g=new THREE.BoxGeometry(w,h,d);g.rotateY(-angle);g.translate(u,y,v);return add(g,m,id);}
+  function beam(a,b,r,m,id){const va=new THREE.Vector3(...a),vb=new THREE.Vector3(...b),d=vb.clone().sub(va);if(d.length()<1e-6)return;const g=new THREE.CylinderGeometry(r,r,d.length(),7);g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize()));g.translate(...va.add(vb).multiplyScalar(.5).toArray());return add(g,m,id);}
+  const native=(u,v)=>{const [x,,z]=unityPoint(u,v);return displayedGround(x,z);};
+@@ -199,7 +209,7 @@
+  // Thin source-backed continuation beneath the bridge, separate from the
+  // retained legacy west control. It never creates a platform across the passage.
+  const ret=S.retaining.underBridgeReturn;
+- for(let v=ret.v[0];v<ret.v[1];v+=.8){const end=Math.min(v+.8,ret.v[1]),mid=(v+end)/2,bottom=Math.min(upper+S.finishedGrade.toeRelativeToUpper-.2,ground(ret.u+.2,mid)-.2);box(ret.u,mid,(wallTop+bottom)/2,.36,wallTop-bottom,end-v+.01,'concrete','T01-source-underbridge-return');}
++ for(let v=ret.v[0];v<ret.v[1];v+=.8){const end=Math.min(v+.8,ret.v[1]),mid=(v+end)/2,bottom=Math.min(upper+S.finishedGrade.toeRelativeToUpper-.2,ground(ret.u+.2,mid)-.2);box(ret.u,mid,(wallTop+bottom)/2,.36,wallTop-bottom,end-v+.01,'concrete','T01-source-underbridge-return');collisionSegments.push({a:[ret.u,v],b:[ret.u,end],width:.36,bottom,top:wallTop,id:'T01-source-underbridge-return'});}
+  // Rail stays on the downhill edge EAST of furniture and the facade bed.
+  // Fine crossed wires reproduce mesh infill without an opaque panel.
+  for(let i=1;i<wallPath.length;i++){
+
+--- before/src/unity-world.js
++++ after/src/unity-world.js
+@@ -6,7 +6,7 @@
+ import {surfaceHeight} from './walking-surfaces.js';
+ import {inside} from './physics.js';
+ import planting from '../data/unity/planting-layout.json' with {type:'json'};
+-import contract from '../data/unity/review05-contract.json' with {type:'json'};
++import contract from '../data/unity/review06-contract.json' with {type:'json'};
+ import sitePlan from '../data/unity/site-object-layout.json' with {type:'json'};
+ import {validateBuildingContract} from './building-pipeline/contract.js';
+ 
+@@ -37,7 +37,7 @@
+  site.group.updateMatrix();
+  support.add(site.group.children.filter(m=>m.name.startsWith('PV0')),site.group.matrix);
+  support.add(site.group.children.filter(m=>m.name.endsWith('-cap')),site.group.matrix);
+- const landscape=createUnityLandscape(scene,height,levels.upper,data.paths);
++ const landscape=createUnityLandscape(scene,height,levels.upper,data.paths,site.sourcePlan);
+  const localTrees=planting.localTrees.map(p=>{const [x,,z]=unityPoint(...p.uv);return {...p,x,z,baseY:p.base==='upper-bed'?Math.max(height(x,z),levels.upper-.11):height(x,z)};});
+  addSiteCollision(b,site.sourcePlan,height,levels,displayedGround,site.collisionSegments);
+  return {group,model,batching,site,landscape,height,localTrees,finish,contract,materials:unityPlainMaterials,
+@@ -80,8 +80,6 @@
+  // These records come from the emitted wall pieces, so the visible buried
+  // cores, parapet, library continuation and end guard share collision bounds.
+  for(const s of renderedSegments)segment(s.a,s.b,s.width,s.bottom,s.top,s.id);
+- const r=S.retaining.underBridgeReturn;
+- segment([r.u,r.v[0]],[r.u,r.v[1]],.36,Math.min(height(...point(r.u,r.v[0])),height(...point(r.u,r.v[1])),levels.upper+S.finishedGrade.toeRelativeToUpper)-.3,levels.upper-.22,'T01-return');
+  for(const r of S.railings.filter(r=>r.id.startsWith('HR'))){const y=p=>Math.max(landing,displayedGround(...point(...p))+.035);segment(r.a,r.b,.05,Math.min(y(r.a),y(r.b))-.1,Math.max(y(r.a),y(r.b))+r.height,r.id);}
+  const K=unityLayout.canopy;
+  for(const v of K.postV)segment([K.postU-.001,v],[K.postU+.001,v],K.postRadius*2,levels.upper-.1,levels.upper+6.4+K.heightOffsetEstimate,'P01-post');
+
+--- before/src/unity-landscape.js
++++ after/src/unity-landscape.js
+@@ -36,7 +36,7 @@
+  }
+  return {leaf:geometry(p,c),wood:geometry(wood,wc)};
+ }
+-export function createUnityLandscape(scene,height,upper,paths=[]){
++export function createUnityLandscape(scene,height,upper,paths=[],sitePlan=S){
+  const group=new THREE.Group();group.name='Unity source-based planting';scene.add(group);
+  let rng=random(891151);const grass=[],shrubs=[],beds=[],stats=[];
+  const base=(bed,u,v)=>{const p=unityPoint(u,v);let soil=upper-.11;
+@@ -45,7 +45,7 @@
+  const sideRoutes=paths.filter(p=>p.id==='1019764629');
+  const onSideRoute=(u,v)=>{const [x,,z]=unityPoint(u,v);return sideRoutes.some(p=>p.points.some((a,i)=>i>0&&segmentDistance(x,z,p.points[i-1],a)<(p.width||2.1)/2+.15));};
+  const valid=(bed,u,v)=>inside(u,v,bed.polygon)&&!inside(u,v,P.clearPaving)&&!(bed.id==='PB04'&&(sideRoutes.length?onSideRoute(u,v):u>9.5&&u<18.2));
+- const newPaving=S.paving.filter(s=>s.id==='PV03'||s.id==='PV04'),onNewPaving=(u,v)=>newPaving.some(s=>inside(u,v,s.ring));
++ const newPaving=sitePlan.paving.filter(s=>s.id==='PV03'||s.id==='PV04'),onNewPaving=(u,v)=>newPaving.some(s=>inside(u,v,s.ring));
+  for(const bed of P.beds){
+   // Lock independent bed streams to the pre-correction states. Expanding PB01
+   // must not reshuffle any existing PB02/PB03/PB04 specimen.
+
+--- before/src/building-pipeline/contract.js
++++ after/src/building-pipeline/contract.js
+@@ -8,7 +8,7 @@
+ }
+ export function validateBuildingContract(contract,documents){
+   if(contract.schema!=='CampusBuildingContract/v1'||contract.frame.units!=='metres')throw Error('Invalid building contract/frame');
+-  if(contract.review.status!=='approved'||contract.review.revision!==5)throw Error('Building sketch approval missing');
++  if(contract.review.status!=='approved'||!Number.isInteger(contract.review.revision)||contract.review.revision<1)throw Error('Building sketch approval missing');
+   const ids=new Set(),sources=new Set(contract.sources.map(s=>s.id));
+   for(const source of contract.sources)if(!/^[a-f0-9]{64}$/.test(source.sha256))throw Error('Source identity missing '+source.id);
+   function finite(value){if(typeof value==='number'&&!Number.isFinite(value))throw Error('Nonfinite feature');if(Array.isArray(value))value.forEach(finite);else if(value&&typeof value==='object')Object.values(value).forEach(finite);}
+
+--- before/data/unity/site-object-layout.json
++++ after/data/unity/site-object-layout.json
+@@ -1,5 +1,5 @@
+ {
+-  "classification": "Review05 approved site constraints; registered wall angle; estimated metric extents and finished grades",
++  "classification": "Revision06 bounded uphill-side wall/court; original revision05 nominal inputs retained below for lineage; runtime resolves wallStop once for every consumer",
+   "sources": {
+     "upper": "research/photos/76eca2c063e21df4.jpg",
+     "connector": "research/photos/979493de9aecf380.jpg",
+@@ -710,5 +710,49 @@
+       -6.474347036137999,
+       53.93381237887898
+     ]
++  },
++  "wallStop": {
++    "id": "U06-SHORT-UPHILL-WALL",
++    "wall": "SR01",
++    "court": "PV04",
++    "uphillMaxU": -36.8,
++    "localJoinV": 10.3,
++    "sources": [
++      "R38",
++      "R39"
++    ],
++    "classification": "user-directed",
++    "metricClassification": "estimated",
++    "uncertainty": "Photo-observed uphill-only topology; conservative existing side-court envelope, not a surveyed endpoint. U maximum estimated \u00b11m. The retained concrete T01 side footprint is unchanged.",
++    "protectedOpenArea": {
++      "id": "U06-OPEN-UNDERCROFT",
++      "plan": [
++        [
++          -36.7,
++          -3.5
++        ],
++        [
++          -21.3,
++          -3.5
++        ],
++        [
++          -21.3,
++          20.5
++        ],
++        [
++          -36.7,
++          20.5
++        ]
++      ],
++      "minRelativeUpper": -10,
++      "maxRelativeUpper": -0.28,
++      "floor": "Independent native/source slope + 0.15m; excludes soil, retains real structural supports at the boundary",
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "user-directed; metric envelope estimated"
++    },
++    "lineage": "revision06 sheet06; R37 screen traced to SR01-retaining-core, not the separate concrete T01"
+   }
+ }
+
+--- /dev/null
++++ after/src/building-pipeline/site-bounds.js
+@@ -0,0 +1,59 @@
++import {carve} from '../../vendor/harvard/facade-clipping.js';
++
++// Shared negative-space adapter. The pinned Harvard signed half-plane kernel
++// interpolates all coordinates. A reviewed extent binds wall, cap, guard,
++// paving/deck, support, earth backing and collision before any are emitted.
++export function boundSiteAssembly({wall:sourceWall,court:sourceCourt,rule}){
++ const wall=structuredClone(sourceWall),court=structuredClone(sourceCourt);
++ if(wall.id!==rule.wall||court?.id!==rule.court)throw Error('Unknown bounded site assembly');
++ const [a,b]=wall.path;
++ // Keep the outside of the cap inside the reviewed boundary as well.
++ const stop=rule.uphillMaxU-(wall.width+.06)/2;
++ if(!(a[0]<stop&&stop<b[0]))throw Error('Wall stop does not trim this assembly');
++ const t=(stop-a[0])/(b[0]-a[0]),end=a.map((v,i)=>v+(b[i]-v)*t);
++ wall.path=[a,end];
++ wall.closure={...wall.closure,a:end,b:[stop,rule.localJoinV]};
++ wall.endGuard={...wall.endGuard,a:end,b:[stop,rule.localJoinV]};
++ const lo=Math.min(...court.ring.map(p=>p[0]))-1,vs=court.ring.map(p=>p[1]),v0=Math.min(...vs)-1,v1=Math.max(...vs)+1;
++ court.ring=carve(court.ring,[[lo,v0],[stop,v0],[stop,v1],[lo,v1]]);
++ return {wall,court,bounds:{feature:rule.id,wallEnd:end,outerMaxU:rule.uphillMaxU,upstream:'pinned facade-clipping::carve',classification:rule.classification}};
++}
++
++// Split grade triangles at the SAME backing bounds before sampling heights.
++// Without these cuts, interpolation across a coarse triangle can carry uphill
++// fill past a correctly bounded height callback into protected air.
++export function splitPlanAtU(polygon,cuts){
++ let pieces=[polygon];
++ for(const cut of cuts){const next=[];for(const p of pieces){
++  const us=p.map(q=>q[0]);if(Math.max(...us)<=cut||Math.min(...us)>=cut){next.push(p);continue;}
++  const vs=p.map(q=>q[1]),lo=Math.min(...us)-1,v0=Math.min(...vs)-1,v1=Math.max(...vs)+1,outside=[];
++  const inside=carve(p,[[lo,v0],[cut,v0],[cut,v1],[lo,v1]],outside);
++  if(inside.length>=3)next.push(inside);next.push(...outside);
++ }pieces=next;}
++ return pieces;
++}
++
++// Triangle/prism intersection, including faces whose vertices all lie outside
++// the protected footprint. The same kernel retains interpolated Y at cuts.
++export function triangleInOpenVolume(triangle,volume){
++ let p=carve(triangle,volume.plan);
++ if(p.length<3)return [];
++ // Clip in U/Y too, preserving V as the interpolated third coordinate.
++ const u=p.map(q=>q[0]),lo=Math.min(...u)-1,hi=Math.max(...u)+1;
++ p=carve(p.map(([u,v,y])=>[u,y,v]),[[lo,volume.minY],[hi,volume.minY],[hi,volume.maxY],[lo,volume.maxY]]);
++ return p.map(([u,y,v])=>[u,v,y]);
++}
++
++export function validateOpenVolumes({triangles,volumes,floorHeight=()=>-Infinity,tolerance=.03}){
++ const violations=[];
++ for(const {feature,points}of triangles)for(const volume of volumes){
++  const p=triangleInOpenVolume(points,volume);if(p.length<3)continue;
++  // Subsample long edges so a broad fill triangle cannot hide behind low
++  // vertices. The floor is independent source/native grade, never new fill.
++  const samples=[...p,p.reduce((a,q)=>a.map((v,i)=>v+q[i]/p.length),[0,0,0])];
++  for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length],n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/.25);for(let j=1;j<n;j++)samples.push(a.map((v,k)=>v+(b[k]-v)*j/n));}
++  const hit=samples.find(([u,v,y])=>y>floorHeight(u,v)+tolerance);
++  if(hit)violations.push({volume:volume.id,feature,point:hit});
++ }
++ return {pass:violations.length===0,violations};
++}
+
+--- /dev/null
++++ after/data/unity/review06-contract.json
+@@ -0,0 +1,490 @@
++{
++  "schema": "CampusBuildingContract/v1",
++  "identity": {
++    "id": "988097287",
++    "name": "Unity Hall"
++  },
++  "frame": {
++    "units": "metres",
++    "axes": "retained WPI authoring U/V and scene Y; common scene transform applied once",
++    "datum": "estimated lower/upper sills derived from NAVD88 terrain; not finished survey"
++  },
++  "sources": [
++    {
++      "id": "R01",
++      "path": "research/unity-sketch-review-2026-12-04/references/R01-LPw8Tl.png",
++      "sha256": "281329c3163bbd7982f4ae46444161794cdc5021baa9c4fbcdcdad8d3c04051f",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R14",
++      "path": "research/unity-sketch-review-2026-12-04/references/R14-5HQ7e0.png",
++      "sha256": "0fd05727d6860e0694f78e0004fc3167c0060abf98b7c7534bfdc54ee5584859",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R16",
++      "path": "research/unity-sketch-review-2026-12-04/references/R16-xCxTAM.png",
++      "sha256": "22ce4506ee4036ac5965ce2469d2af282d55646b4d55feaa464af42c5f0d906f",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R18",
++      "path": "research/unity-sketch-review-2026-12-04/references/R18-ApVa7d.png",
++      "sha256": "ad5ddcb9dc056dc69abcbbe464b905c771f61f86fc5effdd3b6561442dda2578",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R19",
++      "path": "research/unity-sketch-review-2026-12-04/references/R19-N6eowP.png",
++      "sha256": "5922591b837bebf8f828b9af1c50da6598e27c0faab4f6f0ed84f1679d6967f2",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R20",
++      "path": "research/unity-sketch-review-2026-12-04/references/R20-W5E26x.png",
++      "sha256": "e9a29fc6a0c52e70c9da63f102dd02607c1f327d97c6f5333d1cd442f62173be",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R22",
++      "path": "research/unity-sketch-review-2026-12-04/references/R22-WTPM4u.png",
++      "sha256": "fd41d66b60c50bb6af9b5c09b6d70222f0c5f6b3983dc69eef6b99ee6c7ab9b4",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R23",
++      "path": "research/unity-sketch-review-2026-12-04/references/R23-gKJE4J.png",
++      "sha256": "e15b096f2d6520ee8d7a54e2a20efd67c0c14044fe456a9abf0e109ca9973b54",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R24",
++      "path": "research/unity-sketch-review-2026-12-04/references/R24-vJNsdo.png",
++      "sha256": "b408700620df7a79820b4af55de5a9a5100a3e9882b19f712fe081bc8ca8cda9",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R27",
++      "path": "research/unity-sketch-review-2026-12-04/references/R27-uWQCs4.png",
++      "sha256": "8019e7d666fc96e650213759fbf343b5fa4858704aad425fc1142b30b690423a",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R28",
++      "path": "research/unity-sketch-review-2026-12-04/references/R28-hXRovz.png",
++      "sha256": "c4db7328c635c1b088cbc54ecf9e0ca70dabac78c99b04cb003a96ed6f8187d3",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R29",
++      "path": "research/unity-sketch-review-2026-12-04/references/R29-BNk3cJ.png",
++      "sha256": "3c911886470961a1f8b3fc6bfb26314003f2d3533857e6a6071b4ee47365aea0",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R30",
++      "path": "research/unity-sketch-review-2026-12-04/references/R30-AAAlUQ.png",
++      "sha256": "7f018361d9d1408154f563a114aeaf292d4c21de464a89d3e1de6236610244ec",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R31",
++      "path": "research/unity-sketch-review-2026-12-04/references/R31-yBTH77.png",
++      "sha256": "5041532afa0540b5c6abc2bd6dca3cbd7bb60897cbb889ef986bce84679187cc",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R32",
++      "path": "research/unity-sketch-review-2026-12-04/references/R32-Cf2MKS.png",
++      "sha256": "1e91d5dd0b35eecda1d2c6c1f46e0cbcbb153993d68f5eb8f3183b567668317b",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R33",
++      "path": "research/unity-sketch-review-2026-12-04/references/R33-af9EhM.png",
++      "sha256": "ba6c0268bd32799c8760e566b75925613cf444b30b0448b86ba3207280390632",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R35",
++      "path": "research/unity-sketch-review-2026-12-04/references/R35-obIGVU.png",
++      "sha256": "a58f64f5f799a84aaf41305b13c9aba6bd38135862f5564991c1db7ff1584252",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R36",
++      "path": "research/unity-sketch-review-2026-12-04/references/R36-zmhg0O.png",
++      "sha256": "a58f64f5f799a84aaf41305b13c9aba6bd38135862f5564991c1db7ff1584252",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; not included as game texture"
++    },
++    {
++      "id": "R37",
++      "path": "research/unity-sketch-review-2026-12-04/references/R37-OFu8fF.png",
++      "sha256": "ab3ed00bbab42c9b5fb5fe7690d4b218ef119bcca55bb5bb2c2b0324602a58ae",
++      "classification": "user-directed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; excluded from shipped textures"
++    },
++    {
++      "id": "R38",
++      "path": "research/unity-sketch-review-2026-12-04/references/R38-WJyJjo.png",
++      "sha256": "7f018361d9d1408154f563a114aeaf292d4c21de464a89d3e1de6236610244ec",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; excluded from shipped textures"
++    },
++    {
++      "id": "R39",
++      "path": "research/unity-sketch-review-2026-12-04/references/R39-v9rKJJ.png",
++      "sha256": "1fc46f3565d627fca807ce969a1be4a97ee12fd030f8ce1d4f0fd3e74f18070a",
++      "classification": "photo-observed",
++      "captureDate": null,
++      "rights": "Original user-supplied reference; excluded from shipped textures"
++    }
++  ],
++  "review": {
++    "revision": 6,
++    "status": "approved",
++    "authorization": "Explicit user request to implement revision06 wall-stop correction only; metrics remain estimates; no deployment",
++    "drawing": "research/unity-sketch-review-2026-12-04/06-wall-stop-and-open-undercroft.svg"
++  },
++  "features": [
++    {
++      "id": "M03-W-north",
++      "kind": "opening-schedule",
++      "input": {
++        "document": "layout",
++        "pointer": "/westReturn/north"
++      },
++      "sources": [
++        "R29",
++        "R33"
++      ],
++      "classification": "photo-observed",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "G-W-underbridge",
++      "kind": "curtain-wall",
++      "input": {
++        "document": "layout",
++        "pointer": "/belowBridge"
++      },
++      "sources": [
++        "R30",
++        "R31",
++        "R33"
++      ],
++      "classification": "user-directed",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "SR01",
++      "kind": "retaining-wall",
++      "input": {
++        "document": "site",
++        "pointer": "/southRetaining"
++      },
++      "sources": [
++        "R27",
++        "R35",
++        "R36"
++      ],
++      "classification": "user-directed",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "PV01-PV04",
++      "kind": "paving",
++      "input": {
++        "document": "site",
++        "pointer": "/paving"
++      },
++      "sources": [
++        "R22",
++        "R23",
++        "R24",
++        "R27"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "T01",
++      "kind": "retaining-wall",
++      "input": {
++        "document": "site",
++        "pointer": "/retaining"
++      },
++      "sources": [
++        "R18",
++        "R30"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "B01-B03-ST01",
++      "kind": "furniture",
++      "input": {
++        "document": "site",
++        "pointer": "/tables"
++      },
++      "sources": [
++        "R19",
++        "R20"
++      ],
++      "classification": "user-directed",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "P01",
++      "kind": "canopy",
++      "input": {
++        "document": "layout",
++        "pointer": "/canopy"
++      },
++      "sources": [
++        "R01",
++        "R14"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "M01",
++      "kind": "opening-schedule",
++      "input": {
++        "document": "layout",
++        "pointer": "/streetHigh/openings"
++      },
++      "sources": [
++        "R28"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "M02",
++      "kind": "opening-schedule",
++      "input": {
++        "document": "layout",
++        "pointer": "/streetLow/openings"
++      },
++      "sources": [
++        "R28"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "M03-N",
++      "kind": "opening-schedule",
++      "input": {
++        "document": "layout",
++        "pointer": "/northSide/openings"
++      },
++      "sources": [
++        "R28"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "M03-S",
++      "kind": "opening-schedule",
++      "input": {
++        "document": "layout",
++        "pointer": "/southSide/openings"
++      },
++      "sources": [
++        "R28"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
++    },
++    {
++      "id": "SB-R31-shortcut",
++      "kind": "furniture",
++      "input": {
++        "document": "site",
++        "pointer": "/stoneBench"
++      },
++      "sources": [
++        "R31",
++        "R32"
++      ],
++      "classification": "estimated",
++      "uncertainty": "Conditional source-camera/ground registration; \u00b11m plan uncertainty; 0.45m lawnward clearance adjustment recorded"
++    },
++    {
++      "id": "R29-roof-screen",
++      "kind": "roof-screen",
++      "input": {
++        "document": "layout",
++        "pointer": "/westReturn/roofScreen"
++      },
++      "sources": [
++        "R29"
++      ],
++      "classification": "photo-observed",
++      "uncertainty": "Existence/type observed; height, pitch and depth estimated from rectified source proportions"
++    },
++    {
++      "id": "R29-textured-piers",
++      "kind": "brick-relief",
++      "input": {
++        "document": "layout",
++        "pointer": "/westReturn/texturedPiers"
++      },
++      "sources": [
++        "R29"
++      ],
++      "classification": "photo-observed",
++      "uncertainty": "Texture zones observed; exact relief depth/course estimated; not a survey of individual perforations"
++    },
++    {
++      "id": "R28-street-textured-piers",
++      "kind": "brick-relief",
++      "input": {
++        "document": "layout",
++        "pointer": "/streetHigh/texturedPiers"
++      },
++      "sources": [
++        "R28"
++      ],
++      "classification": "photo-observed",
++      "uncertainty": "Texture zones observed; exact relief depth/course estimated; not a survey of individual perforations"
++    },
++    {
++      "id": "U06-SHORT-UPHILL-WALL",
++      "kind": "bounded-site-assembly",
++      "input": {
++        "document": "site",
++        "pointer": "/wallStop"
++      },
++      "sources": [
++        "R37",
++        "R38",
++        "R39"
++      ],
++      "classification": "user-directed",
++      "uncertainty": "Photo-observed uphill-only topology; conservative existing side-court envelope, not a surveyed endpoint. U maximum estimated \u00b11m. The retained concrete T01 side footprint is unchanged."
++    }
++  ],
++  "algorithmManifest": [
++    {
++      "stage": "rectification",
++      "owner": "tools/register-unity-review05.py",
++      "status": "reused",
++      "upstream": {
++        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
++        "file": "tools/street_fronts.py",
++        "symbol": "warp",
++        "sha256": "d9eb04b806fafe1a7ca6a197a6df15dca10d8b85532dde06264ca0109dd2b2cf"
++      },
++      "invariants": "Eight-parameter inverse perspective; original pixels retained",
++      "differences": "WPI source controls and estimated scale; no Cambridge constants",
++      "evidence": "implementation-r05/R29-registration.json"
++    },
++    {
++      "stage": "wall-cut-depth",
++      "owner": "src/building-pipeline/compiler.js",
++      "status": "adapted",
++      "upstream": {
++        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
++        "file": "src/yard-survey-walls.js",
++        "symbol": "collectYardFaces/prepareYardWalls/drawOpening",
++        "sha256": "8d952960583435a39886b17fb83ff0cbb0265695b8ac0634f2fe7f97f97bc248"
++      },
++      "invariants": "Connected coplanar faces; signed half-plane cuts; recessed glass and closed reveals",
++      "differences": "WPI explicit faces/materials; back shell cut with same apertures; no inferred rows",
++      "evidence": "pending geometry acceptance"
++    },
++    {
++      "stage": "body-collision",
++      "owner": "src/building-pipeline/collision.js",
++      "status": "adapted",
++      "upstream": {
++        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
++        "file": "src/collision.js",
++        "symbol": "register/axis/intersects/move/sweepFootHeight/raycast",
++        "sha256": "fa72efd3fc461a167d696188d75b8a4e2e7fedddf36efccf3599b88a022a6223"
++      },
++      "invariants": "World-transformed indexed/instanced triangles; continuous SAT; slide/headroom; descent-only support",
++      "differences": "Explicit WPI roots and inverse authoring frame; Cambridge inventory excluded; terrain is real mesh",
++      "evidence": "implementation-r05/jumping-fixtures.json"
++    },
++    {
++      "stage": "support-jump",
++      "owner": "src/building-pipeline/motion.js",
++      "status": "adapted",
++      "upstream": {
++        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
++        "file": "src/ground-motion.js",
++        "symbol": "createGroundMotion",
++        "sha256": "ccbe958c746b8bf438172d3196334568104cf0a3d1122e0f40000ffbacd89347"
++      },
++      "invariants": "Bounded substeps, body sweep, step lift and down-sweep; fall without support",
++      "differences": "Actual WPI meshes replace named ground overrides; WPI adds fresh grounded jump, exact gravity displacement and bounded air acceleration",
++      "evidence": "implementation-r05/jumping-fixtures.json"
++    },
++    {
++      "stage": "negative-space/site-bounds",
++      "owner": "src/building-pipeline/site-bounds.js",
++      "status": "adapted",
++      "upstream": {
++        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
++        "file": "src/facade-clipping.js",
++        "symbol": "split/carve",
++        "sha256": "e6acb62c7da6adacea18e30aea3c3873d309457ddf67e1d26f3fa4a642cd5143"
++      },
++      "invariants": "Signed half-plane clipping; interpolate every coordinate; compile wall/cap/court/fill/collision from one retained extent",
++      "differences": "WPI addition: protected open prisms, independent native-grade floor and source visibility checks; not claimed as Harvard feature",
++      "evidence": "research/unity-wall-stop-handoff-2026-12-07/implementation-r06/validation.json"
++    }
++  ],
++  "limits": [
++    "Current Unity integration packet; does not mark the campus-wide acquisition/fitting/comparison pipeline complete",
++    "2021 LiDAR predates finished Unity",
++    "Hidden faces/levels and scale remain estimated or unknown",
++    "Revision06 topology accepted for implementation; exact endpoint XYZ/camera calibration remain unknown; source comparisons require user review"
++  ]
++}

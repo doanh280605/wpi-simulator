@@ -1,0 +1,31 @@
+{
+  "status": "Published; public daylight payload byte-verified after removing exactly the observed non-rendered Netlify comment",
+  "bundleSHA256": "1d110898be56292e860cff9452cde9ed6a70a0fa21adaffcdb2cc39a30eea939",
+  "archive": "research/unity-hosted-2026-12-08/Unity-Hall-WallStop-Vegetation.zip",
+  "archiveSHA256": "5c1f57c09664260c4dab164a6eaa626bbd8dc86e392951818cf9d0fa3f4f1098",
+  "files": {
+    "index.html": "d2623ce9f9358dd170cfbd7c3c2500e32bf98dbfd654a7b972e2c07b0f421ab9",
+    "_headers": "e789a9587c2ef8efe7b482cdd423a75c9cc65ceaf27ad298ab3dcc60a5ea1fc2",
+    "release.json": "5a6903696a482a2298f57170f94f6fd68d2970d7038e38678f3f78ec8527341b",
+    "unity-daylight.html": "03e6e7184be193026f3b3c53c820d7c77599523501384b99fffe0583468d3ffc",
+    "licenses/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "licenses/HARVARD-UPSTREAM.md": "18a882b382b897393d732b4d1ddbc396a6fdc53c2ee7fc1057fe5e87ce85f5d3",
+    "licenses/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397"
+  },
+  "authorization": "User explicitly requested GitHub push and deployment",
+  "deployId": "6b183f74bf1d77d6c43e1254",
+  "dashboard": "https://app.netlify.com/projects/wpisimulator/overview/deploys/6b183f74bf1d77d6c43e1254",
+  "url": "https://wpisimulator.netlify.app/",
+  "publishedDisplayTime": "2026-12-08 09:34 America/Los_Angeles",
+  "publicDaylightSHA256": "6974124e082c20d5f8c47401485cb18be41549105c62e42a10d6328e23b04c59",
+  "normalizedDaylightSHA256": "03e6e7184be193026f3b3c53c820d7c77599523501384b99fffe0583468d3ffc",
+  "hostingInsertion": {
+    "offset": 64,
+    "bytes": 326,
+    "text": "\n<!-- This site is hosted on Netlify. Anyone can build and deploy a site\n     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=67ebe334-3f83-42ba-b82d-0f55f7100b20\n     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->",
+    "sha256": "541222c6edb8627e446761d89161fbc5f792c08ecc9da48dbbaf43e6da339b8c"
+  },
+  "publicDaylightBytes": 30764047,
+  "publicVerification": "research/unity-hosted-2026-12-08/public-smoke.json",
+  "isolatedSourceBuildMatches": true
+}

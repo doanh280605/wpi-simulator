@@ -1,0 +1,96 @@
+{
+  "classification": "Source-derived v5 local corrections before geometry; all metric placements conditional",
+  "canopy": {
+    "u": [
+      -45.6,
+      -37.5
+    ],
+    "v": [
+      -3.5,
+      4.9
+    ],
+    "glassPanels": [
+      4,
+      6
+    ],
+    "confidence": "Glass requested by user; exact subdivision estimated; original supports retained"
+  },
+  "westReturnOpenings": [
+    {
+      "id": "MW-01",
+      "v": [
+        6.629563947333253,
+        13.39960791446785
+      ],
+      "y": [
+        10.885310006897459,
+        15.822526235565185
+      ],
+      "rawInverseY": [
+        10.885310006897459,
+        15.822526235565185
+      ],
+      "sourcePixels": [
+        [
+          559,
+          401
+        ],
+        [
+          582,
+          402
+        ],
+        [
+          587,
+          450
+        ],
+        [
+          562,
+          451
+        ]
+      ],
+      "confidence": "Observed construction opening, partly occluded/cropped; west-plane registration and metric size are estimates; MW-02 bottom is cropped and provisionally continued to the retained base",
+      "source": "../user-references/construction-west.png"
+    },
+    {
+      "id": "MW-02",
+      "v": [
+        8.398255411070494,
+        14.5
+      ],
+      "y": [
+        0.0,
+        5.254310839355673
+      ],
+      "rawInverseY": [
+        -1.3173340780806484,
+        5.254310839355673
+      ],
+      "sourcePixels": [
+        [
+          566,
+          509
+        ],
+        [
+          594,
+          506
+        ],
+        [
+          597,
+          575
+        ],
+        [
+          570,
+          575
+        ]
+      ],
+      "confidence": "Observed construction opening, partly occluded/cropped; west-plane registration and metric size are estimates; MW-02 bottom is cropped and provisionally continued to the retained base",
+      "source": "../user-references/construction-west.png"
+    }
+  ],
+  "constructionCamera": "construction-sw-camera.json",
+  "activeSurroundingInputs": {
+    "furnitureWallsAndGrade": "site-objects/site-object-layout.json",
+    "planting": "planting/planting-layout.json"
+  },
+  "supersededInitialObjectStudy": "iterations/01/source-layout.json"
+}

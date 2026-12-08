@@ -1,0 +1,13 @@
+{
+  "bundleSHA256": "042f8108d7381d0967e20088ee6d24d0d5eecdc8ed4d7493184d690518b7c95c",
+  "testedPage": "labs/unity-world-r06/after.html",
+  "testedPageSHA256": "1cb19ccd89e7a3f80c941bf6d3a60cd8980c2fafe31b0233ba0c001cd8064f51",
+  "captureScriptSHA256": "e8102393db470ebbcad95642c0ecf81defedda201706193937302118051290c9",
+  "captures": {
+    "after-R38.png": "231539e815ad4d220d03acbb5ba62efc173cc592ba293c0c92d54e3bc41a6833",
+    "after-R39.png": "aba9a8e8791938df0e9277970c22635ee926b6941718105c4857c796c9173163",
+    "before-R38.png": "d96034108d11eec02f49daa53118976ab377210a3d0fa52d627a033c4554de3e",
+    "before-R39.png": "c9b9c9703ff258f43a3c37c82fb3615987a85a467088308a2a32d1bd5a3ed2a0"
+  },
+  "scope": "Two identical-camera before/after pairs; final after captures use the final local revision06 bundle; no gameplay browser loop"
+}

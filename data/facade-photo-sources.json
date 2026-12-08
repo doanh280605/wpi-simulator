@@ -1,0 +1,68 @@
+{
+  "unity-grey-brick": {
+    "file": "unity-grey-brick-field.png",
+    "building": "Unity Hall",
+    "source": "https://www.gensler.com/projects/worcester-polytechnic-institute-unity-hall",
+    "sourceLocal": "research/photos/32313818985e2faa.jpg",
+    "sha256": "51b38eee9a59c9e85dd90be9fd6cdbf744e23f817717f4d75eed8cb171ca4b25",
+    "imageSize": [
+      90,
+      144
+    ],
+    "rect": [
+      0,
+      0,
+      90,
+      144
+    ],
+    "metres": [
+      1.9,
+      3.2
+    ],
+    "meanLinear": [
+      0.2822242782663791,
+      0.2320904261843158,
+      0.21011956151459601
+    ],
+    "kind": 1,
+    "limits": "Clean flat brick field excludes the architectural expansion joint, openings and projecting-brick strips. Repeat scale estimated from approximately47 brick courses at~0.067m and~6 nominal long brick modules across; +/-25%, not a surveyed brick specification. Photographic color is normalized relative to mean; runtime base hue is authored under WPI lighting. Projection relief is separate geometry.",
+    "seamless": true,
+    "bumpScale": 0.003,
+    "sourceRect": [
+      464,
+      1180,
+      554,
+      1324
+    ],
+    "preparation": "Retained photograph crop, periodic-plus-smooth edge decomposition plus achromatic low-frequency luminance normalization (periodic Gaussian sigma4sourcepx in linear light); no synthesis or sharpening.",
+    "assetSha256": "b8db3a8f6248735879ed96cb4d912031a6369ef50e12693e99f246168805ae5a"
+  },
+  "boynton-stone": {
+    "file": "boynton-stone.png",
+    "building": "Boynton Hall",
+    "source": "https://www.wpi.edu/sites/default/files/2026-03/Boynton-Hall-in-winter-snow-view.png",
+    "sourceLocal": "research/canto/refresh-2026-12-02/boynton-official-winter-2026.png",
+    "sha256": "cea2c1b14ea15a72d133225c40a141005ffae5197100c35322ac22bcbf2b506a",
+    "imageSize": [
+      2100,
+      975
+    ],
+    "rect": [
+      1775,
+      30,
+      1905,
+      130
+    ],
+    "metres": [
+      1.15,
+      0.9
+    ],
+    "meanLinear": [
+      0.1436242066453483,
+      0.1436242066453483,
+      0.1436242066453483
+    ],
+    "kind": 3,
+    "limits": "Material-only sample between windows, no foliage/people/sky. Metric patch size estimated +/-35%; source2026 upload is not a verified capture date. Relative luminance normalization retains actual stone hue variation."
+  }
+}

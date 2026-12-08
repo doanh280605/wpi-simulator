@@ -1,0 +1,117 @@
+{
+  "sourceId": "R38",
+  "sourceSHA256": "7f018361d9d1408154f563a114aeaf292d4c21de464a89d3e1de6236610244ec",
+  "sourceSize": [
+    2048,
+    1536
+  ],
+  "classification": "Conditional registration; metric anchors estimated, not surveyed",
+  "limits": [
+    "Lens/distortion/capture date unknown",
+    "Camera fit is conditional on retained footprint and estimated levels",
+    "Wall endpoint is photo-observed topology; metric XYZ remains estimated"
+  ],
+  "position": [
+    118.2465577219111,
+    -1.7911477157882496,
+    46.7213334909164
+  ],
+  "quaternion": [
+    0.0492157399403153,
+    -0.1286810273564185,
+    0.006764848368001683,
+    0.9904409325988006
+  ],
+  "focalPixels": 1330.215020212898,
+  "principalPoint": [
+    1024.0,
+    768.0
+  ],
+  "fov": 60.0,
+  "aspect": 1.3333333333333333,
+  "fitControls": {
+    "sourcePixels": [
+      [
+        48.28070175438596,
+        541.1929824561403
+      ],
+      [
+        1888.5614035087717,
+        576.0
+      ],
+      [
+        1297.9649122807016,
+        762.3859649122807
+      ],
+      [
+        409.82456140350877,
+        755.6491228070175
+      ]
+    ],
+    "worldLocalPoints": [
+      [
+        -35.15816490774551,
+        0.8730034668419331,
+        10.633599883159498
+      ],
+      [
+        -20.744,
+        0.8730034668419331,
+        11.302
+      ],
+      [
+        -20.744,
+        0.8730034668419331,
+        -4.055
+      ],
+      [
+        -37.41857145196326,
+        0.8730034668419331,
+        -4.149
+      ]
+    ],
+    "features": [
+      "C05 front edge: U unknown/fitted, full corner outside crop",
+      "C05 front building corner",
+      "C05 rear building corner",
+      "T01-side/soffit junction: existing estimated U"
+    ],
+    "lens": "60 degree estimated vertical FOV; calibration unavailable",
+    "algorithm": "scipy least_squares perspective pose, existing WPI source-camera adapter; not claimed as Harvard warp",
+    "residualPixels": [
+      0.9321912692798416,
+      1.0243304340962174,
+      2.1876618026554704,
+      1.9524663001265001
+    ]
+  },
+  "heldOutChecks": {
+    "wallEndRegionPixels": [
+      0,
+      715,
+      575,
+      950
+    ],
+    "openAirPixels": [
+      [
+        650,
+        825
+      ],
+      [
+        950,
+        840
+      ]
+    ],
+    "glassFloorPixels": [
+      [
+        1740,
+        795
+      ],
+      [
+        1750,
+        1115
+      ]
+    ],
+    "independence": "Termination, planted slope and glass floors excluded from fit. Concrete-side U is an inherited estimate, so this is a topology check, not independent metric acceptance."
+  }
+}

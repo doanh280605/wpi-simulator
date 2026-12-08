@@ -1,0 +1,576 @@
+{
+  "classification": "Pre-placement source-to-planting plan; photographed plant masses traced, metric positions and sizes estimated, original 251-tree inventory immutable",
+  "frame": {
+    "origin": [
+      150,
+      30
+    ],
+    "u": [
+      0.9895,
+      0.1445
+    ],
+    "v": [
+      -0.1445,
+      0.9895
+    ],
+    "units": "metres in retained authoring frame"
+  },
+  "baseline": {
+    "source": "data/world.json",
+    "count": 251,
+    "action": "Preserve source coordinates and dimensions; same existing building-collision exclusion as prior preview; no inventory removals or relocations"
+  },
+  "beds": [
+    {
+      "id": "PB01",
+      "label": "Upper glazing-side sedge and low shrub bed",
+      "polygon": [
+        [
+          -41.15,
+          -16
+        ],
+        [
+          -40.66308177847442,
+          -13.839507968653969
+        ],
+        [
+          -38.89585009999867,
+          -10.564378905331836
+        ],
+        [
+          -37.41857145196326,
+          -6.665202636266052
+        ],
+        [
+          -37.41857145196326,
+          -4.25
+        ],
+        [
+          -42.32,
+          -4.25
+        ],
+        [
+          -42.85,
+          -5.6
+        ],
+        [
+          -41.65,
+          -9.7
+        ]
+      ],
+      "elevation": "upper-bed",
+      "grassSpacing": 0.34,
+      "shrubSpacing": 1.3,
+      "shrubHeight": 0.53,
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixels": [
+        [
+          0,
+          1125
+        ],
+        [
+          260,
+          952
+        ],
+        [
+          580,
+          851
+        ],
+        [
+          666,
+          805
+        ],
+        [
+          770,
+          775
+        ]
+      ],
+      "confidence": "Visible groundcover and narrow strip; upper landing camera and boundary registration estimated",
+      "wallEdge": [
+        [
+          -40.66308177847442,
+          -13.839507968653969
+        ],
+        [
+          -38.89585009999867,
+          -10.564378905331836
+        ],
+        [
+          -37.41857145196326,
+          -6.665202636266052
+        ]
+      ],
+      "sourceMappedBoundaryCorrection": {
+        "beforePolygon": [
+          [
+            -41.15,
+            -16
+          ],
+          [
+            -40.74,
+            -16
+          ],
+          [
+            -40.98,
+            -13.5
+          ],
+          [
+            -41.65,
+            -8.8
+          ],
+          [
+            -42.7,
+            -4.25
+          ],
+          [
+            -42.85,
+            -5.6
+          ],
+          [
+            -41.65,
+            -9.7
+          ]
+        ],
+        "wallTopY": 0.8730034668419331,
+        "soilInteriorY": 0.983003466841933,
+        "soilEdgeY": 0.843003466841933,
+        "edgeTaperWidthMetres": 0.55,
+        "source": "site-objects/site-object-layout.json retaining.extensionUV",
+        "reason": "Replace narrow provisionalbed with completed source-compatible soilwestof diagonal wall; preserve pavingpolygon and provide LT03 groundcontact",
+        "gradeUncertainty": "Finished fill reconstructed above historicbareearth; walltoe/buriedplan, upperplane and camerapose remain estimated"
+      }
+    },
+    {
+      "id": "PB02",
+      "label": "Low clipped shrubs beyond seat wall",
+      "polygon": [
+        [
+          -46.24,
+          -14.05
+        ],
+        [
+          -47.55,
+          -14.2
+        ],
+        [
+          -48.3,
+          -7.3
+        ],
+        [
+          -46.97,
+          -7.45
+        ]
+      ],
+      "elevation": "upper-bed",
+      "grassSpacing": 0.48,
+      "shrubSpacing": 0.72,
+      "shrubHeight": 0.56,
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixels": [
+        [
+          1500,
+          1120
+        ],
+        [
+          1382,
+          970
+        ],
+        [
+          1235,
+          843
+        ],
+        [
+          1154,
+          780
+        ]
+      ],
+      "confidence": "Massing and wall relationship directly visible; estimated polygon outside retained RW02, clear of inner paving"
+    },
+    {
+      "id": "PB03",
+      "label": "Connector hillside sedge matrix",
+      "polygon": [
+        [
+          -42.25,
+          -24
+        ],
+        [
+          -35.5,
+          -24
+        ],
+        [
+          -26,
+          -18
+        ],
+        [
+          -23.6,
+          -8
+        ],
+        [
+          -23.6,
+          6
+        ],
+        [
+          -31,
+          13
+        ],
+        [
+          -42.25,
+          13
+        ]
+      ],
+      "elevation": "native",
+      "grassSpacing": 0.47,
+      "shrubSpacing": 0,
+      "source": "research/photos/979493de9aecf380.jpg",
+      "sourcePixels": [
+        [
+          700,
+          1125
+        ],
+        [
+          2000,
+          732
+        ],
+        [
+          1998,
+          1125
+        ],
+        [
+          925,
+          927
+        ]
+      ],
+      "confidence": "Slope-groundcover relationship directly visible; polygon follows retained slope, stops short of main wall-side passage"
+    },
+    {
+      "id": "PB04",
+      "label": "South facade planting strip, gaps retained at terrace/door",
+      "polygon": [
+        [
+          -19.6,
+          16.05
+        ],
+        [
+          31.2,
+          16.05
+        ],
+        [
+          31.2,
+          20.5
+        ],
+        [
+          -19.6,
+          20.5
+        ]
+      ],
+      "elevation": "native",
+      "grassSpacing": 0.51,
+      "shrubSpacing": 1.4,
+      "shrubHeight": 0.72,
+      "source": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N14-scaled.jpg",
+      "sourcePixels": [
+        [
+          0,
+          1740
+        ],
+        [
+          870,
+          1520
+        ],
+        [
+          1050,
+          1410
+        ]
+      ],
+      "confidence": "Linear bed, mixed low shrubs and small upright trees observed in N14/WPI2; individual positions estimated"
+    }
+  ],
+  "localTrees": [
+    {
+      "id": "LT01",
+      "uv": [
+        -53.8,
+        5.5
+      ],
+      "height": 12.8,
+      "radius": 4.3,
+      "species": "maple",
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixel": [
+        1190,
+        550
+      ],
+      "change": "Revise initial [-55,1], 10.4m to tall canopy beyond upper entry; root obscured by seat wall/background, native soil contact"
+    },
+    {
+      "id": "LT02",
+      "uv": [
+        -51.5,
+        16
+      ],
+      "height": 10.8,
+      "radius": 3.8,
+      "species": "maple",
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixel": [
+        1390,
+        515
+      ],
+      "change": "Revise initial [-51,9],8.2m to farther autumn tree behind entry; root occluded"
+    },
+    {
+      "id": "LT03",
+      "uv": [
+        -38.66368304274897,
+        -8.345563850915532
+      ],
+      "height": 5.6,
+      "radius": 1.2,
+      "species": "serviceberry",
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixel": [
+        54,
+        923
+      ],
+      "base": "upper-bed",
+      "change": "Correct initial [-43,-17] that fell on approach/table corridor; small multistem tree stays inside PB01; trunk kept between final paving edge and downhill rail; narrow young canopy estimated",
+      "trunkRadius": 0.022,
+      "crownStyle": "young-sparse",
+      "renderIteration02Correction": {
+        "priorHeight": 5.4,
+        "priorRadius": 1.2,
+        "priorForm": "mature small-tree form",
+        "photoRootPixels": [
+          55,
+          923
+        ],
+        "photoTipPixels": [
+          40,
+          140
+        ],
+        "approximateVisibleCrownWidthPixels": 350,
+        "projectedRootPixelsInFinishedCamera": [
+          216,
+          1043
+        ],
+        "estimatedFromSourceAtRetainedRootDepth": {
+          "heightFrom783px": 3.58,
+          "radiusFrom350px": 0.8
+        },
+        "note": "Height3.8m/radius0.8m and fine2.2cm stems, sparse isolated leaves replace mature dense crown. Source root projection mismatch remains unaccepted; no tree relocation used to hide facade.",
+        "rootUVUnchangedPriorToSourceAnchorCorrection": [
+          -41.4,
+          -11.6
+        ]
+      },
+      "rootOffset": 0,
+      "sourceAnchorCorrection": {
+        "id": "LT03",
+        "source": "research/photos/76eca2c063e21df4.jpg",
+        "sourceRootPixel": [
+          55,
+          923
+        ],
+        "camera": "site-objects/upper-finished-camera.json",
+        "beforeUV": [
+          -41.4,
+          -11.6
+        ],
+        "afterUV": [
+          -38.66368304274897,
+          -8.345563850915532
+        ],
+        "finishedBedPlaneY": 0.983003466841933,
+        "canopyRootOffset": 0,
+        "forwardDepthMetres": 7.685558134537365,
+        "method": "Level pinhole inverse-map on finished upper-bed horizontal plane; retained solved camera, no position fitting to building visibility",
+        "original251RootsModified": 0,
+        "oldPB01ContainsRoot": false,
+        "sourceCompatibility": "Inside corrected PB01 between unchanged paving edge and source-mapped diagonal wall; explicit finished soil surface supports root at0.983m",
+        "uncertainty": "Camera and finished-bed plane are estimates; source trunk root partly surrounded by vegetation; resultingUV is conditional, not surveyed",
+        "correctedPB01ContainsRoot": true
+      },
+      "sourceCalibratedScale": {
+        "sourceRootPixel": [
+          55,
+          923
+        ],
+        "sourceTipPixel": [
+          40,
+          140
+        ],
+        "sourceVisibleWidthPixels": 350,
+        "cameraForwardDepthMetres": 7.685558134537365,
+        "focalPixels": 1069.5540726489442,
+        "heightFrom783PixelsMetres": 5.6264495393286715,
+        "radiusFrom350PixelsMetres": 1.2575078791603034,
+        "adoptedHeightMetres": 5.6,
+        "adoptedRadiusMetres": 1.2,
+        "form": "Dedicated young-sparse three-stem form; 2.2cm stem radius and tiny isolated sprays retained",
+        "uncertainty": "Camera and root plane are estimated; source crown extends beyond left image boundary; width is approximate. Source-calibrated scale supersedes earlier3.8m/0.8m estimate at wrong root depth."
+      }
+    },
+    {
+      "id": "LT04",
+      "uv": [
+        -15.8,
+        19.3
+      ],
+      "height": 6.8,
+      "radius": 1.35,
+      "species": "serviceberry",
+      "source": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N14-scaled.jpg",
+      "sourcePixel": [
+        160,
+        1650
+      ],
+      "change": "Small upright south tree; stem positions estimated"
+    },
+    {
+      "id": "LT05",
+      "uv": [
+        -5.2,
+        19.4
+      ],
+      "height": 7.4,
+      "radius": 1.5,
+      "species": "serviceberry",
+      "source": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N14-scaled.jpg",
+      "sourcePixel": [
+        640,
+        1520
+      ],
+      "change": "Small upright south tree; preserve broad facade views"
+    },
+    {
+      "id": "LT06",
+      "uv": [
+        9.8,
+        19.1
+      ],
+      "height": 6.4,
+      "radius": 1.2,
+      "species": "serviceberry",
+      "source": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N14-scaled.jpg",
+      "sourcePixel": [
+        970,
+        1405
+      ],
+      "change": "Small upright south tree, native root contact"
+    },
+    {
+      "id": "LT07",
+      "uv": [
+        25.1,
+        19.7
+      ],
+      "height": 7.2,
+      "radius": 1.4,
+      "species": "serviceberry",
+      "source": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N14-scaled.jpg",
+      "sourcePixel": [
+        1160,
+        1320
+      ],
+      "change": "Farther small south tree, native root contact"
+    },
+    {
+      "id": "LT08",
+      "uv": [
+        -34,
+        16.7
+      ],
+      "height": 12.4,
+      "radius": 4.0,
+      "species": "maple",
+      "source": "research/photos/76eca2c063e21df4.jpg",
+      "sourcePixel": [
+        638,
+        172
+      ],
+      "change": "New estimated mature canopy beyond south edge of upper pavilion, visible behind left roof; outside building footprint"
+    }
+  ],
+  "climbers": {
+    "id": "VC01",
+    "u": -42.36,
+    "v": [
+      -22.5,
+      -17.6,
+      -12.8,
+      -8.4,
+      1.5,
+      6.3
+    ],
+    "source": "research/photos/979493de9aecf380.jpg",
+    "sourcePixels": [
+      [
+        1253,
+        806
+      ],
+      [
+        1536,
+        681
+      ],
+      [
+        1704,
+        632
+      ],
+      [
+        1914,
+        561
+      ]
+    ],
+    "confidence": "Sparse climbing stems directly visible on concrete; branch/leaf pattern estimated; keep upper railing visible"
+  },
+  "uncertainties": [
+    "No planting survey or species schedule supplied. Species are form proxies.",
+    "Summer photos establish geometry; upper autumn photo and user direction establish seasonal color.",
+    "Completed landscape differs from historical bare earth; retain historical slope and explicitly use upper terrace datum only inside narrow upper beds.",
+    "PB04 has source-supported door/paved terrace gap u9.5..18.2; no grass/shrubs inside gap."
+  ],
+  "clearPaving": [
+    [
+      -41.15,
+      -16
+    ],
+    [
+      -45.25,
+      -16
+    ],
+    [
+      -46.15,
+      -14.1
+    ],
+    [
+      -46.88,
+      -7.45
+    ],
+    [
+      -47.9,
+      -3.15
+    ],
+    [
+      -47.6,
+      5
+    ],
+    [
+      -42.3,
+      5
+    ],
+    [
+      -42.3,
+      -4.15
+    ],
+    [
+      -42.85,
+      -5.6
+    ],
+    [
+      -41.65,
+      -9.7
+    ]
+  ],
+  "correction": "Upper paving/seat-wall boundary revised to site-object ledger traced at finished eye1.65m and cap height; polygons deliberately exclude pedestrian paving."
+}

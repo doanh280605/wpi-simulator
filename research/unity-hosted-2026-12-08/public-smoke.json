@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "bundleSHA256": "1d110898be56292e860cff9452cde9ed6a70a0fa21adaffcdb2cc39a30eea939",
+  "reproducedFromIsolatedReleaseCheckout": true,
+  "pages": {
+    "index.html": {
+      "rawSHA256": "e4fe71e2d45869cd854b86fefe387fe76fe5c8b3c99a21f701e15e192149e7ec",
+      "normalizedSHA256": "d2623ce9f9358dd170cfbd7c3c2500e32bf98dbfd654a7b972e2c07b0f421ab9",
+      "hostingCommentOffset": 64,
+      "hostingCommentBytes": 326,
+      "executableAndRenderedBytesUnchanged": true
+    },
+    "unity-daylight.html": {
+      "rawSHA256": "6974124e082c20d5f8c47401485cb18be41549105c62e42a10d6328e23b04c59",
+      "normalizedSHA256": "03e6e7184be193026f3b3c53c820d7c77599523501384b99fffe0583468d3ffc",
+      "hostingCommentOffset": 64,
+      "hostingCommentBytes": 326,
+      "executableAndRenderedBytesUnchanged": true
+    }
+  },
+  "releaseJSONExact": true
+}

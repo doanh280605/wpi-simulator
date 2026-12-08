@@ -1,0 +1,149 @@
+{
+  "sourceId": "R39",
+  "sourceSHA256": "1fc46f3565d627fca807ce969a1be4a97ee12fd030f8ce1d4f0fd3e74f18070a",
+  "sourceSize": [
+    2372,
+    1642
+  ],
+  "classification": "Conditional registration; metric anchors estimated, not surveyed",
+  "limits": [
+    "Lens/distortion/capture date unknown",
+    "Camera fit is conditional on retained footprint and estimated levels",
+    "Wall endpoint is photo-observed topology; metric XYZ remains estimated"
+  ],
+  "position": [
+    121.26402563488723,
+    -5.636600000008384,
+    57.09899968842241
+  ],
+  "quaternion": [
+    0.05727178825604247,
+    -0.03972747112994192,
+    0.0034696524908631107,
+    0.9975618436062835
+  ],
+  "focalPixels": 1271.7518573527805,
+  "principalPoint": [
+    1188.5310889816276,
+    880.4041369608995
+  ],
+  "fov": 65.68983908172761,
+  "aspect": 1.4445797807551766,
+  "fitControls": {
+    "inheritedCamera": "implementation-r05/R31-camera-standing-candidate.json",
+    "imageOnlyAffine": {
+      "scale": 1.1594924964200737,
+      "translation": [
+        1.2107726474721743,
+        -10.086100289717148
+      ],
+      "medianGreyResidual": 0.007682998279921582
+    },
+    "sourcePixels": [
+      [
+        1757.8419047238838,
+        580.0955803881004
+      ],
+      [
+        1884.2265868336717,
+        578.9360878916802
+      ],
+      [
+        1890.0240493157721,
+        776.0498122830928
+      ],
+      [
+        1767.1178446952445,
+        780.6877822687732
+      ],
+      [
+        2022.2061939076605,
+        577.7765953952602
+      ],
+      [
+        2149.750368513869,
+        576.6171028988401
+      ],
+      [
+        2156.707323492389,
+        772.5713347938326
+      ],
+      [
+        2031.4821338790211,
+        777.2093047795129
+      ],
+      [
+        1566.5256428145717,
+        417.76663088929007
+      ]
+    ],
+    "worldLocalPoints": [
+      [
+        -18.510871133298345,
+        -0.22002290927643386,
+        15.3
+      ],
+      [
+        -16.980871133298344,
+        -0.22002290927643386,
+        15.3
+      ],
+      [
+        -16.980871133298344,
+        -2.5600229092764337,
+        15.3
+      ],
+      [
+        -18.510871133298345,
+        -2.5600229092764337,
+        15.3
+      ],
+      [
+        -15.400045627340122,
+        -0.22002290927643386,
+        15.3
+      ],
+      [
+        -13.87004562734012,
+        -0.22002290927643386,
+        15.3
+      ],
+      [
+        -13.87004562734012,
+        -2.5600229092764337,
+        15.3
+      ],
+      [
+        -15.400045627340122,
+        -2.5600229092764337,
+        15.3
+      ],
+      [
+        -20.74,
+        2.175278680800531,
+        15.3
+      ]
+    ]
+  },
+  "heldOutChecks": {
+    "wallEndRegionPixels": [
+      0,
+      630,
+      610,
+      940
+    ],
+    "openAirPixels": [
+      [
+        865,
+        850
+      ]
+    ],
+    "supportPixels": [
+      [
+        675,
+        865
+      ]
+    ],
+    "independence": "Wall-end, planted opening and bench excluded from original camera fit. Support sample includes photographed concrete/slope, not pure air. R31/R39 are the same exposure; R38 is the independent view."
+  }
+}

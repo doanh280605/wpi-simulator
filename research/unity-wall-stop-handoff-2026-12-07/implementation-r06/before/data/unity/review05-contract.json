@@ -1,0 +1,437 @@
+{
+  "schema": "CampusBuildingContract/v1",
+  "identity": {
+    "id": "988097287",
+    "name": "Unity Hall"
+  },
+  "frame": {
+    "units": "metres",
+    "axes": "retained WPI authoring U/V and scene Y; common scene transform applied once",
+    "datum": "estimated lower/upper sills derived from NAVD88 terrain; not finished survey"
+  },
+  "sources": [
+    {
+      "id": "R01",
+      "path": "research/unity-sketch-review-2026-12-04/references/R01-LPw8Tl.png",
+      "sha256": "281329c3163bbd7982f4ae46444161794cdc5021baa9c4fbcdcdad8d3c04051f",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R14",
+      "path": "research/unity-sketch-review-2026-12-04/references/R14-5HQ7e0.png",
+      "sha256": "0fd05727d6860e0694f78e0004fc3167c0060abf98b7c7534bfdc54ee5584859",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R16",
+      "path": "research/unity-sketch-review-2026-12-04/references/R16-xCxTAM.png",
+      "sha256": "22ce4506ee4036ac5965ce2469d2af282d55646b4d55feaa464af42c5f0d906f",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R18",
+      "path": "research/unity-sketch-review-2026-12-04/references/R18-ApVa7d.png",
+      "sha256": "ad5ddcb9dc056dc69abcbbe464b905c771f61f86fc5effdd3b6561442dda2578",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R19",
+      "path": "research/unity-sketch-review-2026-12-04/references/R19-N6eowP.png",
+      "sha256": "5922591b837bebf8f828b9af1c50da6598e27c0faab4f6f0ed84f1679d6967f2",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R20",
+      "path": "research/unity-sketch-review-2026-12-04/references/R20-W5E26x.png",
+      "sha256": "e9a29fc6a0c52e70c9da63f102dd02607c1f327d97c6f5333d1cd442f62173be",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R22",
+      "path": "research/unity-sketch-review-2026-12-04/references/R22-WTPM4u.png",
+      "sha256": "fd41d66b60c50bb6af9b5c09b6d70222f0c5f6b3983dc69eef6b99ee6c7ab9b4",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R23",
+      "path": "research/unity-sketch-review-2026-12-04/references/R23-gKJE4J.png",
+      "sha256": "e15b096f2d6520ee8d7a54e2a20efd67c0c14044fe456a9abf0e109ca9973b54",
+      "classification": "user-directed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R24",
+      "path": "research/unity-sketch-review-2026-12-04/references/R24-vJNsdo.png",
+      "sha256": "b408700620df7a79820b4af55de5a9a5100a3e9882b19f712fe081bc8ca8cda9",
+      "classification": "user-directed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R27",
+      "path": "research/unity-sketch-review-2026-12-04/references/R27-uWQCs4.png",
+      "sha256": "8019e7d666fc96e650213759fbf343b5fa4858704aad425fc1142b30b690423a",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R28",
+      "path": "research/unity-sketch-review-2026-12-04/references/R28-hXRovz.png",
+      "sha256": "c4db7328c635c1b088cbc54ecf9e0ca70dabac78c99b04cb003a96ed6f8187d3",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R29",
+      "path": "research/unity-sketch-review-2026-12-04/references/R29-BNk3cJ.png",
+      "sha256": "3c911886470961a1f8b3fc6bfb26314003f2d3533857e6a6071b4ee47365aea0",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R30",
+      "path": "research/unity-sketch-review-2026-12-04/references/R30-AAAlUQ.png",
+      "sha256": "7f018361d9d1408154f563a114aeaf292d4c21de464a89d3e1de6236610244ec",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R31",
+      "path": "research/unity-sketch-review-2026-12-04/references/R31-yBTH77.png",
+      "sha256": "5041532afa0540b5c6abc2bd6dca3cbd7bb60897cbb889ef986bce84679187cc",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R32",
+      "path": "research/unity-sketch-review-2026-12-04/references/R32-Cf2MKS.png",
+      "sha256": "1e91d5dd0b35eecda1d2c6c1f46e0cbcbb153993d68f5eb8f3183b567668317b",
+      "classification": "photo-observed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R33",
+      "path": "research/unity-sketch-review-2026-12-04/references/R33-af9EhM.png",
+      "sha256": "ba6c0268bd32799c8760e566b75925613cf444b30b0448b86ba3207280390632",
+      "classification": "user-directed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R35",
+      "path": "research/unity-sketch-review-2026-12-04/references/R35-obIGVU.png",
+      "sha256": "a58f64f5f799a84aaf41305b13c9aba6bd38135862f5564991c1db7ff1584252",
+      "classification": "user-directed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    },
+    {
+      "id": "R36",
+      "path": "research/unity-sketch-review-2026-12-04/references/R36-zmhg0O.png",
+      "sha256": "a58f64f5f799a84aaf41305b13c9aba6bd38135862f5564991c1db7ff1584252",
+      "classification": "user-directed",
+      "captureDate": null,
+      "rights": "Original user-supplied reference; not included as game texture"
+    }
+  ],
+  "review": {
+    "revision": 5,
+    "status": "approved",
+    "authorization": "User apporve on 2026-12-05 after explicit revision05/resume question",
+    "releaseAuthorized": false
+  },
+  "features": [
+    {
+      "id": "M03-W-north",
+      "kind": "opening-schedule",
+      "input": {
+        "document": "layout",
+        "pointer": "/westReturn/north"
+      },
+      "sources": [
+        "R29",
+        "R33"
+      ],
+      "classification": "photo-observed",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "G-W-underbridge",
+      "kind": "curtain-wall",
+      "input": {
+        "document": "layout",
+        "pointer": "/belowBridge"
+      },
+      "sources": [
+        "R30",
+        "R31",
+        "R33"
+      ],
+      "classification": "user-directed",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "SR01",
+      "kind": "retaining-wall",
+      "input": {
+        "document": "site",
+        "pointer": "/southRetaining"
+      },
+      "sources": [
+        "R27",
+        "R35",
+        "R36"
+      ],
+      "classification": "user-directed",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "PV01-PV04",
+      "kind": "paving",
+      "input": {
+        "document": "site",
+        "pointer": "/paving"
+      },
+      "sources": [
+        "R22",
+        "R23",
+        "R24",
+        "R27"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "T01",
+      "kind": "retaining-wall",
+      "input": {
+        "document": "site",
+        "pointer": "/retaining"
+      },
+      "sources": [
+        "R18",
+        "R30"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "B01-B03-ST01",
+      "kind": "furniture",
+      "input": {
+        "document": "site",
+        "pointer": "/tables"
+      },
+      "sources": [
+        "R19",
+        "R20"
+      ],
+      "classification": "user-directed",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "P01",
+      "kind": "canopy",
+      "input": {
+        "document": "layout",
+        "pointer": "/canopy"
+      },
+      "sources": [
+        "R01",
+        "R14"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "M01",
+      "kind": "opening-schedule",
+      "input": {
+        "document": "layout",
+        "pointer": "/streetHigh/openings"
+      },
+      "sources": [
+        "R28"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "M02",
+      "kind": "opening-schedule",
+      "input": {
+        "document": "layout",
+        "pointer": "/streetLow/openings"
+      },
+      "sources": [
+        "R28"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "M03-N",
+      "kind": "opening-schedule",
+      "input": {
+        "document": "layout",
+        "pointer": "/northSide/openings"
+      },
+      "sources": [
+        "R28"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "M03-S",
+      "kind": "opening-schedule",
+      "input": {
+        "document": "layout",
+        "pointer": "/southSide/openings"
+      },
+      "sources": [
+        "R28"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Count/direction decisions approved; inherited or source-registered metric extents/levels remain estimated. Hidden geometry is not accepted by this packet."
+    },
+    {
+      "id": "SB-R31-shortcut",
+      "kind": "furniture",
+      "input": {
+        "document": "site",
+        "pointer": "/stoneBench"
+      },
+      "sources": [
+        "R31",
+        "R32"
+      ],
+      "classification": "estimated",
+      "uncertainty": "Conditional source-camera/ground registration; \u00b11m plan uncertainty; 0.45m lawnward clearance adjustment recorded"
+    },
+    {
+      "id": "R29-roof-screen",
+      "kind": "roof-screen",
+      "input": {
+        "document": "layout",
+        "pointer": "/westReturn/roofScreen"
+      },
+      "sources": [
+        "R29"
+      ],
+      "classification": "photo-observed",
+      "uncertainty": "Existence/type observed; height, pitch and depth estimated from rectified source proportions"
+    },
+    {
+      "id": "R29-textured-piers",
+      "kind": "brick-relief",
+      "input": {
+        "document": "layout",
+        "pointer": "/westReturn/texturedPiers"
+      },
+      "sources": [
+        "R29"
+      ],
+      "classification": "photo-observed",
+      "uncertainty": "Texture zones observed; exact relief depth/course estimated; not a survey of individual perforations"
+    },
+    {
+      "id": "R28-street-textured-piers",
+      "kind": "brick-relief",
+      "input": {
+        "document": "layout",
+        "pointer": "/streetHigh/texturedPiers"
+      },
+      "sources": [
+        "R28"
+      ],
+      "classification": "photo-observed",
+      "uncertainty": "Texture zones observed; exact relief depth/course estimated; not a survey of individual perforations"
+    }
+  ],
+  "algorithmManifest": [
+    {
+      "stage": "rectification",
+      "owner": "tools/register-unity-review05.py",
+      "status": "reused",
+      "upstream": {
+        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
+        "file": "tools/street_fronts.py",
+        "symbol": "warp",
+        "sha256": "d9eb04b806fafe1a7ca6a197a6df15dca10d8b85532dde06264ca0109dd2b2cf"
+      },
+      "invariants": "Eight-parameter inverse perspective; original pixels retained",
+      "differences": "WPI source controls and estimated scale; no Cambridge constants",
+      "evidence": "implementation-r05/R29-registration.json"
+    },
+    {
+      "stage": "wall-cut-depth",
+      "owner": "src/building-pipeline/compiler.js",
+      "status": "adapted",
+      "upstream": {
+        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
+        "file": "src/yard-survey-walls.js",
+        "symbol": "collectYardFaces/prepareYardWalls/drawOpening",
+        "sha256": "8d952960583435a39886b17fb83ff0cbb0265695b8ac0634f2fe7f97f97bc248"
+      },
+      "invariants": "Connected coplanar faces; signed half-plane cuts; recessed glass and closed reveals",
+      "differences": "WPI explicit faces/materials; back shell cut with same apertures; no inferred rows",
+      "evidence": "pending geometry acceptance"
+    },
+    {
+      "stage": "body-collision",
+      "owner": "src/building-pipeline/collision.js",
+      "status": "adapted",
+      "upstream": {
+        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
+        "file": "src/collision.js",
+        "symbol": "register/axis/intersects/move/sweepFootHeight/raycast",
+        "sha256": "fa72efd3fc461a167d696188d75b8a4e2e7fedddf36efccf3599b88a022a6223"
+      },
+      "invariants": "World-transformed indexed/instanced triangles; continuous SAT; slide/headroom; descent-only support",
+      "differences": "Explicit WPI roots and inverse authoring frame; Cambridge inventory excluded; terrain is real mesh",
+      "evidence": "implementation-r05/jumping-fixtures.json"
+    },
+    {
+      "stage": "support-jump",
+      "owner": "src/building-pipeline/motion.js",
+      "status": "adapted",
+      "upstream": {
+        "commit": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1",
+        "file": "src/ground-motion.js",
+        "symbol": "createGroundMotion",
+        "sha256": "ccbe958c746b8bf438172d3196334568104cf0a3d1122e0f40000ffbacd89347"
+      },
+      "invariants": "Bounded substeps, body sweep, step lift and down-sweep; fall without support",
+      "differences": "Actual WPI meshes replace named ground overrides; WPI adds fresh grounded jump, exact gravity displacement and bounded air acceleration",
+      "evidence": "implementation-r05/jumping-fixtures.json"
+    }
+  ],
+  "limits": [
+    "Current Unity integration packet; does not mark the campus-wide acquisition/fitting/comparison pipeline complete",
+    "R31 bench registration and matched-camera acceptance remain pending",
+    "2021 LiDAR predates finished Unity",
+    "Hidden faces/levels and scale remain estimated or unknown"
+  ]
+}

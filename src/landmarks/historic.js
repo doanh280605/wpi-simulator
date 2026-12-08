@@ -1,11 +1,12 @@
-import {BufferGeometry,Float32BufferAttribute,Shape,Path,ExtrudeGeometry,CylinderGeometry} from '../../vendor/three.module.js';
+import {BufferGeometry,Float32BufferAttribute,Shape,Path,ShapeGeometry,ExtrudeGeometry,CylinderGeometry} from '../../vendor/three.module.js';
 import {box as physicalBox,paint,landmarkMaterials} from './realism-kit.js';
+import {photographicMasonry} from './photo-materials.js';
 // Footprint bases and measured eave heights belong to the data pipeline.
 // Roof/addition shapes below follow the viewed WPI references; missing dimensions remain estimates.
 export const historicStyles = {
-  '87658341': {wall:'#a6a59a',roof:'#454849',trim:'#d4cfc0',masonryKind:3,fallbackHeight:11.6,roofKind:'flat',floorHeight:4.0,windowWidth:1.35,noWindows:true},
+  '87658341': {photoMaterial:'boynton-stone',wall:'#a6a59a',roof:'#454849',trim:'#d4cfc0',masonryKind:3,fallbackHeight:11.6,roofKind:'flat',floorHeight:4.0,windowWidth:1.35,noWindows:true},
   '87658289': {wall:'#984e3c',roof:'#424747',trim:'#d9cdb5',frameColor:'#d8d8cc',fallbackHeight:10.3,roofKind:'flat',floorHeight:3.5,windowWidth:1.35,windowHeight:2.35,windowSill:.65,parts:washburnParts},
-  '981021226': {wall:'#8d4a38',roof:'#4b4a45',trim:'#c8b89c',fallbackHeight:14.8,roofKind:'flat',floorHeight:3.7,windowWidth:1.4},
+  '981021226': {wall:'#8d4a38',roof:'#4b4a45',trim:'#c8b89c',fallbackHeight:14.8,roofKind:'flat',floorHeight:4.5,windowWidth:1.4},
   '87658306': {wall:'#994e3a',roof:'#4a4a45',trim:'#d4c5ac',fallbackHeight:12.7,roofKind:'flat',floorHeight:4.2,windowWidth:1.55},
   '87658350': {wall:'#98533f',roof:'#494944',trim:'#cbbb9c',fallbackHeight:14.3,roofKind:'flat',floorHeight:3.6,windowWidth:1.4},
   '87658344': {wall:'#945b46',roof:'#50514b',trim:'#d6d1c2',frameColor:'#e2e1d8',fallbackHeight:11.9,roofKind:'flat',floorHeight:3.6,windowWidth:1.15,windowHeight:2.2,windowSill:.7,windowPeriod:2.9},
@@ -49,13 +50,16 @@ export function prepareHistoricBuildings(buildings){
       for(const side of [-1,1])for(let i=0;i<10;i++){
         const u=-20+i*4.4;if(side>0&&u>13&&u<20.4)continue;
         const v=facadeHit(f,u,side);if(v===null)continue;
-        for(const cy of [3.65,7.95]){const [x,z]=f.point(u,v);open.push({x,z,width:1.35,bottom:(cy-1.525)*level,top:(cy+1.525)*level});}
+        for(const cy of [3.65,7.95]){if(side>0&&u< -8.09&&cy===7.95)continue;const [x,z]=f.point(u,v);open.push({x,z,width:1.35,bottom:(cy-1.525)*level,top:(cy+1.525)*level});}
       }
       for(const side of [-1,1])for(const v of [-5.5,-1.3,2.9]){
         const u=facadeHit(f,v,side,0);if(u===null)continue;
         for(const cy of [3.65,7.95]){const [x,z]=f.point(u,v);open.push({x,z,width:1.35,bottom:(cy-1.5)*level,top:(cy+1.5)*level});}
       }
       for(const [u,v,width,bottom,top] of [[16.75,10.35,3.4,.45,5.35],[15.95,10.35,1.2,9.1,11.38],[17.55,10.35,1.2,9.1,11.38],[-4.5,9.65,2.1,.35,3.8]]){const [x,z]=f.point(u,v);open.push({x,z,width,bottom,top});}
+      // The photographed west FRONT cross-gable has two long Gothic lancets.
+      // Cut the body below the eave; the matching granite gable has the upper holes.
+      for(const u of [-18.36,-12.36]){const [x,z]=f.point(u,9.11);open.push({x,z,width:1.85,bottom:6.35,top:b.height});}
       b.openings=open;
     }else if(b.id==='87658289'){
       b.height=9.94;b.roofHeight=4.58;b.roofTop=29.8;b.towerHeight=20.8;
@@ -64,6 +68,10 @@ export function prepareHistoricBuildings(buildings){
       const f=frame(b),v=facadeHit(f,0,1),[x,z]=f.point(0,v);
       // South plaza is about 169m; the footprint datum is 166m.
       b.extraOpenings=[{x,z,width:2.2,bottom:3.05,top:7.05}];
+      // Five upper sashes and four flanking lower sashes on the photographed short end.
+      // Keep the downhill basement's existing openings and surrounding walls intact.
+      for(const u of [-4.2,-2.1,0,2.1,4.2]){const [x,z]=f.point(u,v);b.extraOpenings.push({x,z,width:1.10,bottom:8.1,top:10.3});}
+      for(const u of [-4.2,-2.1,2.1,4.2]){const [x,z]=f.point(u,v);b.extraOpenings.push({x,z,width:1.10,bottom:4.4,top:6.6});}
     }else{
       b.roofHeight=0;b.roofTop=b.height+.55;
       if(b.id==='87658306'){
@@ -75,9 +83,15 @@ export function prepareHistoricBuildings(buildings){
           const n=Math.max(1,Math.floor(len/3.3));
           for(let j=0;j<n;j++)for(let floor=0;floor<3;floor++)open.push({x:a[0]+dx*(j+.5)/n,z:a[1]+dz*(j+.5)/n,width:Math.min(1.55,len/n-.6),bottom:.8+floor*4.2,top:3.3+floor*4.2});
         }
-        if(v!==null){const [x,z]=f.point(3,v);open.push({x,z,width:4.8,bottom:b.height*.045,top:b.height*.815});}
+        if(v!==null){
+          const [x,z]=f.point(3,v);open.push({x,z,width:4.8,bottom:b.height*.045,top:b.height*.815});
+          for(const u of [-9.5,13.8]){const [x,z]=f.point(u,v);open.push({x,z,width:3.9,bottom:b.height*.42,top:b.height*.73});open.push({x,z,width:3.9,bottom:.75,top:4.6});}
+        }
         if(v!==null){const [x,z]=f.point(-.3,v);open.push({x,z,width:29,bottom:b.height*.87-.4,top:b.height*.87+.4});}
         const [x,z]=f.point(-20.03,22.85);open.push({x,z,width:6.8,bottom:b.height*.01,top:b.height*.97});b.openings=open;
+      }
+      if(b.id==='981021226'){
+        const f=frame(b),u=facadeHit(f,-.8,-1,0);if(u!==null){const [x,z]=f.point(u,-.8);b.extraOpenings=[{x,z,width:3.6,bottom:.45,top:5.55}];}
       }
       if(b.id==='87658298'){
         b.openings=[];
@@ -188,11 +202,40 @@ function pointedDormer(ctx,f,u,base,v,rise){
   localBox(ctx,f,u,base+height*.44,v-.01,openingW,.055,.08,'trim');
 }
 
+// Original WPI winter photograph clearly exposes this one elevation: two tall
+// pointed lancets with an oculus above. Do not mirror them onto unseen rear faces.
+function boyntonWestFront(ctx,f,eave,rise){
+  const center=-15.36,front=9.16,bottom=6.25,top=eave+rise*.90,width=14.55;
+  const arch=(object,du,lo,hi,w)=>{const r=w/2,spring=hi-1.12;object.moveTo(du-r,lo);object.lineTo(du+r,lo);object.lineTo(du+r,spring);object.quadraticCurveTo(du+r*.83,hi-.42,du,hi);object.quadraticCurveTo(du-r*.83,hi-.42,du-r,spring);object.closePath();return object;};
+  const outline=new Shape();outline.moveTo(-width/2,bottom);outline.lineTo(width/2,bottom);outline.lineTo(width/2,eave);outline.lineTo(0,top);outline.lineTo(-width/2,eave);outline.closePath();
+  const openingTop=eave+3.25,oculusY=eave+4.40;
+  for(const du of [-3,3])outline.holes.push(arch(new Path(),du,6.35,openingTop,1.85));
+  const roundHole=new Path();roundHole.absarc(0,oculusY,.44,0,Math.PI*2,true);outline.holes.push(roundHole);
+  const place=(geometry,v)=>{geometry.rotateY(f.angle);const [x,z]=f.point(center,v);geometry.translate(x,f.g,z);return geometry;};
+  const wall=new ExtrudeGeometry(outline,{depth:.20,bevelEnabled:false,curveSegments:16});
+  ctx.add(paint(place(wall,front),'#a6a59a',3),photographicMasonry('boynton-stone'));
+  for(const du of [-3,3]){
+    const pane=new Shape();arch(pane,du,6.35,openingTop,1.85);
+    ctx.add(paint(place(new ShapeGeometry(pane),front-.045),'#708b95'),landmarkMaterials.glass);
+    const frame=new Shape();arch(frame,du,6.24,openingTop+.13,2.11);frame.holes.push(arch(new Path(),du,6.35,openingTop,1.85));
+    ctx.add(paint(place(new ExtrudeGeometry(frame,{depth:.12,bevelEnabled:false,curveSegments:16}),front+.16),'#d4cfc0'),landmarkMaterials.masonry);
+    // Thin pale sash divisions follow the tall, continuous source openings.
+    localBox(ctx,f,center+du,(6.35+openingTop)/2,front+.15,.055,openingTop-6.35,.07,'trim');
+    for(const y of [7.35,9.10,10.85,12.60])localBox(ctx,f,center+du,y,front+.15,1.85,.055,.07,'trim');
+  }
+  const ring=new Shape();ring.absarc(0,oculusY,.56,0,Math.PI*2,false);const hole=new Path();hole.absarc(0,oculusY,.44,0,Math.PI*2,true);ring.holes.push(hole);
+  ctx.add(paint(place(new ExtrudeGeometry(ring,{depth:.10,bevelEnabled:false,curveSegments:20}),front+.15),'#d4cfc0'),landmarkMaterials.masonry);
+  const glass=new Shape();glass.absarc(0,oculusY,.44,0,Math.PI*2,false);
+  ctx.add(paint(place(new ShapeGeometry(glass),front-.035),'#54747f'),landmarkMaterials.glass);
+}
+
 function boynton(ctx,b) {
   const f=frame(b),h=f.h,rise=riseOf(b,6.2),level=h/11.6;
   // Viewed front/rear photos show the long steep gable plus the broad west cross-gable.
   localRoof(ctx,f,-.5,h,-.25,45.7,20.5,rise);
-  localRoof(ctx,f,-17.1,h,-.3,18.7,14.0,rise*.90,'slate',HALF_PI);
+  // Align the west roof with its actual 14.55m-wide footprint wing; retain eave/rise.
+  localRoof(ctx,f,-15.36,h,-.3,18.7,14.9,rise*.90,'slate',HALF_PI);
+  boyntonWestFront(ctx,f,h,rise);
   if(!b.measuredRoofSurface)localBox(ctx,f,-.5,h-.2,-.8,46.3,.35,19.9,'stone');
   for(const side of [-1,1]) {
     for(let i=0;i<10;i++) {
@@ -202,6 +245,7 @@ function boynton(ctx,b) {
       if(v===null)continue;
       // The viewed lower two storeys have rectangular sashes; the Gothic arch is at roof level.
       for(const y of [3.65,7.95]) {
+        if(side>0&&u< -8.09&&y===7.95)continue;
         localBox(ctx,f,u,y*level,v,1.35,3.05*level,.13,'glass');
         localBox(ctx,f,u,(y-1.64)*level,v,1.8,.18,.42,'stone');
         for(const du of [-.64,.64])localBox(ctx,f,u+du,y*level,v+.06*side,.075,3.05*level,.12,'trim');
@@ -242,7 +286,7 @@ function boynton(ctx,b) {
     if(v===front){for(const [du,width] of [[-2.45,1.9],[0,.35],[2.45,1.9]])localBox(ctx,f,towerU+du,(lower+windowBottom)/2,v,width,windowBottom-lower,.42,'stone');}
     else localBox(ctx,f,towerU,(lower+windowBottom)/2,v,6.8,windowBottom-lower,.42,'stone');
     localBox(ctx,f,towerU,(windowTop+towerBody)/2,v,6.8,towerBody-windowTop,.42,'stone');
-    for(const [du,width] of [[-2.85,1.1],[-.875,.65],[.875,.65],[2.85,1.1]])localBox(ctx,f,towerU+du,(windowBottom+windowTop)/2,v,width,windowTop-windowBottom,.42,'stone');
+    for(const [du,width] of (v===front?[[-2.925,.95],[-1.4,.5],[0,.5],[1.4,.5],[2.925,.95]]:[[-2.85,1.1],[-.875,.65],[.875,.65],[2.85,1.1]]))localBox(ctx,f,towerU+du,(windowBottom+windowTop)/2,v,width,windowTop-windowBottom,.42,'stone');
   }
   for(const u of [towerU-3.2,towerU+3.2]){
     localBox(ctx,f,u,(lower+towerBody)/2,towerV,.42,towerBody-lower,5.5,'stone');
@@ -250,7 +294,8 @@ function boynton(ctx,b) {
   for(const y of [h*.35,h-.1,towerBody-.15])localBox(ctx,f,towerU,y,towerV,7.2,.28,6.0,'trim');
   glazedArch(ctx,f,towerU,2.9,front+.13,3.4,4.9);
   for(const du of [-.8,.8])glazedArch(ctx,f,towerU+du,11.5,front+.13,1.2,4.8);
-  for(const du of [-1.75,0,1.75])glazedArch(ctx,f,towerU+du,(windowBottom+windowTop)/2,front+.13,1.1,3.5);
+  // The viewed clock-tower facade has FOUR upper lancets, not three.
+  for(const du of [-2.1,-.7,.7,2.1])glazedArch(ctx,f,towerU+du,(windowBottom+windowTop)/2,front+.13,.90,3.5);
   mansard(ctx,f,towerU,towerBody,towerV,7.7,6.4,towerRise,2.9);
   // The source clock-tower roof has restrained reddish slate courses.
   for(const fraction of [.45,.66])mansard(ctx,f,towerU,towerBody+towerRise*fraction,towerV,7.72-5.8*fraction,6.42-5.8*fraction,towerRise*.035,2.9*.035,'#956b61');
@@ -289,7 +334,9 @@ function washburn(ctx,b) {
   // cupola with slender posts, and the arm/hammer vane. Never a red octagonal drum.
   const u=17.0,v=8.3,[tx,tz]=f.point(u,v);
   const cupola=Number.isFinite(b.towerHeight)?b.towerHeight:20.8,roofBase=14.2;
-  localBox(ctx,f,u,13.3,v,6.6,1.8,6.6,'brick');
+  // The square brick tower rises continuously from the main east-wing eave.
+  // A short 12.4–14.2m cap left a visible floating gap above the 9.94m eave.
+  localBox(ctx,f,u,(h+roofBase)/2,v,6.6,roofBase-h,6.6,'brick');
   localBox(ctx,f,u,roofBase-.12,v,7.1,.26,7.1,'trim');
   mansard(ctx,f,u,roofBase,v,7.2,7.2,cupola-roofBase,2.4);
   const cylinder=(cy,rt,rb,height,mat)=>{const geo=new CylinderGeometry(rt,rb,height,8),[type,color,kind]=surface(mat);geo.rotateY(f.angle);geo.translate(tx,f.g+cy,tz);ctx.add(paint(geo,color,kind),landmarkMaterials[type]);};
@@ -314,49 +361,108 @@ function salisbury(ctx,b) {
   bandEdges(ctx,b,h*.74,.19,'trim');
   bandEdges(ctx,b,h-.12,.42,'brick');
   const f=frame(b),u=facadeHit(f,-.8,-1,0);
-  if(u!==null)glazedArch(ctx,f,u,3.0,-.8,3.6,5.1,HALF_PI);
+  if(u!==null){
+    // The viewed entrance has a broad rectangular ashlar surround around its arch,
+    // not only a thin pale arch line applied directly to red brick.
+    for(const dv of [-2.35,2.35])localBox(ctx,f,u-.04,3.25,-.8+dv,.28,6.5,1.1,'stone');
+    localBox(ctx,f,u-.04,6.32,-.8,.28,.66,5.8,'stone');
+    glazedArch(ctx,f,u-.02,3.0,-.8,3.6,5.1,HALF_PI);
+  }
 }
 
+// Fit an arched silhouette into a real rectangular wall cutout. Brick corner
+// masks and recessed jambs make a deep opening rather than a pale glazed plaque.
+function atwaterArch(ctx,f,u,bottom,top,v,width,recess=false){
+  const r=width/2,spring=top-r,depth=recess?1.0:.22;
+  const arc=[];for(let i=0;i<=16;i++){const x=-r+width*i/16;arc.push([u+x,spring+Math.sqrt(Math.max(0,r*r-x*x)),v]);}
+  const points=[],faces=[];
+  for(let i=0;i<arc.length-1;i++){
+    const a=arc[i],b=arc[i+1],n=points.length;
+    points.push(a,b,[b[0],top,v],[a[0],top,v]);faces.push([n,n+1,n+2],[n,n+2,n+3]);
+  }
+  localMesh(ctx,f,points,faces,'brick');
+  const sh=new Shape();sh.moveTo(-r,bottom);sh.lineTo(r,bottom);sh.lineTo(r,spring);sh.absarc(0,spring,r,0,Math.PI,false);sh.closePath();
+  const geo=new ExtrudeGeometry(sh,{depth:.025,bevelEnabled:false,curveSegments:16});geo.rotateY(f.angle);const [x,z]=f.point(u,v-depth);geo.translate(x,f.g,z);const [type,color,kind]=surface(recess?'dark':'glass');ctx.add(paint(geo,color,kind),landmarkMaterials[type]);
+  // The shared wall supplies a pane at -0.16m for each rectangular cutout.
+  // An opaque dark inner portal plane at -0.10m covers that generic pane and
+  // reads as the source's deep shaded passage, with actual brick arch reveals.
+  if(recess){
+    const shade=new Shape();shade.moveTo(-r,bottom);shade.lineTo(r,bottom);shade.lineTo(r,spring);shade.absarc(0,spring,r,0,Math.PI,false);shade.closePath();
+    const g=new ExtrudeGeometry(shade,{depth:.02,bevelEnabled:false,curveSegments:16});g.rotateY(f.angle);const [sx,sz]=f.point(u,v-.10);g.translate(sx,f.g,sz);ctx.add(paint(g,'#172126'),landmarkMaterials.metal);
+  }
+  for(const du of [-r,r])localBox(ctx,f,u+du,(bottom+spring)/2,v-depth/2,.13,spring-bottom,depth,'brick');
+  for(let i=0;i<arc.length-1;i++){
+    const a=arc[i],b=arc[i+1];localMesh(ctx,f,[a,b,[b[0],b[1],v-depth],[a[0],a[1],v-depth]],[[0,1,2],[0,2,3]],'brick');
+  }
+  if(!recess){
+    localBox(ctx,f,u,(bottom+spring)/2,v-.03,.075,spring-bottom,.11,'trim');
+    localBox(ctx,f,u,spring-.18,v-.02,width,.075,.11,'trim');
+  }
+}
 function atwaterKent(ctx,b) {
   const f=frame(b,-.499),h=f.h;
-  bandEdges(ctx,b,1.0,.5,'stone');
-  bandEdges(ctx,b,h-.12,.3,'brick');
-  // Viewed entry addition: large flat brick mass, a tall recess, and a full-height
-  // glazed side wall. Earlier small glass box was inside the footprint and in the wrong place.
+  bandEdges(ctx,b,1.0,.5,'stone');bandEdges(ctx,b,h-.12,.3,'brick');
   const front=facadeHit(f,3,1);
   if(front!==null) {
-    glazedArch(ctx,f,3,h*.43,front,4.8,h*.77);
+    // Viewed WPI photographs: central open/shaded tall arch, TWO flanking
+    // arched windows and rectangular glazing below, narrow clerestory above.
+    atwaterArch(ctx,f,3,h*.045,h*.815,front,4.8,true);
+    for(const u of [-9.5,13.8]){
+      atwaterArch(ctx,f,u,h*.42,h*.73,front,3.9);
+      localBox(ctx,f,u,2.675,front-.03,3.9,3.85,.035,'glass');
+      for(const du of [-1.25,0,1.25])localBox(ctx,f,u+du,2.675,front+.01,.07,3.85,.12,'trim');
+    }
     localBox(ctx,f,-.3,h*.87,front,29,.8,.14,'glass');
+    for(let i=0;i<15;i++)localBox(ctx,f,-14.8+i*29/14,h*.87,front+.09,.065,.82,.10,'trim');
   }
   const side=-20.03;
   localBox(ctx,f,side,h*.49,22.85,.16,h*.96,6.8,'glass');
   for(const v of [19.55,21.15,22.85,24.55,26.15])localBox(ctx,f,side-.05,h*.49,v,.22,h*.98,.14,'dark');
   for(const y of [h*.28,h*.55,h*.79])localBox(ctx,f,side-.05,y,22.85,.22,.14,6.8,'dark');
-  // Older-wing roof elevations require separate measured parts; do not invent new masses.
+  // Older-wing roof elevations require separate measured parts; no inferred new mass.
 }
 
 function stratton(ctx,b) {
   const f=frame(b),h=f.h;
-  bandEdges(ctx,b,2.35,.42,'stone');
-  bandEdges(ctx,b,h-.15,.4,'brick');
-  // The 2024/2025 photographs show the copper/glass connection in the NORTHWEST
-  // notch between Stratton and the lower Project Center, not beside Stratton's west wall.
-  const u=-6.2,v=-18.25,linkHeight=h+.8,copper='#b77950';
-  localBox(ctx,f,u,linkHeight/2,v,4.5,linkHeight,7.25,copper);
-  localBox(ctx,f,-8.58,h*.46,v,.18,h*.85,6.4,'glass');
-  localBox(ctx,f,-8.70,h*.26,v,.14,.20,6.5,'dark');
-  localBox(ctx,f,-8.70,h*.66,v,.14,.20,6.5,'dark');
-  localBox(ctx,f,u,linkHeight+.15,v,4.8,.30,7.55,copper);
-  // The low connector bay steps down to the neighboring historic Project Center.
-  localBox(ctx,f,u,h*.45,-22.9,4.5,h*.90,2.1,copper);
+  bandEdges(ctx,b,2.35,.42,'stone');bandEdges(ctx,b,h-.15,.4,'brick');
+  // July 24 2026 Canto panorama supersedes the older orange-copper image:
+  // pale standing-seam tower behind a projecting TWO-level glass entry bay.
+  const u=-6.2,v=-18.25,linkHeight=h+.8,metal='#b8b6ae';
+  localBox(ctx,f,u,linkHeight/2,v,4.5,linkHeight,7.25,metal);
+  for(const vv of [-21.25,-20.25,-19.25,-18.25,-17.25,-16.25,-15.25])localBox(ctx,f,-8.48,linkHeight*.65,vv,.05,linkHeight*.68,.045,'#9f9f99');
+  // The main building's 1.0m median datum is almost a metre above this
+  // entrance. Current authored-frame paving support sampled across the west
+  // threshold is 0.076–0.113m; July 2026 reference shows a flush entry, no podium.
+  // Tie only this projecting bay to the highest sampled support plus 2mm.
+  const entryFloor=.115,entryBase=entryFloor-f.g;
+  localBox(ctx,f,-9.25,entryBase+4.8,v,1.9,9.6,7.25,metal);
+  for(const [cy,height] of [[1.8375,3.625],[6.45,3.9]]){
+    localBox(ctx,f,-10.23,entryBase+cy,v,.08,height,6.65,'glass');
+    for(let i=0;i<7;i++)localBox(ctx,f,-10.30,entryBase+cy,v-3.3+i*1.1,.10,height,.065,'dark');
+  }
+  for(const y of [.04,3.68,4.49,8.43,9.55])localBox(ctx,f,-10.30,entryBase+y,v,.10,y===.04?.08:.12,7.25,'dark');
+  // The low neighboring connection keeps its existing ground interface.
+  localBox(ctx,f,u,h*.45,-22.9,4.5,h*.90,2.1,metal);
   localBox(ctx,f,u,h*.39,-24.03,3.9,h*.66,.16,'glass');
 }
 
+function footprintHip(ctx,f,height,rise){
+  // Follow the actual chamfered Olin footprint instead of a rectangular roof
+  // projecting unsupported wings beyond its short-end walls.
+  const ring=f.ring,points=[],faces=[];
+  for(const [u,v] of ring)points.push([u*1.025,height-.04,v*1.006]);
+  for(const [u,v] of ring)points.push([u*.08,height+rise,v*.86]);
+  const n=ring.length,signed=ring.reduce((sum,p,i)=>sum+p[0]*ring[(i+1)%n][1]-ring[(i+1)%n][0]*p[1],0);
+  for(let i=0;i<n;i++){const j=(i+1)%n;const pair=[[i,j,n+j],[i,n+j,n+i]];faces.push(...(signed>0?pair.map(t=>t.slice().reverse()):pair));}
+  localMesh(ctx,f,points,faces,'slate');
+  const cap=new Shape();ring.forEach(([u,v],i)=>i?cap.lineTo(u*.08,-v*.86):cap.moveTo(u*.08,-v*.86));cap.closePath();
+  const geo=new ShapeGeometry(cap);geo.rotateX(-HALF_PI);geo.rotateY(f.angle);const [x,z]=f.point(0,0);geo.translate(x,f.g+height+rise,z);ctx.add(paint(geo,'#42494e'),landmarkMaterials.metal);
+}
 function olin(ctx,b) {
   const f=frame(b),h=f.h,rise=riseOf(b,3.3);
   // Actual WPI image: Georgian brick hall, pitched roof and a central brick pediment.
   // Remove the invented modern canopy, full-height pale piers and roof plant box.
-  mansard(ctx,f,-.1,h,.1,21.7,66.6,rise,9.6);
+  footprintHip(ctx,f,h,rise);
   const entryV=4.5,front=facadeHit(f,entryV,-1,0);
   if(front!==null) {
     glazedArch(ctx,f,front-.2,2.8,entryV,3.0,4.3,HALF_PI);
@@ -364,8 +470,8 @@ function olin(ctx,b) {
   // The whole-width triangular brick pediment is on the SHORT south facade;
   // the long west entrance has a small rounded stone doorhead instead.
   const south=facadeHit(f,0,1);
-  localRoof(ctx,f,-.1,h,south,.22,21.4,rise,'brick',HALF_PI);
-  localBox(ctx,f,-.1,h-.05,south+.12,21.8,.22,.5,'trim');
+  localRoof(ctx,f,-.2,h-.08,south,.22,11.4,rise,'brick',HALF_PI);
+  localBox(ctx,f,-.2,h-.05,south+.12,11.65,.22,.5,'trim');
   // The photographed main entrance is on this short end, at the upper plaza
   // grade, not at the low datum beside the downhill basement.
   const entry=3.05;
@@ -422,7 +528,7 @@ export function decorateHistoric(ctx,landmarks) {
 // Y values are relative to building.ground; negative values are valid downhill.
 export const historicReview={
   '87658341':{name:'Boynton lawn front and clock tower',position:[48,-1.3,111],target:[53.5,12.8,60]},
-  '87658289':{name:'Washburn west Quad facade and rear cupola',position:[40,2.5,14],target:[54.0,10.6,-8]},
+  '87658289':{name:'Washburn east mansard and cupola approach',position:[99,2.1,53],target:[78,13,15]},
   '981021226':{name:'Salisbury west courtyard and arched portal',position:[23,.7,-75],target:[53,8.2,-73]},
   '87658306':{name:'Atwater Kent south arch and west glazing',position:[39,6.49,-102],target:[75,9.3,-119]},
   '87658350':{name:'Stratton northwest copper and glass connection',position:[6,.7,-41],target:[25,8.5,-4]},

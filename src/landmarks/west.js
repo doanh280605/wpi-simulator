@@ -6,7 +6,7 @@ import {box as physicalBox,beam as physicalBeam,quad,prism,paint,landmarkMateria
 // Source notes and unresolved dimensions: research/studio-visual-review.md.
 export const westStyles = {
   '152166125': { wall: '#a19c87', roof: '#45494a', trim: '#c7c0a5', height: 6.92, roofKind: 'flat', floorHeight: 3.3, windowWidth: 1.1,windowHeight:1.8,windowPeriod:2.9,windowSill:.65,masonryKind:3 },
-  '87658314': { wall: '#ad7762', roof: '#42494a', trim: '#d9d5bd', height: 7.6, roofKind: 'flat', floorHeight: 3.55, windowWidth: 1.35,windowHeight:2.1,windowPeriod:15,windowSill:.68 },
+  '87658314': { wall: '#ad7762', roof: '#42494a', trim: '#d9d5bd', height: 7.6, roofKind: 'flat', floorHeight: 3.55, windowWidth: 1.35,windowHeight:2.1,windowPeriod:6.5,windowSill:.68 },
   '87658299': { wall: '#985646', roof: '#585851', trim: '#d0c5ad', height: 10, roofKind: 'flat', floorHeight: 4.5, windowWidth: 2.6, noWindows: true },
   '152166085': { wall: '#934c3e', roof: '#575d58', trim: '#c8c2af', height: 16, roofKind: 'flat', floorHeight: 4.5, windowWidth: 2.4 },
   '87658294': { wall: '#905543', roof: '#565a56', trim: '#c2b79e', height: 12.5, roofKind: 'flat', floorHeight: 5, windowWidth: 1.5, noWindows: true },
@@ -211,7 +211,21 @@ function higginsHouse(ctx, b) {
       f.physicalBox(-5.1+Math.cos(a)*3.0,tt+.16,-10.1+Math.sin(a)*3.2,1.10,.68,.58,'masonry','#c3bea8',-a+Math.PI/2);
     }
   }
-  // Retain only the large half-timber band apparent in the viewed facade.
+  // Refreshed July31,2026 original shows BRICK between dark timbers on this
+  // right-hand courtyard wing (local z=-3.1). It supersedes the earlier
+  // pale-plaster interpretation; the other Tudor wing keeps its buff infill.
+  // Infill follows the existing three physical window apertures, not a solid
+  // sheet over glazing. Bay dimensions remain estimates constrained by that wall.
+  const front=-3.22,lo=-21.49,hi=-11.25,stride=(hi-lo)/3,ww=1.1;
+  const gaps=[lo];
+  for(let n=0;n<3;n++){const mid=lo+(n+.5)*stride;gaps.push(mid-ww/2,mid+ww/2);}
+  gaps.push(hi);
+  for(let n=0;n<gaps.length-1;n+=2){const a=gaps[n],c=gaps[n+1];f.physicalBox((a+c)/2,5.11,front,c-a,3.62,.08,'masonry','#9a6c52',0,1);}
+  f.physicalBox((lo+hi)/2,3.62,front,hi-lo,.64,.08,'masonry','#9a6c52',0,1);
+  f.physicalBox((lo+hi)/2,6.34,front,hi-lo,1.17,.08,'masonry','#9a6c52',0,1);
+  for(const y of [3.38,6.78])f.physicalBox((lo+hi)/2,y,front-.07,hi-lo,.20,.13,'masonry','#564c3d');
+  for(let n=0;n<=3;n++)f.physicalBox(lo+n*stride,5.08,front-.07,.16,3.4,.13,'masonry','#564c3d');
+  // Retain the previously reviewed rear band too; the two are distinct faces.
   f.box(-15.4, h * .64, 4.7, 12.4, .24, .18, 'wood');
   for (const x of [-20.7, -17.2, -13.7, -10.2]) f.box(x, h * .76, 4.7, .24, h * .25, .18, 'wood');
   for(const z of [-2.6,.8,4.2])f.physicalBox(-21.92,h+r*.32,z,.14,r*.65,.14,'masonry','#564c3d');
@@ -221,8 +235,11 @@ function higginsHouse(ctx, b) {
   f.physicalBox(-5.1,4.85,-13.45,1.5,2.1,.12,'metal','#576564');
   for(const xx of [-5.62,-5.1,-4.58])f.physicalBox(xx,4.85,-13.55,.055,2.1,.10,'masonry','#c3bea7');
   f.physicalBox(-5.1,4.85,-13.57,1.55,.07,.1,'masonry','#c3bea7');
-  f.physicalBox(-5.1,1.25,-14.5,1.35,2.5,.2,'metal','#554c3e');
-  f.gable(-5.1,2.3,-14.9,3.6,3.5,1.9,'#3d4542','#ada58f',Math.PI/2,0);
+  // July31,2026 original: the projecting porch gable and door are dark
+  // weathered carved timber, not a pale stone pediment or shiny metal leaf.
+  // Keep the reviewed porch/door envelope and threshold; fine carving is omitted.
+  f.physicalBox(-5.1,1.25,-14.5,1.35,2.5,.2,'masonry','#6b514b',0,0);
+  f.gable(-5.1,2.3,-14.9,3.6,3.5,1.9,'#3d4542','#6b514b',Math.PI/2,0);
   for(const x of [-16,-9,8]){
     f.physicalBox(x,h+r*.45,-6.5,.8,3.8,.8,'masonry','#875e4a',0,1);
     f.physicalBox(x,h+r*.45+1.9,-6.5,1.0,.22,1.0,'masonry','#b2aa91');
@@ -286,6 +303,10 @@ function harrington(ctx,b){
     const x=-11.2+i*3.0;f.physicalBox(x,1.38,26.4,2.85,2.65,.06,'glass','#92a9b1');
     for(const dx of [-1.39,0,1.39])f.physicalBox(x+dx,1.38,26.49,.09,2.8,.15,'masonry','#d2d6ca');
     f.physicalBox(x,2.72,26.49,2.85,.1,.15,'masonry','#d2d6ca');
+    // Close the visible sky strip between the entrance leaves and canopy.
+    // The WPI exterior shows a continuous glazed/white-framed door head here.
+    f.physicalBox(x,2.89,26.4,2.85,.24,.06,'glass','#92a9b1');
+    f.physicalBox(x,3.02,26.49,2.85,.10,.15,'masonry','#d2d6ca');
   }
   void ridge;
 }
@@ -307,6 +328,13 @@ function alden(ctx,b){
   for(const x of [-2.3,-1.25,-.2,.85,1.9,2.95,4.0])f.physicalBox(x,8.2,z-.33,.10,3.3,.12,'masonry','#b7b2a2');
   // North Quad grade is 3.17m above the low south survey datum. Doors at
   // body y=0 were completely buried in the preserved hillside.
+  // Source front photo has solid brick flanks over a continuous stone base,
+  // not the two large generic sash windows formerly visible beside the portal.
+  // These two short north-facing returns stop at the projecting portal sides.
+  for(const [a,c,zFace] of [[-9.84,-5.56,-23.34],[6.95,11.59,-23.44]]){
+    f.physicalBox((a+c)/2,3.35,zFace,c-a,6.7,.14,'masonry','#c8c3b2');
+    f.physicalBox((a+c)/2,(6.7+h)/2,zFace,c-a,h-6.7,.14,'masonry','#a26a55',0,1);
+  }
   const entry=3.2;
   for(const x of [-.28,1.72])f.physicalBox(x,entry+1.55,z-.42,1.82,2.95,.14,'metal','#71553d');
   f.physicalBox(.72,entry+3.12,z-.45,4.0,.15,.18,'masonry','#ddd5c0');

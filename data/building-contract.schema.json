@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "CampusBuildingContract/v1",
+  "type": "object",
+  "required": ["schema", "identity", "frame", "sources", "review", "features", "algorithmManifest", "limits"],
+  "properties": {
+    "schema": {"const": "CampusBuildingContract/v1"},
+    "identity": {"type": "object", "required": ["id", "name"]},
+    "frame": {"type": "object", "required": ["units", "axes", "datum"], "properties": {"units": {"const": "metres"}}},
+    "sources": {"type": "array", "items": {"type": "object", "required": ["id", "path", "sha256", "classification"]}},
+    "review": {"type": "object", "required": ["revision", "status", "authorization"]},
+    "features": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "input", "sources", "classification", "uncertainty"], "properties": {"input": {"type": "object", "required": ["document", "pointer"]}, "classification": {"enum": ["measured", "photo-observed", "user-directed", "estimated", "unknown"]}}}},
+    "algorithmManifest": {"type": "array", "items": {"type": "object", "required": ["stage", "owner", "status", "upstream", "invariants", "differences", "evidence"]}},
+    "limits": {"type": "array", "items": {"type": "string"}}
+  }
+}

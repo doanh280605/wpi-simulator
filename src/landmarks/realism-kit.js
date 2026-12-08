@@ -50,12 +50,12 @@ export function box(ctx,x,y,z,w,h,d,surface='masonry',color='#ffffff',ry=0,kind=
   const g=new THREE.BoxGeometry(w,h,d),uv=g.attributes.uv;
   // BoxGeometry has four vertices per face. Keep real brick dimensions.
   for(let i=0;i<uv.count;i++){const face=Math.floor(i/4),u=face<2?d:face<4?w:w,v=face<2?h:face<4?d:h;uv.setXY(i,uv.getX(i)*u,uv.getY(i)*v);}
-  paint(g,color,kind);g.rotateY(ry);g.translate(x,y,z);ctx.add(g,landmarkMaterials[surface]);
+  paint(g,color,kind);g.rotateY(ry);g.translate(x,y,z);ctx.add(g,typeof surface==='string'?landmarkMaterials[surface]:surface);
 }
 export function quad(ctx,points,surface='masonry',color='#ffffff',kind=0){
   const p=[...points[0],...points[1],...points[2],...points[0],...points[2],...points[3]];
   const w=Math.hypot(...points[1].map((v,i)=>v-points[0][i])),h=Math.hypot(...points[3].map((v,i)=>v-points[0][i]));
-  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,w,0,w,h,0,0,w,h,0,h],2));g.computeVertexNormals();ctx.add(paint(g,color,kind),landmarkMaterials[surface]);
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,w,0,w,h,0,0,w,h,0,h],2));g.computeVertexNormals();ctx.add(paint(g,color,kind),typeof surface==='string'?landmarkMaterials[surface]:surface);
 }
 export function beam(ctx,a,b,width,depth,surface='metal',color='#252c30'){
   const start=new THREE.Vector3(...a),end=new THREE.Vector3(...b),mid=start.clone().add(end).multiplyScalar(.5),delta=end.sub(start);
@@ -65,6 +65,6 @@ export function prism(ctx,points,base,height,surface='masonry',color='#b5b1a7',k
   const signed=points.reduce((sum,p,i)=>sum+p[0]*points[(i+1)%points.length][1]-points[(i+1)%points.length][0]*p[1],0);
   const q=signed>0?points:points.slice().reverse(),v=[],uv=[];
   for(let i=0;i<q.length;i++){const a=q[i],b=q[(i+1)%q.length],l=Math.hypot(b[0]-a[0],b[1]-a[1]);v.push(a[0],base,a[1],a[0],base+height,a[1],b[0],base,b[1],b[0],base,b[1],a[0],base+height,a[1],b[0],base+height,b[1]);uv.push(0,0,0,height,l,0,l,0,0,height,l,height);}
-  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.computeVertexNormals();ctx.add(paint(g,color,kind),landmarkMaterials[surface]);
-  const sh=new THREE.Shape(q.map(p=>new THREE.Vector2(p[0],-p[1]))),cap=new THREE.ShapeGeometry(sh);cap.rotateX(-Math.PI/2);cap.translate(0,base+height,0);ctx.add(paint(cap,color,kind),landmarkMaterials[surface]);
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.computeVertexNormals();ctx.add(paint(g,color,kind),typeof surface==='string'?landmarkMaterials[surface]:surface);
+  const sh=new THREE.Shape(q.map(p=>new THREE.Vector2(p[0],-p[1]))),cap=new THREE.ShapeGeometry(sh);cap.rotateX(-Math.PI/2);cap.translate(0,base+height,0);ctx.add(paint(cap,color,kind),typeof surface==='string'?landmarkMaterials[surface]:surface);
 }

@@ -14,7 +14,7 @@
   "archive": "research/unity-hosted-2026-12-08/Unity-Hall-WallStop-Vegetation.zip",
   "archive_sha256": "5c1f57c09664260c4dab164a6eaa626bbd8dc86e392951818cf9d0fa3f4f1098",
   "bundle_sha256": "1d110898be56292e860cff9452cde9ed6a70a0fa21adaffcdb2cc39a30eea939",
-  "source_state": "Revision06 wall stop + Harvard vegetation adaptation. GitHub source upload in progress; source commit pending. Existing campus baseline preserved.",
+  "source_state": "Tested revision06 wall stop + Harvard vegetation adaptation. Source commit prepared in isolated release checkout; preserves prior campus runtime baseline.",
   "runtime_review": "Final exact-bundle Brave R38/R39 renders: no captured errors, WebGL zero. Actual body jump 0.76736 m and landed.",
   "public_verification": "research/unity-hosted-2026-12-08/deployment-receipt.json",
   "previous_release": {

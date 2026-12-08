@@ -1,0 +1,49 @@
+{
+  "id": "UNITY-PAVING-JOINS-01",
+  "scope": "Upper Unity terrace/west approach and existing lower-door apron/entry-ribbon joins",
+  "sourcePlan": "data/unity/site-object-layout.json",
+  "maskSurfaceIds": [
+    "PV01",
+    "PV02",
+    "PV03",
+    "PV04"
+  ],
+  "entrySurfaceIds": [
+    "unity-entry-1020328368"
+  ],
+  "modelApronFeature": "E01-native-apron",
+  "legacyEdgeMeshName": "Paving and lawn edges",
+  "clipToleranceMetres": 0.015,
+  "verticalToleranceMetres": 0.25,
+  "interiorProbeOffsetMetres": 0.13,
+  "sources": [
+    {
+      "url": "https://earth.google.com/web/@42.27378,-71.8062,175a,230d,35y,0h,0t,0r",
+      "observation": "The parent implementation agent inspected the top-down upper forecourt and lower street join. Existing connected upper paving and the east sidewalk/crosswalk join are visible; blur and trees prevent surveyed boundary measurements. No mask coordinate was extracted from Earth."
+    },
+    {
+      "path": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N18-scaled.jpg",
+      "observation": "The finished west entrance has a continuous paved approach between the handrails. A raised curb does not cross its walking surface."
+    },
+    {
+      "path": "research/unity-world-integration-2026-12-03/runtime-iteration-03/day-west-entry.png",
+      "observation": "Legacy lawn edging crosses the newly finished PV01/PV02 paver surface."
+    },
+    {
+      "path": "research/unity-world-integration-2026-12-03/runtime-iteration-03/walk-1019764625-reverse.png",
+      "observation": "The same generic curb bars remain across the actual entrance walk, although the paving support itself is continuous."
+    },
+    {
+      "path": "research/photos/32313818985e2faa.jpg",
+      "observation": "Finished lower-door paving connects to the existing sidewalk and crossing. Interior curb seams at that existing join are not new route boundaries."
+    }
+  ],
+  "classification": "Source-backed removal of duplicate interior edging. Reviewed PV01/PV02 polygons, the actual E01 model-apron extent, and the original lower entry ribbon are reused; no additional route, pavement footprint or surveyed elevation is asserted.",
+  "preservation": [
+    "Original OSM routes and all ground surface records remain unchanged",
+    "No second walkable paving layer is added",
+    "Curbs outside the existing finished paving union remain intact; both sides of a removed curb fragment must already be paved at the same height",
+    "The low underpass and its original soil are outside the height-filtered correction",
+    "Tables, plant beds, trees, walls, rails and source sills are unchanged"
+  ]
+}

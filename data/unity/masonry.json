@@ -1,0 +1,152 @@
+{
+  "source": "research/canto/refresh-2026-12-02/lmn20bt2n908v7jvtjjjv7t22j.jpg",
+  "sourceSha256": "d9cb36825052b89e921d209bc71ebf6d183cc07e709ecea343ea22f8d1b36082",
+  "sourceSize": [
+    16384,
+    8192
+  ],
+  "sourceQuadTL_BL_BR_TR": [
+    8030,
+    3250,
+    8030,
+    3660,
+    8540,
+    3625,
+    8540,
+    3170
+  ],
+  "sourceCondition": "finished exterior",
+  "captureDate": "2026:07:27 12:07:11 EXIF; no GPS or independent date certification",
+  "feature": "M02 street-low flat brick field to image-right of W02; finish candidate for observed masonry",
+  "outputSize": [
+    512,
+    388
+  ],
+  "scaleMetres": [
+    2.5,
+    1.876
+  ],
+  "scaleConfidence": "Estimated +/-25% or more; 28 courses at assumed0.067m course height, roughly8-9 long brick modules across at assumed0.30m. No surveyed installed brick size.",
+  "courseRegistration": {
+    "frequencyCyclesPerOutputPixel": 0.07211538461538461,
+    "anchorRows": [
+      70,
+      208,
+      346
+    ],
+    "xAnchors": [
+      0,
+      32,
+      64,
+      96,
+      128,
+      160,
+      192,
+      224,
+      256,
+      288,
+      320,
+      352,
+      384,
+      416,
+      448,
+      480
+    ],
+    "sourceOutputYOffsets": [
+      [
+        -0.759,
+        -1.937,
+        -1.582,
+        -1.281,
+        -0.905,
+        -0.696,
+        0.052,
+        -0.154,
+        -0.0,
+        -0.262,
+        -0.077,
+        0.237,
+        0.418,
+        0.86,
+        0.81,
+        1.72
+      ],
+      [
+        -0.341,
+        -0.352,
+        -0.329,
+        -0.224,
+        -0.012,
+        -0.282,
+        -0.103,
+        0.212,
+        -0.0,
+        -0.218,
+        -0.377,
+        -0.184,
+        -0.602,
+        -0.933,
+        -0.682,
+        -0.356
+      ],
+      [
+        0.16,
+        1.114,
+        1.087,
+        1.116,
+        0.953,
+        0.413,
+        0.322,
+        0.236,
+        -0.0,
+        -0.209,
+        -0.441,
+        -0.685,
+        -1.011,
+        -1.406,
+        -1.363,
+        -1.368
+      ]
+    ],
+    "finalCrop": [
+      0,
+      14,
+      512,
+      402
+    ],
+    "status": "Image-derived phase anchors estimated, not surveyed geometry"
+  },
+  "preparation": "Equirectangular rays to tangent plane then four-anchor projective homography and bilinear source resampling; residual source-course phase registration; achromatic log-linear luminance normalization sigma16 output pixels; periodic-plus-smooth boundary decomposition; FINAL periodic log-linear achromatic normalization sigma16 to remove correction-induced bands; no generated detail, sharpening or mirror bond",
+  "postPeriodicNormalization": {
+    "sigmaOutputPixels": 16,
+    "broadLogLuminanceRMSBefore": 0.09164836097850808,
+    "broadLogLuminanceRMSAfter": 0.01665808493802784,
+    "trigger": "Actual trial01 wall render showed horizontal repeat bands; previous asset archived in materials/trial-01/"
+  },
+  "limitations": "Small equirectangular region four-anchor rectification approximate; photographed gray/purple color includes sky illumination; not measured albedo. Edge continuity is not proof of seamless brick topology. Initial direct-QUAD test rejected for bowed courses.",
+  "credit": "Worcester Polytechnic Institute / WPI Canto; source rights retained. Local reference experiment; redistribution permission not established.",
+  "sourceUrl": "https://wpi.canto.com/v/dam/album/K109T?column=image&id=lmn20bt2n908v7jvtjjjv7t22j&origin=classic",
+  "meanSRGB": [
+    0.5254507271988792,
+    0.5215161341082439,
+    0.5535581128632928
+  ],
+  "meanLinear": [
+    0.24469245113323979,
+    0.2410410651002875,
+    0.272578949087558
+  ],
+  "outputs": {
+    "canto-brick-tile.png": "33c149e0ec605d65d70193940162b96b7311b747de53689c564584ed97f6c097",
+    "canto-brick-normalized.png": "d0e2150a61ef832f4804fef5b045029faeeec44e8a6ab0772b539b8f47f7eb3c",
+    "canto-brick-anchors.png": "20fcd22d22bdaa6ea72ceee15298b82e6260a4125ca666102945fb748fc59fb7",
+    "canto-brick-repeat.png": "7db37e9be6311cb7d9d8f63f56cd337a503a8926f0f8658764e293b71516ff11",
+    "canto-brick-course-registered.png": "759b1d2b698220e9facca8ac51bb20abbd394b30afce345b89bd9b7804f87504",
+    "canto-brick-rectified.png": "654d782836cd84af41e19f1e6e7fdc3d1fdc361b6b55e1576b69085abc652d2a"
+  },
+  "metres": [
+    2.5,
+    1.876
+  ],
+  "sha256": "33c149e0ec605d65d70193940162b96b7311b747de53689c564584ed97f6c097"
+}

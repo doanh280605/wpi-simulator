@@ -1,0 +1,6479 @@
+{
+  "osmId": "988097287",
+  "units": "metres in retained WPI authoring frame; heights above lower sill",
+  "status": "Unity review05 approved implementation; metric dimensions remain source-registered estimates; acceptance pending",
+  "origin": [
+    150,
+    30
+  ],
+  "u": [
+    0.9895,
+    0.1445
+  ],
+  "v": [
+    -0.1445,
+    0.9895
+  ],
+  "levels": {
+    "lowerNAVD88": 152.95686420883573,
+    "upperNAVD88": 170.0999689441868,
+    "lowRoofAboveLower": 18.22537994930967,
+    "highRoofAboveLower": 22.6,
+    "connectorRoofNAVD88": 176.4999689441868,
+    "storefrontHeight": 3.0,
+    "wallThickness": 0.3,
+    "windowRecess": 0.22
+  },
+  "uncertainty": {
+    "lowerUpperSills": "Inherited estimates +/-0.6m or more; 2021 construction terrain is not finished grading",
+    "roofHeights": "At least1m or more; original entrance sills themselves estimates. Source images/plan/camera constraints are not survey.",
+    "outerPlan": "Original OSM retained; not wall survey",
+    "hiddenOpenings": "Main north uphill and finished main-west facade remain incomplete. No repeated generic bay schedule."
+  },
+  "streetHigh": {
+    "a": [
+      38.11549091333312,
+      1.700076693058337
+    ],
+    "b": [
+      38.074855612509495,
+      -16.36355394322821
+    ],
+    "openings": [
+      {
+        "id": "W01",
+        "v": [
+          -2.230398271176284,
+          0.11239715085519
+        ],
+        "y": [
+          4.685590844062947,
+          20.175147353361947
+        ]
+      },
+      {
+        "id": "E06",
+        "v": [
+          -8.173531009189237,
+          -6.735589035095913
+        ],
+        "y": [
+          17.911631777924747,
+          19.904486573014587
+        ],
+        "sourcePixels": [
+          [
+            626,
+            1082
+          ],
+          [
+            677,
+            1025
+          ],
+          [
+            677,
+            1180
+          ],
+          [
+            626,
+            1227
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E07",
+        "v": [
+          -11.126316189206065,
+          -9.44061825567918
+        ],
+        "y": [
+          17.983662231985164,
+          20.138158231448166
+        ],
+        "sourcePixels": [
+          [
+            726,
+            936
+          ],
+          [
+            798,
+            860
+          ],
+          [
+            798,
+            1045
+          ],
+          [
+            726,
+            1107
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E08",
+        "v": [
+          -14.180781196063739,
+          -12.592671920967618
+        ],
+        "y": [
+          17.982975481668284,
+          20.284179007538107
+        ],
+        "sourcePixels": [
+          [
+            868,
+            745
+          ],
+          [
+            953,
+            653
+          ],
+          [
+            953,
+            880
+          ],
+          [
+            868,
+            944
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E09",
+        "v": [
+          -9.662247635027793,
+          -8.173531009189237
+        ],
+        "y": [
+          14.120637905940722,
+          16.325891927782713
+        ],
+        "sourcePixels": [
+          [
+            677,
+            1295
+          ],
+          [
+            735,
+            1242
+          ],
+          [
+            735,
+            1423
+          ],
+          [
+            677,
+            1462
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E10",
+        "v": [
+          -12.552891106788865,
+          -11.236358266729596
+        ],
+        "y": [
+          14.067185422971137,
+          16.228715867773516
+        ],
+        "sourcePixels": [
+          [
+            803,
+            1178
+          ],
+          [
+            866,
+            1120
+          ],
+          [
+            866,
+            1316
+          ],
+          [
+            803,
+            1360
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E11",
+        "v": [
+          -15.528330309169768,
+          -14.215884525037902
+        ],
+        "y": [
+          13.833632217145668,
+          16.078076516145572
+        ],
+        "sourcePixels": [
+          [
+            955,
+            1040
+          ],
+          [
+            1034,
+            971
+          ],
+          [
+            1034,
+            1195
+          ],
+          [
+            955,
+            1256
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E12",
+        "v": [
+          -8.173531009189237,
+          -6.765056349358687
+        ],
+        "y": [
+          9.508652195245482,
+          11.554362059669009
+        ],
+        "sourcePixels": [
+          [
+            627,
+            1696
+          ],
+          [
+            677,
+            1667
+          ],
+          [
+            677,
+            1824
+          ],
+          [
+            627,
+            1847
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E13",
+        "v": [
+          -11.14839338282129,
+          -9.44061825567918
+        ],
+        "y": [
+          9.453834380888596,
+          11.608546711076114
+        ],
+        "sourcePixels": [
+          [
+            726,
+            1625
+          ],
+          [
+            799,
+            1579
+          ],
+          [
+            799,
+            1761
+          ],
+          [
+            726,
+            1799
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E14",
+        "v": [
+          -14.127942218555033,
+          -12.612518126048167
+        ],
+        "y": [
+          9.237789912971618,
+          11.54477010971091
+        ],
+        "sourcePixels": [
+          [
+            869,
+            1535
+          ],
+          [
+            950,
+            1480
+          ],
+          [
+            950,
+            1694
+          ],
+          [
+            869,
+            1747
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E15",
+        "v": [
+          -9.686670770192364,
+          -8.227344381388253
+        ],
+        "y": [
+          5.307868897812773,
+          7.492997479645608
+        ],
+        "sourcePixels": [
+          [
+            679,
+            1976
+          ],
+          [
+            736,
+            1953
+          ],
+          [
+            736,
+            2127
+          ],
+          [
+            679,
+            2147
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E16",
+        "v": [
+          -12.57279626974227,
+          -11.280135497507867
+        ],
+        "y": [
+          5.326112278463846,
+          7.492637758417109
+        ],
+        "sourcePixels": [
+          [
+            805,
+            1923
+          ],
+          [
+            867,
+            1901
+          ],
+          [
+            867,
+            2091
+          ],
+          [
+            805,
+            2112
+          ]
+        ],
+        "source": "N13-FINISHED"
+      },
+      {
+        "id": "E17",
+        "v": [
+          -15.544066839431949,
+          -14.250890206857052
+        ],
+        "y": [
+          5.265625521407518,
+          7.437194415963553
+        ],
+        "sourcePixels": [
+          [
+            957,
+            1866
+          ],
+          [
+            1035,
+            1838
+          ],
+          [
+            1035,
+            2052
+          ],
+          [
+            957,
+            2078
+          ]
+        ],
+        "source": "N13-FINISHED"
+      }
+    ],
+    "normal": [
+      1,
+      0
+    ],
+    "texturedPiers": {
+      "type": "alternating-brick-relief",
+      "course": 0.18,
+      "pitch": 0.36,
+      "width": 0.17,
+      "brickHeight": 0.075,
+      "depth": 0.022,
+      "classification": "R28 observed distinct textured window piers; spans use retained registered opening columns; metric/relief appearance estimated",
+      "id": "R28-street-textured-piers",
+      "openingColumnIds": [
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "margin": 0.3,
+      "sources": [
+        "R28"
+      ]
+    }
+  },
+  "streetLow": {
+    "a": [
+      31.884107067764788,
+      15.222424761616573
+    ],
+    "b": [
+      31.884167180001732,
+      7.0567263964430005
+    ],
+    "openings": [
+      {
+        "id": "W02",
+        "v": [
+          9.857066757841295,
+          11.645519425766388
+        ],
+        "y": [
+          5.023775387388921,
+          16.225136833867133
+        ],
+        "sourcePixels": [
+          372,
+          1088,
+          448,
+          1564
+        ],
+        "classification": "Estimated from OSM edge and assumed 3m storefront"
+      }
+    ],
+    "normal": [
+      1,
+      0
+    ]
+  },
+  "southSide": {
+    "classification": "37 explicit source polygons reprojected under corrected terminal-fin camera. Finished-grade join unresolved; no metre-high step inferred.",
+    "openings": [
+      {
+        "id": "S-N14-W-U01",
+        "u": [
+          -6.177750430704581,
+          -4.975673196466495
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            47,
+            1005
+          ],
+          [
+            169,
+            1030
+          ],
+          [
+            169,
+            1352
+          ],
+          [
+            47,
+            1330
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            47,
+            1005
+          ],
+          [
+            169,
+            1030
+          ],
+          [
+            169,
+            1352
+          ],
+          [
+            47,
+            1330
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.754480753299697,
+          15.839384684228287
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-U02",
+        "u": [
+          -3.4669457965959687,
+          -2.322081027868144
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            307,
+            1053
+          ],
+          [
+            402,
+            1072
+          ],
+          [
+            402,
+            1384
+          ],
+          [
+            307,
+            1366
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            307,
+            1053
+          ],
+          [
+            402,
+            1072
+          ],
+          [
+            402,
+            1384
+          ],
+          [
+            307,
+            1366
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.642341735118698,
+          15.869714015326732
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-U03",
+        "u": [
+          -0.9126041403778551,
+          0.38518564246574627
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            509,
+            1100
+          ],
+          [
+            599,
+            1118
+          ],
+          [
+            599,
+            1407
+          ],
+          [
+            509,
+            1391
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            509,
+            1100
+          ],
+          [
+            599,
+            1118
+          ],
+          [
+            599,
+            1407
+          ],
+          [
+            509,
+            1391
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.55979784930354,
+          15.820772034237121
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-U04",
+        "u": [
+          1.8332264982162165,
+          3.2775211616684707
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            691,
+            1141
+          ],
+          [
+            775,
+            1160
+          ],
+          [
+            775,
+            1427
+          ],
+          [
+            691,
+            1410
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            691,
+            1141
+          ],
+          [
+            775,
+            1160
+          ],
+          [
+            775,
+            1427
+          ],
+          [
+            691,
+            1410
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.488401340901218,
+          15.770005213330556
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U01",
+        "u": [
+          13.337961141380472,
+          15.023612317849935
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1208,
+            1234
+          ],
+          [
+            1262,
+            1250
+          ],
+          [
+            1262,
+            1461
+          ],
+          [
+            1208,
+            1455
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1208,
+            1234
+          ],
+          [
+            1262,
+            1250
+          ],
+          [
+            1262,
+            1461
+          ],
+          [
+            1208,
+            1455
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.369764029569112,
+          15.846499990705928
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U02",
+        "u": [
+          16.460604679120248,
+          18.06396033632561
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1305,
+            1258
+          ],
+          [
+            1350,
+            1270
+          ],
+          [
+            1350,
+            1473
+          ],
+          [
+            1305,
+            1466
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1305,
+            1258
+          ],
+          [
+            1350,
+            1270
+          ],
+          [
+            1350,
+            1473
+          ],
+          [
+            1305,
+            1466
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.286212503529068,
+          15.804143150291885
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U03",
+        "u": [
+          19.5830985111655,
+          21.116214390870194
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1390,
+            1278
+          ],
+          [
+            1428,
+            1289
+          ],
+          [
+            1428,
+            1482
+          ],
+          [
+            1390,
+            1475
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1390,
+            1278
+          ],
+          [
+            1428,
+            1289
+          ],
+          [
+            1428,
+            1482
+          ],
+          [
+            1390,
+            1475
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.217410752472734,
+          15.759924453216701
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U04",
+        "u": [
+          22.7895845960556,
+          24.338772265461362
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1467,
+            1297
+          ],
+          [
+            1501,
+            1306
+          ],
+          [
+            1501,
+            1490
+          ],
+          [
+            1467,
+            1483
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1467,
+            1297
+          ],
+          [
+            1501,
+            1306
+          ],
+          [
+            1501,
+            1490
+          ],
+          [
+            1467,
+            1483
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.149709074151671,
+          15.713283077967079
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U05",
+        "u": [
+          26.129497535706914,
+          27.72169233315481
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1538,
+            1313
+          ],
+          [
+            1569,
+            1322
+          ],
+          [
+            1569,
+            1495
+          ],
+          [
+            1538,
+            1489
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1538,
+            1313
+          ],
+          [
+            1569,
+            1322
+          ],
+          [
+            1569,
+            1495
+          ],
+          [
+            1538,
+            1489
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.107171757562698,
+          15.674335022081456
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-U06",
+        "u": [
+          29.40531914391389,
+          30.835176355826572
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            1600,
+            1328
+          ],
+          [
+            1625,
+            1335
+          ],
+          [
+            1625,
+            1500
+          ],
+          [
+            1600,
+            1495
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1600,
+            1328
+          ],
+          [
+            1625,
+            1335
+          ],
+          [
+            1625,
+            1500
+          ],
+          [
+            1600,
+            1495
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.053865923334248,
+          15.630985788165393
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M01",
+        "u": [
+          11.940174223045243,
+          13.610259622851874
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1160,
+            1640
+          ],
+          [
+            1217,
+            1638
+          ],
+          [
+            1217,
+            1849
+          ],
+          [
+            1160,
+            1860
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1160,
+            1640
+          ],
+          [
+            1217,
+            1638
+          ],
+          [
+            1217,
+            1849
+          ],
+          [
+            1160,
+            1860
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.938750133000674,
+          11.332816639159441
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M02",
+        "u": [
+          14.991230364770157,
+          16.59886204370638
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1261,
+            1636
+          ],
+          [
+            1309,
+            1633
+          ],
+          [
+            1309,
+            1829
+          ],
+          [
+            1261,
+            1840
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1261,
+            1636
+          ],
+          [
+            1309,
+            1633
+          ],
+          [
+            1309,
+            1829
+          ],
+          [
+            1261,
+            1840
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.928071934039659,
+          11.303645710554
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M03",
+        "u": [
+          18.211748759054554,
+          19.740211350493094
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1354,
+            1630
+          ],
+          [
+            1394,
+            1627
+          ],
+          [
+            1394,
+            1812
+          ],
+          [
+            1354,
+            1824
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1354,
+            1630
+          ],
+          [
+            1394,
+            1627
+          ],
+          [
+            1394,
+            1812
+          ],
+          [
+            1354,
+            1824
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.892181096583137,
+          11.296270589214792
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M04",
+        "u": [
+          21.493054155261664,
+          23.056626889323613
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1437,
+            1626
+          ],
+          [
+            1473,
+            1623
+          ],
+          [
+            1473,
+            1797
+          ],
+          [
+            1437,
+            1807
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1437,
+            1626
+          ],
+          [
+            1473,
+            1623
+          ],
+          [
+            1473,
+            1797
+          ],
+          [
+            1437,
+            1807
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.8679076566657,
+          11.268830659344648
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M05",
+        "u": [
+          24.954991900434177,
+          26.582769264873075
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1514,
+            1621
+          ],
+          [
+            1547,
+            1618
+          ],
+          [
+            1547,
+            1783
+          ],
+          [
+            1514,
+            1793
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1514,
+            1621
+          ],
+          [
+            1547,
+            1618
+          ],
+          [
+            1547,
+            1783
+          ],
+          [
+            1514,
+            1793
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.829215974209744,
+          11.258099647520456
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-M06",
+        "u": [
+          28.41615148786084,
+          30.026214343800614
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            1582,
+            1617
+          ],
+          [
+            1611,
+            1614
+          ],
+          [
+            1611,
+            1772
+          ],
+          [
+            1582,
+            1781
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1582,
+            1617
+          ],
+          [
+            1611,
+            1614
+          ],
+          [
+            1611,
+            1772
+          ],
+          [
+            1582,
+            1781
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          8.779589727891594,
+          11.241827082803628
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L01",
+        "u": [
+          13.398183703103346,
+          15.088513468003736
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1210,
+            2045
+          ],
+          [
+            1264,
+            2032
+          ],
+          [
+            1264,
+            2208
+          ],
+          [
+            1210,
+            2225
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1210,
+            2045
+          ],
+          [
+            1264,
+            2032
+          ],
+          [
+            1264,
+            2208
+          ],
+          [
+            1210,
+            2225
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          4.660324141841581,
+          6.704624146725127
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L02",
+        "u": [
+          16.52963263966524,
+          18.174718104627384
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1307,
+            2025
+          ],
+          [
+            1353,
+            2014
+          ],
+          [
+            1353,
+            2185
+          ],
+          [
+            1307,
+            2200
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1307,
+            2025
+          ],
+          [
+            1353,
+            2014
+          ],
+          [
+            1353,
+            2185
+          ],
+          [
+            1307,
+            2200
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          4.4128776026222845,
+          6.53656197884953
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L03",
+        "u": [
+          19.5830985111655,
+          21.15781764365691
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1390,
+            2008
+          ],
+          [
+            1429,
+            1998
+          ],
+          [
+            1429,
+            2164
+          ],
+          [
+            1390,
+            2177
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1390,
+            2008
+          ],
+          [
+            1429,
+            1998
+          ],
+          [
+            1429,
+            2164
+          ],
+          [
+            1390,
+            2177
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          4.1919648457776475,
+          6.376839790844761
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L04",
+        "u": [
+          22.83390798445183,
+          24.385690771404494
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1468,
+            1993
+          ],
+          [
+            1502,
+            1984
+          ],
+          [
+            1502,
+            2144
+          ],
+          [
+            1468,
+            2155
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1468,
+            1993
+          ],
+          [
+            1502,
+            1984
+          ],
+          [
+            1502,
+            2144
+          ],
+          [
+            1468,
+            2155
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          3.9563090274548465,
+          6.189153745520448
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L05",
+        "u": [
+          26.129497535706914,
+          27.72169233315481
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1538,
+            1978
+          ],
+          [
+            1569,
+            1971
+          ],
+          [
+            1569,
+            2127
+          ],
+          [
+            1538,
+            2138
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1538,
+            1978
+          ],
+          [
+            1569,
+            1971
+          ],
+          [
+            1569,
+            2127
+          ],
+          [
+            1538,
+            2138
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          3.685038454534185,
+          6.00933137767171
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-E-L06",
+        "u": [
+          29.461240876893317,
+          30.89378195572623
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            1601,
+            1965
+          ],
+          [
+            1626,
+            1959
+          ],
+          [
+            1626,
+            2110
+          ],
+          [
+            1601,
+            2120
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            1601,
+            1965
+          ],
+          [
+            1626,
+            1959
+          ],
+          [
+            1626,
+            2110
+          ],
+          [
+            1601,
+            2120
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          3.459477235538124,
+          5.8368063320289885
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-M01",
+        "u": [
+          -4.944640474841648,
+          -3.6622143664084916
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            172,
+            1692
+          ],
+          [
+            290,
+            1688
+          ],
+          [
+            290,
+            2022
+          ],
+          [
+            172,
+            2055
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            172,
+            1692
+          ],
+          [
+            290,
+            1688
+          ],
+          [
+            290,
+            2022
+          ],
+          [
+            172,
+            2055
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.09880914221295,
+          11.45559164978241
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-M02",
+        "u": [
+          -2.50915684816837,
+          -0.9953075991599576
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            387,
+            1681
+          ],
+          [
+            503,
+            1675
+          ],
+          [
+            503,
+            1972
+          ],
+          [
+            387,
+            2000
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            387,
+            1681
+          ],
+          [
+            503,
+            1675
+          ],
+          [
+            503,
+            1972
+          ],
+          [
+            387,
+            2000
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.159125666522819,
+          11.441872031394869
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-M03",
+        "u": [
+          0.3101478439122616,
+          1.9323318357898565
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            594,
+            1668
+          ],
+          [
+            697,
+            1664
+          ],
+          [
+            697,
+            1926
+          ],
+          [
+            594,
+            1949
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            594,
+            1668
+          ],
+          [
+            697,
+            1664
+          ],
+          [
+            697,
+            1926
+          ],
+          [
+            594,
+            1949
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.221686035489121,
+          11.432268169261558
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-L01",
+        "u": [
+          -6.224643827185709,
+          -5.016934978850422
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            42,
+            2349
+          ],
+          [
+            165,
+            2315
+          ],
+          [
+            165,
+            2652
+          ],
+          [
+            42,
+            2690
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            42,
+            2349
+          ],
+          [
+            165,
+            2315
+          ],
+          [
+            165,
+            2652
+          ],
+          [
+            42,
+            2690
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          5.199286965837535,
+          7.380218011329651
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-L02",
+        "u": [
+          -3.685004637839988,
+          -2.322081027868144
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            288,
+            2290
+          ],
+          [
+            402,
+            2256
+          ],
+          [
+            402,
+            2573
+          ],
+          [
+            288,
+            2608
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            288,
+            2290
+          ],
+          [
+            402,
+            2256
+          ],
+          [
+            402,
+            2573
+          ],
+          [
+            288,
+            2608
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          5.012191576679866,
+          7.26638349430571
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-L03",
+        "u": [
+          -0.9677904867804763,
+          0.40023650015731604
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            505,
+            2233
+          ],
+          [
+            600,
+            2206
+          ],
+          [
+            600,
+            2508
+          ],
+          [
+            505,
+            2538
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            505,
+            2233
+          ],
+          [
+            600,
+            2206
+          ],
+          [
+            600,
+            2508
+          ],
+          [
+            505,
+            2538
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          4.804926787743479,
+          7.1695156934301885
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-N14-W-L04",
+        "u": [
+          1.8827043014554086,
+          3.313463456543378
+        ],
+        "y": [
+          4.536600872231933,
+          6.620593062787329
+        ],
+        "sourcePixels": [
+          [
+            694,
+            2182
+          ],
+          [
+            777,
+            2159
+          ],
+          [
+            777,
+            2438
+          ],
+          [
+            694,
+            2464
+          ]
+        ],
+        "source": "OJB_N14",
+        "referencePixelsN14": [
+          [
+            694,
+            2182
+          ],
+          [
+            777,
+            2159
+          ],
+          [
+            777,
+            2438
+          ],
+          [
+            694,
+            2464
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          4.691494432862825,
+          7.082483139731579
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.0,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 10
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-U01",
+        "u": [
+          -15.870993388615219,
+          -15.072046610366232
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            190,
+            293
+          ],
+          [
+            280,
+            309
+          ],
+          [
+            280,
+            508
+          ],
+          [
+            190,
+            494
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -1646.1707157312462,
+            636.3170400906558
+          ],
+          [
+            -1430.935337206337,
+            677.7485247291835
+          ],
+          [
+            -1433.5589333195876,
+            1254.2042848305696
+          ],
+          [
+            -1649.2299663028077,
+            1222.1626860117972
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.679126946444065,
+          15.963304569781723
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-U02",
+        "u": [
+          -13.85773617095645,
+          -12.83775958340146
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            405,
+            335
+          ],
+          [
+            497,
+            352
+          ],
+          [
+            497,
+            527
+          ],
+          [
+            405,
+            513
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -1136.4529432450843,
+            745.2743236807567
+          ],
+          [
+            -922.8948231618795,
+            788.1524403656682
+          ],
+          [
+            -924.3776890617261,
+            1287.6461736350939
+          ],
+          [
+            -1138.3105923319667,
+            1256.4902074476802
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.685784914105046,
+          15.944412471715351
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-U03",
+        "u": [
+          -11.706696121029239,
+          -10.658066652159388
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            590,
+            372
+          ],
+          [
+            667,
+            386
+          ],
+          [
+            667,
+            542
+          ],
+          [
+            590,
+            529
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -709.7412284528231,
+            838.9265691636552
+          ],
+          [
+            -535.2619524258373,
+            873.2735668361867
+          ],
+          [
+            -536.0375958895565,
+            1313.4770617880595
+          ],
+          [
+            -710.7676718953139,
+            1284.2249202341534
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.694297310808523,
+          15.917041233661596
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-U04",
+        "u": [
+          -9.289608873515778,
+          -8.16420702582976
+        ],
+        "y": [
+          13.524099595102378,
+          15.830078359232704
+        ],
+        "sourcePixels": [
+          [
+            758,
+            404
+          ],
+          [
+            825,
+            418
+          ],
+          [
+            825,
+            555
+          ],
+          [
+            758,
+            543
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -331.3866949629723,
+            917.4825917934854
+          ],
+          [
+            -182.8620862068589,
+            951.7735605960531
+          ],
+          [
+            -183.11667872623633,
+            1334.3206768568018
+          ],
+          [
+            -331.8262718595446,
+            1307.3192651355812
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          13.715589981836377,
+          15.89511591983767
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-M02",
+        "u": [
+          -14.886998474556583,
+          -13.88650518574427
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            303,
+            680
+          ],
+          [
+            403,
+            681
+          ],
+          [
+            403,
+            858
+          ],
+          [
+            303,
+            873
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -1381.0172080383027,
+            1751.054910260038
+          ],
+          [
+            -1144.760704919436,
+            1740.7430207474124
+          ],
+          [
+            -1146.6270798448586,
+            2252.3114437150557
+          ],
+          [
+            -1383.4789054885127,
+            2312.929370497765
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.375275073090702,
+          11.627686399360103
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-M03",
+        "u": [
+          -12.24911735780345,
+          -11.045202378150936
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            548,
+            682
+          ],
+          [
+            640,
+            682
+          ],
+          [
+            640,
+            840
+          ],
+          [
+            548,
+            850
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -808.0376560074303,
+            1724.7608691058647
+          ],
+          [
+            -597.898595766214,
+            1712.9863831017165
+          ],
+          [
+            -598.7749924809298,
+            2162.0113346082458
+          ],
+          [
+            -809.288944279103,
+            2205.3362753442507
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.335791774030358,
+          11.610947868647367
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-M04",
+        "u": [
+          -9.487273671632462,
+          -8.16813959362472
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            746,
+            684
+          ],
+          [
+            825,
+            684
+          ],
+          [
+            825,
+            827
+          ],
+          [
+            746,
+            835
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -359.0899434938159,
+            1705.2394882600354
+          ],
+          [
+            -183.3569589592906,
+            1695.3623542563655
+          ],
+          [
+            -183.62394681855088,
+            2096.534532788505
+          ],
+          [
+            -359.6057026209801,
+            2131.205241160174
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.259426531384713,
+          11.580782136610908
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      },
+      {
+        "id": "S-SUP-W-M05",
+        "u": [
+          -6.776773261477324,
+          -5.523326446132863
+        ],
+        "y": [
+          9.09880914221295,
+          11.432268169261558
+        ],
+        "sourcePixels": [
+          [
+            900,
+            685
+          ],
+          [
+            961,
+            685
+          ],
+          [
+            961,
+            814
+          ],
+          [
+            900,
+            822
+          ]
+        ],
+        "source": "SUP_WPI2",
+        "referencePixelsN14": [
+          [
+            -18.273028263434853,
+            1688.8712660502433
+          ],
+          [
+            114.75756631246209,
+            1681.3826959079618
+          ],
+          [
+            114.8506218356563,
+            2039.8794650993689
+          ],
+          [
+            -18.331623344237816,
+            2071.220117909922
+          ]
+        ],
+        "classification": "Individually observed source polygon; common camera estimated. No repeated bay formula.",
+        "rawY": [
+          9.229457309421466,
+          11.561116120807867
+        ],
+        "rowHeightRule": "Median of independently rectified source windows in observed row; level-floor hypothesis, not equal U spacing.",
+        "confidence": {
+          "sourceBoundary": "observed-partial",
+          "metric": "estimated; conditional on common camera, roof and sill controls",
+          "horizontalUncertaintyMetres": 1.5,
+          "verticalUncertaintyMetres": 0.6,
+          "pixelUncertainty": 15
+        },
+        "sourceBoundaryStatus": "observed-partial",
+        "sourceObservationNote": "Individual horizontal placement from source polygon; level row bands are a physical-floor hypothesis. No equal-spacing formula."
+      }
+    ],
+    "glassBand": {
+      "id": "G-S-full-height",
+      "u": [
+        3.6587219232116475,
+        11.660010189015853
+      ],
+      "y": [
+        4.2431357911642635,
+        18.22537994930967
+      ],
+      "sourcePixels": [
+        [
+          796,
+          920
+        ],
+        [
+          1150,
+          1032
+        ],
+        [
+          1150,
+          2230
+        ],
+        [
+          796,
+          2428
+        ]
+      ],
+      "source": "OJB_N14"
+    },
+    "door": {
+      "id": "E03-door",
+      "u": [
+        3.88039154852947,
+        5.761608085176814
+      ],
+      "y": [
+        4.2431357911642635,
+        6.643135791164264
+      ],
+      "sourcePixels": [
+        [
+          808,
+          2175
+        ],
+        [
+          904,
+          2147
+        ],
+        [
+          904,
+          2422
+        ],
+        [
+          808,
+          2427
+        ]
+      ],
+      "source": "OJB_N14"
+    },
+    "doorSillNAVD88Estimate": 157.2,
+    "sillNAVD88Estimate": 157.2,
+    "originalHistoricalJoinSoilNAVD88": 156.060888,
+    "gradeGapMetres": 1.139112
+  },
+  "northSide": {
+    "classification": "22 small openings plus broad glass from actual source polygons. Construction evidence supports openings only; far wrapped/inset face excluded. Metric camera conditional.",
+    "openings": [
+      {
+        "id": "N01",
+        "u": [
+          35.52875014616934,
+          37.20910645017892
+        ],
+        "y": [
+          17.4602140131327,
+          20.13374000811895
+        ],
+        "sourcePixels": [
+          [
+            1155,
+            580
+          ],
+          [
+            1270,
+            695
+          ],
+          [
+            1270,
+            955
+          ],
+          [
+            1155,
+            835
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                223,
+                239
+              ],
+              [
+                244,
+                240
+              ],
+              [
+                244,
+                276
+              ],
+              [
+                223,
+                275
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1155,
+                580
+              ],
+              [
+                1270,
+                695
+              ],
+              [
+                1270,
+                955
+              ],
+              [
+                1155,
+                835
+              ]
+            ],
+            "pixelUncertainty": 15,
+            "occlusion": "mostly clear"
+          }
+        ]
+      },
+      {
+        "id": "N02",
+        "u": [
+          31.529226595314018,
+          33.294614698668454
+        ],
+        "y": [
+          17.91323306761045,
+          20.216509595353934
+        ],
+        "sourcePixels": [
+          [
+            1400,
+            850
+          ],
+          [
+            1488,
+            943
+          ],
+          [
+            1488,
+            1130
+          ],
+          [
+            1400,
+            1042
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                269,
+                240
+              ],
+              [
+                291,
+                241
+              ],
+              [
+                292,
+                276
+              ],
+              [
+                269,
+                276
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1400,
+                850
+              ],
+              [
+                1488,
+                943
+              ],
+              [
+                1488,
+                1130
+              ],
+              [
+                1400,
+                1042
+              ]
+            ],
+            "pixelUncertainty": 25,
+            "occlusion": "tree partly covers lower/right frame"
+          }
+        ]
+      },
+      {
+        "id": "N03",
+        "u": [
+          33.71979855134008,
+          35.449907619243916
+        ],
+        "y": [
+          13.52760269589086,
+          15.80908840789969
+        ],
+        "sourcePixels": [
+          [
+            1275,
+            1115
+          ],
+          [
+            1377,
+            1195
+          ],
+          [
+            1377,
+            1400
+          ],
+          [
+            1275,
+            1318
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                246,
+                305
+              ],
+              [
+                268,
+                305
+              ],
+              [
+                268,
+                343
+              ],
+              [
+                246,
+                343
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1275,
+                1115
+              ],
+              [
+                1377,
+                1195
+              ],
+              [
+                1377,
+                1400
+              ],
+              [
+                1275,
+                1318
+              ]
+            ],
+            "pixelUncertainty": 15,
+            "occlusion": "mostly clear"
+          }
+        ]
+      },
+      {
+        "id": "N04",
+        "u": [
+          35.52875014616934,
+          37.20910645017892
+        ],
+        "y": [
+          9.374082349230937,
+          11.682454409269083
+        ],
+        "sourcePixels": [
+          [
+            1155,
+            1415
+          ],
+          [
+            1270,
+            1490
+          ],
+          [
+            1270,
+            1710
+          ],
+          [
+            1155,
+            1640
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                222,
+                371
+              ],
+              [
+                246,
+                372
+              ],
+              [
+                246,
+                409
+              ],
+              [
+                222,
+                409
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1155,
+                1415
+              ],
+              [
+                1270,
+                1490
+              ],
+              [
+                1270,
+                1710
+              ],
+              [
+                1155,
+                1640
+              ]
+            ],
+            "pixelUncertainty": 15,
+            "occlusion": "mostly clear"
+          }
+        ]
+      },
+      {
+        "id": "N05",
+        "u": [
+          33.71979855134008,
+          35.449907619243916
+        ],
+        "y": [
+          5.026393885581657,
+          7.177925820753334
+        ],
+        "sourcePixels": [
+          [
+            1275,
+            1905
+          ],
+          [
+            1377,
+            1950
+          ],
+          [
+            1377,
+            2140
+          ],
+          [
+            1275,
+            2100
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                246,
+                437
+              ],
+              [
+                269,
+                437
+              ],
+              [
+                269,
+                477
+              ],
+              [
+                246,
+                477
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1275,
+                1905
+              ],
+              [
+                1377,
+                1950
+              ],
+              [
+                1377,
+                2140
+              ],
+              [
+                1275,
+                2100
+              ]
+            ],
+            "pixelUncertainty": 15,
+            "occlusion": "mostly clear"
+          }
+        ]
+      },
+      {
+        "id": "N06",
+        "u": [
+          31.48632827114562,
+          33.294614698668454
+        ],
+        "y": [
+          9.429345249137688,
+          11.829747481339592
+        ],
+        "sourcePixels": [
+          [
+            1400,
+            1560
+          ],
+          [
+            1490,
+            1615
+          ],
+          [
+            1490,
+            1805
+          ],
+          [
+            1400,
+            1765
+          ]
+        ],
+        "source": "N13-FINISHED",
+        "classification": "Observed source polygon, estimated common-camera metrics",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 1.0,
+            "y": 1.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                269,
+                372
+              ],
+              [
+                292,
+                373
+              ],
+              [
+                293,
+                410
+              ],
+              [
+                269,
+                409
+              ]
+            ],
+            "pixelUncertainty": 3
+          },
+          {
+            "sourceId": "N13-FINISHED",
+            "polygon": [
+              [
+                1400,
+                1560
+              ],
+              [
+                1490,
+                1615
+              ],
+              [
+                1490,
+                1805
+              ],
+              [
+                1400,
+                1765
+              ]
+            ],
+            "pixelUncertainty": 25,
+            "occlusion": "tree partly covers lower/right frame"
+          }
+        ]
+      },
+      {
+        "id": "N07",
+        "u": [
+          17.39799282242273,
+          18.862026443315507
+        ],
+        "y": [
+          18.06605207630095,
+          20.309789233529333
+        ],
+        "sourcePixels": [
+          [
+            488,
+            247
+          ],
+          [
+            509,
+            247
+          ],
+          [
+            509,
+            280
+          ],
+          [
+            488,
+            280
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                488,
+                247
+              ],
+              [
+                509,
+                247
+              ],
+              [
+                509,
+                280
+              ],
+              [
+                488,
+                280
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N08",
+        "u": [
+          14.451607689442259,
+          15.927865944203315
+        ],
+        "y": [
+          18.06546245359288,
+          20.352649812687687
+        ],
+        "sourcePixels": [
+          [
+            530,
+            247
+          ],
+          [
+            551,
+            248
+          ],
+          [
+            551,
+            281
+          ],
+          [
+            530,
+            281
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                530,
+                247
+              ],
+              [
+                551,
+                248
+              ],
+              [
+                551,
+                281
+              ],
+              [
+                530,
+                281
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N09",
+        "u": [
+          11.551571795684865,
+          13.03991190893641
+        ],
+        "y": [
+          18.063249870586247,
+          20.39316337533386
+        ],
+        "sourcePixels": [
+          [
+            571,
+            248
+          ],
+          [
+            591,
+            248
+          ],
+          [
+            592,
+            282
+          ],
+          [
+            571,
+            282
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                571,
+                248
+              ],
+              [
+                591,
+                248
+              ],
+              [
+                592,
+                282
+              ],
+              [
+                571,
+                282
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N10",
+        "u": [
+          8.69932677770477,
+          10.199597574661254
+        ],
+        "y": [
+          18.059395028345836,
+          20.39955887599491
+        ],
+        "sourcePixels": [
+          [
+            611,
+            249
+          ],
+          [
+            632,
+            249
+          ],
+          [
+            632,
+            283
+          ],
+          [
+            611,
+            283
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                611,
+                249
+              ],
+              [
+                632,
+                249
+              ],
+              [
+                632,
+                283
+              ],
+              [
+                611,
+                283
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N11",
+        "u": [
+          18.65325040356434,
+          20.181409411842758
+        ],
+        "y": [
+          13.828601060968316,
+          16.13611340996872
+        ],
+        "sourcePixels": [
+          [
+            469,
+            308
+          ],
+          [
+            491,
+            308
+          ],
+          [
+            491,
+            342
+          ],
+          [
+            469,
+            342
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                469,
+                308
+              ],
+              [
+                491,
+                308
+              ],
+              [
+                491,
+                342
+              ],
+              [
+                469,
+                342
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N12",
+        "u": [
+          15.717348191253087,
+          17.328125250326632
+        ],
+        "y": [
+          13.809798063936569,
+          16.12679216049589
+        ],
+        "sourcePixels": [
+          [
+            510,
+            309
+          ],
+          [
+            533,
+            309
+          ],
+          [
+            533,
+            343
+          ],
+          [
+            510,
+            343
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                510,
+                309
+              ],
+              [
+                533,
+                309
+              ],
+              [
+                533,
+                343
+              ],
+              [
+                510,
+                343
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N13",
+        "u": [
+          12.827672803799196,
+          14.310690490709316
+        ],
+        "y": [
+          13.85986251493524,
+          16.186531499052247
+        ],
+        "sourcePixels": [
+          [
+            553,
+            309
+          ],
+          [
+            574,
+            309
+          ],
+          [
+            574,
+            343
+          ],
+          [
+            553,
+            343
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                553,
+                309
+              ],
+              [
+                574,
+                309
+              ],
+              [
+                574,
+                343
+              ],
+              [
+                553,
+                343
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N14",
+        "u": [
+          9.842961466119732,
+          11.33844283437319
+        ],
+        "y": [
+          13.841631051665189,
+          16.178056567659528
+        ],
+        "sourcePixels": [
+          [
+            595,
+            310
+          ],
+          [
+            616,
+            310
+          ],
+          [
+            616,
+            344
+          ],
+          [
+            595,
+            344
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                595,
+                310
+              ],
+              [
+                616,
+                310
+              ],
+              [
+                616,
+                344
+              ],
+              [
+                595,
+                344
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N15",
+        "u": [
+          17.118439591928702,
+          18.65325040356434
+        ],
+        "y": [
+          9.433696839648945,
+          11.814241394739026
+        ],
+        "sourcePixels": [
+          [
+            491,
+            372
+          ],
+          [
+            513,
+            372
+          ],
+          [
+            513,
+            407
+          ],
+          [
+            491,
+            407
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                491,
+                372
+              ],
+              [
+                513,
+                372
+              ],
+              [
+                513,
+                407
+              ],
+              [
+                491,
+                407
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N16",
+        "u": [
+          14.169717296826647,
+          15.647147781061985
+        ],
+        "y": [
+          9.465807029857293,
+          11.788089062837098
+        ],
+        "sourcePixels": [
+          [
+            534,
+            373
+          ],
+          [
+            555,
+            373
+          ],
+          [
+            555,
+            407
+          ],
+          [
+            534,
+            407
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                534,
+                373
+              ],
+              [
+                555,
+                373
+              ],
+              [
+                555,
+                407
+              ],
+              [
+                534,
+                407
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N17",
+        "u": [
+          11.196285990002742,
+          12.756898267532527
+        ],
+        "y": [
+          9.428840867749924,
+          11.829311534286614
+        ],
+        "sourcePixels": [
+          [
+            575,
+            373
+          ],
+          [
+            597,
+            373
+          ],
+          [
+            597,
+            408
+          ],
+          [
+            575,
+            408
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                575,
+                373
+              ],
+              [
+                597,
+                373
+              ],
+              [
+                597,
+                408
+              ],
+              [
+                575,
+                408
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N18",
+        "u": [
+          8.197833788560771,
+          9.771591466840931
+        ],
+        "y": [
+          9.39194570733271,
+          11.802505047631536
+        ],
+        "sourcePixels": [
+          [
+            617,
+            374
+          ],
+          [
+            639,
+            374
+          ],
+          [
+            639,
+            409
+          ],
+          [
+            617,
+            409
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                617,
+                374
+              ],
+              [
+                639,
+                374
+              ],
+              [
+                639,
+                409
+              ],
+              [
+                617,
+                409
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N19",
+        "u": [
+          18.30501541638472,
+          19.97341419702129
+        ],
+        "y": [
+          5.00701743962815,
+          7.519125217861511
+        ],
+        "sourcePixels": [
+          [
+            472,
+            435
+          ],
+          [
+            496,
+            435
+          ],
+          [
+            496,
+            472
+          ],
+          [
+            472,
+            472
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                472,
+                435
+              ],
+              [
+                496,
+                435
+              ],
+              [
+                496,
+                472
+              ],
+              [
+                472,
+                472
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N20",
+        "u": [
+          15.366206900542718,
+          16.978579993537558
+        ],
+        "y": [
+          5.02043422281,
+          7.543117845553786
+        ],
+        "sourcePixels": [
+          [
+            515,
+            435
+          ],
+          [
+            538,
+            435
+          ],
+          [
+            538,
+            472
+          ],
+          [
+            515,
+            472
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                515,
+                435
+              ],
+              [
+                538,
+                435
+              ],
+              [
+                538,
+                472
+              ],
+              [
+                515,
+                472
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N21",
+        "u": [
+          12.40281413769251,
+          14.028688074412106
+        ],
+        "y": [
+          5.033804973666335,
+          7.567028155716375
+        ],
+        "sourcePixels": [
+          [
+            557,
+            435
+          ],
+          [
+            580,
+            435
+          ],
+          [
+            580,
+            472
+          ],
+          [
+            557,
+            472
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                557,
+                435
+              ],
+              [
+                580,
+                435
+              ],
+              [
+                580,
+                472
+              ],
+              [
+                557,
+                472
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N22",
+        "u": [
+          9.414527347303292,
+          10.98294433334037
+        ],
+        "y": [
+          5.116204908407031,
+          7.660182861462083
+        ],
+        "sourcePixels": [
+          [
+            600,
+            434
+          ],
+          [
+            622,
+            434
+          ],
+          [
+            622,
+            471
+          ],
+          [
+            600,
+            471
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                600,
+                434
+              ],
+              [
+                622,
+                434
+              ],
+              [
+                622,
+                471
+              ],
+              [
+                600,
+                471
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "GN01",
+        "u": [
+          21.909934235909645,
+          30.561313195213636
+        ],
+        "y": [
+          4.706359464572076,
+          20.36494019874882
+        ],
+        "sourcePixels": [
+          [
+            317,
+            242
+          ],
+          [
+            443,
+            244
+          ],
+          [
+            444,
+            476
+          ],
+          [
+            319,
+            476
+          ]
+        ],
+        "source": "WPI-NEWS-2022-7",
+        "classification": "Observed construction opening, estimated metric registration; finish/hidden plane not inferred",
+        "confidence": {
+          "existence": "observed",
+          "northPlane": "high for shared N13 cluster; moderate for uphill extension",
+          "metric": "conditional estimate; requires joint camera/plan/height refit",
+          "uncertaintyMetres": {
+            "u": 3.0,
+            "y": 2.0
+          }
+        },
+        "constructionCaveat": "Only opening geometry is used; temporary wrap, rails, equipment and unfinished color excluded.",
+        "originalSourceObservations": [
+          {
+            "sourceId": "WPI-NEWS-2022-7",
+            "polygon": [
+              [
+                317,
+                242
+              ],
+              [
+                443,
+                244
+              ],
+              [
+                444,
+                476
+              ],
+              [
+                319,
+                476
+              ]
+            ],
+            "pixelUncertainty": 3
+          }
+        ]
+      },
+      {
+        "id": "N-COPY-S-N14-W-U01",
+        "u": [
+          -6.341711813585538,
+          -4.811711813585538
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -6.177750430704581,
+              -4.975673196466495
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U02",
+        "u": [
+          -3.6595134122320565,
+          -2.1295134122320563
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -3.4669457965959687,
+              -2.322081027868144
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U03",
+        "u": [
+          -1.0287092489560545,
+          0.5012907510439456
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -0.9126041403778551,
+              0.38518564246574627
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U04",
+        "u": [
+          1.7903738299423435,
+          3.3203738299423438
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              1.8332264982162165,
+              3.2775211616684707
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-M01",
+        "u": [
+          -5.06842742062507,
+          -3.53842742062507
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-M01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -4.944640474841648,
+              -3.6622143664084916
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-M02",
+        "u": [
+          -2.517232223664164,
+          -0.9872322236641639
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-M02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -2.50915684816837,
+              -0.9953075991599576
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-M03",
+        "u": [
+          0.356239839851059,
+          1.8862398398510591
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-M03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              0.3101478439122616,
+              1.9323318357898565
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-L01",
+        "u": [
+          -6.385789403018065,
+          -4.855789403018066
+        ],
+        "y": [
+          5.12,
+          7.46
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-L01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -6.224643827185709,
+              -5.016934978850422
+            ],
+            [
+              5.03,
+              7.55
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-L02",
+        "u": [
+          -3.768542832854066,
+          -2.238542832854066
+        ],
+        "y": [
+          5.12,
+          7.46
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-L02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -3.685004637839988,
+              -2.322081027868144
+            ],
+            [
+              5.03,
+              7.55
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-L03",
+        "u": [
+          -1.0487769933115803,
+          0.4812230066884199
+        ],
+        "y": [
+          5.12,
+          7.46
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-L03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -0.9677904867804763,
+              0.40023650015731604
+            ],
+            [
+              5.03,
+              7.55
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-L04",
+        "u": [
+          1.833083878999393,
+          3.3630838789993933
+        ],
+        "y": [
+          5.12,
+          7.46
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-L04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              1.8827043014554086,
+              3.313463456543378
+            ],
+            [
+              5.03,
+              7.55
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U01",
+        "u": [
+          -16.236519999490724,
+          -14.706519999490725
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -15.870993388615219,
+              -15.072046610366232
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U02",
+        "u": [
+          -14.112747877178956,
+          -12.582747877178955
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -13.85773617095645,
+              -12.83775958340146
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U03",
+        "u": [
+          -11.947381386594314,
+          -10.417381386594313
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -11.706696121029239,
+              -10.658066652159388
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U04",
+        "u": [
+          -9.49190794967277,
+          -7.96190794967277
+        ],
+        "y": [
+          13.83,
+          16.17
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -9.289608873515778,
+              -8.16420702582976
+            ],
+            [
+              13.84,
+              16.16
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-M02",
+        "u": [
+          -15.151751830150427,
+          -13.621751830150426
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-M02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -14.886998474556583,
+              -13.88650518574427
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-M03",
+        "u": [
+          -12.412159867977193,
+          -10.882159867977192
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-M03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -12.24911735780345,
+              -11.045202378150936
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-M04",
+        "u": [
+          -9.592706632628591,
+          -8.06270663262859
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-M04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -9.487273671632462,
+              -8.16813959362472
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-M05",
+        "u": [
+          -6.915049853805093,
+          -5.385049853805094
+        ],
+        "y": [
+          9.450000000000001,
+          11.790000000000001
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-M05",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -6.776773261477324,
+              -5.523326446132863
+            ],
+            [
+              9.43,
+              11.81
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U01-NORTH-TOP",
+        "u": [
+          -6.341711813585538,
+          -4.811711813585538
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -6.177750430704581,
+              -4.975673196466495
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U02-NORTH-TOP",
+        "u": [
+          -3.6595134122320565,
+          -2.1295134122320563
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -3.4669457965959687,
+              -2.322081027868144
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U03-NORTH-TOP",
+        "u": [
+          -1.0287092489560545,
+          0.5012907510439456
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -0.9126041403778551,
+              0.38518564246574627
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-N14-W-U04-NORTH-TOP",
+        "u": [
+          1.7903738299423435,
+          3.3203738299423438
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-N14-W-U04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              1.8332264982162165,
+              3.2775211616684707
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U01-NORTH-TOP",
+        "u": [
+          -16.236519999490724,
+          -14.706519999490725
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U01",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -15.870993388615219,
+              -15.072046610366232
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U02-NORTH-TOP",
+        "u": [
+          -14.112747877178956,
+          -12.582747877178955
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U02",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -13.85773617095645,
+              -12.83775958340146
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U03-NORTH-TOP",
+        "u": [
+          -11.947381386594314,
+          -10.417381386594313
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U03",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -11.706696121029239,
+              -10.658066652159388
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      },
+      {
+        "id": "N-COPY-S-SUP-W-U04-NORTH-TOP",
+        "u": [
+          -9.49190794967277,
+          -7.96190794967277
+        ],
+        "y": [
+          18.037949841636966,
+          20.37794984163697
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "copiedFrom": "S-SUP-W-U04",
+        "classification": "User-requested opposite-side bay/stagger pattern aligned to existing north storey levels; inferred north apertures, not a survey",
+        "userModuleCorrection": {
+          "before": [
+            [
+              -9.289608873515778,
+              -8.16420702582976
+            ],
+            [
+              18.063249870586247,
+              20.352649812687687
+            ]
+          ],
+          "source": "User full north-view feedback + retained observed N07-N22 module median; Google Earth rhythm cross-check",
+          "module": [
+            1.53,
+            2.34
+          ],
+          "status": "Common module estimate, centers and row staggering retained"
+        }
+      }
+    ],
+    "userCorrection": {
+      "request": "Blank western north wall should have windows; copy the opposite building side",
+      "addedWindows": 27,
+      "copySource": "southSide.openings with uMax<8m",
+      "preserved": "Existing north windows/GN01, roof heights, footprint, materials and grade",
+      "fourthRow": "Existing north upper-storey level applied to copied upper-row bay positions",
+      "evidence": "User message and hill-return screenshot; copied pattern is not a survey",
+      "rowHeights": "All copied bays aligned to existing north four-storey levels, preserving opposite-side column/stagger rhythm"
+    }
+  },
+  "west": {
+    "classification": "Finished main-west schedule unknown; generic old windows removed."
+  },
+  "connector": {
+    "id": "C01",
+    "uMin": -42.31340835574075,
+    "uMax": -20.743616345639573,
+    "vNorth": -4.102111288733937,
+    "vSouth": 10.3,
+    "slabThickness": 0.22,
+    "screenU": [
+      -37.4221814816553,
+      -23.23243850065125
+    ],
+    "screenBandsAboveUpper": [
+      [
+        0.03477272727272727,
+        1.5879545454545452
+      ],
+      [
+        3.1875,
+        5.899772727272726
+      ]
+    ],
+    "middleClearU": [
+      -35.814817173210265,
+      -24.839802809096287
+    ],
+    "hiddenSouthScreen": "Unknown; shown as plain glass, not mirrored north schedule",
+    "northEndU": [
+      -42.31340835574075,
+      -20.743616345639573
+    ],
+    "screenHeightFractions": [
+      [
+        0,
+        0.3
+      ],
+      [
+        0.62,
+        1.15
+      ]
+    ],
+    "northRawRatioHeight": 7.604806688795602,
+    "westRawRatioHeight": 5.093434703916412,
+    "primaryHeightEstimate": 6.4,
+    "alternativeHeightEstimate": 7.6,
+    "classification": "North face favored by adjacency/background; neither face registration nor absolute height is surveyed. Raw ratios assume no foreshortening."
+  },
+  "canopy": {
+    "id": "P01",
+    "u": [
+      -46.8,
+      -37.5
+    ],
+    "v": [
+      -3.5,
+      4.9
+    ],
+    "heightAboveUpper": 6.4,
+    "postRadius": 0.13,
+    "classification": "User-requested slight outward extension: negative U +1.2m from frozen V5. Source33 and retained-camera comparison; metric extent estimated, posts/height/V extents unchanged.",
+    "postU": -44.4,
+    "postV": [
+      -3.1,
+      3.6
+    ],
+    "upperApronProposal": {
+      "u": [
+        -50,
+        -42.3
+      ],
+      "v": [
+        -5.5,
+        5
+      ],
+      "classification": "Bounded paving extent estimated from completed terrace photo; conforms to existing ground, not a finished grade survey."
+    },
+    "uncertainty": "At least1-2m; rear corners partly hidden; constrained by west photo and retained aerial.",
+    "heightOffsetEstimate": 0.45,
+    "heightOffsetRange": [
+      0,
+      0.9
+    ]
+  },
+  "lowerRecess": {
+    "id": "E01",
+    "outerGlazingU": 36.33,
+    "doorAtOriginalOSMJoin": true,
+    "width": 2.1,
+    "height": 2.65,
+    "apronWidth": 5.0,
+    "classification": "Original OSM join/sill retained; ~2.1m double door estimate, opaque north return and glazed south storefront return from completed panorama. Broad paving extent is provisional and follows existing displayed ground. Finished grading remains unresolved.",
+    "apronUMax": 41.5,
+    "apronLocalV": [
+      0.900076693058337,
+      10
+    ]
+  },
+  "roofProposal": {
+    "primary": "Separate northern high roof + source polygon upper glass roof + lower southern plate. Upper roof is level hypothesis; diagonal plan edge from(u13.7,v12.9) to(36.33,5.448).",
+    "uncertainty": "Source aerial may contain roof displacement. Plan estimates >=2m; height6.4m vs7.6m unresolved."
+  },
+  "glazing": {
+    "upperFrontU": 36.33,
+    "vNorth": 1.687,
+    "vSouth": 5.448,
+    "upperBandMullionModuleMetres": 1.5,
+    "moduleSource": "Finished W05/WPI2 vertical-member rhythm; authored estimate, phase not surveyed"
+  },
+  "sourceControlFile": "research/unity-pilot-2026-12-03/checkpoint-plain-v4/source-v4-proposal.json",
+  "upperRoofPlanUV": [
+    [
+      -42.313,
+      -4.149
+    ],
+    [
+      -20.744,
+      -4.055
+    ],
+    [
+      -20.744,
+      1.687
+    ],
+    [
+      36.335,
+      1.687
+    ],
+    [
+      36.328,
+      5.448
+    ],
+    [
+      13.7,
+      12.9
+    ],
+    [
+      -42.417,
+      10.297
+    ]
+  ],
+  "observedNEStorefront": {
+    "eastV": [
+      -16.364,
+      -3.0
+    ],
+    "northU": [
+      29,
+      38.075
+    ],
+    "yAboveLower": [
+      0,
+      3
+    ],
+    "classification": "Visible glazed base wraps NE corner. Far extents/bottom partly occluded; estimated3m cap; no glass inferred behind Unity-sign brick pier."
+  },
+  "westPavilion": {
+    "id": "WP-entry",
+    "wallPlane": {
+      "id": "WP-GLASS",
+      "aUV": [
+        -42.313,
+        -4.149
+      ],
+      "bUV": [
+        -42.417,
+        10.297
+      ],
+      "normalUV": [
+        -1,
+        0
+      ],
+      "bottom": "shared.upperSill",
+      "top": "shared.upperSill + shared.enclosureHeight",
+      "heightBasis": "H=shared.enclosureHeight",
+      "confidence": "Observed glazed enclosure; metric width/depth and H estimated",
+      "sourcePixels": [
+        [
+          1182,
+          930
+        ],
+        [
+          2672,
+          1175
+        ],
+        [
+          2672,
+          1763
+        ],
+        [
+          1182,
+          1846
+        ]
+      ],
+      "source": "W01"
+    },
+    "openingRects": [
+      {
+        "id": "WP-DOOR",
+        "kind": "three-leaf door frame within glazing",
+        "v": [
+          -3.17,
+          0.1
+        ],
+        "bottomFractionH": 0,
+        "topFractionH": 0.455,
+        "leafCount": 3,
+        "source": "W01",
+        "sourcePixels": [
+          [
+            1334,
+            1443
+          ],
+          [
+            1768,
+            1448
+          ],
+          [
+            1768,
+            1813
+          ],
+          [
+            1334,
+            1839
+          ]
+        ],
+        "confidence": "Observed three leaves and approximate normalized proportions; metric dimensions conditional on retained wall span/H",
+        "physicalAtH6p4": {
+          "widthApprox": 3.27,
+          "frameHeightApprox": 2.91
+        },
+        "preserveOriginalJoin": {
+          "localUV": [
+            -42.32122766799526,
+            -1.5658781442790755
+          ],
+          "note": "Do not move OSM endpoint. Source-derived frame center v\u2248\u22121.54 agrees within ~0.03m conditional normalization; center the assembled frame on original join."
+        },
+        "depthEstimate": "Frame/reveal depth unseen; retain current shallow treatment as explicit estimate",
+        "additionalSourceAnchors": [
+          {
+            "source": "W06",
+            "sourcePixels": [
+              [
+                8752.6,
+                3561.2
+              ],
+              [
+                10196.4,
+                3506.2
+              ],
+              [
+                10192.7,
+                4787.9
+              ],
+              [
+                8703.2,
+                4751.6
+              ]
+            ],
+            "confidence": "Original equirectangular anchors transferred through labeled projection; see source-traces.json"
+          }
+        ]
+      },
+      {
+        "id": "WP-SCREEN",
+        "kind": "low horizontal louver zone over continuous glass",
+        "v": [
+          1.03,
+          9.38
+        ],
+        "bottomFractionH": 0.05,
+        "topFractionH": 0.59,
+        "source": "W01",
+        "sourcePixels": [
+          [
+            1875,
+            1356
+          ],
+          [
+            2610,
+            1412
+          ],
+          [
+            2610,
+            1721
+          ],
+          [
+            1875,
+            1781
+          ]
+        ],
+        "confidence": "Observed low screen and clear rightmost glazing; metric proportions conditional. Lower edge is partly landscaping-occluded",
+        "depthEstimate": 0.1,
+        "doNotCutGlass": true,
+        "additionalSourceAnchors": [
+          {
+            "source": "W06",
+            "sourcePixels": [
+              [
+                10624.4,
+                3148.2
+              ],
+              [
+                12542.4,
+                3672.0
+              ],
+              [
+                12407.9,
+                4423.2
+              ],
+              [
+                10602.0,
+                4700.0
+              ]
+            ],
+            "confidence": "Original equirectangular anchors transferred through labeled projection; see source-traces.json"
+          }
+        ]
+      }
+    ],
+    "roofConstraints": [
+      {
+        "id": "WP-GLAZING-ROOF",
+        "constraint": "West cap continues into connector roof and shares north/south corner endpoints; do not fit separately",
+        "height": "shared.upperSill + H"
+      },
+      {
+        "id": "WP-CANOPY-ROOF",
+        "constraint": "Separate canopy fascia/slat plane; never use its outer edge as the glazed enclosure roof pick",
+        "planEstimate": {
+          "u": [
+            -46,
+            -37.5
+          ],
+          "v": [
+            -3.35,
+            4.23
+          ]
+        },
+        "heightOffsetAboveGlazing": {
+          "status": "Unmeasured",
+          "previewEstimate": 0.45,
+          "range": [
+            0,
+            0.9
+          ],
+          "applyAutomatically": false
+        },
+        "sourcePixels": [
+          [
+            1110,
+            285
+          ],
+          [
+            2636,
+            778
+          ],
+          [
+            2638,
+            850
+          ],
+          [
+            1111,
+            407
+          ]
+        ],
+        "additionalSourcePixels": [
+          [
+            680,
+            191
+          ],
+          [
+            680,
+            233
+          ],
+          [
+            680,
+            264
+          ]
+        ],
+        "confidence": "Open slats/perimeter/two posts observed; footprint and independent vertical offset estimated"
+      }
+    ],
+    "mullionAxes": {
+      "v": [
+        -4.149,
+        -3.16,
+        -2.187,
+        -1.087,
+        0.071,
+        1.388,
+        2.707,
+        4.173,
+        5.801,
+        7.382,
+        9.31,
+        10.297
+      ],
+      "sourcePixels": [
+        [
+          1182.0,
+          930.0
+        ],
+        [
+          1335.0,
+          955.2
+        ],
+        [
+          1475.0,
+          978.2
+        ],
+        [
+          1622.0,
+          1002.3
+        ],
+        [
+          1765.0,
+          1025.9
+        ],
+        [
+          1915.0,
+          1050.5
+        ],
+        [
+          2053.0,
+          1073.2
+        ],
+        [
+          2194.0,
+          1096.4
+        ],
+        [
+          2337.0,
+          1119.9
+        ],
+        [
+          2464.0,
+          1140.8
+        ],
+        [
+          2605.0,
+          1164.0
+        ],
+        [
+          2672.0,
+          1175.0
+        ]
+      ],
+      "source": "W01",
+      "confidence": "Individually picked roofline axes transformed by conditional wall homography; do not substitute equal v increments. Interior/base axes partly hidden."
+    },
+    "sourcePixels": [
+      [
+        1182,
+        930
+      ],
+      [
+        2672,
+        1175
+      ],
+      [
+        2672,
+        1763
+      ],
+      [
+        1182,
+        1846
+      ]
+    ],
+    "confidence": "Pavilion layout observed, metric registration estimated"
+  },
+  "reviewedInputsSHA256": {
+    "research/unity-face-reviews-2026-12-03/REVIEWED-HANDOFF.md": "64c2ce3834feca68b0ad6de04829b2d062adbee8add2e3fb8b1c8ff8fe61a822",
+    "research/unity-face-reviews-2026-12-03/north/face-proposal.json": "eeecd0d1b367d433a0f25761de35c2b6a76b1b4f96603750db57e728ab5900dc",
+    "research/unity-face-reviews-2026-12-03/south/face-proposal.json": "a95eec9972189fb2a22dee69c0fa634e92b9b2d0526e88d6f2dcac5ef4586ffc",
+    "research/unity-face-reviews-2026-12-03/west/face-proposal.json": "40e9aa542dcafd1c8c75359197fd17780b679b654f2e0566ee3eb87c45657654"
+  },
+  "enclosureClosures": {
+    "G04": "Estimated north upper-glass edge above lower main roof, alongV1.687",
+    "G05": "Estimated connector/main west roof-step closure atU-20.74,V[-4.055,1.687],between sharedmain/glassroofs. Finishunknown; does not extend below upperfloor."
+  },
+  "feedbackRevisionInputs": {
+    "canopyAndReturn": "research/unity-pilot-2026-12-03/checkpoint-review-v5/source-layout.json",
+    "planning": "research/unity-pilot-2026-12-03/final-revision-plan/PLAN.md"
+  },
+  "westReturn": {
+    "north": [
+      {
+        "id": "R29-top-1",
+        "v": [
+          -15.660930550791111,
+          -14.164949506555093
+        ],
+        "y": [
+          17.584386296320123,
+          20.078634577549742
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            761.2631578947368,
+            553.5438596491227
+          ],
+          [
+            839.859649122807,
+            560.280701754386
+          ],
+          [
+            838.7368421052631,
+            680.421052631579
+          ],
+          [
+            765.7543859649122,
+            677.0526315789473
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-top-2",
+        "v": [
+          -12.610878474424744,
+          -11.114897430188726
+        ],
+        "y": [
+          17.584386296320123,
+          20.078634577549742
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            917.3333333333333,
+            561.4035087719298
+          ],
+          [
+            986.9473684210526,
+            565.8947368421052
+          ],
+          [
+            984.7017543859648,
+            681.5438596491227
+          ],
+          [
+            917.3333333333333,
+            680.421052631579
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-top-3",
+        "v": [
+          -9.53476838145679,
+          -8.038787337220771
+        ],
+        "y": [
+          17.584386296320123,
+          20.078634577549742
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            1057.6842105263158,
+            568.140350877193
+          ],
+          [
+            1121.6842105263158,
+            572.6315789473684
+          ],
+          [
+            1118.3157894736842,
+            682.6666666666666
+          ],
+          [
+            1057.6842105263158,
+            680.421052631579
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-top-4",
+        "v": [
+          -6.5185386234540985,
+          -5.0225575792180805
+        ],
+        "y": [
+          17.584386296320123,
+          20.078634577549742
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            1186.8070175438595,
+            574.8771929824561
+          ],
+          [
+            1244.0701754385964,
+            578.2456140350877
+          ],
+          [
+            1240.701754385965,
+            683.7894736842105
+          ],
+          [
+            1184.561403508772,
+            682.6666666666666
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-middle-1",
+        "v": [
+          -14.135904512607928,
+          -12.63992346837191
+        ],
+        "y": [
+          13.120224941994637,
+          15.614473223224257
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            838.7368421052631,
+            774.7368421052631
+          ],
+          [
+            912.8421052631578,
+            771.3684210526316
+          ],
+          [
+            911.719298245614,
+            882.5263157894736
+          ],
+          [
+            842.1052631578947,
+            888.140350877193
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-middle-2",
+        "v": [
+          -11.072823427940765,
+          -9.576842383704747
+        ],
+        "y": [
+          13.120224941994637,
+          15.614473223224257
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            980.2105263157894,
+            772.4912280701753
+          ],
+          [
+            1048.701754385965,
+            769.1228070175438
+          ],
+          [
+            1044.2105263157894,
+            874.6666666666666
+          ],
+          [
+            982.4561403508771,
+            876.9122807017543
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-middle-3",
+        "v": [
+          -8.026653502455444,
+          -6.530672458219426
+        ],
+        "y": [
+          13.120224941994637,
+          15.614473223224257
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            1110.4561403508771,
+            771.3684210526316
+          ],
+          [
+            1173.3333333333333,
+            768.0
+          ],
+          [
+            1168.842105263158,
+            869.0526315789473
+          ],
+          [
+            1109.3333333333333,
+            872.4210526315788
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-bottom-1",
+        "v": [
+          -15.660930550791111,
+          -14.164949506555093
+        ],
+        "y": [
+          8.741352832346138,
+          11.235601113575758
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            774.7368421052631,
+            976.8421052631578
+          ],
+          [
+            846.5964912280701,
+            972.3508771929824
+          ],
+          [
+            844.3508771929824,
+            1075.6491228070174
+          ],
+          [
+            779.2280701754386,
+            1081.2631578947369
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-bottom-2",
+        "v": [
+          -12.610878474424744,
+          -11.114897430188726
+        ],
+        "y": [
+          8.741352832346138,
+          11.235601113575758
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            916.2105263157894,
+            964.4912280701753
+          ],
+          [
+            980.2105263157894,
+            958.8771929824561
+          ],
+          [
+            974.5964912280701,
+            1062.1754385964912
+          ],
+          [
+            917.3333333333333,
+            1065.5438596491229
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-bottom-3",
+        "v": [
+          -9.53476838145679,
+          -8.038787337220771
+        ],
+        "y": [
+          8.741352832346138,
+          11.235601113575758
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            1046.4561403508771,
+            953.2631578947368
+          ],
+          [
+            1107.0877192982455,
+            949.8947368421052
+          ],
+          [
+            1102.5964912280701,
+            1048.701754385965
+          ],
+          [
+            1048.701754385965,
+            1053.1929824561403
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      },
+      {
+        "id": "R29-bottom-4",
+        "v": [
+          -6.5185386234540985,
+          -5.0225575792180805
+        ],
+        "y": [
+          8.741352832346138,
+          11.235601113575758
+        ],
+        "source": "R29",
+        "sourcePixels": [
+          [
+            1169.9649122807016,
+            943.1578947368421
+          ],
+          [
+            1218.2456140350876,
+            939.7894736842105
+          ],
+          [
+            1214.877192982456,
+            1040.842105263158
+          ],
+          [
+            1169.9649122807016,
+            1044.2105263157894
+          ]
+        ],
+        "classification": "Photo-observed count/offset; perspective-registered proportions; estimated metric face anchors",
+        "confidence": {
+          "existence": "observed",
+          "dimensions": "estimated; no independent scale or sill survey"
+        }
+      }
+    ],
+    "south": [
+      {
+        "id": "W-COPY-S-2-1",
+        "v": [
+          2.885,
+          4.415
+        ],
+        "y": [
+          9.32,
+          11.66
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "classification": "User-requested opposite-side narrow/staggered window rhythm on return; inferred, not independently measured",
+        "beforeGridCorrection": {
+          "v": [
+            3.35,
+            4.6
+          ],
+          "y": [
+            9.09880914221295,
+            11.432268169261558
+          ]
+        },
+        "userGrid": {
+          "column": 0,
+          "row": 0,
+          "width": 1.53,
+          "height": 2.34
+        }
+      },
+      {
+        "id": "W-COPY-S-3-1",
+        "v": [
+          2.885,
+          4.415
+        ],
+        "y": [
+          13.68,
+          16.02
+        ],
+        "source": "USER-OPPOSITE-SIDE-COPY",
+        "classification": "User-requested opposite-side narrow/staggered window rhythm on return; inferred, not independently measured",
+        "beforeGridCorrection": {
+          "v": [
+            2.7,
+            3.95
+          ],
+          "y": [
+            13.524099595102378,
+            15.830078359232704
+          ]
+        },
+        "userGrid": {
+          "column": 0,
+          "row": 1,
+          "width": 1.53,
+          "height": 2.34
+        }
+      }
+    ],
+    "sourceCamera": "checkpoint-review-v5/connector-camera-6.4.json",
+    "sourceSHA256": "27963af311d564d974f8cd376fce8a216f1d424862a7ddde7b08a307d114cc99",
+    "preservedExistingOpenings": [
+      "MW-01",
+      "MW-02"
+    ],
+    "classification": "Review05 approved 4\u20133\u20134 observed exposed west return only; supersedes seven-opening grid",
+    "excludedSliver": "WF-F only six source pixels wide; visible pane sliver does not prove complete aperture width",
+    "registration": "research/unity-handoff-2026-12-04/implementation-r05/R29-registration.json",
+    "roofScreen": {
+      "id": "R29-roof-screen",
+      "v": [
+        -16.3,
+        -4.055
+      ],
+      "height": 2.6,
+      "pitch": 0.085,
+      "finWidth": 0.028,
+      "depth": 0.12,
+      "backset": 0.08,
+      "source": "R29",
+      "sourcePixelsDisplay1824": [
+        [
+          654,
+          257
+        ],
+        [
+          1156,
+          320
+        ],
+        [
+          1147,
+          417
+        ],
+        [
+          644,
+          373
+        ]
+      ],
+      "classification": "Photo-observed separate vertical roof screen; metric height/pitch estimated from registered return wall; not surveyed"
+    },
+    "texturedPiers": {
+      "type": "alternating-brick-relief",
+      "course": 0.18,
+      "pitch": 0.36,
+      "width": 0.17,
+      "brickHeight": 0.075,
+      "depth": 0.022,
+      "classification": "Observed textured brick zones; individual relief depth/course are appearance estimates, not measured perforation dimensions",
+      "id": "R29-textured-piers",
+      "vSpans": [
+        [
+          -16.2,
+          -13.55
+        ],
+        [
+          -12.26,
+          -10.55
+        ],
+        [
+          -9.2,
+          -7.48
+        ],
+        [
+          -6.14,
+          -4.25
+        ]
+      ],
+      "yAboveLower": [
+        8.3,
+        22.6
+      ],
+      "sources": [
+        "R29"
+      ]
+    }
+  },
+  "integrationFeedback": {
+    "source": "User world testing 2026-12-04; completed Google Earth and WPI photographs",
+    "normalizedNorthModules": [
+      "N-COPY-S-N14-W-U01",
+      "N-COPY-S-N14-W-U02",
+      "N-COPY-S-N14-W-U03",
+      "N-COPY-S-N14-W-U04",
+      "N-COPY-S-N14-W-M01",
+      "N-COPY-S-N14-W-M02",
+      "N-COPY-S-N14-W-M03",
+      "N-COPY-S-N14-W-L01",
+      "N-COPY-S-N14-W-L02",
+      "N-COPY-S-N14-W-L03",
+      "N-COPY-S-N14-W-L04",
+      "N-COPY-S-SUP-W-U01",
+      "N-COPY-S-SUP-W-U02",
+      "N-COPY-S-SUP-W-U03",
+      "N-COPY-S-SUP-W-U04",
+      "N-COPY-S-SUP-W-M02",
+      "N-COPY-S-SUP-W-M03",
+      "N-COPY-S-SUP-W-M04",
+      "N-COPY-S-SUP-W-M05",
+      "N-COPY-S-N14-W-U01-NORTH-TOP",
+      "N-COPY-S-N14-W-U02-NORTH-TOP",
+      "N-COPY-S-N14-W-U03-NORTH-TOP",
+      "N-COPY-S-N14-W-U04-NORTH-TOP",
+      "N-COPY-S-SUP-W-U01-NORTH-TOP",
+      "N-COPY-S-SUP-W-U02-NORTH-TOP",
+      "N-COPY-S-SUP-W-U03-NORTH-TOP",
+      "N-COPY-S-SUP-W-U04-NORTH-TOP"
+    ],
+    "omittedBuriedCopiedReturnWindows": [
+      "W-COPY-S-1-1",
+      "W-COPY-S-1-2"
+    ],
+    "excludeConstructionOnlyBelowGrade": [
+      "MW-02"
+    ],
+    "westWindowGrid": {
+      "request": "2026-12-04 user screenshot: same size, horizontal rows and vertical columns",
+      "width": 1.53,
+      "height": 2.34,
+      "columnCentersV": [
+        -8.5,
+        -6.25,
+        -4.0
+      ],
+      "rowSillsAboveLower": [
+        9.32,
+        13.68,
+        18.04
+      ],
+      "preservedIds": [
+        "W-COPY-WF-G",
+        "W-COPY-WF-H",
+        "W-COPY-WF-I",
+        "W-COPY-WF-A",
+        "W-COPY-WF-D",
+        "W-COPY-WF-E",
+        "W-COPY-WF-C"
+      ],
+      "remainingUnknown": "Grid is user-directed estimate; original photographic pixel observations remain retained in each record."
+    }
+  },
+  "belowBridge": {
+    "id": "G-W-underbridge",
+    "u": -20.74,
+    "v": [
+      -4.055,
+      10.3
+    ],
+    "bottomAboveLower": 8.3,
+    "topRelativeUpper": -0.22,
+    "floorDivisionFraction": 0.5,
+    "floors": 2,
+    "sources": [
+      "R29",
+      "R30",
+      "R31",
+      "R33"
+    ],
+    "classification": "Approved two fully glazed floors; retained plane and estimated levels; open undercroft remains in front",
+    "depth": 0.22
+  }
+}

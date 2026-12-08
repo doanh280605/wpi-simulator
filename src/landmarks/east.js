@@ -9,7 +9,7 @@ export const eastStyles = {
   '87658301': { wall: '#9b5744', roof: '#4b4b48', trim: '#cfc6af', height: 12.88, roofKind: 'flat', floorHeight: 3.3, windowWidth: 1.35,windowHeight:2.15,windowSill:.8,windowPeriod:2.95,frameColor:'#e1dfd0' },
   '87658319': { wall: '#b6ad96', roof: '#55554e', trim: '#d2c8af', height: 14.8, roofKind: 'flat', floorHeight: 3.5, windowWidth: 1.05 },
   '988097287': { wall: '#79736c', roof: '#464b49', trim: '#c7c9be', height: 19.2, roofKind: 'flat', floorHeight: 3.6, windowWidth: 2.5, parts: unityParts },
-  '87658349': { wall: '#8e5140', roof: '#484847', trim: '#c7b395', height: 6.4, roofKind: 'flat', floorHeight: 20, windowWidth: 1.25,windowHeight:4.4,windowSill:.75,windowPeriod:3.4,frameColor:'#d5d6c9' },
+  '87658349': { wall: '#8e5140', roof: '#484847', trim: '#c7b395', height: 6.4, roofKind: 'flat', floorHeight: 20, windowWidth: 1.65,windowHeight:4.4,windowSill:.75,windowPeriod:3.4,frameColor:'#40545b' },
   '87658310': { wall: '#a15845', roof: '#4d514b', trim: '#d0c4aa', height: 8.8, roofKind: 'flat', floorHeight: 4.1, windowWidth: 1.65,windowHeight:2.4,windowSill:1.0,windowPeriod:4.5,frameColor:'#cfd4ce' },
 };
 
@@ -32,7 +32,12 @@ export function prepareEastBuildings(buildings){
     if(b.id==='87658301'){b.height=Math.min(13.2,Math.max(12.5,(b.roofTop||17)-4.1));b.roofHeight=4.1;}
     if(b.id==='87658345')b.roofHeight=Math.max(2.6,(b.roofTop||16.35)-b.height);
     if(b.id==='87658326')b.roofHeight=2.8;
-    if(b.id==='87658349'){b.height=6.4;b.roofHeight=1.0;}
+    if(b.id==='87658349'){
+      b.height=6.4;b.roofHeight=1.0;
+      // Current south entrance replaces the middle ordinary window bay. The
+      // opening reaches grade; the old raised window sill cannot remain here.
+      b.extraOpenings=[...(b.extraOpenings||[]).filter(o=>o.source!=='2026-power-south-door'),{x:50.41,z:32.545,width:2.35,bottom:-.30,top:5.15,source:'2026-power-south-door'}];
+    }
     if(b.id==='87658310'){b.height=8.8;b.roofHeight=0;b.customEast=true;}
   }
 }
@@ -99,7 +104,28 @@ export function buildEastCustom(ctx,b,data){
   // The first eight source vertices trace the projecting octagon; replace that
   // arc with a chord only for the ordinary low brick wings behind it.
   const main=ring.filter(p=>!(p[0]>-35.5&&p[0]<-21&&p[1]>-79&&p[1]<-66));
-  ctx.building({...b,points:main,height:8.8,roofMesh:null,roofBoundary:null,measuredRoofSurface:false},eastStyles[b.id]);
+  // The photographed plaza wings are broad blank brick walls, not the
+  // all-around office-window grid. Keep the existing inferred rear openings
+  // unchanged and omit only the source-facing front runs.
+  const rearOpenings=[],rearFrames=[];
+  eachEdge({points:main},e=>{
+    const mx=(e.a[0]+e.b[0])/2,mz=(e.a[1]+e.b[1])/2;
+    const plazaFace=(mx<-39&&mz>-80)||(mx>-23&&mz>-105);
+    if(plazaFace||e.length<=2.1)return;
+    const style=eastStyles[b.id],count=Math.max(1,Math.floor(e.length/style.windowPeriod));
+    for(let level=0;level*style.floorHeight+style.windowSill+style.windowHeight<8.55;level++)for(let col=0;col<count;col++){
+      const t=(col+.5)/count,x=e.a[0]+(e.b[0]-e.a[0])*t,z=e.a[1]+(e.b[1]-e.a[1])*t;
+      const width=Math.min(style.windowWidth,e.length/count-.6),bottom=level*style.floorHeight+style.windowSill,top=bottom+style.windowHeight;
+      rearOpenings.push({x,z,width,bottom,top});rearFrames.push({x,z,width,bottom,top,e});
+    }
+  });
+  ctx.building({...b,points:main,height:8.8,openings:rearOpenings,roofMesh:null,roofBoundary:null,measuredRoofSurface:false},eastStyles[b.id]);
+  for(const o of rearFrames){
+    const e=o.e;
+    for(const side of [-1,1])physicalBox(ctx,o.x+e.dx*side*o.width/2-e.nx*.05,y+(o.bottom+o.top)/2,o.z+e.dz*side*o.width/2-e.nz*.05,.065,o.top-o.bottom+.09,.11,'metal','#cfd4ce',e.angle,0);
+    for(const h of [o.bottom,(o.bottom+o.top)/2,o.top])physicalBox(ctx,o.x-e.nx*.04,y+h,o.z-e.nz*.04,o.width+.1,.065,.12,'metal','#cfd4ce',e.angle,0);
+    physicalBox(ctx,o.x+e.nx*.1,y+o.bottom-.055,o.z+e.nz*.1,o.width+.22,.11,.36,'masonry','#d0c4aa',e.angle,0);
+  }
   const oct=[[-23.16,-78.31],[-21.34,-72.49],[-24.46,-67.77],[-29.94,-66.61],[-34.8,-69.57],[-36.0,-75.0],[-32.7,-80.2],[-27.1,-81.4]];
   const cx=-28.6,cz=-73.65;
   prism(ctx,oct,y,.28,'masonry','#b6b0a0');
@@ -360,28 +386,49 @@ export function decorateEast(ctx, landmarks) {
     }
   }
 
-  // The tall tapered brick chimney is documented in WPI sustainability reports.
+  // The former Power House is now the Leshin Global Project Center. The July
+  // 2026 panorama supersedes the old plant photo: no tall stack, dark frames,
+  // modern entrance canopies and the rear metal/glass volume remain visible.
   {
     const b = find('87658349');
     if (b) {
       const y = floor(b), h = heightOf(b);
-      const chimneyHeight = Number.isFinite(b.chimneyHeight) && b.chimneyHeight > h ? b.chimneyHeight : 34;
-      ctx.cylinder(55.4, y + chimneyHeight / 2, 12.0, 1.25, 2.05, chimneyHeight, 'brick', 12);
-      for (const ratio of [0.895, 0.92, 0.985]) ctx.cylinder(55.4, y + chimneyHeight * ratio, 12.0, 1.43, 1.43, 0.32, 'brick', 12);
-      ctx.cylinder(55.4, y + chimneyHeight, 12.0, 1.1, 1.1, 0.05, 'dark', 12);
       perimeterBand(ctx, b, y + h - 0.45, 0.35, 'trim', 0.3);
       // West-facing portal into the industrial building, exterior only.
-      portal(ctx, 44.0, y, 19.0, -1.72, 2.8, 'dark');
-      ctx.arch(43.9, y + 2.0, 19.0, 3.8, 4.5, 0.4, 'trim', -1.72);
-      // Industrial hall: one tall white-framed, segmental-arched row, not a
-      // multi-storey office-grid shader. The pale vertical mullions read clearly.
+      physicalBox(ctx,44.0,y+1.55,19.0,2.8,3.1,.16,'glass','#8ca9b6',-1.72,0);
+      for(const side of [-1,1])physicalBox(ctx,44.0,y+1.55,19.0+side*1.4,.07,3.2,.22,'metal','#40545b',-1.72,0);
+      // July 2026 Freeman panorama shows the current green-gray entrance
+      // canopy, absent from the older location photo. Plan/dimensions are
+      // photo estimates around the retained west entrance, not surveyed data.
+      physicalBox(ctx,43.1,y+3.45,18.87,3.9,.20,1.8,'metal','#657b76',-1.72,0);
+      for(const side of [-1,1]){
+        const z=19+side*1.45;
+        beam(ctx,[43.85,y+3.35,z],[42.3,y+3.35,z-.23],.15,.18,'metal','#40545b');
+      }
+      // South entrance occupies the middle of five source-visible bays. The
+      // true wall aperture is prepared above; two leaves reach the sloping
+      // grade, with a glazed transom behind the current canopy.
+      const doorX=50.41,doorZ=32.545,doorAngle=-.157,tx=Math.cos(doorAngle),tz=-Math.sin(doorAngle),nx=-.156,nz=.988;
+      const front=(u,yy,n=.08)=>[doorX+tx*u+nx*n,y+yy,doorZ+tz*u+nz*n];
+      for(const u of [-1.175,0,1.175]){const p=front(u,1.06);physicalBox(ctx,...p,.065,2.725,.14,'metal','#40545b',doorAngle,0);}
+      for(const yy of [-.27,2.425]){const p=front(0,yy);physicalBox(ctx,...p,2.42,.07,.14,'metal','#40545b',doorAngle,0);}
+      for(const u of [-.17,.17]){const p=front(u,1.1,.18);physicalBox(ctx,...p,.035,.48,.06,'metal','#c0c8c5',doorAngle,0);}
+      physicalBox(ctx,doorX+nx*.8,y+3.45,doorZ+nz*.8,4.4,.20,1.8,'metal','#657b76',doorAngle,0);
+      for(const side of [-1,1]){const a=front(side*1.7,3.35,-.05),c=front(side*1.7,3.35,1.7);beam(ctx,a,c,.15,.18,'metal','#40545b');}
+      // Raised rear stair/service volume: footprint and 2021 roof-height range
+      // constrain the current metal/glass tower visible behind the hall.
+      physicalBox(ctx,56.95,y+8.6,7.2,9.6,4.4,4.6,'metal','#647c8b',-.15,0);
+      physicalBox(ctx,52.1,y+7.45,6.6,.05,7.9,3.6,'glass','#87a7bd',-.15,1);
+      // Industrial hall: current broad dark-framed, segmental-arched openings.
+      // The older pale-painted framing is no longer the finished condition.
       eachEdge(b,e=>{
         if(e.length<7)return;const bays=Math.max(1,Math.round(e.length/3.4));
         for(let i=0;i<bays;i++){
           const t=(i+.5)/bays,x=e.a[0]+(e.b[0]-e.a[0])*t+e.nx*.15,z=e.a[1]+(e.b[1]-e.a[1])*t+e.nz*.15;
-          archSurround(ctx,x,y+.75,z,1.25,4.4,.15,e.angle,'#d5d6c9',.18);
-          physicalBox(ctx,x,y+2.9,z,.055,4.15,.18,'metal','#d5d6c9',e.angle,0);
-          for(const level of [1.8,2.7,3.6,4.5])physicalBox(ctx,x,y+level,z,1.12,.05,.18,'metal','#d5d6c9',e.angle,0);
+          if(Math.hypot(x-50.41,z-32.545)<1.1)continue; // The current south door replaces this raised-sill window.
+          archSurround(ctx,x,y+.75,z,1.65,4.4,.15,e.angle,'#8e5140',.18);
+          physicalBox(ctx,x,y+2.9,z,.055,4.15,.18,'metal','#40545b',e.angle,0);
+          for(const level of [1.8,2.7,3.6,4.5])physicalBox(ctx,x,y+level,z,1.52,.05,.18,'metal','#40545b',e.angle,0);
         }
       });
     }

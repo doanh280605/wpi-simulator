@@ -1,0 +1,599 @@
+--- before/src/unity-canopy.js
++++ src/unity-canopy.js
+@@ -58,7 +58,8 @@
+   const estimatedRadius=data.id===gardenBeech?.16:clamp((height+(radius*1.9))*.0095,.045,.69);
+   const trunkRadius=Number(data.trunkRadius)>0?Number(data.trunkRadius):dbh>0?dbh*.0127:estimatedRadius;
+   const variant=seed%2;
+-  return {type,height,radius,trunkRadius,variant,seed,youngSparse:data.crownStyle==='young-sparse',rootOffset:data.rootOffset??.09};
++  return {type,height,radius,trunkRadius,variant,seed,youngSparse:data.crownStyle==='young-sparse',rootOffset:data.rootOffset??.09,
++    leafRetention:clamp(data.appearance?.leafRetention??1,0,1),palette:data.appearance?.palette??null,branchLodMetres:data.appearance?.branchLodMetres??0};
+ }
+ 
+ function streams(){return {p:[],uv:[],n:[],c:[],axis:[],indices:[]}}
+@@ -153,7 +154,7 @@
+   }
+   return {wood:geometry(T,wood),leaves:geometry(T,leaves),stemRadius:axis};
+ }
+-export function makeTreeForm(T,type,variant,compact=false,garden=false,youngSparse=false){
++export function makeTreeForm(T,type,variant,compact=false,garden=false,youngSparse=false,leafRetention=1){
+   if(youngSparse)return makeYoungTreeForm(T,variant);
+   const profile=profiles[type],p=profile,rng=seeded(kinds.indexOf(type)*3191+variant*1801+123);
+   const wood=streams(),leaves=streams(),axis=.034,conifer=type==='conifer',elm=type==='elm';
+@@ -209,6 +210,16 @@
+   for(const points of [leaves.p,wood.p,wood.axis])for(let i=0;i<points.length;i+=3){
+     points[i]/=extent;points[i+1]/=height;points[i+2]/=extent;
+   }
++  // Retain whole curled sprays, after fitting the full crown envelope. Sparse
++  // autumn records therefore expose real branches without shrinking the tree.
++  if(leafRetention<1){
++    const kept=streams(),select=seeded(11987+variant*271);
++    for(let i=0;i<leaves.p.length/3;i+=9){if(select()>leafRetention)continue;const base=kept.p.length/3;
++      for(let j=i;j<i+9;j++){for(const k of ['p','n','c'])kept[k].push(...leaves[k].slice(j*3,j*3+3));kept.uv.push(...leaves.uv.slice(j*2,j*2+2));}
++      for(let y=1;y<3;y++)for(let x=1;x<3;x++){const j=base+y*3+x;kept.indices.push(j-4,j-3,j,j-4,j,j-1);}
++    }
++    Object.assign(leaves,kept);
++  }
+   if(compact){
+     // Retain the four corners and bent center of each bough on smaller GPUs.
+     const reduced=streams();
+@@ -223,6 +234,25 @@
+     return {wood:geometry(T,wood),leaves:geometry(T,reduced),stemRadius:axis/extent};
+   }
+   return {wood:geometry(T,wood),leaves:geometry(T,leaves),stemRadius:axis/extent};
++}
++
++// Shared shrub extension of the SAME pinned tube/leafTuft/crownSpray kernels.
++// WPI supplies habit, height, spread, pigment and retention as observed data.
++export function makeShrubForm(T,{habit='evergreen',variant=0}={}){
++  const wood=streams(),leaves=streams(),rng=seeded(62311+variant*3191),bare=habit==='deciduous',stems=bare?9:7;
++  for(let i=0;i<stems;i++){
++    const angle=i*2.39996+rng()*.4,reach=.32+rng()*.48,top=.48+rng()*.5;
++    const root=sweep(angle,.06,0),elbow=sweep(angle+.12,reach*.42,top*.55),tip=sweep(angle,reach,top);
++    tube(wood,[root,elbow,tip],[.025,.012,.002],5,0,.93);
++    const twigs=bare?7:3;
++    for(let j=0;j<twigs;j++){
++      const a=angle+(j/(twigs-1)-.5)*1.4,end=sweep(a,reach*(.8+rng()*.23),top*(.75+rng()*.23));
++      tube(wood,[elbow,end],[.006,.001],3,0,.94);
++      if(!bare||rng()<.12)leafTuft(leaves,end,bare?.10:.19+rng()*.07,bare?1:4,rng,0);
++      if(!bare)leafTuft(leaves,add(scale(elbow,.55),scale(end,.45)),.17,2,rng,0);
++    }
++  }
++  return {wood:geometry(T,wood),leaves:geometry(T,leaves),stemRadius:.025};
+ }
+ 
+ export function canopyMaterials(T,barkMap,leafMap){
+@@ -249,8 +279,9 @@
+   };
+   return {bark,leaves};
+ }
+-function tintFor(T,type,rng,species){
++function tintFor(T,type,rng,species,observedPalette=null){
+   const roll=rng(),age=rng(),tint=new T.Color();
++  if(observedPalette?.length)return tint.set(observedPalette[Math.floor(roll*observedPalette.length)]).multiplyScalar(.94+age*.12);
+   // True evergreen color is retained through a green instance pigment.
+   if(type==='conifer')return tint.set('#425e39');
+   const palette=type==='small'?['#bd592b','#d99432','#a84325','#c58a35']:
+@@ -298,19 +329,22 @@
+     if(!presentTree(info))continue;
+     const [x,z]=trunkPoint(inventoryPoints[index],info),garden=info.id===gardenBeech;
+     const dims=treeSize(info,index);
+-    const rng=seeded(dims.seed^129211),key=garden?'Kirkland garden beech':dims.type+'-'+dims.variant+(dims.youngSparse?'-young-sparse':''),angle=rng()*TAU;
++    const rng=seeded(dims.seed^129211),key=garden?'Kirkland garden beech':dims.type+'-'+dims.variant+(dims.youngSparse?'-young-sparse':'')+'-retained-'+dims.leafRetention,angle=rng()*TAU;
+     const base=inventoryTreeBase(info);
+-    const t={...dims,id:info.id,x,z,angle,key,base,tint:tintFor(T,dims.type,rng,info.species||'')};
++    const t={...dims,id:info.id,x,z,angle,key,base,tint:tintFor(T,dims.type,rng,info.species||'',dims.palette)};
+     // Negative WPI elevations are ordinary hillside terrain, not Pusey purple.
+     const tx=Math.floor(x/tileSize),tz=Math.floor(z/tileSize),fk=tileKey(tx,tz);
+     if(!farTiles.has(fk))farTiles.set(fk,{cx:(tx+.5)*tileSize,cz:(tz+.5)*tileSize,trees:[]});
+     const tile=farTiles.get(fk);t.tile=tile;t.slot=tile.trees.length;tile.trees.push(t);
+     const nearKey=tileKey(Math.floor(x/ring),Math.floor(z/ring));
+     if(!grid.has(nearKey))grid.set(nearKey,[]);grid.get(nearKey).push(t);
+-    if(!forms.has(key))forms.set(key,{type:t.type,variant:t.variant,garden,youngSparse:t.youngSparse,rows:[],meshes:null});
++    if(!forms.has(key))forms.set(key,{type:t.type,variant:t.variant,garden,youngSparse:t.youngSparse,leafRetention:t.leafRetention,rows:[],meshes:null});
+     data.push(t);
+   }
+   function distantMatrix(t){
++    // A leafy billboard would turn a bare specimen into an opaque crown.
++    // Sparse records retain branch geometry farther away instead.
++    if(t.leafRetention<.45)return dead;
+     dummy.position.set(t.x-t.tile.cx,t.base+t.height*.5+t.rootOffset+.01,t.z-t.tile.cz);
+     dummy.rotation.set(0,0,0);
+     dummy.scale.set(t.radius*2.42,t.height*1.21,1);dummy.updateMatrix();return dummy.matrix;
+@@ -327,7 +361,7 @@
+     mesh.computeBoundingSphere();mesh.boundingSphere.radius+=20;group.add(mesh);
+   }
+   function prepare(form,count){
+-    if(!form.geometry)form.geometry=makeTreeForm(T,form.type,form.variant,compact,form.garden,form.youngSparse);
++    if(!form.geometry)form.geometry=makeTreeForm(T,form.type,form.variant,compact,form.garden,form.youngSparse,form.leafRetention);
+     if(form.meshes&&form.capacity>=count)return;
+     if(form.meshes)for(const mesh of form.meshes){group.remove(mesh);mesh.dispose()}
+     const capacity=Math.max(16,2**Math.ceil(Math.log2(count)));
+@@ -349,13 +383,14 @@
+     if(lastFast===fast&&Math.abs(lastX-x)<7&&Math.abs(lastZ-z)<7&&Math.abs(lastY-y)<6)return;
+     lastFast=fast;
+     lastX=x;lastY=y;lastZ=z;
+-    const showing=new Set(),radius=limit+9;
++    const showing=new Set(),radius=Math.max(limit,...data.map(t=>t.branchLodMetres))+9;
+     for(const form of forms.values())form.rows.length=0;
+     for(let gx=Math.floor((x-radius)/ring);gx<=Math.floor((x+radius)/ring);gx++){
+       for(let gz=Math.floor((z-radius)/ring);gz<=Math.floor((z+radius)/ring);gz++){
+         for(const t of grid.get(tileKey(gx,gz))||[]){
+           const dy=Math.max(0,y-t.base-t.height);
+-          if((t.x-x)**2+(t.z-z)**2+dy*dy>(previous.has(t)?radius:limit)**2)continue;
++          const distance=Math.max(limit,t.branchLodMetres)+(previous.has(t)?9:0);
++          if((t.x-x)**2+(t.z-z)**2+dy*dy>distance**2)continue;
+           showing.add(t);forms.get(t.key).rows.push(t);
+           if(!previous.has(t)){t.tile.mesh.setMatrixAt(t.slot,dead);t.tile.mesh.instanceMatrix.needsUpdate=true}
+         }
+--- before/src/unity-landscape.js
++++ src/unity-landscape.js
+@@ -3,6 +3,7 @@
+ import S from '../data/unity/site-object-layout.json' with {type:'json'};
+ import {unityPoint} from './landmarks/unity-hall.js';
+ import {segmentDistance} from './physics.js';
++import {createShrubInstances} from './vegetation.js';
+ 
+ // Finished-photo plant masses. The original terrain, routes and tree inventory
+ // remain intact; only the narrow upper beds use the finished terrace datum.
+@@ -21,20 +22,6 @@
+   for(let j=0;j<3;j++){const b=points[j],d=points[j+1],w0=w*(1-j/3),w1=w*(1-(j+1)/3),sx=Math.sin(a),sz=-Math.cos(a),l=[b[0]-sx*w0,b[1],b[2]-sz*w0],r0=[b[0]+sx*w0,b[1],b[2]+sz*w0],l1=[d[0]-sx*w1,d[1],d[2]-sz*w1],r1=[d[0]+sx*w1,d[1],d[2]+sz*w1];triangle(p,c,l,r0,r1,tint);triangle(p,c,l,r1,l1,tint);}
+  }
+  return geometry(p,c);
+-}
+-function shrubForm(autumn=false){
+- const p=[],c=[],wood=[],wc=[],rng=random(autumn?9021:5341),up=new THREE.Vector3(0,1,0),stemColor=new THREE.Color('#625136');
+- function stem(a,b,r){const aa=new THREE.Vector3(...a),bb=new THREE.Vector3(...b),len=aa.distanceTo(bb),g=new THREE.CylinderGeometry(r*.4,r,len,5,1);g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up,bb.clone().sub(aa).normalize()));g.translate(...aa.add(bb).multiplyScalar(.5).toArray());const a1=g.toNonIndexed().attributes.position.array;wood.push(...a1);for(let i=0;i<a1.length/3;i++)wc.push(stemColor.r,stemColor.g,stemColor.b);g.dispose();}
+- const palette=(autumn?['#9f3c26','#bb5b2d','#cd833a','#c29e46','#6b793c']:['#344c2e','#4d6637','#66783f','#8a8846','#a0894d']).map(v=>new THREE.Color(v));
+- for(let i=0;i<8;i++){
+-  const ang=i*2.39996,height=.50+rng()*.48,end=[Math.cos(ang)*(.25+rng()*.33),height,Math.sin(ang)*(.25+rng()*.33)];stem([0,0,0],end,.014);
+-  for(let j=0;j<22;j++){
+-   const t=.27+rng()*.73,a=ang+rng()*TAU,rr=.08+rng()*.20,center=[end[0]*t+Math.cos(a)*rr,end[1]*t+(rng()-.3)*.16,end[2]*t+Math.sin(a)*rr],len=.075+rng()*.065,w=len*(.33+rng()*.2),tilt=rng()*.8-.4;
+-   const along=[Math.cos(a)*len,tilt*len,Math.sin(a)*len],across=[-Math.sin(a)*w,w*.36,Math.cos(a)*w],v=(s,t)=>center.map((q,k)=>q+along[k]*s+across[k]*t),tint=palette[Math.floor(rng()*palette.length)];
+-   const b=v(-1,0),l=v(-.3,-1),tip=v(1,0),r=v(-.3,1),mid=v(0,0);mid[1]+=.015;triangle(p,c,b,l,mid,tint);triangle(p,c,l,tip,mid,tint);triangle(p,c,tip,r,mid,tint);triangle(p,c,r,b,mid,tint);
+-  }
+- }
+- return {leaf:geometry(p,c),wood:geometry(wood,wc)};
+ }
+ export function createUnityLandscape(scene,height,upper,paths=[],sitePlan=S){
+  const group=new THREE.Group();group.name='Unity source-based planting';scene.add(group);
+@@ -58,18 +45,22 @@
+   let ng=0,ns=0;
+   // Consume each original random stream before masking new paving, preserving
+   // the position and appearance of every plant outside the new terraces.
+-  for(let u=minU;u<maxU;u+=bed.grassSpacing)for(let v=minV;v<maxV;v+=bed.grassSpacing){const x=u+(rng()-.5)*bed.grassSpacing*.72,z=v+(rng()-.5)*bed.grassSpacing*.72;if(!valid(bed,x,z))continue;const row={u:x,v:z,y:base(bed,x,z)+.03,scale:(bed.id==='PB03'?.30:.36)+rng()*.22,angle:rng()*TAU};if(onNewPaving(x,z))continue;grass.push(row);ng++;}
++  for(let u=minU;u<maxU;u+=bed.grassSpacing)for(let v=minV;v<maxV;v+=bed.grassSpacing){const x=u+(rng()-.5)*bed.grassSpacing*.98,z=v+(rng()-.5)*bed.grassSpacing*.98;if(!valid(bed,x,z))continue;const row={u:x,v:z,y:base(bed,x,z)+.03,scale:(bed.id==='PB03'?.30:.36)+rng()*.22,angle:rng()*TAU};if(onNewPaving(x,z))continue;
++   const patch=.5+.25*Math.sin(x*1.07+z*.36)+.25*Math.sin(z*.91-x*.44);if(bed.patchiness&&patch<bed.patchiness)continue;
++   row.color=(bed.sedgePalette??['#7d8756','#b1a276','#667747'])[Math.floor(Math.abs(Math.sin(x*13.1+z*7.7))*3)];grass.push(row);ng++;}
+   if(bed.shrubSpacing)for(let u=minU+.4;u<maxU-.25;u+=bed.shrubSpacing)for(let v=minV+.4;v<maxV-.25;v+=bed.shrubSpacing){const x=u+(rng()-.5)*.34,z=v+(rng()-.5)*.34;if(!valid(bed,x,z))continue;if(bed.id==='PB01'&&rng()<.60)continue;if(bed.id==='PB04'&&rng()<.34)continue;const row={u:x,v:z,y:base(bed,x,z)+.025,scale:bed.shrubHeight*(.8+rng()*.35),angle:rng()*TAU,autumn:bed.id==='PB04'&&rng()<.48};if(onNewPaving(x,z))continue;shrubs.push(row);ns++;}
+   stats.push({id:bed.id,seedStart,grassTufts:ng,shrubs:ns});
+  }
+  const dummy=new THREE.Object3D(),plantMat=new THREE.MeshStandardMaterial({vertexColors:true,side:THREE.DoubleSide,roughness:.92});
+- function instances(geo,rows,name){if(!rows.length)return;const mesh=new THREE.InstancedMesh(geo,plantMat,rows.length);mesh.name=name;mesh.castShadow=true;mesh.receiveShadow=true;for(const [i,p]of rows.entries()){dummy.position.fromArray(unityPoint(p.u,p.v,p.y));dummy.scale.setScalar(p.scale);dummy.rotation.set(0,p.angle,0);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);}mesh.computeBoundingSphere();group.add(mesh);}
++ function instances(geo,rows,name){if(!rows.length)return;const mesh=new THREE.InstancedMesh(geo,plantMat,rows.length);mesh.name=name;mesh.castShadow=true;mesh.receiveShadow=true;for(const [i,p]of rows.entries()){dummy.position.fromArray(unityPoint(p.u,p.v,p.y));dummy.scale.setScalar(p.scale);dummy.rotation.set(0,p.angle,0);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);if(p.color)mesh.setColorAt(i,new THREE.Color(p.color));}mesh.computeBoundingSphere();group.add(mesh);}
+  instances(grassForm(),grass,'Sedge matrix / individual curved blades');
+- for(const autumn of [false,true]){const rows=shrubs.filter(p=>p.autumn===autumn),forms=shrubForm(autumn);instances(forms.leaf,rows,autumn?'South russet shrub leaves':'Evergreen low shrub leaves');instances(forms.wood,rows,'Low shrub branching stems');}
++ const shrubRecords=shrubs.map((p,i)=>({id:'BED-SHRUB-'+i,position:unityPoint(p.u,p.v,p.y),height:p.scale,radius:p.scale*(.62+.15*Math.sin(i*2.4)),angle:p.angle,habit:p.autumn?'deciduous':'evergreen',variant:i%3,color:p.autumn?'#9e8970':['#486441','#647448','#3c5b3a'][i%3]}));
++ for(const p of P.specimens??[]){const [u,v]=p.uv;if(onNewPaving(u,v)||inside(u,v,P.clearPaving)||onSideRoute(u,v))throw Error('Plant record overlaps paving/route: '+p.id);const q=unityPoint(u,v);shrubRecords.push({...p,position:unityPoint(u,v,height(q[0],q[2])+.025)});}
++ const shrubRendering=createShrubInstances(group,shrubRecords);
+  // Source climbers are sparse sprays on the concrete, never a solid green curtain.
+  const vineP=[],vineC=[],vineColor=new THREE.Color('#4c6435');let vineLeaves=0;
+  for(const v of P.climbers.v){const root=unityPoint(P.climbers.u,v),bottom=height(root[0],root[2]),max=Math.min(upper-.35,bottom+2.2+rng()*1.6);for(let y=bottom+.12;y<max;y+=.11){const stemV=v+Math.sin(y*2+v)*.17;for(const side of [-1,1]){const spread=.08+(y-bottom)*.12*rng(),vv=stemV+side*spread,q=unityPoint(P.climbers.u+.015,vv,y),sz=.055+rng()*.03;triangle(vineP,vineC,[q[0],q[1]-sz,q[2]],[q[0]+.018,q[1]+sz,q[2]-sz],[q[0]+.025,q[1]+sz*.45,q[2]+sz],vineColor);vineLeaves++;}}}
+  const vines=new THREE.Mesh(geometry(vineP,vineC),new THREE.MeshStandardMaterial({vertexColors:true,roughness:1,side:THREE.DoubleSide}));vines.name='VC01 sparse retaining-wall climbers';group.add(vines);
+- group.userData.plantingStats={beds:stats,grassTufts:grass.length,shrubs:shrubs.length,vineLeaves,clearOriginalPaths:sideRoutes.map(p=>p.id),pathPlantingSetbackMetres:.15};
+- return {group,shrubCount:shrubs.length,groundcoverCount:grass.length,beds:stats,classification:'Source-local estimated planting; original inventory retained'};
++ group.userData.plantingStats={beds:stats,grassTufts:grass.length,shrubs:shrubRecords.length,vineLeaves,clearOriginalPaths:sideRoutes.map(p=>p.id),pathPlantingSetbackMetres:.15};
++ return {group,ready:shrubRendering.ready,shrubRecords,shrubCount:shrubRecords.length,groundcoverCount:grass.length,beds:stats,classification:'Source-local estimated planting; original inventory retained'};
+ }
+--- before/data/unity/planting-layout.json
++++ data/unity/planting-layout.json
+@@ -220,7 +220,7 @@
+         ]
+       ],
+       "elevation": "native",
+-      "grassSpacing": 0.47,
++      "grassSpacing": 0.53,
+       "shrubSpacing": 0,
+       "source": "research/photos/979493de9aecf380.jpg",
+       "sourcePixels": [
+@@ -241,7 +241,13 @@
+           927
+         ]
+       ],
+-      "confidence": "Slope-groundcover relationship directly visible; polygon follows retained slope, stops short of main wall-side passage"
++      "confidence": "Slope-groundcover relationship directly visible; polygon follows retained slope, stops short of main wall-side passage",
++      "patchiness": 0.22,
++      "sedgePalette": [
++        "#b2a177",
++        "#a4a17e",
++        "#7b895c"
++      ]
+     },
+     {
+       "id": "PB04",
+@@ -301,7 +307,21 @@
+         1190,
+         550
+       ],
+-      "change": "Revise initial [-55,1], 10.4m to tall canopy beyond upper entry; root obscured by seat wall/background, native soil contact"
++      "change": "Revise initial [-55,1], 10.4m to tall canopy beyond upper entry; root obscured by seat wall/background, native soil contact",
++      "appearance": {
++        "leafRetention": 0.18,
++        "palette": [
++          "#927650",
++          "#a48c61",
++          "#756747"
++        ],
++        "branchLodMetres": 165,
++        "sources": [
++          "R38",
++          "R39"
++        ],
++        "classification": "Photo-observed mixed bare branches/brown remaining leaves; seasonal form proxy, not species survey"
++      }
+     },
+     {
+       "id": "LT02",
+@@ -317,7 +337,21 @@
+         1390,
+         515
+       ],
+-      "change": "Revise initial [-51,9],8.2m to farther autumn tree behind entry; root occluded"
++      "change": "Revise initial [-51,9],8.2m to farther autumn tree behind entry; root occluded",
++      "appearance": {
++        "leafRetention": 0.25,
++        "palette": [
++          "#927650",
++          "#a48c61",
++          "#756747"
++        ],
++        "branchLodMetres": 165,
++        "sources": [
++          "R38",
++          "R39"
++        ],
++        "classification": "Photo-observed mixed bare branches/brown remaining leaves; seasonal form proxy, not species survey"
++      }
+     },
+     {
+       "id": "LT03",
+@@ -409,6 +443,17 @@
+         "adoptedRadiusMetres": 1.2,
+         "form": "Dedicated young-sparse three-stem form; 2.2cm stem radius and tiny isolated sprays retained",
+         "uncertainty": "Camera and root plane are estimated; source crown extends beyond left image boundary; width is approximate. Source-calibrated scale supersedes earlier3.8m/0.8m estimate at wrong root depth."
++      },
++      "appearance": {
++        "leafRetention": 1,
++        "palette": [
++          "#a28b53",
++          "#8f8e60"
++        ],
++        "sources": [
++          "upper-finished"
++        ],
++        "classification": "Existing source-registered young multistem, sparse leaves retained"
+       }
+     },
+     {
+@@ -425,7 +470,21 @@
+         160,
+         1650
+       ],
+-      "change": "Small upright south tree; stem positions estimated"
++      "change": "Small upright south tree; stem positions estimated",
++      "appearance": {
++        "leafRetention": 0.85,
++        "palette": [
++          "#466343",
++          "#5f754c",
++          "#738154"
++        ],
++        "sources": [
++          "R38",
++          "R39",
++          "N14"
++        ],
++        "classification": "Photo-observed muted green crowns; species remains a form proxy"
++      }
+     },
+     {
+       "id": "LT05",
+@@ -441,7 +500,21 @@
+         640,
+         1520
+       ],
+-      "change": "Small upright south tree; preserve broad facade views"
++      "change": "Small upright south tree; preserve broad facade views",
++      "appearance": {
++        "leafRetention": 0.85,
++        "palette": [
++          "#466343",
++          "#5f754c",
++          "#738154"
++        ],
++        "sources": [
++          "R38",
++          "R39",
++          "N14"
++        ],
++        "classification": "Photo-observed muted green crowns; species remains a form proxy"
++      }
+     },
+     {
+       "id": "LT06",
+@@ -457,7 +530,21 @@
+         970,
+         1405
+       ],
+-      "change": "Small upright south tree, native root contact"
++      "change": "Small upright south tree, native root contact",
++      "appearance": {
++        "leafRetention": 0.85,
++        "palette": [
++          "#466343",
++          "#5f754c",
++          "#738154"
++        ],
++        "sources": [
++          "R38",
++          "R39",
++          "N14"
++        ],
++        "classification": "Photo-observed muted green crowns; species remains a form proxy"
++      }
+     },
+     {
+       "id": "LT07",
+@@ -473,7 +560,21 @@
+         1160,
+         1320
+       ],
+-      "change": "Farther small south tree, native root contact"
++      "change": "Farther small south tree, native root contact",
++      "appearance": {
++        "leafRetention": 0.85,
++        "palette": [
++          "#466343",
++          "#5f754c",
++          "#738154"
++        ],
++        "sources": [
++          "R38",
++          "R39",
++          "N14"
++        ],
++        "classification": "Photo-observed muted green crowns; species remains a form proxy"
++      }
+     },
+     {
+       "id": "LT08",
+@@ -489,7 +590,21 @@
+         638,
+         172
+       ],
+-      "change": "New estimated mature canopy beyond south edge of upper pavilion, visible behind left roof; outside building footprint"
++      "change": "New estimated mature canopy beyond south edge of upper pavilion, visible behind left roof; outside building footprint",
++      "appearance": {
++        "leafRetention": 0.08,
++        "palette": [
++          "#927650",
++          "#a48c61",
++          "#756747"
++        ],
++        "branchLodMetres": 165,
++        "sources": [
++          "R38",
++          "R39"
++        ],
++        "classification": "Photo-observed mixed bare branches/brown remaining leaves; seasonal form proxy, not species survey"
++      }
+     }
+   ],
+   "climbers": {
+@@ -572,5 +687,161 @@
+       -9.7
+     ]
+   ],
+-  "correction": "Upper paving/seat-wall boundary revised to site-object ledger traced at finished eye1.65m and cap height; polygons deliberately exclude pedestrian paving."
++  "correction": "Upper paving/seat-wall boundary revised to site-object ledger traced at finished eye1.65m and cap height; polygons deliberately exclude pedestrian paving.",
++  "specimens": [
++    {
++      "id": "R38-evergreen-01",
++      "uv": [
++        -32.2,
++        -3.1
++      ],
++      "height": 3.4,
++      "radius": 1.55,
++      "habit": "evergreen",
++      "variant": 0,
++      "color": "#486244",
++      "angle": 0.7,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed bush mass; root/size estimated from existing source-facing frame"
++    },
++    {
++      "id": "R38-evergreen-02",
++      "uv": [
++        -29.5,
++        0.3
++      ],
++      "height": 2.6,
++      "radius": 1.2,
++      "habit": "evergreen",
++      "variant": 1,
++      "color": "#66764c",
++      "angle": 2.1,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed green clump amid dormant groundcover; metric root estimated"
++    },
++    {
++      "id": "R38-bare-shrub-01",
++      "uv": [
++        -29,
++        7.7
++      ],
++      "height": 1.6,
++      "radius": 1.15,
++      "habit": "deciduous",
++      "variant": 0,
++      "color": "#988b72",
++      "angle": 1.3,
++      "sources": [
++        "R38"
++      ],
++      "classification": "Photo-observed fine bare woody stems; estimated scale/root"
++    },
++    {
++      "id": "R38-bare-shrub-02",
++      "uv": [
++        -25.6,
++        11.3
++      ],
++      "height": 1.8,
++      "radius": 1.1,
++      "habit": "deciduous",
++      "variant": 2,
++      "color": "#9b886e",
++      "angle": 2.7,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed dormant foreground shrub; root partly occluded"
++    },
++    {
++      "id": "R39-upright-green",
++      "uv": [
++        -24.1,
++        14.5
++      ],
++      "height": 4.8,
++      "radius": 1.2,
++      "habit": "evergreen",
++      "variant": 2,
++      "color": "#63794f",
++      "angle": 0.9,
++      "sources": [
++        "R39"
++      ],
++      "classification": "Photo-observed upright evergreen mass in front of lower elevation; metric dimensions/root estimated, not species identification"
++    },
++    {
++      "id": "R38-dormant-clump-1",
++      "uv": [
++        -30.5,
++        10.3
++      ],
++      "height": 1.9,
++      "radius": 1.3,
++      "habit": "deciduous",
++      "variant": 0,
++      "color": "#9d8b71",
++      "angle": 0.0,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed dormant woody mass; root/scale estimated; no species or exact twig arrangement inferred"
++    },
++    {
++      "id": "R38-dormant-clump-2",
++      "uv": [
++        -26.3,
++        6.4
++      ],
++      "height": 2.1,
++      "radius": 1.25,
++      "habit": "deciduous",
++      "variant": 1,
++      "color": "#9d8b71",
++      "angle": 1.7,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed dormant woody mass; root/scale estimated; no species or exact twig arrangement inferred"
++    },
++    {
++      "id": "R38-dormant-clump-3",
++      "uv": [
++        -27.4,
++        14.1
++      ],
++      "height": 1.7,
++      "radius": 1.15,
++      "habit": "deciduous",
++      "variant": 2,
++      "color": "#9d8b71",
++      "angle": 3.4,
++      "sources": [
++        "R38",
++        "R39"
++      ],
++      "classification": "Photo-observed dormant woody mass; root/scale estimated; no species or exact twig arrangement inferred"
++    }
++  ],
++  "vegetationRevision": {
++    "id": "Unity-vegetation-r01",
++    "sourcePriority": [
++      "R38",
++      "R39",
++      "upper-finished",
++      "N14"
++    ],
++    "method": "Pinned Harvard tube/leafTuft/curled crownSpray, alpha-tested atlas, stable seeding and instancing; WPI per-record leaf retention/pigment, mixed shrub habit and patchy dormant sedge",
++    "preserve": "All 251 source-tree roots and the 8 established supplemental roots/dimensions; wall/glass/path/actor data unchanged",
++    "uncertainty": "Photographic seasons differ. Use observed winter/autumn mix locally, not an automatic seasonal simulation. Added shrub mass positions and dimensions are estimates."
++  }
+ }
+--- before/tools/build-unity-world.mjs
++++ tools/build-unity-world.mjs
+@@ -6,7 +6,7 @@
+ import {DATA_SCHEMA,validateDataPack} from '../src/data-pack.js';
+ const root=path.resolve(import.meta.dirname,'..');process.chdir(root);
+ const revision=6;
+-const out='labs/unity-world-r0'+revision;await mkdir(out,{recursive:true});
++const out=process.argv.includes('--vegetation')?'labs/unity-vegetation-r06':'labs/unity-world-r0'+revision;await mkdir(out,{recursive:true});
+ const hash=s=>createHash('sha256').update(s).digest('hex'),inline=s=>s.replace(/<\/script/gi,'<\\/script');
+ const data={world:JSON.parse(await readFile('data/world.json')),terrain:JSON.parse(await readFile('data/terrain.json'))};
+ for(const d of Object.values(data)){d.schemaVersion=DATA_SCHEMA;delete d.packId;}
+@@ -23,7 +23,7 @@
+ await writeFile(out+'/WPI-Simulator-Unity-Daylight.html',daylight);
+ const qa=await readFile('tools/unity-review05-qa.js','utf8'),prelude='<script>window.__WORLD_ERRORS__=[];addEventListener("error",e=>window.__WORLD_ERRORS__.push(e.message));addEventListener("unhandledrejection",e=>window.__WORLD_ERRORS__.push(String(e.reason)));for(const key of ["error","warn"]){const fn=console[key];console[key]=(...a)=>{window.__WORLD_ERRORS__.push(key+": "+a.join(" "));fn.apply(console,a);};}</script>';
+ await writeFile(out+'/qa.html',html.replace('<head>','<head>'+prelude)+`<script>${inline(qa)}</script>`);
+-const sources=['src/main.js','src/world.js','src/building-pipeline/collision.js','src/building-pipeline/motion.js','src/building-pipeline/compiler.js','src/landmarks/unity-hall.js','src/landmarks/unity-layout.json','src/unity-site-objects.js','src/unity-landscape.js','src/unity-world.js','src/building-pipeline/site-bounds.js','data/unity/site-object-layout.json','data/unity/review0'+revision+'-contract.json'];
++const sources=['src/main.js','src/world.js','src/building-pipeline/collision.js','src/building-pipeline/motion.js','src/building-pipeline/compiler.js','src/landmarks/unity-hall.js','src/landmarks/unity-layout.json','src/unity-site-objects.js','src/unity-landscape.js','src/unity-canopy.js','src/vegetation.js','src/foliage.js','src/unity-world.js','src/building-pipeline/site-bounds.js','data/unity/site-object-layout.json','data/unity/planting-layout.json','data/unity/review0'+revision+'-contract.json'];
+ const sourceSHA256={};for(const file of sources)sourceSHA256[file]=hash(await readFile(file));
+ const identity={label:'Local full campus / Unity revision0'+revision+' / jumping',packId:id,bundleSHA256:hash(script),htmlSHA256:hash(html),daylightHTMLSHA256:hash(daylight),bytes:Buffer.byteLength(html),sourceSHA256,scope:'Local validation only; no release authorization; estimated levels and hidden-face limits retained'};
+ await writeFile(out+'/identity.json',JSON.stringify(identity,null,2)+'\n');console.log(JSON.stringify(identity));
+--- /dev/null
++++ src/vegetation.js
+@@ -0,0 +1,22 @@
++import * as THREE from 'three';
++import {makeShrubForm,canopyMaterials} from './unity-canopy.js';
++
++// One shared renderer for source-qualified shrub records. Geometry is fixed in
++// world space, alpha-tested curved sprays use the existing Harvard atlas, and
++// bark thickness is independent of each plant's crown spread.
++export function createShrubInstances(group,rows){
++ const loader=new THREE.TextureLoader(),loads=[];
++ const texture=name=>{let map;loads.push(new Promise((resolve,reject)=>{const urls=typeof __TREE_TEXTURES__==='undefined'?{}:__TREE_TEXTURES__;map=loader.load(urls[name]||'./assets/trees/'+name+'.webp',resolve,undefined,reject);}));map.colorSpace=THREE.SRGBColorSpace;map.anisotropy=4;return map;};
++ const materials=canopyMaterials(THREE,texture('canopy-bark'),texture('canopy-boughs')),dummy=new THREE.Object3D();
++ for(const habit of ['evergreen','deciduous'])for(let variant=0;variant<3;variant++){
++  const plants=rows.filter(p=>p.habit===habit&&p.variant===variant);if(!plants.length)continue;
++  const form=makeShrubForm(THREE,{habit,variant});form.wood.setAttribute('stemScale',new THREE.InstancedBufferAttribute(new Float32Array(plants.length).fill(1),1));
++  for(const [geometry,material,role]of [[form.wood,materials.bark,'branches'],[form.leaves,materials.leaves,'leaf sprays']]){
++   const mesh=new THREE.InstancedMesh(geometry,material,plants.length);mesh.name=`Photo shrubs / ${habit} / ${variant} / ${role}`;mesh.castShadow=mesh.receiveShadow=true;
++   mesh.userData={vegetation:true,sourceRecords:plants.map(p=>p.id),habit,role,noPlayerCollision:true};
++   for(const [i,p]of plants.entries()){dummy.position.fromArray(p.position);dummy.rotation.set(0,p.angle,0);dummy.scale.set(p.radius,p.height,p.radius);dummy.updateMatrix();mesh.setMatrixAt(i,dummy.matrix);mesh.setColorAt(i,new THREE.Color(role==='branches'?'#9c9385':p.color));}
++   mesh.computeBoundingSphere();group.add(mesh);
++  }
++ }
++ return {ready:Promise.all(loads),records:rows};
++}
