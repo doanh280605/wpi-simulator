@@ -27,7 +27,7 @@ export function createCollision(buildings,bounds,barriers=[]) {
     if(y!==null)for(const edge of barriers)if(y>=edge.bottom-.25&&y<edge.top&&segmentDistance(x,z,edge.a,edge.b)<r+.04)return true;
     const bs=cells.get(Math.floor(x/size)+','+Math.floor(z/size))||[];
     for(const b of bs) {
-      if(y!==null && (y>b.ground+(b.roofTop||b.height)+1 || y<b.ground+(b.minHeight||0)-.1)) continue;
+      if(y!==null && (y>b.ground+(b.maxHeight??((b.roofTop||b.height)+1)) || y<b.ground+(b.minHeight||0)-.1)) continue;
       const p=b.points;
       if(inside(x,z,p))return true;
       if(r>0)for(let i=0;i<p.length;i++)if(segmentDistance(x,z,p[i],p[(i+1)%p.length])<r)return true;
@@ -35,15 +35,22 @@ export function createCollision(buildings,bounds,barriers=[]) {
     return false;
   }
   function move(p,dx,dz) {
+    // A grade transition can place feet inside a low wall. Recover to the
+    // nearest clear edge so an overlap cannot trap a player indefinitely.
+    if(blocked(p.x,p.z,.44,p.y??null)){
+      let best=null;
+      for(let r=.12;r<=1.56&&!best;r+=.12)for(let a=0;a<Math.PI*2;a+=Math.PI/12){const x=p.x+Math.cos(a)*r,z=p.z+Math.sin(a)*r;if(!blocked(x,z,.47,p.y??null)){best={x,z};break;}}
+      if(best){p.x=best.x;p.z=best.z;}
+    }
     const steps=Math.max(1,Math.ceil(Math.hypot(dx,dz)/.32));
     for(let i=0;i<steps;i++) {
       if(!blocked(p.x+dx/steps,p.z,.46,p.y??null))p.x+=dx/steps;
       if(!blocked(p.x,p.z+dz/steps,.46,p.y??null))p.z+=dz/steps;
     }
   }
-  function safeSpot(x,z) {
-    if(!blocked(x,z,.9))return {x,z};
-    for(let r=2;r<80;r+=2)for(let a=0;a<6.28;a+=.35){const nx=x+Math.cos(a)*r,nz=z+Math.sin(a)*r;if(!blocked(nx,nz,.9))return{x:nx,z:nz};}
+  function safeSpot(x,z,y=null) {
+    if(!blocked(x,z,.9,y))return {x,z};
+    for(let r=2;r<80;r+=2)for(let a=0;a<6.28;a+=.35){const nx=x+Math.cos(a)*r,nz=z+Math.sin(a)*r;if(!blocked(nx,nz,.9,y))return{x:nx,z:nz};}
     return {x:-122,z:44};
   }
   function cameraFraction(start,end,radius=.22){

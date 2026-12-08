@@ -1,10 +1,11 @@
 import * as THREE from 'three';
 import {surfaceHeight} from './walking-surfaces.js';
+import {prepareGroundPriority,clipGroundPriorityEdges} from './unity-shortcut.js';
 
 // Original repeating material studies; reference photographs are never textures.
 // UVs are metres in the campus coordinate frame, so joints retain a real scale.
-const tiles={asphalt:2,concrete:3,pavers:1.6,brick:1.92,gravel:2,mulch:1.6,grass:2};
-const palettes={asphalt:[89,92,91],concrete:[181,179,168],pavers:[139,134,121],brick:[154,91,69],gravel:[137,127,105],mulch:[88,68,49],grass:[111,126,71]};
+const tiles={asphalt:2,concrete:3,pavers:1.6,brick:1.92,gravel:2,dirt:2,mulch:1.6,track:2,grass:2};
+const palettes={asphalt:[89,92,91],concrete:[181,179,168],pavers:[139,134,121],brick:[154,91,69],gravel:[137,127,105],dirt:[119,94,65],mulch:[88,68,49],track:[153,78,65],grass:[111,126,71]};
 let state=10103;const random=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return state/4294967296;};
 export function surfaceMaterial(kind){
  const size=512,canvas=document.createElement('canvas');canvas.width=canvas.height=size;
@@ -26,7 +27,7 @@ export function surfaceMaterial(kind){
  }
  const pixels=c.getImageData(0,0,size,size),bump=new Uint8Array(size*size*4);
  for(let i=0;i<pixels.data.length;i+=4){
-  const n=(random()-.5)*(kind==='asphalt'?27:kind==='grass'?30:kind==='mulch'?40:13);
+  const n=(random()-.5)*(kind==='track'?18:kind==='asphalt'?27:kind==='grass'?30:kind==='dirt'?31:kind==='mulch'?40:13);
   for(let k=0;k<3;k++)pixels.data[i+k]=Math.max(0,Math.min(255,pixels.data[i+k]+n));
   const value=brick?(pixels.data[i]+pixels.data[i+1])*.40+45:128+n*2;
   bump[i]=bump[i+1]=bump[i+2]=Math.max(0,Math.min(255,value));bump[i+3]=255;
@@ -34,7 +35,7 @@ export function surfaceMaterial(kind){
  c.putImageData(pixels,0,0);
  const map=new THREE.CanvasTexture(canvas);map.colorSpace=THREE.SRGBColorSpace;map.wrapS=map.wrapT=THREE.RepeatWrapping;map.anisotropy=8;
  const relief=new THREE.DataTexture(bump,size,size,THREE.RGBAFormat);relief.wrapS=relief.wrapT=THREE.RepeatWrapping;relief.magFilter=THREE.LinearFilter;relief.minFilter=THREE.LinearMipmapLinearFilter;relief.generateMipmaps=true;relief.needsUpdate=true;
- return new THREE.MeshStandardMaterial({map,bumpMap:relief,bumpScale:brick?.009:kind==='asphalt'?.006:.004,roughness:kind==='grass'?1:.96,metalness:0});
+ return new THREE.MeshStandardMaterial({map,bumpMap:relief,bumpScale:brick?.009:kind==='track'?.003:kind==='asphalt'?.006:.004,roughness:kind==='grass'?1:.96,metalness:0});
 }
 
 export function surfaceTriangles(surface,maxEdge=3){
@@ -59,16 +60,21 @@ export function surfaceTriangles(surface,maxEdge=3){
 }
 
 export function buildSurfaces(scene,data,height){
- const group=new THREE.Group();group.name='Campus paving';const batches=new Map();
+ const group=new THREE.Group();group.name='Campus paving';const batches=new Map(),priority=prepareGroundPriority(data,height);group.userData.groundPriority=priority.metadata;
  const bucket=(kind,x,z,s)=>{const key=kind+','+Math.floor(x/100)+','+Math.floor(z/100)+(s.support?','+s.support.id:'');if(!batches.has(key))batches.set(key,{kind,p:[],uv:[],surface:s});return batches.get(key);};
- const color={asphalt:'#85877f',concrete:'#b7b7ac',brick:'#9d6a51',pavers:'#99998b',gravel:'#aca28b',mulch:'#66523d',grass:'#839355'};
+ const color={asphalt:'#85877f',concrete:'#b7b7ac',brick:'#9d6a51',pavers:'#99998b',gravel:'#aca28b',dirt:'#775e41',mulch:'#66523d',track:'#994e41',grass:'#839355'};
  const materials={};const getMaterial=kind=>materials[kind]||(materials[kind]=surfaceMaterial(kind));
  const angle=-.15;
+ // Finished local grades need the paving triangles to sample the same curve.
+ // Existing baked triangles and distant surfaces keep their original detail.
+ function* refined(triangle,depth=0){
+  const limit=height.pavingResolution?.(triangle)??Infinity,d=triangle.map((p,i)=>{const q=triangle[(i+1)%3];return (p[0]-q[0])**2+(p[1]-q[1])**2;});
+  if(depth<18&&Math.max(...d)>limit*limit){const i=d.indexOf(Math.max(...d)),a=triangle[i],b=triangle[(i+1)%3],c=triangle[(i+2)%3],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2];yield* refined([a,mid,c],depth+1);yield* refined([mid,b,c],depth+1);}else yield triangle;
+ }
  for(const s of data.groundSurfaces||[]){
-  const tile=tiles[s.material]||3,offset=s.material==='grass'?.012:s.material==='mulch'?.018:.045;
-  for(const triangle of surfaceTriangles(s,(x,z)=>x> -230&&x<240&&z> -260&&z<170?4:12)){
-   const b=bucket(s.material,triangle.reduce((a,p)=>a+p[0]/3,0),triangle.reduce((a,p)=>a+p[1]/3,0),s);
-   for(const [x,z] of triangle){b.p.push(x,surfaceHeight(s,x,z,height)+offset,z);const r=s.material==='pavers'?Math.PI/4:0,c=Math.cos(angle+r),n=Math.sin(angle+r);b.uv.push((c*x+n*z)/tile,(-n*x+c*z)/tile);}
+  for(const original of surfaceTriangles(s,(x,z)=>s.support?.mode==='navd88-profile'?.6:x> -230&&x<240&&z> -260&&z<170?4:12))for(const patch of priority.split(s,original))for(const triangle of refined(patch.triangle)){
+   const kind=patch.material,tile=tiles[kind]||3,offset=kind==='grass'?.012:kind==='mulch'?.018:.045,b=bucket(kind,triangle.reduce((a,p)=>a+p[0]/3,0),triangle.reduce((a,p)=>a+p[1]/3,0),s);
+   for(const [x,z] of triangle){b.p.push(x,surfaceHeight(s,x,z,height)+offset,z);const r=kind==='pavers'?Math.PI/4:0,c=Math.cos(angle+r),n=Math.sin(angle+r);b.uv.push((c*x+n*z)/tile,(-n*x+c*z)/tile);}
   }
  }
  for(const b of batches.values()){
@@ -102,6 +108,7 @@ export function buildSurfaces(scene,data,height){
  }
  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(edgePos,3));geo.setAttribute('color',new THREE.Float32BufferAttribute(edgeColor,3));geo.computeVertexNormals();
  const curbs=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.93,side:THREE.DoubleSide}));curbs.name='Paving and lawn edges';curbs.receiveShadow=true;group.add(curbs);
+ clipGroundPriorityEdges(curbs,priority,height);
  // The current Beech panorama confirms this curb-side stripe. Geometry follows
  // its documented mapped lawn outline; paint width and offset are estimates.
  const roadIndex=new Map();

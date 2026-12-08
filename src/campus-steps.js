@@ -42,7 +42,7 @@ export function createCampusSteps(scene,data,terrain){
   const mesh=new THREE.Mesh(geo,material);mesh.name='Mapped outdoor steps';mesh.receiveShadow=true;scene.add(mesh);
   return {flights,height(x,z,base){
     let y=base;
-    for(const f of flights){const t=((x-f.a[0])*f.dx+(z-f.a[1])*f.dz)/(f.length*f.length);if(t<0||t>1||segmentDistance(x,z,f.a,f.b)>f.width/2)continue;const tread=f.treads[Math.min(f.count-1,Math.floor(t*f.count))];if(tread?.parts.some(p=>inside(x,z,p)))y=Math.max(y,tread.y);}
+    for(const f of flights){const t=((x-f.a[0])*f.dx+(z-f.a[1])*f.dz)/(f.length*f.length);if(t< -1e-6||t>1+1e-6||segmentDistance(x,z,f.a,f.b)>f.width/2+1e-6)continue;const step=Math.max(0,Math.min(f.count-1,Math.floor(t*f.count))),indices=[step];if(step>0&&Math.abs(t*f.count-step)<1e-6)indices.push(step-1);for(const i of indices){const tread=f.treads[i];if(tread?.parts.some(p=>inside(x,z,p)||p.some((a,j)=>segmentDistance(x,z,a,p[(j+1)%p.length])<1e-6)))y=Math.max(y,tread.y);}}
     return y;
   }};
 }

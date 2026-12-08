@@ -9,7 +9,7 @@ export function buildBridgeEdges(scene,data,height){
     dummy.position.copy(start).add(end).multiplyScalar(.5);dummy.quaternion.setFromUnitVectors(up,direction.clone().normalize());dummy.scale.set(width,direction.length(),width);dummy.updateMatrix();
     const geo=box.clone().applyMatrix4(dummy.matrix).toNonIndexed();p.push(...geo.attributes.position.array);geo.dispose();
   }
-  for(const s of data.groundSurfaces.filter(s=>s.support)){
+  for(const s of data.groundSurfaces.filter(s=>s.support&&s.support.rails!==false)){
     const points=s.support.points;
     for(let i=1;i<points.length;i++){
       const a=points[i-1],b=points[i],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),nx=-dz/len,nz=dx/len;

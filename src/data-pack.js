@@ -12,6 +12,15 @@ export function validateDataPack(world,terrain,expected=DATA_PACK){
   if(world.groundMeshSource?.terrainSegments!==TERRAIN_SEGMENTS)fail('paving grid');
   if(world.groundSurfaces.some(s=>!s.support&&(typeof s.meshTriangles!=='string'||!s.meshTriangles.length||s.meshTriangles.length%4)))fail('terrain-aligned paving');
   for(const s of world.groundSurfaces)if(!Array.isArray(s.ring)||s.ring.length<3||!Array.isArray(s.holes)||[s.ring,...s.holes].some(r=>r.some(p=>p.length!==2||!p.every(Number.isFinite))))fail('pavement geometry');
+  for(const s of world.groundSurfaces)if(s.support){
+    const p=s.support;
+    if(!Array.isArray(p.points)||p.points.length<2||p.points.some(v=>v.length!==2||!v.every(Number.isFinite))||!Number.isFinite(p.width)||p.width<=0)fail('connection geometry');
+    if(p.mode==='navd88-profile'&&(!Array.isArray(p.elevations)||p.elevations.length!==p.points.length||!p.elevations.every(Number.isFinite)))fail('connection elevations');
+  }
+  if(world.terrainProfileCuts){
+    const c=world.terrainProfileCuts;
+    if(c.terrainSegments!==TERRAIN_SEGMENTS||!Array.isArray(c.removedGridTriangles)||c.removedGridTriangles.some(i=>!Number.isInteger(i)||i<0||i>=TERRAIN_SEGMENTS*TERRAIN_SEGMENTS*2)||typeof c.replacementTriangles!=='string'||c.replacementTriangles.length%4)fail('terrain connection cuts');
+  }
   if(!Number.isInteger(terrain.width)||!Number.isInteger(terrain.height)||terrain.width<2||terrain.height<2||terrain.values?.length!==terrain.width*terrain.height||!terrain.values.every(Number.isFinite))fail('elevation');
   if(terrain.bounds?.length!==4||!terrain.bounds.every(Number.isFinite))fail('elevation bounds');
   return {world,terrain};

@@ -15,6 +15,7 @@ export function authoringPack(projected){
   world.trees=ring(world.trees);
   for(const p of world.treeProfiles||[]){p.x/=sx;p.z/=sz;}
   for(const s of world.groundSurfaces){s.ring=ring(s.ring);s.holes=s.holes.map(ring);if(s.meshTriangles)s.meshScale=[sx,sz];if(s.support?.points)s.support.points=ring(s.support.points);}
+  if(world.terrainProfileCuts)world.terrainProfileCuts.meshScale=[sx,sz];
   for(const s of world.groundMarkings||[])s.points=ring(s.points);
   for(const p of world.lamps||[]){p.x/=sx;p.z/=sz;p.aim=ring([p.aim])[0];}
   terrain.bounds=terrain.bounds.map((v,i)=>v/(i%2?sz:sx));

@@ -21,7 +21,7 @@ export function makeTerrainHeight(data,buildings) {
   for(const b of buildings)if(b.baseBuilding){const base=buildings.find(a=>a.id===b.baseBuilding);if(base)b.ground=base.ground;}
   // Preserve the surveyed hillside. A single median pad used to carve false
   // trenches at Unity's bridge and the Library's second-floor Quad entrance.
-  return (x,z)=>{
+  const height=(x,z)=>{
     // Match PlaneGeometry's a/b/d, b/c/d diagonals exactly. People, paving,
     // light pools and the visible ground now agree between grid vertices.
     const [x0,z0,x1,z1]=EXTENT,n=TERRAIN_SEGMENTS,u=THREE.MathUtils.clamp((x-x0)/(x1-x0)*n,0,n-.000001),v=THREE.MathUtils.clamp((z-z0)/(z1-z0)*n,0,n-.000001),ix=Math.floor(u),iz=Math.floor(v),fx=u-ix,fz=v-iz;
@@ -29,6 +29,10 @@ export function makeTerrainHeight(data,buildings) {
     const a=raw(ax,az),b=raw(ax,bz),d=raw(bx,az),c=raw(bx,bz);
     return (fx+fz<=1?a+(b-a)*fz+(d-a)*fx:c+(b-c)*(1-fx)+(d-c)*(1-fz))-zero;
   };
+  // Explicit deck/ramp profiles retain NAVD88 survey elevations. Rendering,
+  // walking and rails subtract the same display datum exactly once.
+  height.datum=zero;
+  return height;
 }
 export function paintMap(data,size=2048,forMap=false) {
   const c=document.createElement('canvas');c.width=c.height=size;
@@ -44,7 +48,7 @@ export function paintMap(data,size=2048,forMap=false) {
   g.globalAlpha=1;
   function poly(p){g.beginPath();p.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}
   for(const a of data.areas) {
-    g.fillStyle=({parking:forMap?'#9e9e96':'#6e7068',water:'#7eaaa4',pitch:'#667c4b',track:'#a3684e',wood:'#647444',forest:'#647444',grass:forMap?'#c0bd9f':'#929259',garden:'#8b874e',park:forMap?'#bfc2a3':'#7a874d'})[a.type]||'#828450';
+    g.fillStyle=({parking:forMap?'#9e9e96':'#6e7068',water:'#7eaaa4',pitch:'#667c4b',track:'#994e41',wood:'#647444',forest:'#647444',grass:forMap?'#c0bd9f':'#929259',garden:'#8b874e',park:forMap?'#bfc2a3':'#7a874d'})[a.type]||'#828450';
     poly(a.points);for(const hole of a.holes||[]){g.moveTo(px(hole[0][0]),pz(hole[0][1]));for(const p of hole)g.lineTo(px(p[0]),pz(p[1]));g.closePath();}g.fill('evenodd');
   }
   if(forMap&&!data.groundSurfaces)for(const p of data.paths) {
@@ -58,18 +62,38 @@ export function paintMap(data,size=2048,forMap=false) {
   // The terrain stays continuous beneath the aligned paving mesh. The map
   // paints the exact final polygons; no separate inferred route ribbons.
   if(forMap)for(const s of data.groundSurfaces||[]){
-    g.fillStyle=({asphalt:'#71766f',concrete:'#d0cbb9',pavers:'#aaa498',brick:'#a56a52',gravel:'#b8ad93',mulch:'#79684e',grass:'#b4b995'})[s.material];
+    g.fillStyle=({asphalt:'#71766f',concrete:'#d0cbb9',pavers:'#aaa498',brick:'#a56a52',gravel:'#b8ad93',mulch:'#79684e',track:'#994e41',grass:'#b4b995'})[s.material];
     g.beginPath();for(const r of [s.ring,...s.holes]){r.forEach((p,i)=>i?g.lineTo(px(p[0]),pz(p[1])):g.moveTo(px(p[0]),pz(p[1])));g.closePath();}g.fill('evenodd');
   }
   if(forMap)for(const b of data.buildings){poly(b.points);g.fillStyle=b.landmark?'#75473e':'#969185';g.fill();g.lineWidth=1;g.strokeStyle='#c9bca3';g.stroke();}
   return c;
 }
-export function buildGround(scene,data,height) {
+export function makeGroundGeometry(data,height) {
   const [x0,z0,x1,z1]=EXTENT;
   const geo=new THREE.PlaneGeometry(x1-x0,z1-z0,TERRAIN_SEGMENTS,TERRAIN_SEGMENTS);geo.rotateX(-Math.PI/2);geo.translate((x0+x1)/2,0,(z0+z1)/2);
   const pos=geo.attributes.position;
-  for(let i=0;i<pos.count;i++)pos.setY(i,height(pos.getX(i),pos.getZ(i))-.05);
+  for(let i=0;i<pos.count;i++)pos.setY(i,height.soilHeight?.(pos.getX(i),pos.getZ(i))??height(pos.getX(i),pos.getZ(i))-.05);
+  if(data.terrainProfileCuts){
+    const cuts=data.terrainProfileCuts,removed=new Set(cuts.removedGridTriangles),oldIndex=geo.index.array;
+    const bytes=Uint8Array.from(atob(cuts.replacementTriangles),c=>c.charCodeAt(0)),xz=new Float32Array(bytes.buffer),[sx,sz]=cuts.meshScale||[1,1];
+    const positions=new Float32Array(pos.array.length+xz.length/2*3),uvs=new Float32Array(geo.attributes.uv.array.length+xz.length);
+    positions.set(pos.array);uvs.set(geo.attributes.uv.array);const indices=[];
+    for(let i=0;i<oldIndex.length;i+=3)if(!removed.has(i/3))indices.push(oldIndex[i],oldIndex[i+1],oldIndex[i+2]);
+    for(let i=0;i<xz.length;i+=2){
+      const x=xz[i]/sx,z=xz[i+1]/sz,v=pos.count+i/2;
+      positions.set([x,height.soilHeight?.(x,z)??height(x,z)-.05,z],v*3);uvs.set([(x-x0)/(x1-x0),1-(z-z0)/(z1-z0)],v*2);indices.push(v);
+    }
+    geo.setAttribute('position',new THREE.BufferAttribute(positions,3));geo.setAttribute('uv',new THREE.BufferAttribute(uvs,2));geo.setIndex(indices);
+    // The patch adds vertices. Reallocate normals to the complete new vertex
+    // count; retaining PlaneGeometry's smaller buffer invalidates the draw.
+    geo.deleteAttribute('normal');
+  }
   geo.computeVertexNormals();
+  return geo;
+}
+export function buildGround(scene,data,height,options={}) {
+  const [x0,z0,x1,z1]=EXTENT,source=makeGroundGeometry(data,height),geo=options.geometry?options.geometry(source):source;
+  if(geo!==source)source.dispose();
   const texture=new THREE.CanvasTexture(paintMap(data,4096));texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=8;
   const mat=new THREE.MeshStandardMaterial({map:texture,roughness:1});
   const grain=surfaceMaterial('grass').map;

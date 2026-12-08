@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {mergeGeometries} from '../vendor/BufferGeometryUtils.js';
 import {landmarkMaterials,paint,box as detailBox,quad as detailQuad} from './landmarks/realism-kit.js';
+import {photographicMasonry} from './landmarks/photo-materials.js';
 const COLORS={brick:'#92533f',stone:'#a99980',trim:'#d6cbb2',slate:'#464e50',glass:'#4c6265',dark:'#343d3b',wood:'#6b4c35',copper:'#6a8175',red:'#a33035',concrete:'#a59d88',field:'#607b48',white:'#e6dcc0'};
 export function architecture(scene) {
   const buckets=new Map(),matCache=new Map();
@@ -87,7 +88,7 @@ export function architecture(scene) {
       verts.push(...at(l,lo),...at(l,hi),...at(r,lo),...at(r,lo),...at(l,hi),...at(r,hi));uv.push(l,lo,l,hi,r,lo,r,lo,l,hi,r,hi);
     }
     const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));geometry.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));geometry.computeVertexNormals();
-    add(paint(geometry,style.wall||'#965746',style.masonryKind??1),landmarkMaterials.masonry);
+    add(paint(geometry,style.wall||'#965746',style.masonryKind??1),style.photoMaterial?photographicMasonry(style.photoMaterial):landmarkMaterials.masonry);
     const api={add};
     for(const [l,lo,r,hi] of openings){
       // Four real reveals and a recessed pane; the wall behind it was removed.
