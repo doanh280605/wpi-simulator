@@ -20,4 +20,4 @@ Validation: [geometry/preservation](validation.json), [actual packaged browser r
 
 [Close R38 comparison](R38-comparison.png) · [Wider R39 comparison](R39-comparison.png). Columns: supplied source, revision06 wall correction before vegetation, current vegetation. Different source seasons and residual camera/lighting/material differences remain visible; these are review comparisons, not a claim of photoreal equivalence.
 
-Current publication is authorized by the user. `HOSTING.json` and the dated release receipt record whether publication succeeded. Historical revision05 and wall-only revision06 evidence remain frozen.
+Published at https://wpisimulator.netlify.app/ on December 8, 2026; Netlify deploy `6b183f74bf1d77d6c43e1254`. The tested source was pushed as [`a39526a`](https://github.com/doanh280605/wpi-simulator/commit/a39526a598a1ecf67c0957e4a9ce163aae8f090b). Both public pages were byte-verified after removing exactly Netlify’s observed non-rendered hosting comment. `HOSTING.json` and the dated deployment receipt retain the exact hashes. Historical revision05 and wall-only revision06 evidence remain frozen.

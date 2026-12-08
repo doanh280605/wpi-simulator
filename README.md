@@ -19,7 +19,7 @@ The loading screen shows WPI Simulator over a blue-to-lavender gradient with a p
 
 ## Hosting
 
-Live site: https://wpisimulator.netlify.app/ . Unity daylight inspection: https://wpisimulator.netlify.app/unity-daylight.html . Hosting is managed in the user's claimed Netlify project. The current release preparation contains Unity revision06’s short wall stop and Harvard-based vegetation adaptation. Exact publication status and artifact identity are recorded in HOSTING.json.
+Live site: https://wpisimulator.netlify.app/ . Unity daylight inspection: https://wpisimulator.netlify.app/unity-daylight.html . Hosting is managed in the user's claimed Netlify project. The December 8 release contains Unity revision06’s short wall stop and Harvard-based vegetation adaptation. Exact publication status and artifact identity are recorded in HOSTING.json.
 
 Project dashboard: https://app.netlify.com/projects/wpisimulator/overview . Use its file-upload control to publish future static ZIPs to this same site. Existing open browser tabs need a refresh to load a new release.
 
@@ -69,7 +69,7 @@ The source repository is https://github.com/doanh280605/wpi-simulator .
 This is a stylized prototype, not a surveyed architectural reconstruction or an official WPI product. Measured roofs and OSM geometry are distinguished from photo-derived massing and simplified architectural details. See `DESIGN.md` and `QA.md`.
 
 
-Unity hosted update, 2026-12-04: the current deployment is the exact self-contained package at `research/unity-hosted-2026-12-03/Unity-Hall-Hosted.zip`, not the older root ZIP/dist exports. It includes a real-clock main page and explicit daylight test page, both starting beside Unity. See `HOSTING.json` and `research/unity-hosted-2026-12-03/HANDOFF.md` for identity, tests and source gaps.
+Historical Unity hosted update, 2026-12-04: that deployment used `research/unity-hosted-2026-12-03/Unity-Hall-Hosted.zip`. The current tested archive is `research/unity-hosted-2026-12-08/Unity-Hall-WallStop-Vegetation.zip`; see its [deployment receipt](research/unity-hosted-2026-12-08/deployment-receipt.json). It includes a real-clock main page and explicit daylight test page, both starting beside Unity. See `HOSTING.json` and `research/unity-hosted-2026-12-03/HANDOFF.md` for identity, tests and source gaps.
 
 ## Unity revision06 vegetation review
 

@@ -1,5 +1,5 @@
 {
-  "status": "Published; public daylight payload byte-verified after removing exactly the observed non-rendered Netlify comment",
+  "status": "Published and verified; source pushed to GitHub main",
   "bundleSHA256": "1d110898be56292e860cff9452cde9ed6a70a0fa21adaffcdb2cc39a30eea939",
   "archive": "research/unity-hosted-2026-12-08/Unity-Hall-WallStop-Vegetation.zip",
   "archiveSHA256": "5c1f57c09664260c4dab164a6eaa626bbd8dc86e392951818cf9d0fa3f4f1098",
@@ -27,5 +27,9 @@
   },
   "publicDaylightBytes": 30764047,
   "publicVerification": "research/unity-hosted-2026-12-08/public-smoke.json",
-  "isolatedSourceBuildMatches": true
+  "isolatedSourceBuildMatches": true,
+  "sourceCommit": "a39526a598a1ecf67c0957e4a9ce163aae8f090b",
+  "sourceCommitURL": "https://github.com/doanh280605/wpi-simulator/commit/a39526a598a1ecf67c0957e4a9ce163aae8f090b",
+  "sourceManifest": "research/unity-vegetation-2026-12-07/github-publish-manifest.json",
+  "sourceManifestSHA256": "0fc694fe3725c56f0bc67992064b6ef53640c472c8324ed9404e5252ba9a365a"
 }
