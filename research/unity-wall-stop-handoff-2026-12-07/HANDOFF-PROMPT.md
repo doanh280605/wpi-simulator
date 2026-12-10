@@ -64,3 +64,7 @@ The shared pipeline must accept **negative spatial evidence** as well as positiv
 5. Capture one bounded set of matching views and return them for the user's review. Do not start a long render/fix loop or modify unrelated campus buildings. No Netlify/GitHub publication unless requested for the corrected artifact.
 
 Deliver the exact feature/data change, matched source views, focused checks actually run, artifact/source hashes and remaining unknowns. Record the correction in `AGENTS.md` and the plan/acceptance register. Do not claim Unity or the campus-wide pipeline is finished merely because the local tests pass.
+
+## December10 release follow-up
+
+User-authorized publication now includes the mesh terrace fence, inward ST01 placement, library-side lawn fill FG02 and slower WPI speeds1.65/4.6. Revision06 wall stop/open undercroft and lower glazing are retained. Runtime commit `f17f8f8c17ae5dd5547f484801d0ad84744f9cab`; current release receipt: `../unity-hosted-2026-12-10/deployment-receipt.json`. Refer to HOSTING.json for current publication metadata.

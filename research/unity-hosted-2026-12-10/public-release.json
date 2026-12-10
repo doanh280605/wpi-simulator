@@ -1,0 +1,10 @@
+{
+  "release": "Unity library lawn fill, terrace fence and movement correction",
+  "sourceCommit": "f17f8f8c17ae5dd5547f484801d0ad84744f9cab",
+  "bundleSHA256": "f6babc997182e721f0826c60ba78bf02d1b2037995eaef6ed7b400333745dc1d",
+  "dataPack": "8a79f5d1508b41f6",
+  "walkSpeed": 1.65,
+  "runSpeed": 4.6,
+  "authorization": "User explicitly requested GitHub push and deployment on December10,2026",
+  "validation": "research/unity-upper-lawn-speed-2026-12-09/REVIEW.md"
+}

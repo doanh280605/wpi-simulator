@@ -1,0 +1,23 @@
+{
+  "release": "Unity library lawn fill, terrace fence and movement correction",
+  "sourceCommit": "f17f8f8c17ae5dd5547f484801d0ad84744f9cab",
+  "bundleSHA256": "f6babc997182e721f0826c60ba78bf02d1b2037995eaef6ed7b400333745dc1d",
+  "dataPack": "8a79f5d1508b41f6",
+  "walkSpeed": 1.65,
+  "runSpeed": 4.6,
+  "authorization": "User explicitly requested GitHub push and deployment on December10,2026",
+  "validation": "research/unity-upper-lawn-speed-2026-12-09/REVIEW.md",
+  "status": "Prepared; deployment pending",
+  "archive": "research/unity-hosted-2026-12-10/Unity-Lawn-Terrace-Movement.zip",
+  "archiveSHA256": "97160ffcd3481efa286800f4e3f2fbc0b98c2e190ae902a732fe3556257a9987",
+  "files": {
+    "index.html": "27586247898374624a64f45a86b0789f001d1e68dcbe0bcd19bff94ce7cde43d",
+    "_headers": "e789a9587c2ef8efe7b482cdd423a75c9cc65ceaf27ad298ab3dcc60a5ea1fc2",
+    "release.json": "cfde68f485bef2563161d9fd86cf067eb35513e7e6eb4b9841ec5d91351ac55f",
+    "unity-daylight.html": "3ab4356d7c7fe8555ef8fed0ba4390003b790a6788c42d53a6237dba7f565773",
+    "licenses/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "licenses/HARVARD-UPSTREAM.md": "18a882b382b897393d732b4d1ddbc396a6fdc53c2ee7fc1057fe5e87ce85f5d3",
+    "licenses/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397"
+  },
+  "isolatedSourceBuildMatches": true
+}

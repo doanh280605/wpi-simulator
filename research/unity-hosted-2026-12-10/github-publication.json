@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/doanh280605/wpi-simulator",
+  "branch": "main",
+  "runtimeSourceCommit": "f17f8f8c17ae5dd5547f484801d0ad84744f9cab",
+  "verifiedRemoteRuntimeHead": "f17f8f8c17ae5dd5547f484801d0ad84744f9cab",
+  "isolatedBuildMatches": true,
+  "unrelatedPrimaryWorkPreserved": true,
+  "publicGameURL": "https://wpisimulator.netlify.app/",
+  "publicDaylightURL": "https://wpisimulator.netlify.app/unity-daylight.html",
+  "bundleSHA256": "f6babc997182e721f0826c60ba78bf02d1b2037995eaef6ed7b400333745dc1d"
+}
