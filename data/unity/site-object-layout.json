@@ -87,8 +87,8 @@
     {
       "id": "ST01",
       "uv": [
-        -38.2,
-        13.35
+        -40.0,
+        13.2
       ],
       "size": [
         1.95,
@@ -99,7 +99,11 @@
       "seatHeight": 0.445,
       "support": "PV04",
       "source": "user-feedback03 photo4 / codex-clipboard-W5E26x.png; photo1 1Um9fN",
-      "confidence": "One separate south-return picnic group directly visible and explicitly requested; dimensions use retained table family; center and angle bounded estimates, not part of north three-table row"
+      "confidence": "User-directed inward shift of separate ST01 table/bench group; estimated 1.8m away from end fence, north three-table row unchanged",
+      "previousUV": [
+        -38.2,
+        13.35
+      ]
     }
   ],
   "seatWalls": [
@@ -292,15 +296,15 @@
           10.6
         ],
         [
-          -42.6,
+          -42.4,
           10.6
         ],
         [
-          -42.6,
+          -42.4,
           5
         ]
       ],
-      "classification": "User-requested backed return apron and bench area; pavilion wall continues toV10.3; extent estimated"
+      "classification": "User-requested backed return apron and bench area; pavilion wall continues toV10.3; extent estimated; facade-side edge closes estimated 0.2m seam at the corner per user screenshot"
     },
     {
       "id": "PV04",
@@ -310,16 +314,16 @@
           10.6
         ],
         [
-          -42.6,
+          -42.4,
           10.6
         ],
         [
-          -42.6,
-          10.55
+          -42.4,
+          10.28
         ],
         [
           -20.74,
-          11.42
+          11.28
         ],
         [
           -20.74,
@@ -330,7 +334,7 @@
           15.9
         ]
       ],
-      "classification": "User-confirmed south dining terrace behind tall road-level retaining wall; bounded estimated plan follows existing south glazing, joins PV03, preserves source routes and underpass",
+      "classification": "User-confirmed south dining terrace behind tall road-level retaining wall; bounded estimated plan follows existing south glazing, joins PV03, preserves source routes and underpass; user-directed closure of the narrow facade-side corner seam, no extension beyond revision06 stop",
       "topReference": "Same retained upper sill/road-adjoining terrace plane; bounded ground backing only inside polygon and wall thickness",
       "source": "user-feedback03 photo1 1Um9fN and photo4 W5E26x"
     }
@@ -540,8 +544,8 @@
       0,
       0.55
     ],
-    "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged.",
-    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening.",
+    "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged. FG02 localFills explicitly raise the user-marked library-side lawn; the original downhill cut and protected undercroft remain separate.",
+    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening. Refinement includes V=-27 through17 to cover FG02.",
     "uncertainty": "Toe elevation and blend width estimated from finished photo, not survey. Exact upper-terrace cut footprint is outside table feet/paver supports; check root native recapture.",
     "outerDownhillBlend": {
       "widthMetres": 4,
@@ -586,7 +590,56 @@
       "source": "Supplied road-level retaining-wall and south-return dining photos",
       "classification": "Local terrace backing ends inside retaining wall; raw terrain and source path vectors unmodified",
       "underpassSupport": "Eligible paving is tested against previous foot height, or current base ground when spawning, to avoid snapping from lower passage to overhead terrace"
-    }
+    },
+    "localFills": [
+      {
+        "id": "FG02-library-corner-lawn",
+        "classification": "User-directed fill from December 9 screenshot; finished level estimated, not surveyed",
+        "source": "research/unity-upper-lawn-speed-2026-12-09/user-hole.png",
+        "bounds": "Inside RW04/RW07 library link and uphill side of T01/RL01; joins PV01 and the existing stair approach",
+        "ring": [
+          [
+            -47,
+            -20.5
+          ],
+          [
+            -43,
+            -25.85
+          ],
+          [
+            -41.15,
+            -25.85
+          ],
+          [
+            -40.58,
+            -13.84
+          ],
+          [
+            -41.55,
+            -13.84
+          ],
+          [
+            -41.15,
+            -16
+          ],
+          [
+            -45.25,
+            -16
+          ],
+          [
+            -46.15,
+            -14.1
+          ],
+          [
+            -47,
+            -17.55
+          ]
+        ],
+        "soilRelativeUpper": -0.035,
+        "supportAboveSoil": 0.025,
+        "featherMetres": 0.25
+      }
+    ]
   },
   "tableRowConstraint": {
     "basis": "User explicitly confirmed all three table groups form one straight row, not zigzag",
@@ -610,7 +663,7 @@
     "width": 0.5,
     "terraceEdgeV": 15.9,
     "deckReference": "retained-upper-landing",
-    "parapetHeight": 0.9,
+    "parapetHeight": 0.12,
     "capThickness": 0.09,
     "toeEmbed": 0.25,
     "segmentLength": 0.8,
@@ -659,6 +712,14 @@
       ],
       "id": "SR01-closed-building-joint",
       "classification": "Approved local court connection closes against existing west wall; endpoint lengths estimated"
+    },
+    "meshGuard": {
+      "height": 1.02,
+      "postSpacing": 1.6,
+      "pitch": 0.21,
+      "wireRadius": 0.0032,
+      "source": "User image2; same RL01 mesh family; replaces image1 solid parapet above a low curb",
+      "classification": "user-directed; metric dimensions retained from RL01"
     }
   },
   "feedback03SourceAudit": {
@@ -754,5 +815,14 @@
       "classification": "user-directed; metric envelope estimated"
     },
     "lineage": "revision06 sheet06; R37 screen traced to SR01-retaining-core, not the separate concrete T01"
+  },
+  "terraceFeedback": {
+    "sources": [
+      "user-1.png",
+      "user-2.png"
+    ],
+    "classification": "user-directed",
+    "scope": "SR01 mesh guard above low retained curb; PV04 local corner closure; ST01 inward clearance; protect open undercroft",
+    "benchClearanceMinimumMetres": 1.5
   }
 }

@@ -5,6 +5,7 @@ import {EYE_HEIGHT,PLAYER_RADIUS} from './collision.js';
 // h=v²/(2g)=0.767m; flight=2v/g=0.568s. Animation never changes these values.
 export const MOTION=Object.freeze({walkSpeed:1.65,runSpeed:4.6,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:4.6,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
 
+// Speeds are WPI playtest tuning; Harvard immediate input/sweep algorithms remain.
 // Harvard ground-motion's body sweep → bounded step lift → down-sweep support
 // sequence is retained. WPI adds jump velocity and bounded air acceleration;
 // named Cambridge ground/room overrides are replaced by actual mesh support.
@@ -27,7 +28,8 @@ export function createFootMotion(T,collision){
     if(jumping){velocity.y=MOTION.jumpImpulse;state.grounded=false;}
     for(let i=0;i<steps;i++){
       const supported=state.grounded;
-      if(supported){const blend=1-Math.exp(-h*(norm?10:18));velocity.x+=(tx-velocity.x)*blend;velocity.z+=(tz-velocity.z)*blend;}
+      // Harvard walk.js uses normalized, immediate ground displacement (no skating after release).
+      if(supported){velocity.x=tx;velocity.z=tz;}
       else if(norm){
         const ax=tx-velocity.x,az=tz-velocity.z,d=Math.hypot(ax,az),change=Math.min(d,MOTION.airAcceleration*h);
         if(d){velocity.x+=ax/d*change;velocity.z+=az/d*change;}

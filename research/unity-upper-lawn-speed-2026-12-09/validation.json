@@ -1,0 +1,96 @@
+{
+  "pass": true,
+  "lawnFill": {
+    "id": "FG02-library-corner-lawn",
+    "targetSoilY": 1.0580034668419331,
+    "samples": [
+      {
+        "u": -42,
+        "v": -24.5,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0600034255981445
+      },
+      {
+        "u": -43,
+        "v": -23.5,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0600034255981445
+      },
+      {
+        "u": -44,
+        "v": -22,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0600034255981445
+      },
+      {
+        "u": -43,
+        "v": -21,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0600034255981445
+      },
+      {
+        "u": -42,
+        "v": -19,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0600034255981445
+      },
+      {
+        "u": -43,
+        "v": -17,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0609832670970472
+      },
+      {
+        "u": -44,
+        "v": -18,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.074397346398338
+      },
+      {
+        "u": -42,
+        "v": -16.8,
+        "visibleY": 1.0580034255981445,
+        "collisionFootY": 1.0659480697712083
+      }
+    ],
+    "route": {
+      "seconds": 1.5,
+      "travel": 6.899999999999923,
+      "minimumFootY": 1.0600034255981445
+    }
+  },
+  "guardAssemblies": [
+    "SR01-guard-woven-infill",
+    "SR01-end-guard-woven-infill"
+  ],
+  "benchEndFenceClearanceMetres": 1.9150000000000016,
+  "cornerSupportSamples": 21,
+  "protectedUndercroft": {
+    "pass": true,
+    "violations": []
+  },
+  "glassChecks": [
+    {
+      "id": "R38",
+      "pixel": [
+        1740,
+        795
+      ],
+      "glass": true
+    },
+    {
+      "id": "R38",
+      "pixel": [
+        1750,
+        1115
+      ],
+      "glass": true
+    }
+  ],
+  "changes": [
+    "data/unity/site-object-layout.json",
+    "src/building-pipeline/motion.js",
+    "src/harvard-student.js",
+    "src/unity-site-objects.js"
+  ]
+}

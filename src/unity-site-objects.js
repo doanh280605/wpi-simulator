@@ -38,10 +38,21 @@ export function createUnityFinishedGrade(nativeHeight,upper){
  // Back the full-width final tread and its adjoining footway. A centre-only
  // patch leaves the cross-slope stair's high edge hanging over the junction.
  const southLanding=(u,v)=>1-smooth(0,.55,Math.hypot(Math.max(-47-u,0,u+44.6),Math.max(-20.3-v,0,v+17.8)));
- const finished=(x,z)=>{const y=baseFinished(x,z),w=southLanding(...siteLocal(x,z));return y+Math.max(0,upper-.27-y)*w;};
+ // User-marked fills share one polygon and level across soil, plants and feet.
+ const fill=(u,v,y,support=false)=>{for(const p of F.localFills??[]){
+  let inside=false,distance=Infinity;
+  for(let i=0,j=p.ring.length-1;i<p.ring.length;j=i++){
+   const a=p.ring[j],b=p.ring[i],dx=b[0]-a[0],dv=b[1]-a[1],t=Math.max(0,Math.min(1,((u-a[0])*dx+(v-a[1])*dv)/(dx*dx+dv*dv)));
+   distance=Math.min(distance,Math.hypot(u-a[0]-dx*t,v-a[1]-dv*t));
+   if((a[1]>v)!==(b[1]>v)&&u<(b[0]-a[0])*(v-a[1])/(b[1]-a[1])+a[0])inside=!inside;
+  }
+  const w=inside?1:1-smooth(0,p.featherMetres,distance),target=upper+p.soilRelativeUpper+(support?p.supportAboveSoil:0);
+  y+=Math.max(0,target-y)*w;
+ }return y;};
+ const finished=(x,z)=>{const q=siteLocal(x,z),y=baseFinished(x,z),w=southLanding(...q);return fill(...q,y+Math.max(0,upper-.27-y)*w,true);};
  finished.approachY=approachY;
- finished.pavingResolution=triangle=>{const q=triangle.map(p=>siteLocal(...p));return Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-21&&Math.min(...q.map(p=>p[1]))<=17?.25:Infinity;};
- finished.soilHeight=(x,z)=>{const q=siteLocal(x,z),t=Math.max(terraceWeight(...q),approachWeight(...q));return finished(x,z)-.05+.075*t;};
+ finished.pavingResolution=triangle=>{const q=triangle.map(p=>siteLocal(...p));return Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17?.25:Infinity;};
+ finished.soilHeight=(x,z)=>{const q=siteLocal(x,z),t=Math.max(terraceWeight(...q),approachWeight(...q));return fill(...q,finished(x,z)-.05+.075*t);};
  finished.datum=nativeHeight.datum;finished.source={...S.finishedGrade,terrace:'Backed terrace; outer downhill connection blends over4m, inner retaining/approach margins retain0.75m blend; source DEM unchanged'};finished.native=nativeHeight;finished.cutWeight=(x,z)=>Math.max(weight(...siteLocal(x,z)),terraceWeight(...siteLocal(x,z)));
  return finished;
 }
@@ -59,7 +70,7 @@ export function applyUnityFinishedGradeGeometry(source,finishedHeight){
  const count=oldIndex?.count??pos.count;
  for(let k=0;k<count;k+=3){const ids=[0,1,2].map(j=>oldIndex?oldIndex.getX(k+j):k+j),p=ids.map(vertex),q=p.map(p=>siteLocal(p.x,p.z));
   // Only triangles intersecting the small source-derived wall strip are refined.
-  const touch=Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-21&&Math.min(...q.map(p=>p[1]))<=17;
+  const touch=Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17;
   if(touch)emit(...p,3);else indices.push(...ids);
  }
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));if(uv)g.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));g.setIndex(indices);g.computeVertexNormals();g.userData={...source.userData,finishedGrade:'FG01',addedRefinedTriangles:addedTriangles,rawDEMUnmodified:true};return g;
@@ -109,6 +120,16 @@ export function createUnitySiteObjects(scene,height,displayedGround,controls){
  const add=(g,m,id)=>{const mesh=new THREE.Mesh(g,materials[m]);mesh.name=id;mesh.userData.feature=mesh.userData.featureId=g.userData.feature=id;mesh.userData.sourcePlan='data/unity/site-object-layout.json';if(/^SR01|^PV04/.test(id))mesh.userData.boundFeature=S.compiledBounds?.feature;mesh.receiveShadow=true;mesh.castShadow=m!=='paving'&&m!=='wire';group.add(mesh);counts.meshes++;counts.triangles+=(g.index?.count??g.attributes.position.count)/3;return mesh;};
  function box(u,v,y,w,h,d,m,id,angle=0){if(!(w>0&&h>0&&d>0))return;const g=new THREE.BoxGeometry(w,h,d);g.rotateY(-angle);g.translate(u,y,v);return add(g,m,id);}
  function beam(a,b,r,m,id){const va=new THREE.Vector3(...a),vb=new THREE.Vector3(...b),d=vb.clone().sub(va);if(d.length()<1e-6)return;const g=new THREE.CylinderGeometry(r,r,d.length(),7);g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize()));g.translate(...va.add(vb).multiplyScalar(.5).toArray());return add(g,m,id);}
+ function meshGuard(a,b,base,id,spec={}){
+  const du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/(spec.postSpacing??1.6)),h=spec.height??1.02;
+  beam([a[0],base+h,a[1]],[b[0],base+h,b[1]],.025,'steel',id+'-top');beam([a[0],base+.12,a[1]],[b[0],base+.12,b[1]],.014,'steel',id+'-bottom');
+  for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,base+h/2,.052,h,.052,'steel',id+'-post');}
+  const pitch=spec.pitch??.21;
+  for(let x=-.8;x<len;x+=pitch)for(const sign of [-1,1]){
+   let l=Math.max(0,x),r=Math.min(len,x+.80);if(r<=l)continue;const y=(s)=>base+.13+(sign===1?(s-x):.80-(s-x));
+   beam([a[0]+du*l/len,y(l),a[1]+dv*l/len],[a[0]+du*r/len,y(r),a[1]+dv*r/len],spec.wireRadius??.0032,'wire',id+'-woven-infill');
+  }
+ }
  const native=(u,v)=>{const [x,,z]=unityPoint(u,v);return displayedGround(x,z);};
  const ground=(u,v)=>{const [x,,z]=unityPoint(u,v);return height(x,z);};
  const inside=(u,v,ring)=>{let yes=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const a=ring[i],b=ring[j];if((a[1]>v)!==(b[1]>v)&&u<(b[0]-a[0])*(v-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;};
@@ -189,22 +210,26 @@ export function createUnitySiteObjects(scene,height,displayedGround,controls){
     const bottom=Math.min(landing-.25,raw(u,v+sr.width/2)-sr.toeEmbed,ground(u,v+sr.width/2)-sr.toeEmbed);
     box(u,v,(bottom+bodyTop)/2,len/n+.012,bodyTop-bottom,sr.width,'retainingStone',sr.id+'-retaining-core',angle);
     box(u,v,top-sr.capThickness/2,len/n-.008,sr.capThickness,sr.width+.06,'cap',sr.id+'-cap',angle);
-    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top,id:sr.id});
+    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top:top+(sr.meshGuard?.height??0),id:sr.id});
    }
   }
+  if(sr.meshGuard)for(let i=1;i<sr.path.length;i++)meshGuard(sr.path[i-1],sr.path[i],top,sr.id+'-guard',sr.meshGuard);
   if(sr.closure){
    const {a,b,id}=sr.closure,du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/sr.segmentLength),angle=Math.atan2(dv,du);
    for(let j=0;j<n;j++){
     const l=j/n,r=(j+1)/n,u=a[0]+du*(l+r)/2,v=a[1]+dv*(l+r)/2,bottom=Math.min(landing-.25,ground(u,v)-sr.toeEmbed);
     box(u,v,(bottom+bodyTop)/2,len/n+.012,bodyTop-bottom,sr.width,'retainingStone',id,angle);
     box(u,v,top-sr.capThickness/2,len/n-.008,sr.capThickness,sr.width+.06,'cap',id+'-cap',angle);
-    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top,id});
+    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top:top+(sr.meshGuard?.height??0),id});
    }
   }
+  if(sr.meshGuard&&sr.closure)meshGuard(sr.closure.a,sr.closure.b,top,sr.endGuard.id,sr.meshGuard);
   const r=sr.endGuard,a=r.a,b=r.b,du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/1.5);
+  if(!sr.meshGuard){
   for(const h of [.12,r.height])beam([a[0],landing+h,a[1]],[b[0],landing+h,b[1]],h===r.height?.025:.015,'steel',r.id+'-rail');
   for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,landing+r.height/2,r.width,r.height,r.width,'steel',r.id+'-post');}
   collisionSegments.push({a,b,width:r.width,bottom:landing-.1,top:landing+r.height,id:r.id});
+  }
  }
  // Thin source-backed continuation beneath the bridge, separate from the
  // retained legacy west control. It never creates a platform across the passage.
@@ -212,16 +237,7 @@ export function createUnitySiteObjects(scene,height,displayedGround,controls){
  for(let v=ret.v[0];v<ret.v[1];v+=.8){const end=Math.min(v+.8,ret.v[1]),mid=(v+end)/2,bottom=Math.min(upper+S.finishedGrade.toeRelativeToUpper-.2,ground(ret.u+.2,mid)-.2);box(ret.u,mid,(wallTop+bottom)/2,.36,wallTop-bottom,end-v+.01,'concrete','T01-source-underbridge-return');collisionSegments.push({a:[ret.u,v],b:[ret.u,end],width:.36,bottom,top:wallTop,id:'T01-source-underbridge-return'});}
  // Rail stays on the downhill edge EAST of furniture and the facade bed.
  // Fine crossed wires reproduce mesh infill without an opaque panel.
- for(let i=1;i<wallPath.length;i++){
-  const a=wallPath[i-1],b=wallPath[i],du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/1.6),h=1.02,base=wallTop;
-  beam([a[0],base+h,a[1]],[b[0],base+h,b[1]],.025,'steel','RL01-top');beam([a[0],base+.12,a[1]],[b[0],base+.12,b[1]],.014,'steel','RL01-bottom');
-  for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,base+h/2,.052,h,.052,'steel','RL01-post');}
-  const pitch=.21;
-  for(let x=-.8;x<len;x+=pitch)for(const sign of [-1,1]){
-   let l=Math.max(0,x),r=Math.min(len,x+.80);if(r<=l)continue;const y=(s)=>base+.13+(sign===1?(s-x):.80-(s-x));
-   beam([a[0]+du*l/len,y(l),a[1]+dv*l/len],[a[0]+du*r/len,y(r),a[1]+dv*r/len],.0032,'wire','RL01-woven-infill');
-  }
- }
+ for(let i=1;i<wallPath.length;i++)meshGuard(wallPath[i-1],wallPath[i],wallTop,'RL01');
  // Short silver rails beside the separate west approach, never across the
  // upper terrace or between the furniture and its clear walking corridor.
  for(const r of S.railings.filter(r=>r.id.startsWith('HR'))){

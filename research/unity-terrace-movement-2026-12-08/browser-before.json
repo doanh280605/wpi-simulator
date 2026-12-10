@@ -1,0 +1,26 @@
+{
+  "label": "before",
+  "errors": [],
+  "views": [
+    {
+      "name": "terrace",
+      "cost": {
+        "ms": 0.5199999988079071,
+        "calls": 145,
+        "triangles": 1287296,
+        "webglError": 0,
+        "pixelRatio": 1
+      }
+    },
+    {
+      "name": "corner",
+      "cost": {
+        "ms": 0.4300000011920929,
+        "calls": 176,
+        "triangles": 1304692,
+        "webglError": 0,
+        "pixelRatio": 1
+      }
+    }
+  ]
+}

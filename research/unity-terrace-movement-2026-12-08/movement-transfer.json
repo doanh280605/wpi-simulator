@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "upstream": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1 src/walk.js:293-304 and src/player.js::getCamera",
+  "walkGaitMaximumRadiansDifference": 4.597017211338539e-14,
+  "groundMotion": [
+    {
+      "fps": 15,
+      "sprint": false,
+      "distance": 3.0999999999999974,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 15,
+      "sprint": true,
+      "distance": 8.400000000000023,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 60,
+      "sprint": false,
+      "distance": 3.0999999999999974,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 60,
+      "sprint": true,
+      "distance": 8.400000000000023,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 144,
+      "sprint": false,
+      "distance": 3.0999999999999965,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 144,
+      "sprint": true,
+      "distance": 8.400000000000029,
+      "stoppedImmediately": true
+    }
+  ],
+  "adaptations": "WPI foot-space/terrain support and contact correction; jumping/air steering retained separately",
+  "tuning": {
+    "walkSpeed": 3.1,
+    "runSpeed": 8.4,
+    "jumpImpulse": 5.4,
+    "gravity": 19,
+    "terminalSpeed": 46,
+    "airAcceleration": 7.5,
+    "airSpeed": 8.4,
+    "maxStep": 0.5,
+    "landingMargin": 0.015,
+    "maxDt": 0.1,
+    "substep": 0.008333333333333333,
+    "stride": 0.24
+  }
+}

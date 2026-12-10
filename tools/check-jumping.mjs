@@ -51,7 +51,7 @@ for(const fps of [15,60,144]){
   const ledge=fixture(box=>box(-2,.75,0,2,1.5,4));ledge.pos.y=1.502;ledge.motion.reset(ledge.pos,true);let fall=false;
   for(let i=0;i<fps;i++){ledge.motion.update(ledge.pos,dt,{side:1,sprint:true});fall||=ledge.motion.state.verticalVelocity<-.1;}assert(fall,'walking off ledge must fall');assert(ledge.pos.y<.01);
   const step=fixture(box=>{for(let i=0;i<4;i++)box(i*.65,.2*(i+1),0,.65,.4*(i+1),4);box(5,.8,0,7,1.6,4);});
-  for(let i=0;i<fps*1.5;i++)step.motion.update(step.pos,dt,{side:1,sprint:true});assert(step.pos.x>3&&step.pos.y>1.59,'steps failed '+JSON.stringify({pos:step.pos,state:step.motion.state,velocity:step.motion.velocity.toArray(),fps}));
+  for(let i=0;i<fps*1.5&&step.pos.x<5;i++)step.motion.update(step.pos,dt,{side:1,sprint:true});assert(step.pos.x>3&&step.pos.y>1.59,'steps failed '+JSON.stringify({pos:step.pos,state:step.motion.state,velocity:step.motion.velocity.toArray(),fps}));
   const slope=fixture((box,g)=>{const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute([-1,0,-3,-1,0,3,3,2,3,-1,0,-3,3,2,3,3,2,-3],3));g.add(new T.Mesh(geo,material));box(20,.75,0,34,1.5,6);});
   for(let i=0;i<fps;i++)slope.motion.update(slope.pos,dt,{side:1,sprint:true,jump:i===Math.floor(fps*.3)});assert(slope.pos.y>.3,'slope landing');
   slope.motion.reset(slope.pos,false);assert.equal(slope.motion.velocity.length(),0,'teleport must clear velocity');
@@ -60,4 +60,4 @@ for(const fps of [15,60,144]){
 const hash=p=>createHash('sha256').update(readFileSync(p)).digest('hex');
 for(const n of ['yard-survey-walls.js','facade-clipping.js'])assert.equal(hash('vendor/harvard/'+n),hash('labs/upstream/harvard-simulator/src/'+n));
 const result={pass:true,tuning:MOTION,expected:{height:MOTION.jumpImpulse**2/(2*MOTION.gravity),airtime:2*MOTION.jumpImpulse/MOTION.gravity},reports,scope:'Deterministic physics/common-fixture parity; campus/browser acceptance separate'};
-writeFileSync('research/unity-handoff-2026-12-04/implementation-r05/jumping-fixtures.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
+writeFileSync((process.env.UNITY_REVIEW_OUT??'research/unity-terrace-movement-2026-12-08')+'/jumping-fixtures.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

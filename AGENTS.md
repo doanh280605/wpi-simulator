@@ -51,3 +51,13 @@ Use the actual Harvard evidence workflow, adapted to WPI datasets, with the user
 - Jumping/air strafing is a requested WPI feature, not a verified Harvard feature. Follow the handoff's movement acceptance criteria; never fake it by animating only the avatar while its collision remains grounded.
 - No publication based solely on historical permission or this handoff. Release the concrete reviewed/tested artifact under the user's current release instruction and record its hash and URL.
 - Update the handoff and decision record when a reviewed architectural rule changes, so future sessions inherit the correction.
+
+## December 8 terrace and movement feedback
+
+Latest user directed SR01 to match RL01 mesh fencing, close the façade-side PV03/PV04 corner seam, shift ST01 inward and adopt Harvard movement. Local implementation and validation: `research/unity-terrace-movement-2026-12-08/REVIEW.md`. Preserve the low terrace curb/mesh guard, shared paving/support polygons and approximately1.9m ST01 end-fence clearance. Harvard immediate ground input, walk3.1/run8.4 and distance-driven gait replace the previous ground damping/stride override. Jumping and air steering remain WPI extensions. This follow-up is not published; prior release metadata remains authoritative.
+
+## December 9 lawn depression and speed correction
+
+The December 8 PV03/PV04 seam was the wrong corner for the user's hole complaint. Their new screenshot identifies the sunken lawn between RW04/RW07 (library link), T01/RL01 and the PV01 approach. `finishedGrade.localFills::FG02-library-corner-lawn` now raises that bounded lawn through the same finished-grade callback used by visible terrain, plant bases and triangle collision. Its boundary/level are user-directed estimates, not surveyed. Preserve this fill without extending it into the revision06 protected undercroft. Evidence: `research/unity-upper-lawn-speed-2026-12-09/REVIEW.md`.
+
+The user rejected the faster numerical Harvard speeds. Ground input/sweep and distance gait remain Harvard-based, with WPI playtest speeds walk1.65/run4.6/air4.6 and matching run-animation thresholds. This supersedes the December 8 speed values; do not restore3.1/8.4 claiming that numerical parity establishes the desired feel. Current preview replaces the existing `labs/unity-terrace-r07/WPI-Simulator-Unity-Daylight.html`. No new publication occurred.

@@ -1,0 +1,58 @@
+{
+  "pass": true,
+  "upstream": "81f8db01f4eb1f39ddeecdf0e5ee0c2ffb70c6d1 src/walk.js:293-304 and src/player.js::getCamera",
+  "walkGaitMaximumRadiansDifference": 1.63202784619898e-14,
+  "groundMotion": [
+    {
+      "fps": 15,
+      "sprint": false,
+      "distance": 1.649999999999999,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 15,
+      "sprint": true,
+      "distance": 4.600000000000008,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 60,
+      "sprint": false,
+      "distance": 1.649999999999999,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 60,
+      "sprint": true,
+      "distance": 4.600000000000008,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 144,
+      "sprint": false,
+      "distance": 1.6499999999999941,
+      "stoppedImmediately": true
+    },
+    {
+      "fps": 144,
+      "sprint": true,
+      "distance": 4.600000000000006,
+      "stoppedImmediately": true
+    }
+  ],
+  "adaptations": "Harvard immediate normalized input and distance gait retained; user-requested WPI speed tuning 1.65 walk / 4.6 sprint rather than Harvard 3.1 / 8.4. Jump/air steering retained.",
+  "tuning": {
+    "walkSpeed": 1.65,
+    "runSpeed": 4.6,
+    "jumpImpulse": 5.4,
+    "gravity": 19,
+    "terminalSpeed": 46,
+    "airAcceleration": 7.5,
+    "airSpeed": 4.6,
+    "maxStep": 0.5,
+    "landingMargin": 0.015,
+    "maxDt": 0.1,
+    "substep": 0.008333333333333333,
+    "stride": 0.24
+  }
+}

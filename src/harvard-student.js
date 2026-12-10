@@ -28,8 +28,9 @@ export function student(color='#923d3b',skin='#c2916e'){
  };
  function update(dt,distance,riding=false,waving=false,support=null,pose={}){
   if(waving)wave=2;wave=Math.max(0,wave-dt);speed=THREE.MathUtils.damp(speed,distance/Math.max(dt,.001),16,dt);ride=THREE.MathUtils.damp(ride,riding?1:0,12,dt);
-  const running=THREE.MathUtils.smoothstep(speed,2.9,4.1),moving=THREE.MathUtils.smoothstep(speed,.03,.3),turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
-  phase+=distance/(riding?5.5:1.25+running*1.35);
+  const running=THREE.MathUtils.smoothstep(speed,2.9,4.1),moving=distance>1e-6&&distance<4?1:0,turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
+  // Harvard player.js: gait radians advance by actual travel * 4.5.
+  phase+=riding?distance/5.5:(distance<4?distance*4.5/(Math.PI*2):0);
   const position=root.position.clone(),angle=root.rotation.y,visible=root.visible;
   model.animateRemote({x:position.x,y:position.y+1.76,z:position.z,heading:-angle*180/Math.PI,mode:running>.5?'run':'walk'});
   root.visible=visible;

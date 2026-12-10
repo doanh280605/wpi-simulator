@@ -1,0 +1,131 @@
+--- before/src/unity-site-objects.js
++++ after/src/unity-site-objects.js
+@@ -38,10 +38,21 @@
+  // Back the full-width final tread and its adjoining footway. A centre-only
+  // patch leaves the cross-slope stair's high edge hanging over the junction.
+  const southLanding=(u,v)=>1-smooth(0,.55,Math.hypot(Math.max(-47-u,0,u+44.6),Math.max(-20.3-v,0,v+17.8)));
+- const finished=(x,z)=>{const y=baseFinished(x,z),w=southLanding(...siteLocal(x,z));return y+Math.max(0,upper-.27-y)*w;};
++ // User-marked fills share one polygon and level across soil, plants and feet.
++ const fill=(u,v,y,support=false)=>{for(const p of F.localFills??[]){
++  let inside=false,distance=Infinity;
++  for(let i=0,j=p.ring.length-1;i<p.ring.length;j=i++){
++   const a=p.ring[j],b=p.ring[i],dx=b[0]-a[0],dv=b[1]-a[1],t=Math.max(0,Math.min(1,((u-a[0])*dx+(v-a[1])*dv)/(dx*dx+dv*dv)));
++   distance=Math.min(distance,Math.hypot(u-a[0]-dx*t,v-a[1]-dv*t));
++   if((a[1]>v)!==(b[1]>v)&&u<(b[0]-a[0])*(v-a[1])/(b[1]-a[1])+a[0])inside=!inside;
++  }
++  const w=inside?1:1-smooth(0,p.featherMetres,distance),target=upper+p.soilRelativeUpper+(support?p.supportAboveSoil:0);
++  y+=Math.max(0,target-y)*w;
++ }return y;};
++ const finished=(x,z)=>{const q=siteLocal(x,z),y=baseFinished(x,z),w=southLanding(...q);return fill(...q,y+Math.max(0,upper-.27-y)*w,true);};
+  finished.approachY=approachY;
+- finished.pavingResolution=triangle=>{const q=triangle.map(p=>siteLocal(...p));return Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-21&&Math.min(...q.map(p=>p[1]))<=17?.25:Infinity;};
+- finished.soilHeight=(x,z)=>{const q=siteLocal(x,z),t=Math.max(terraceWeight(...q),approachWeight(...q));return finished(x,z)-.05+.075*t;};
++ finished.pavingResolution=triangle=>{const q=triangle.map(p=>siteLocal(...p));return Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17?.25:Infinity;};
++ finished.soilHeight=(x,z)=>{const q=siteLocal(x,z),t=Math.max(terraceWeight(...q),approachWeight(...q));return fill(...q,finished(x,z)-.05+.075*t);};
+  finished.datum=nativeHeight.datum;finished.source={...S.finishedGrade,terrace:'Backed terrace; outer downhill connection blends over4m, inner retaining/approach margins retain0.75m blend; source DEM unchanged'};finished.native=nativeHeight;finished.cutWeight=(x,z)=>Math.max(weight(...siteLocal(x,z)),terraceWeight(...siteLocal(x,z)));
+  return finished;
+ }
+@@ -59,7 +70,7 @@
+  const count=oldIndex?.count??pos.count;
+  for(let k=0;k<count;k+=3){const ids=[0,1,2].map(j=>oldIndex?oldIndex.getX(k+j):k+j),p=ids.map(vertex),q=p.map(p=>siteLocal(p.x,p.z));
+   // Only triangles intersecting the small source-derived wall strip are refined.
+-  const touch=Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-21&&Math.min(...q.map(p=>p[1]))<=17;
++  const touch=Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17;
+   if(touch)emit(...p,3);else indices.push(...ids);
+  }
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));if(uv)g.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));g.setIndex(indices);g.computeVertexNormals();g.userData={...source.userData,finishedGrade:'FG01',addedRefinedTriangles:addedTriangles,rawDEMUnmodified:true};return g;
+--- before/src/building-pipeline/motion.js
++++ after/src/building-pipeline/motion.js
+@@ -3,8 +3,9 @@
+ // Metres and seconds in the retained WPI frame. Vertical units are unchanged
+ // by the scene's horizontal projection adapter. Nominal flat-ground jump:
+ // h=v²/(2g)=0.767m; flight=2v/g=0.568s. Animation never changes these values.
+-export const MOTION=Object.freeze({walkSpeed:3.1,runSpeed:8.4,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:8.4,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
++export const MOTION=Object.freeze({walkSpeed:1.65,runSpeed:4.6,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:4.6,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
+ 
++// Speeds are WPI playtest tuning; Harvard immediate input/sweep algorithms remain.
+ // Harvard ground-motion's body sweep → bounded step lift → down-sweep support
+ // sequence is retained. WPI adds jump velocity and bounded air acceleration;
+ // named Cambridge ground/room overrides are replaced by actual mesh support.
+--- before/src/harvard-student.js
++++ after/src/harvard-student.js
+@@ -28,7 +28,7 @@
+  };
+  function update(dt,distance,riding=false,waving=false,support=null,pose={}){
+   if(waving)wave=2;wave=Math.max(0,wave-dt);speed=THREE.MathUtils.damp(speed,distance/Math.max(dt,.001),16,dt);ride=THREE.MathUtils.damp(ride,riding?1:0,12,dt);
+-  const running=THREE.MathUtils.smoothstep(speed,5,7),moving=distance>1e-6&&distance<4?1:0,turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
++  const running=THREE.MathUtils.smoothstep(speed,2.9,4.1),moving=distance>1e-6&&distance<4?1:0,turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
+   // Harvard player.js: gait radians advance by actual travel * 4.5.
+   phase+=riding?distance/5.5:(distance<4?distance*4.5/(Math.PI*2):0);
+   const position=root.position.clone(),angle=root.rotation.y,visible=root.visible;
+--- before/data/unity/site-object-layout.json
++++ after/data/unity/site-object-layout.json
+@@ -544,8 +544,8 @@
+       0,
+       0.55
+     ],
+-    "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged.",
+-    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening.",
++    "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged. FG02 localFills explicitly raise the user-marked library-side lawn; the original downhill cut and protected undercroft remain separate.",
++    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening. Refinement includes V=-27 through17 to cover FG02.",
+     "uncertainty": "Toe elevation and blend width estimated from finished photo, not survey. Exact upper-terrace cut footprint is outside table feet/paver supports; check root native recapture.",
+     "outerDownhillBlend": {
+       "widthMetres": 4,
+@@ -590,7 +590,56 @@
+       "source": "Supplied road-level retaining-wall and south-return dining photos",
+       "classification": "Local terrace backing ends inside retaining wall; raw terrain and source path vectors unmodified",
+       "underpassSupport": "Eligible paving is tested against previous foot height, or current base ground when spawning, to avoid snapping from lower passage to overhead terrace"
+-    }
++    },
++    "localFills": [
++      {
++        "id": "FG02-library-corner-lawn",
++        "classification": "User-directed fill from December 9 screenshot; finished level estimated, not surveyed",
++        "source": "research/unity-upper-lawn-speed-2026-12-09/user-hole.png",
++        "bounds": "Inside RW04/RW07 library link and uphill side of T01/RL01; joins PV01 and the existing stair approach",
++        "ring": [
++          [
++            -47,
++            -20.5
++          ],
++          [
++            -43,
++            -25.85
++          ],
++          [
++            -41.15,
++            -25.85
++          ],
++          [
++            -40.58,
++            -13.84
++          ],
++          [
++            -41.55,
++            -13.84
++          ],
++          [
++            -41.15,
++            -16
++          ],
++          [
++            -45.25,
++            -16
++          ],
++          [
++            -46.15,
++            -14.1
++          ],
++          [
++            -47,
++            -17.55
++          ]
++        ],
++        "soilRelativeUpper": -0.035,
++        "supportAboveSoil": 0.025,
++        "featherMetres": 0.25
++      }
++    ]
+   },
+   "tableRowConstraint": {
+     "basis": "User explicitly confirmed all three table groups form one straight row, not zigzag",

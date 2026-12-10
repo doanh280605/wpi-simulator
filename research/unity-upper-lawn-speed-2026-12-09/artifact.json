@@ -1,0 +1,13 @@
+{
+  "preview": "labs/unity-terrace-r07/WPI-Simulator-Unity-Daylight.html",
+  "previewSHA256": "3ab4356d7c7fe8555ef8fed0ba4390003b790a6788c42d53a6237dba7f565773",
+  "sources": {
+    "src/unity-site-objects.js": "c280595f3808a1804d1afb420e28ca40d6f98d3c6ea340213f44cbe4edf22d0f",
+    "src/building-pipeline/motion.js": "1b55fb83e47d485e01f497f87c075336564900b79d43c38223ed8c9e5ae1300a",
+    "src/harvard-student.js": "1c89fe698749efe20b43290b1b37b8841e6c4756733d0342db1bf7b62670ac42",
+    "data/unity/site-object-layout.json": "f2b66343b27753a53aced1ef4dd847f78eff6b66ddced1ecc7ae8383b976c243"
+  },
+  "published": false,
+  "bundleSHA256": "f6babc997182e721f0826c60ba78bf02d1b2037995eaef6ed7b400333745dc1d",
+  "buildIdentity": "build-identity.json"
+}

@@ -1,0 +1,37 @@
+{
+  "pass": true,
+  "guardAssemblies": [
+    "SR01-guard-woven-infill",
+    "SR01-end-guard-woven-infill"
+  ],
+  "benchEndFenceClearanceMetres": 1.9150000000000016,
+  "cornerSupportSamples": 21,
+  "protectedUndercroft": {
+    "pass": true,
+    "violations": []
+  },
+  "glassChecks": [
+    {
+      "id": "R38",
+      "pixel": [
+        1740,
+        795
+      ],
+      "glass": true
+    },
+    {
+      "id": "R38",
+      "pixel": [
+        1750,
+        1115
+      ],
+      "glass": true
+    }
+  ],
+  "changes": [
+    "data/unity/site-object-layout.json",
+    "src/building-pipeline/motion.js",
+    "src/harvard-student.js",
+    "src/unity-site-objects.js"
+  ]
+}

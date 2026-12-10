@@ -1,0 +1,215 @@
+--- before/data/unity/site-object-layout.json
++++ data/unity/site-object-layout.json
+@@ -87,8 +87,8 @@
+     {
+       "id": "ST01",
+       "uv": [
+-        -38.2,
+-        13.35
++        -40.0,
++        13.2
+       ],
+       "size": [
+         1.95,
+@@ -99,7 +99,11 @@
+       "seatHeight": 0.445,
+       "support": "PV04",
+       "source": "user-feedback03 photo4 / codex-clipboard-W5E26x.png; photo1 1Um9fN",
+-      "confidence": "One separate south-return picnic group directly visible and explicitly requested; dimensions use retained table family; center and angle bounded estimates, not part of north three-table row"
++      "confidence": "User-directed inward shift of separate ST01 table/bench group; estimated 1.8m away from end fence, north three-table row unchanged",
++      "previousUV": [
++        -38.2,
++        13.35
++      ]
+     }
+   ],
+   "seatWalls": [
+@@ -292,15 +296,15 @@
+           10.6
+         ],
+         [
+-          -42.6,
++          -42.4,
+           10.6
+         ],
+         [
+-          -42.6,
++          -42.4,
+           5
+         ]
+       ],
+-      "classification": "User-requested backed return apron and bench area; pavilion wall continues toV10.3; extent estimated"
++      "classification": "User-requested backed return apron and bench area; pavilion wall continues toV10.3; extent estimated; facade-side edge closes estimated 0.2m seam at the corner per user screenshot"
+     },
+     {
+       "id": "PV04",
+@@ -310,16 +314,16 @@
+           10.6
+         ],
+         [
+-          -42.6,
++          -42.4,
+           10.6
+         ],
+         [
+-          -42.6,
+-          10.55
++          -42.4,
++          10.28
+         ],
+         [
+           -20.74,
+-          11.42
++          11.28
+         ],
+         [
+           -20.74,
+@@ -330,7 +334,7 @@
+           15.9
+         ]
+       ],
+-      "classification": "User-confirmed south dining terrace behind tall road-level retaining wall; bounded estimated plan follows existing south glazing, joins PV03, preserves source routes and underpass",
++      "classification": "User-confirmed south dining terrace behind tall road-level retaining wall; bounded estimated plan follows existing south glazing, joins PV03, preserves source routes and underpass; user-directed closure of the narrow facade-side corner seam, no extension beyond revision06 stop",
+       "topReference": "Same retained upper sill/road-adjoining terrace plane; bounded ground backing only inside polygon and wall thickness",
+       "source": "user-feedback03 photo1 1Um9fN and photo4 W5E26x"
+     }
+@@ -610,7 +614,7 @@
+     "width": 0.5,
+     "terraceEdgeV": 15.9,
+     "deckReference": "retained-upper-landing",
+-    "parapetHeight": 0.9,
++    "parapetHeight": 0.12,
+     "capThickness": 0.09,
+     "toeEmbed": 0.25,
+     "segmentLength": 0.8,
+@@ -659,6 +663,14 @@
+       ],
+       "id": "SR01-closed-building-joint",
+       "classification": "Approved local court connection closes against existing west wall; endpoint lengths estimated"
++    },
++    "meshGuard": {
++      "height": 1.02,
++      "postSpacing": 1.6,
++      "pitch": 0.21,
++      "wireRadius": 0.0032,
++      "source": "User image2; same RL01 mesh family; replaces image1 solid parapet above a low curb",
++      "classification": "user-directed; metric dimensions retained from RL01"
+     }
+   },
+   "feedback03SourceAudit": {
+@@ -754,5 +766,14 @@
+       "classification": "user-directed; metric envelope estimated"
+     },
+     "lineage": "revision06 sheet06; R37 screen traced to SR01-retaining-core, not the separate concrete T01"
++  },
++  "terraceFeedback": {
++    "sources": [
++      "user-1.png",
++      "user-2.png"
++    ],
++    "classification": "user-directed",
++    "scope": "SR01 mesh guard above low retained curb; PV04 local corner closure; ST01 inward clearance; protect open undercroft",
++    "benchClearanceMinimumMetres": 1.5
+   }
+ }
+--- before/src/unity-site-objects.js
++++ src/unity-site-objects.js
+@@ -109,6 +109,16 @@
+  const add=(g,m,id)=>{const mesh=new THREE.Mesh(g,materials[m]);mesh.name=id;mesh.userData.feature=mesh.userData.featureId=g.userData.feature=id;mesh.userData.sourcePlan='data/unity/site-object-layout.json';if(/^SR01|^PV04/.test(id))mesh.userData.boundFeature=S.compiledBounds?.feature;mesh.receiveShadow=true;mesh.castShadow=m!=='paving'&&m!=='wire';group.add(mesh);counts.meshes++;counts.triangles+=(g.index?.count??g.attributes.position.count)/3;return mesh;};
+  function box(u,v,y,w,h,d,m,id,angle=0){if(!(w>0&&h>0&&d>0))return;const g=new THREE.BoxGeometry(w,h,d);g.rotateY(-angle);g.translate(u,y,v);return add(g,m,id);}
+  function beam(a,b,r,m,id){const va=new THREE.Vector3(...a),vb=new THREE.Vector3(...b),d=vb.clone().sub(va);if(d.length()<1e-6)return;const g=new THREE.CylinderGeometry(r,r,d.length(),7);g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,1,0),d.normalize()));g.translate(...va.add(vb).multiplyScalar(.5).toArray());return add(g,m,id);}
++ function meshGuard(a,b,base,id,spec={}){
++  const du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/(spec.postSpacing??1.6)),h=spec.height??1.02;
++  beam([a[0],base+h,a[1]],[b[0],base+h,b[1]],.025,'steel',id+'-top');beam([a[0],base+.12,a[1]],[b[0],base+.12,b[1]],.014,'steel',id+'-bottom');
++  for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,base+h/2,.052,h,.052,'steel',id+'-post');}
++  const pitch=spec.pitch??.21;
++  for(let x=-.8;x<len;x+=pitch)for(const sign of [-1,1]){
++   let l=Math.max(0,x),r=Math.min(len,x+.80);if(r<=l)continue;const y=(s)=>base+.13+(sign===1?(s-x):.80-(s-x));
++   beam([a[0]+du*l/len,y(l),a[1]+dv*l/len],[a[0]+du*r/len,y(r),a[1]+dv*r/len],spec.wireRadius??.0032,'wire',id+'-woven-infill');
++  }
++ }
+  const native=(u,v)=>{const [x,,z]=unityPoint(u,v);return displayedGround(x,z);};
+  const ground=(u,v)=>{const [x,,z]=unityPoint(u,v);return height(x,z);};
+  const inside=(u,v,ring)=>{let yes=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const a=ring[i],b=ring[j];if((a[1]>v)!==(b[1]>v)&&u<(b[0]-a[0])*(v-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;};
+@@ -189,22 +199,26 @@
+     const bottom=Math.min(landing-.25,raw(u,v+sr.width/2)-sr.toeEmbed,ground(u,v+sr.width/2)-sr.toeEmbed);
+     box(u,v,(bottom+bodyTop)/2,len/n+.012,bodyTop-bottom,sr.width,'retainingStone',sr.id+'-retaining-core',angle);
+     box(u,v,top-sr.capThickness/2,len/n-.008,sr.capThickness,sr.width+.06,'cap',sr.id+'-cap',angle);
+-    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top,id:sr.id});
++    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top:top+(sr.meshGuard?.height??0),id:sr.id});
+    }
+   }
++  if(sr.meshGuard)for(let i=1;i<sr.path.length;i++)meshGuard(sr.path[i-1],sr.path[i],top,sr.id+'-guard',sr.meshGuard);
+   if(sr.closure){
+    const {a,b,id}=sr.closure,du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/sr.segmentLength),angle=Math.atan2(dv,du);
+    for(let j=0;j<n;j++){
+     const l=j/n,r=(j+1)/n,u=a[0]+du*(l+r)/2,v=a[1]+dv*(l+r)/2,bottom=Math.min(landing-.25,ground(u,v)-sr.toeEmbed);
+     box(u,v,(bottom+bodyTop)/2,len/n+.012,bodyTop-bottom,sr.width,'retainingStone',id,angle);
+     box(u,v,top-sr.capThickness/2,len/n-.008,sr.capThickness,sr.width+.06,'cap',id+'-cap',angle);
+-    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top,id});
++    collisionSegments.push({a:[a[0]+du*l,a[1]+dv*l],b:[a[0]+du*r,a[1]+dv*r],width:sr.width+.06,bottom,top:top+(sr.meshGuard?.height??0),id});
+    }
+   }
++  if(sr.meshGuard&&sr.closure)meshGuard(sr.closure.a,sr.closure.b,top,sr.endGuard.id,sr.meshGuard);
+   const r=sr.endGuard,a=r.a,b=r.b,du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/1.5);
++  if(!sr.meshGuard){
+   for(const h of [.12,r.height])beam([a[0],landing+h,a[1]],[b[0],landing+h,b[1]],h===r.height?.025:.015,'steel',r.id+'-rail');
+   for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,landing+r.height/2,r.width,r.height,r.width,'steel',r.id+'-post');}
+   collisionSegments.push({a,b,width:r.width,bottom:landing-.1,top:landing+r.height,id:r.id});
++  }
+  }
+  // Thin source-backed continuation beneath the bridge, separate from the
+  // retained legacy west control. It never creates a platform across the passage.
+@@ -212,16 +226,7 @@
+  for(let v=ret.v[0];v<ret.v[1];v+=.8){const end=Math.min(v+.8,ret.v[1]),mid=(v+end)/2,bottom=Math.min(upper+S.finishedGrade.toeRelativeToUpper-.2,ground(ret.u+.2,mid)-.2);box(ret.u,mid,(wallTop+bottom)/2,.36,wallTop-bottom,end-v+.01,'concrete','T01-source-underbridge-return');collisionSegments.push({a:[ret.u,v],b:[ret.u,end],width:.36,bottom,top:wallTop,id:'T01-source-underbridge-return'});}
+  // Rail stays on the downhill edge EAST of furniture and the facade bed.
+  // Fine crossed wires reproduce mesh infill without an opaque panel.
+- for(let i=1;i<wallPath.length;i++){
+-  const a=wallPath[i-1],b=wallPath[i],du=b[0]-a[0],dv=b[1]-a[1],len=Math.hypot(du,dv),n=Math.ceil(len/1.6),h=1.02,base=wallTop;
+-  beam([a[0],base+h,a[1]],[b[0],base+h,b[1]],.025,'steel','RL01-top');beam([a[0],base+.12,a[1]],[b[0],base+.12,b[1]],.014,'steel','RL01-bottom');
+-  for(let j=0;j<=n;j++){const t=j/n;box(a[0]+du*t,a[1]+dv*t,base+h/2,.052,h,.052,'steel','RL01-post');}
+-  const pitch=.21;
+-  for(let x=-.8;x<len;x+=pitch)for(const sign of [-1,1]){
+-   let l=Math.max(0,x),r=Math.min(len,x+.80);if(r<=l)continue;const y=(s)=>base+.13+(sign===1?(s-x):.80-(s-x));
+-   beam([a[0]+du*l/len,y(l),a[1]+dv*l/len],[a[0]+du*r/len,y(r),a[1]+dv*r/len],.0032,'wire','RL01-woven-infill');
+-  }
+- }
++ for(let i=1;i<wallPath.length;i++)meshGuard(wallPath[i-1],wallPath[i],wallTop,'RL01');
+  // Short silver rails beside the separate west approach, never across the
+  // upper terrace or between the furniture and its clear walking corridor.
+  for(const r of S.railings.filter(r=>r.id.startsWith('HR'))){
+--- before/src/building-pipeline/motion.js
++++ src/building-pipeline/motion.js
+@@ -3,7 +3,7 @@
+ // Metres and seconds in the retained WPI frame. Vertical units are unchanged
+ // by the scene's horizontal projection adapter. Nominal flat-ground jump:
+ // h=v²/(2g)=0.767m; flight=2v/g=0.568s. Animation never changes these values.
+-export const MOTION=Object.freeze({walkSpeed:1.65,runSpeed:4.6,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:4.6,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
++export const MOTION=Object.freeze({walkSpeed:3.1,runSpeed:8.4,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:8.4,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
+ 
+ // Harvard ground-motion's body sweep → bounded step lift → down-sweep support
+ // sequence is retained. WPI adds jump velocity and bounded air acceleration;
+@@ -27,7 +27,8 @@
+     if(jumping){velocity.y=MOTION.jumpImpulse;state.grounded=false;}
+     for(let i=0;i<steps;i++){
+       const supported=state.grounded;
+-      if(supported){const blend=1-Math.exp(-h*(norm?10:18));velocity.x+=(tx-velocity.x)*blend;velocity.z+=(tz-velocity.z)*blend;}
++      // Harvard walk.js uses normalized, immediate ground displacement (no skating after release).
++      if(supported){velocity.x=tx;velocity.z=tz;}
+       else if(norm){
+         const ax=tx-velocity.x,az=tz-velocity.z,d=Math.hypot(ax,az),change=Math.min(d,MOTION.airAcceleration*h);
+         if(d){velocity.x+=ax/d*change;velocity.z+=az/d*change;}
+--- before/src/harvard-student.js
++++ src/harvard-student.js
+@@ -28,8 +28,9 @@
+  };
+  function update(dt,distance,riding=false,waving=false,support=null,pose={}){
+   if(waving)wave=2;wave=Math.max(0,wave-dt);speed=THREE.MathUtils.damp(speed,distance/Math.max(dt,.001),16,dt);ride=THREE.MathUtils.damp(ride,riding?1:0,12,dt);
+-  const running=THREE.MathUtils.smoothstep(speed,2.9,4.1),moving=THREE.MathUtils.smoothstep(speed,.03,.3),turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
+-  phase+=distance/(riding?5.5:1.25+running*1.35);
++  const running=THREE.MathUtils.smoothstep(speed,5,7),moving=distance>1e-6&&distance<4?1:0,turn=Math.abs(Math.atan2(Math.sin(root.rotation.y-previousRotation),Math.cos(root.rotation.y-previousRotation)));previousRotation=root.rotation.y;
++  // Harvard player.js: gait radians advance by actual travel * 4.5.
++  phase+=riding?distance/5.5:(distance<4?distance*4.5/(Math.PI*2):0);
+   const position=root.position.clone(),angle=root.rotation.y,visible=root.visible;
+   model.animateRemote({x:position.x,y:position.y+1.76,z:position.z,heading:-angle*180/Math.PI,mode:running>.5?'run':'walk'});
+   root.visible=visible;

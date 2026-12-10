@@ -1,0 +1,779 @@
+{
+  "classification": "Revision06 bounded uphill-side wall/court; original revision05 nominal inputs retained below for lineage; runtime resolves wallStop once for every consumer",
+  "sources": {
+    "upper": "research/photos/76eca2c063e21df4.jpg",
+    "connector": "research/photos/979493de9aecf380.jpg",
+    "west": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/commons-west.jpg",
+    "oblique": "research/unity-pilot-2026-12-03/checkpoint-plain-v2/four-side-study/WS_WPI_N17-scaled.jpg"
+  },
+  "camera": "upper-finished-camera.json",
+  "upper": 1.093003466841933,
+  "tables": [
+    {
+      "id": "B01",
+      "uv": [
+        -43.7,
+        -11.801031346228655
+      ],
+      "sourcePixel": [
+        480,
+        1040
+      ],
+      "source": "upper",
+      "size": [
+        1.95,
+        1.6
+      ],
+      "orientationRadians": 0,
+      "height": 0.745,
+      "seatHeight": 0.445,
+      "confidence": "User-confirmed straight row is a hard constraint; constantU=-43.7 and shared orientation0. Reviewed source-estimated V spacing retained; approximate center-pixel picks do not override alignment.",
+      "previousPhotoEstimatedUV": [
+        -43.7,
+        -11.801031346228655
+      ],
+      "support": "PV01"
+    },
+    {
+      "id": "B02",
+      "uv": [
+        -43.7,
+        -9.367663734705047
+      ],
+      "sourcePixel": [
+        731,
+        916
+      ],
+      "source": "upper",
+      "size": [
+        1.95,
+        1.6
+      ],
+      "orientationRadians": 0,
+      "height": 0.745,
+      "seatHeight": 0.445,
+      "confidence": "User-confirmed straight row is a hard constraint; constantU=-43.7 and shared orientation0. Reviewed source-estimated V spacing retained; approximate center-pixel picks do not override alignment.",
+      "previousPhotoEstimatedUV": [
+        -43.7,
+        -9.367663734705047
+      ],
+      "support": "PV01"
+    },
+    {
+      "id": "B03",
+      "uv": [
+        -43.7,
+        -6.5871928131420745
+      ],
+      "sourcePixel": [
+        828,
+        850
+      ],
+      "source": "upper",
+      "size": [
+        1.95,
+        1.6
+      ],
+      "orientationRadians": 0,
+      "height": 0.745,
+      "seatHeight": 0.445,
+      "confidence": "User-confirmed straight row is a hard constraint; constantU=-43.7 and shared orientation0. Reviewed source-estimated V spacing retained; approximate center-pixel picks do not override alignment.",
+      "previousPhotoEstimatedUV": [
+        -43.7,
+        -6.5871928131420745
+      ],
+      "support": "PV01"
+    },
+    {
+      "id": "ST01",
+      "uv": [
+        -40.0,
+        13.2
+      ],
+      "size": [
+        1.95,
+        1.6
+      ],
+      "orientationRadians": 0,
+      "height": 0.745,
+      "seatHeight": 0.445,
+      "support": "PV04",
+      "source": "user-feedback03 photo4 / codex-clipboard-W5E26x.png; photo1 1Um9fN",
+      "confidence": "User-directed inward shift of separate ST01 table/bench group; estimated 1.8m away from end fence, north three-table row unchanged",
+      "previousUV": [
+        -38.2,
+        13.35
+      ]
+    }
+  ],
+  "seatWalls": [
+    {
+      "id": "RW02",
+      "a": [
+        -46.56319334349379,
+        -14.011649934687885
+      ],
+      "b": [
+        -47.28629386730137,
+        -7.5103461229495405
+      ],
+      "height": 0.45,
+      "width": 0.56,
+      "sourcePixels": [
+        [
+          1400,
+          1080
+        ],
+        [
+          1100,
+          810
+        ]
+      ],
+      "planeUsedForInverse": "upper+.45m cap, not ground",
+      "confidence": "Visible cap/body/position; metric conditional on camera and estimated seat height",
+      "beforeRouteClearanceCorrection": {
+        "a": [
+          -46.56319334349379,
+          -14.011649934687885
+        ],
+        "b": [
+          -47.28629386730137,
+          -7.5103461229495405
+        ]
+      },
+      "routeClearanceCorrection": "Shifted0.70m toward lawn to clear original footway1110665658; source camera registration remains estimated."
+    },
+    {
+      "id": "RW03-library-link-south",
+      "a": [
+        -46.56319334349379,
+        -14.011649934687885
+      ],
+      "b": [
+        -46.95,
+        -17.55
+      ],
+      "width": 0.46,
+      "height": 0.65,
+      "classification": "User-requested continuation toward library; estimated wall, stair opening kept clear"
+    },
+    {
+      "id": "RW04-library-link-north",
+      "a": [
+        -46.95,
+        -20.45
+      ],
+      "b": [
+        -43,
+        -25.8
+      ],
+      "width": 0.46,
+      "height": 0.65,
+      "classification": "User-requested library connection; stops outside library footprint; original stair crossing left open"
+    },
+    {
+      "id": "RW05-pavilion-return",
+      "a": [
+        -47.3,
+        5.5
+      ],
+      "b": [
+        -47.3,
+        10.6
+      ],
+      "width": 0.42,
+      "height": 0.55,
+      "classification": "User-requested low barrier beside pavilion return; west public walk remains clear"
+    },
+    {
+      "id": "SB01-pavilion-bench",
+      "a": [
+        -43.3,
+        6.45
+      ],
+      "b": [
+        -43.3,
+        8.35
+      ],
+      "width": 0.55,
+      "height": 0.45,
+      "classification": "User-requested backless seating beside louvered pavilion; placement estimated, separate from retained three-table row"
+    },
+    {
+      "id": "RW07-library-butt-joint",
+      "a": [
+        -43,
+        -25.8
+      ],
+      "b": [
+        -41.2,
+        -25.8
+      ],
+      "width": 0.46,
+      "height": 0.65,
+      "classification": "User-requested butt connection to library southwest wall; estimated; no closure across stair gap"
+    }
+  ],
+  "paving": [
+    {
+      "id": "PV01",
+      "ring": [
+        [
+          -41.15,
+          -16
+        ],
+        [
+          -45.25,
+          -16
+        ],
+        [
+          -46.15,
+          -14.1
+        ],
+        [
+          -46.88,
+          -7.45
+        ],
+        [
+          -47.9,
+          -3.15
+        ],
+        [
+          -47.6,
+          5
+        ],
+        [
+          -42.3,
+          5
+        ],
+        [
+          -42.3,
+          -4.15
+        ],
+        [
+          -42.85,
+          -5.6
+        ],
+        [
+          -41.65,
+          -9.7
+        ]
+      ],
+      "top": 1.105003466841933,
+      "classification": "Estimated finished terrace extent, level retained upper sill; unchanged OSM/historic terrain retained below; furniture support uses same plane"
+    },
+    {
+      "id": "PV02",
+      "ring": [
+        [
+          -47.6,
+          -2.8
+        ],
+        [
+          -52,
+          -2.8
+        ],
+        [
+          -52,
+          1.6
+        ],
+        [
+          -47.6,
+          1.6
+        ]
+      ],
+      "classification": "Estimated west approach paving follows displayed ground, rises from retained landing; does not move path"
+    },
+    {
+      "id": "PV03",
+      "ring": [
+        [
+          -47.6,
+          5
+        ],
+        [
+          -47.6,
+          10.6
+        ],
+        [
+          -42.4,
+          10.6
+        ],
+        [
+          -42.4,
+          5
+        ]
+      ],
+      "classification": "User-requested backed return apron and bench area; pavilion wall continues toV10.3; extent estimated; facade-side edge closes estimated 0.2m seam at the corner per user screenshot"
+    },
+    {
+      "id": "PV04",
+      "ring": [
+        [
+          -47.3,
+          10.6
+        ],
+        [
+          -42.4,
+          10.6
+        ],
+        [
+          -42.4,
+          10.28
+        ],
+        [
+          -20.74,
+          11.28
+        ],
+        [
+          -20.74,
+          17.2520449106046
+        ],
+        [
+          -47.3,
+          15.9
+        ]
+      ],
+      "classification": "User-confirmed south dining terrace behind tall road-level retaining wall; bounded estimated plan follows existing south glazing, joins PV03, preserves source routes and underpass; user-directed closure of the narrow facade-side corner seam, no extension beyond revision06 stop",
+      "topReference": "Same retained upper sill/road-adjoining terrace plane; bounded ground backing only inside polygon and wall thickness",
+      "source": "user-feedback03 photo1 1Um9fN and photo4 W5E26x"
+    }
+  ],
+  "retaining": {
+    "id": "T01",
+    "retainedU": -42.6,
+    "retainedControlV": [
+      -8,
+      -4.1,
+      0,
+      5,
+      10.3
+    ],
+    "extensionUV": [
+      [
+        -41.22499670555157,
+        -25.551317856744813
+      ],
+      [
+        -40.66308177847442,
+        -13.839507968653969
+      ],
+      [
+        -38.89585009999867,
+        -10.564378905331836
+      ],
+      [
+        -37.41857145196326,
+        -6.665202636266052
+      ]
+    ],
+    "top": 0.8730034668419331,
+    "sourcePixels": [
+      [
+        2000,
+        290
+      ],
+      [
+        1600,
+        465
+      ],
+      [
+        1370,
+        584
+      ]
+    ],
+    "confidence": "Visible wall TOP points inverted on retained upper-.22m plane using fixed connector camera; conditional metric registration. Replaces old invented constant-u and terrace-edge bend.",
+    "topPlane": "upper-.22m",
+    "toe": "upper-3.90m finished-grade interpretation at downhill face; geometry extends below toe. Source footline approx[2000,722] to[1370,840] implies toe around-2.8m in current scene.",
+    "underBridgeReturn": {
+      "u": -37.41857145196326,
+      "v": [
+        -6.665202636266052,
+        10.3
+      ],
+      "confidence": "Continuation under the bridge observed, exact buried plan/toe estimated; thin separate wall, no broad underpass fill"
+    },
+    "libraryJoin": {
+      "buildingId": "87658319",
+      "edge": "southwest corner",
+      "uv": [
+        -41.22499670555157,
+        -25.551317856744813
+      ],
+      "basis": "Exact retained Gordon OSM boundary in authoring frame; connecting wall run is a user-requested estimate supported by supplied underbridge photograph",
+      "wallThickness": 0.36,
+      "terrain": "No extra hill fill or north cut; core continues below existing ground"
+    }
+  },
+  "railings": [
+    {
+      "id": "RL01",
+      "path": [
+        [
+          -41.22499670555157,
+          -25.551317856744813
+        ],
+        [
+          -40.66308177847442,
+          -13.839507968653969
+        ],
+        [
+          -38.89585009999867,
+          -10.564378905331836
+        ],
+        [
+          -37.41857145196326,
+          -6.665202636266052
+        ]
+      ],
+      "height": 1.02,
+      "sourcePixels": [
+        [
+          1370,
+          555
+        ],
+        [
+          1600,
+          440
+        ],
+        [
+          1910,
+          260
+        ]
+      ],
+      "infill": "fine woven/cable mesh, dark gray steel posts and top rail",
+      "confidence": "Wall and rail use ONE shared source-inverted assembly; rail terminates before the bridge front, follows wall cap, and has no per-camera visibility condition."
+    },
+    {
+      "id": "HR01",
+      "a": [
+        -51.8,
+        -2.65
+      ],
+      "b": [
+        -50.2,
+        -2.65
+      ],
+      "height": 0.88,
+      "confidence": "Short west approach handrail, source commons-west foreground; route and grade estimated",
+      "beforeRouteClearanceCorrection": {
+        "a": [
+          -51.8,
+          -2.65
+        ],
+        "b": [
+          -47.7,
+          -2.65
+        ]
+      },
+      "routeClearanceCorrection": "Ends before the original north/south crossing footways1019764624/1019764626; no rail across the walking junction."
+    },
+    {
+      "id": "HR02",
+      "a": [
+        -51.8,
+        1.45
+      ],
+      "b": [
+        -50.2,
+        1.45
+      ],
+      "height": 0.88,
+      "confidence": "Opposite short west approach handrail; source commons-west foreground; route and grade estimated",
+      "beforeRouteClearanceCorrection": {
+        "a": [
+          -51.8,
+          1.45
+        ],
+        "b": [
+          -47.7,
+          1.45
+        ]
+      },
+      "routeClearanceCorrection": "Ends before the original north/south crossing footways1019764624/1019764626; no rail across the walking junction."
+    }
+  ],
+  "omitted": [
+    {
+      "id": "B04",
+      "reason": "The source anchor875,809 belongs to the rear part of the third table group; no fourth distinct group at this location."
+    }
+  ],
+  "uncertainty": "All metrics are conditional estimates, not survey. Source-based geometry still needs native browser comparison and feet/paving visual verification. Rail bend/toe and approach extent are least certain.",
+  "finishedGrade": {
+    "id": "FG01",
+    "source": "connector",
+    "wallTopPixels": [
+      [
+        2000,
+        290
+      ],
+      [
+        1600,
+        465
+      ],
+      [
+        1370,
+        584
+      ]
+    ],
+    "wallFootPixels": [
+      [
+        2000,
+        722
+      ],
+      [
+        1370,
+        840
+      ]
+    ],
+    "toeRelativeToUpper": -3.9,
+    "vBounds": [
+      -15.1,
+      -5.6
+    ],
+    "vFull": [
+      -13.839507968653969,
+      -6.665202636266052
+    ],
+    "signedDistanceBounds": [
+      -0.15,
+      3.2
+    ],
+    "signedDistanceFull": [
+      0,
+      0.55
+    ],
+    "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged.",
+    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening.",
+    "uncertainty": "Toe elevation and blend width estimated from finished photo, not survey. Exact upper-terrace cut footprint is outside table feet/paver supports; check root native recapture.",
+    "outerDownhillBlend": {
+      "widthMetres": 4,
+      "scope": "Outer terrace margin u<-44.5 and v<-7, fading by u=-43.5/v=-5",
+      "request": "User cannot walk down hill at north terrace junction; remove steep short berm while retaining inner wall/underpass."
+    },
+    "southLanding": {
+      "sourceWays": [
+        "1110665658",
+        "1110665659"
+      ],
+      "u": [
+        -47,
+        -44.6
+      ],
+      "v": [
+        -20.3,
+        -17.8
+      ],
+      "gradeRelativeUpper": -0.27,
+      "blendMetres": 0.55,
+      "classification": "User-requested backed stair-to-footway junction; estimated finished level across full final tread width, not surveyed."
+    },
+    "wallPathUV": [
+      [
+        -40.66308177847442,
+        -13.839507968653969
+      ],
+      [
+        -38.89585009999867,
+        -10.564378905331836
+      ],
+      [
+        -37.41857145196326,
+        -6.665202636266052
+      ]
+    ],
+    "southTerrace": {
+      "paving": "PV04",
+      "northExclusion": "PV04 earth backing excluded north of localV12.1 forU>-42.6, preserving the original lower underpass; a180mm structural deck carries the inner overhang",
+      "southBlendWidthMetres": 0.18,
+      "source": "Supplied road-level retaining-wall and south-return dining photos",
+      "classification": "Local terrace backing ends inside retaining wall; raw terrain and source path vectors unmodified",
+      "underpassSupport": "Eligible paving is tested against previous foot height, or current base ground when spawning, to avoid snapping from lower passage to overhead terrace"
+    }
+  },
+  "tableRowConstraint": {
+    "basis": "User explicitly confirmed all three table groups form one straight row, not zigzag",
+    "hardConstraint": true,
+    "constantU": -43.7,
+    "orientationRadians": 0,
+    "spacing": "Retain reviewed individual V coordinates; no independent center-pixel inversion"
+  },
+  "southRetaining": {
+    "id": "SR01",
+    "path": [
+      [
+        -47.3,
+        16.15
+      ],
+      [
+        -20.74,
+        17.5020449106046
+      ]
+    ],
+    "width": 0.5,
+    "terraceEdgeV": 15.9,
+    "deckReference": "retained-upper-landing",
+    "parapetHeight": 0.12,
+    "capThickness": 0.09,
+    "toeEmbed": 0.25,
+    "segmentLength": 0.8,
+    "endGuard": {
+      "id": "SR01-end-guard",
+      "a": [
+        -20.74,
+        17.5020449106046
+      ],
+      "b": [
+        -20.74,
+        11.42
+      ],
+      "height": 1.05,
+      "width": 0.06
+    },
+    "sources": [
+      "user-feedback03 photo1 codex-clipboard-1Um9fN.png",
+      "user-feedback03 photo4 codex-clipboard-W5E26x.png"
+    ],
+    "confidence": "Long stone retaining body and road/terrace height relationship directly visible. UV length, parapet height, buried toe and endguard are bounded estimates for native review. Separate assembly replaces the short RW06; not a seat wall. Core follows actual outside hill downwards, with no broad hillside flattening.",
+    "roadRegistration": {
+      "pathId": "152167069",
+      "authoringSegment": [
+        [
+          90.92039631871026,
+          19.659284388039225
+        ],
+        [
+          85.33584826570508,
+          47.63461828631592
+        ]
+      ],
+      "constraint": "perpendicular in projected WPI metres",
+      "sourceDecision": "R35/R36, approved review05",
+      "metricEndpoints": "estimated; retained west endpoint and local building joint"
+    },
+    "closure": {
+      "a": [
+        -20.74,
+        17.5020449106046
+      ],
+      "b": [
+        -20.74,
+        15.3
+      ],
+      "id": "SR01-closed-building-joint",
+      "classification": "Approved local court connection closes against existing west wall; endpoint lengths estimated"
+    },
+    "meshGuard": {
+      "height": 1.02,
+      "postSpacing": 1.6,
+      "pitch": 0.21,
+      "wireRadius": 0.0032,
+      "source": "User image2; same RL01 mesh family; replaces image1 solid parapet above a low curb",
+      "classification": "user-directed; metric dimensions retained from RL01"
+    }
+  },
+  "feedback03SourceAudit": {
+    "photos": [
+      "1Um9fN",
+      "ApVa7d",
+      "N6eowP",
+      "W5E26x",
+      "HuuumG"
+    ],
+    "confirmed": [
+      "Long stone wall along south drop, not only short west return",
+      "Concrete T01 continues north toward library",
+      "Three north-row picnic groups plus one separate south-return group"
+    ],
+    "estimated": [
+      "PV04 ring",
+      "ST01 center",
+      "SR01 plan endpoints and parapet",
+      "SR01 endguard"
+    ],
+    "originalThreeNorthTablesUnchanged": true,
+    "newTableCount": 4
+  },
+  "stoneBench": {
+    "id": "SB-R31-shortcut",
+    "uv": [
+      -25.420256048350883,
+      27.4541989222898
+    ],
+    "length": 1.813397734588658,
+    "width": 0.40116925148696203,
+    "height": 0.45,
+    "capThickness": 0.16,
+    "orientationRadians": 1.1972654552196407,
+    "sources": [
+      "R31",
+      "R32"
+    ],
+    "sourceCamera": "research/unity-handoff-2026-12-04/implementation-r05/R31-camera-standing-candidate.json",
+    "classification": "Source-camera/ground registration estimate, not survey; solid slab and separate stone supports observed",
+    "uncertaintyMetres": 1.0,
+    "clearanceAdjustment": {
+      "lawnwardMetres": 0.45,
+      "reason": "Within registration uncertainty; preserve a clear original dirt-route corridor; no route moved"
+    },
+    "registeredWorldCenter": [
+      120.79051719979844,
+      -6.474347036137999,
+      53.93381237887898
+    ]
+  },
+  "wallStop": {
+    "id": "U06-SHORT-UPHILL-WALL",
+    "wall": "SR01",
+    "court": "PV04",
+    "uphillMaxU": -36.8,
+    "localJoinV": 10.3,
+    "sources": [
+      "R38",
+      "R39"
+    ],
+    "classification": "user-directed",
+    "metricClassification": "estimated",
+    "uncertainty": "Photo-observed uphill-only topology; conservative existing side-court envelope, not a surveyed endpoint. U maximum estimated \u00b11m. The retained concrete T01 side footprint is unchanged.",
+    "protectedOpenArea": {
+      "id": "U06-OPEN-UNDERCROFT",
+      "plan": [
+        [
+          -36.7,
+          -3.5
+        ],
+        [
+          -21.3,
+          -3.5
+        ],
+        [
+          -21.3,
+          20.5
+        ],
+        [
+          -36.7,
+          20.5
+        ]
+      ],
+      "minRelativeUpper": -10,
+      "maxRelativeUpper": -0.28,
+      "floor": "Independent native/source slope + 0.15m; excludes soil, retains real structural supports at the boundary",
+      "sources": [
+        "R38",
+        "R39"
+      ],
+      "classification": "user-directed; metric envelope estimated"
+    },
+    "lineage": "revision06 sheet06; R37 screen traced to SR01-retaining-core, not the separate concrete T01"
+  },
+  "terraceFeedback": {
+    "sources": [
+      "user-1.png",
+      "user-2.png"
+    ],
+    "classification": "user-directed",
+    "scope": "SR01 mesh guard above low retained curb; PV04 local corner closure; ST01 inward clearance; protect open undercroft",
+    "benchClearanceMinimumMetres": 1.5
+  }
+}

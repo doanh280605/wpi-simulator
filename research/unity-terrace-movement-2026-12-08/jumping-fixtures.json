@@ -1,0 +1,62 @@
+{
+  "pass": true,
+  "tuning": {
+    "walkSpeed": 3.1,
+    "runSpeed": 8.4,
+    "jumpImpulse": 5.4,
+    "gravity": 19,
+    "terminalSpeed": 46,
+    "airAcceleration": 7.5,
+    "airSpeed": 8.4,
+    "maxStep": 0.5,
+    "landingMargin": 0.015,
+    "maxDt": 0.1,
+    "substep": 0.008333333333333333,
+    "stride": 0.24
+  },
+  "expected": {
+    "height": 0.7673684210526317,
+    "airtime": 0.5684210526315789
+  },
+  "reports": [
+    {
+      "name": "pinned SAT/slide/ceiling/instance parity",
+      "pass": true,
+      "triangles": 48
+    },
+    {
+      "name": "trajectory/hold/release/no double jump",
+      "fps": 15,
+      "height": 0.7644444444444449,
+      "airborneSeconds": 0.5333333333333333
+    },
+    {
+      "name": "steering/ceiling/wall/underpass/deck/ledge/steps/slope/reset",
+      "fps": 15,
+      "pass": true
+    },
+    {
+      "name": "trajectory/hold/release/no double jump",
+      "fps": 60,
+      "height": 0.7673611111111116,
+      "airborneSeconds": 0.5666666666666668
+    },
+    {
+      "name": "steering/ceiling/wall/underpass/deck/ledge/steps/slope/reset",
+      "fps": 60,
+      "pass": true
+    },
+    {
+      "name": "trajectory/hold/release/no double jump",
+      "fps": 144,
+      "height": 0.7673659336419747,
+      "airborneSeconds": 0.562499999999999
+    },
+    {
+      "name": "steering/ceiling/wall/underpass/deck/ledge/steps/slope/reset",
+      "fps": 144,
+      "pass": true
+    }
+  ],
+  "scope": "Deterministic physics/common-fixture parity; campus/browser acceptance separate"
+}
