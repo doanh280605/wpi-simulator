@@ -104,6 +104,23 @@
         -38.2,
         13.35
       ]
+    },
+    {
+      "id": "ST02",
+      "uv": [
+        -43.5,
+        13.2
+      ],
+      "size": [
+        1.95,
+        1.6
+      ],
+      "orientationRadians": 0,
+      "height": 0.745,
+      "seatHeight": 0.445,
+      "support": "PV04",
+      "source": "User December10 terrace screenshot codex-clipboard-SznHtC.png",
+      "confidence": "User-directed additional matching picnic table-and-bench group; same PV04 support and orientation as ST01; estimated center3.5m inward from ST01"
     }
   ],
   "seatWalls": [

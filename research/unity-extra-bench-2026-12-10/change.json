@@ -1,0 +1,14 @@
+{
+  "feature": "ST02",
+  "uv": [
+    -43.5,
+    13.2
+  ],
+  "request": "Add one more matching terrace bench group and publish for user testing; no separate preview window",
+  "support": "PV04",
+  "geometryAndCollision": "Existing shared tables definition creates both",
+  "existingST01Unchanged": true,
+  "minimumTableEndGapMetres": 1.55,
+  "beforeSHA256": "f2b66343b27753a53aced1ef4dd847f78eff6b66ddced1ecc7ae8383b976c243",
+  "afterSHA256": "8b956cd0b598c1182642488970e4927b4ce1d86287ed7aa4d9c465c82c0fce9d"
+}

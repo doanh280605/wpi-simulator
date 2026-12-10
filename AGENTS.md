@@ -65,3 +65,7 @@ The user rejected the faster numerical Harvard speeds. Ground input/sweep and di
 ## December 10 publication
 
 The user explicitly requested GitHub push and deployment of the December9 correction. Runtime commit `f17f8f8c17ae5dd5547f484801d0ad84744f9cab` was pushed to main and the exact tested bundle `f6babc997182e721f0826c60ba78bf02d1b2037995eaef6ed7b400333745dc1d` published to https://wpisimulator.netlify.app/. Both root and daylight pages match the tested bytes. Receipt: `research/unity-hosted-2026-12-10/deployment-receipt.json`. This supersedes the preceding local-only status; no other building or route changes were included.
+
+## December10 extra terrace bench
+
+User explicitly requested one additional matching group on the pictured PV04 terrace, plus GitHub push and live deployment without opening a separate preview for confirmation. ST02 at estimatedUV[-43.5,13.2] uses the same furniture/support/collision definition as ST01. Preserve the north three-table row and previous lawn/movement fixes. Evidence: `research/unity-extra-bench-2026-12-10/change.json`.
