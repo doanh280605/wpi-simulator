@@ -1,0 +1,28 @@
+{
+  "release": "Unity additional terrace picnic bench ST02",
+  "sourceCommit": "eb8efc869f946e9d60acea6912ee8779cd8c7e69",
+  "bundleSHA256": "afd1f1d9a65443b6298a43c393d835a70bd81bde18ec03ad27a5fec632566763",
+  "dataPack": "8a79f5d1508b41f6",
+  "terraceFurniture": [
+    "ST01",
+    "ST02"
+  ],
+  "walkSpeed": 1.65,
+  "runSpeed": 4.6,
+  "authorization": "User explicitly requested additional bench plus GitHub push and deployment; user will visually playtest",
+  "status": "Published; live release metadata confirmed",
+  "archive": "research/unity-hosted-2026-12-10-extra-bench/Unity-Extra-Terrace-Bench.zip",
+  "archiveSHA256": "74c4acf2c0933998c1ed207eab14f3190c7e840c71ffda88e390f5d31da0a9ef",
+  "files": {
+    "index.html": "6725899eba7903fc2d47693993708e43f9b982d3e2ffc8122ca7995178f6cfe4",
+    "_headers": "e789a9587c2ef8efe7b482cdd423a75c9cc65ceaf27ad298ab3dcc60a5ea1fc2",
+    "release.json": "88659879f5613f579e2089db4720babead143c33f124f77351416c2bd4d3e26a",
+    "unity-daylight.html": "7916e3f201350d20102ff5042c67feab982b481259244223191c52ba5b011b16",
+    "licenses/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "licenses/HARVARD-UPSTREAM.md": "18a882b382b897393d732b4d1ddbc396a6fdc53c2ee7fc1057fe5e87ce85f5d3",
+    "licenses/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397"
+  },
+  "url": "https://wpisimulator.netlify.app/",
+  "verifiedUTC": "2026-12-10T08:51:00.780153+00:00",
+  "verificationScope": "Build completed; live release.json identifies the new commit and both terrace groups. User requested personal visual testing; no separate preview or visual checks."
+}

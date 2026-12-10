@@ -1,0 +1,28 @@
+{
+  "label": "Local full campus / Unity revision06 / jumping",
+  "packId": "8a79f5d1508b41f6",
+  "bundleSHA256": "afd1f1d9a65443b6298a43c393d835a70bd81bde18ec03ad27a5fec632566763",
+  "htmlSHA256": "6725899eba7903fc2d47693993708e43f9b982d3e2ffc8122ca7995178f6cfe4",
+  "daylightHTMLSHA256": "7916e3f201350d20102ff5042c67feab982b481259244223191c52ba5b011b16",
+  "bytes": 30766066,
+  "sourceSHA256": {
+    "src/main.js": "c80b57a2c8e1a2899d627ddca276de85ef049c96209470ed8cbabad78ab16598",
+    "src/world.js": "e1c00ae1b0b34001bf8af19cc19bc359282bffe05afa0edc760d1e6c96c2bd47",
+    "src/building-pipeline/collision.js": "f24e781ac15fdc1d8531175ca9d8950435a400ef0cfbcacc0493789ceafdb313",
+    "src/building-pipeline/motion.js": "1b55fb83e47d485e01f497f87c075336564900b79d43c38223ed8c9e5ae1300a",
+    "src/building-pipeline/compiler.js": "b98e39427c22a7cfb777eef54ce6ed7eceaaafb8a1ae98b036e959fea589acd0",
+    "src/landmarks/unity-hall.js": "88ca5e342e7e073bb175820e29fa70635461ea537d02896c17e620528ccb5582",
+    "src/landmarks/unity-layout.json": "1a2d93c7f780d4b94c18adac6383bc87901362072f0701c8f0dd659fad6236d4",
+    "src/unity-site-objects.js": "c280595f3808a1804d1afb420e28ca40d6f98d3c6ea340213f44cbe4edf22d0f",
+    "src/unity-landscape.js": "0f44af19a0a5e0a0c5e03e0031439d43f930db48cc4f5f4b03697f7cfa967492",
+    "src/unity-canopy.js": "4afeeef948532edaf35f2548fe109509f36c5016d72a129e7f23e8a7f0ecc74f",
+    "src/vegetation.js": "a56aa19d157468538e9ea75340d8c9f2638e657701e483c74cb184ee158cfecf",
+    "src/foliage.js": "852f78baa9f1ccbc0dad95eccb8327156bb1f339cf10a07e79737e86e1d7b566",
+    "src/unity-world.js": "383f8f9f930bf353a03ea575d1f86b4206b872a30fd8862a93d187729fef342c",
+    "src/building-pipeline/site-bounds.js": "8106d666a3410935acfcddf8b252981f6498bb7f64d308e3cca9f05cefc35a65",
+    "data/unity/site-object-layout.json": "8b956cd0b598c1182642488970e4927b4ce1d86287ed7aa4d9c465c82c0fce9d",
+    "data/unity/planting-layout.json": "74e869f55572a2e45fe750b31032983301d330f180022fd42cd8e4fbcb5cee89",
+    "data/unity/review06-contract.json": "6c180667749ff3598cc6b0c5fa19144cea69e92c3c0d88a0e6a040e120efc0af"
+  },
+  "scope": "Local validation only; no release authorization; estimated levels and hidden-face limits retained"
+}

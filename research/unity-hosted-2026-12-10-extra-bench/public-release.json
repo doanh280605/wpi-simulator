@@ -1,0 +1,13 @@
+{
+  "release": "Unity additional terrace picnic bench ST02",
+  "sourceCommit": "eb8efc869f946e9d60acea6912ee8779cd8c7e69",
+  "bundleSHA256": "afd1f1d9a65443b6298a43c393d835a70bd81bde18ec03ad27a5fec632566763",
+  "dataPack": "8a79f5d1508b41f6",
+  "terraceFurniture": [
+    "ST01",
+    "ST02"
+  ],
+  "walkSpeed": 1.65,
+  "runSpeed": 4.6,
+  "authorization": "User explicitly requested additional bench plus GitHub push and deployment; user will visually playtest"
+}

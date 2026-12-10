@@ -69,3 +69,5 @@ The user explicitly requested GitHub push and deployment of the December9 correc
 ## December10 extra terrace bench
 
 User explicitly requested one additional matching group on the pictured PV04 terrace, plus GitHub push and live deployment without opening a separate preview for confirmation. ST02 at estimatedUV[-43.5,13.2] uses the same furniture/support/collision definition as ST01. Preserve the north three-table row and previous lawn/movement fixes. Evidence: `research/unity-extra-bench-2026-12-10/change.json`.
+
+ST02 publication completed at the same live URL; runtime commit `eb8efc869f946e9d60acea6912ee8779cd8c7e69`. Receipt: `research/unity-hosted-2026-12-10-extra-bench/deployment-receipt.json`. Build and live release identity confirmed; user will review visually.
