@@ -58,3 +58,7 @@ Run focused existing checks and target-specific contract-driven acceptance. Read
 
 Deliver the focused changes, local review artifact, original-source comparisons, route/contact results, commands actually run, remaining unknowns, source/input/sketch/core/build hashes and research/buildings/building-87658319/HANDOFF.md. No GitHub push, deployment, broad cleanup or automatic other-session launch. Do not claim finished likeness from code tests alone or survey accuracy from estimates. Continue until the authorized local result is reviewable or a specific genuine dependency requires a user decision.
 ```
+
+## December11 Gordon publication completed
+
+Gordon south continuation is pushed to GitHub main at `e0404e7c11c26ba070ce8bdf8a6e22513c4e936f` and published to https://wpisimulator.netlify.app/gordon.html (Netlify `6b1cf3a3764dbc8ef7469705`). Root also starts at Gordon; unity-daylight.html preserves the Unity start. Receipt: `research/gordon-hosted-2026-12-11/deployment-receipt.json`. Exact public release metadata matches the packaged commit/bundle identity. This supersedes earlier local-only/no-deployment wording for this bounded release. The user owns simulation visual review; do not request the same sketch approval or run automatic visual checks. Hidden repeated facade details remain user-directed estimates.

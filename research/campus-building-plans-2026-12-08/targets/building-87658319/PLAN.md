@@ -88,3 +88,7 @@ Select final route IDs/endpoints from actual source-confirmed access. Test both 
 Use `research/buildings/building-87658319/` for future evidence/work: identity/sources/registration/features/contract JSON; editable SVG sheets and PNG previews; `review.html`, decisions/issues; then model acceptance, source comparisons, routes/contact, performance, artifact receipt and `HANDOFF.md`. These future outputs are not created or accepted by this planning packet. Reference shared site-interface records rather than duplicating neighbor coordinates.
 
 Record actual approval and known unknowns. Do not report measured accuracy from an assumed camera/scale, call source acquisition facade completion, or claim all-building pipeline completion from one building's test.
+
+## December11 Gordon publication completed
+
+Gordon south continuation is pushed to GitHub main at `e0404e7c11c26ba070ce8bdf8a6e22513c4e936f` and published to https://wpisimulator.netlify.app/gordon.html (Netlify `6b1cf3a3764dbc8ef7469705`). Root also starts at Gordon; unity-daylight.html preserves the Unity start. Receipt: `research/gordon-hosted-2026-12-11/deployment-receipt.json`. Exact public release metadata matches the packaged commit/bundle identity. This supersedes earlier local-only/no-deployment wording for this bounded release. The user owns simulation visual review; do not request the same sketch approval or run automatic visual checks. Hidden repeated facade details remain user-directed estimates.

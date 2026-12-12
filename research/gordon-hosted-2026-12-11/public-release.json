@@ -1,0 +1,14 @@
+{
+  "release": "Gordon Library south facade continuation",
+  "sourceCommit": "e0404e7c11c26ba070ce8bdf8a6e22513c4e936f",
+  "revision": 7,
+  "bundleSHA256": "98091944027570dce34e7aa994ac0b37f160f9d53abcb9a7aa798a71b7b7f583",
+  "dataPack": "8a79f5d1508b41f6",
+  "buildingId": "87658319",
+  "fins": 16,
+  "bays": 15,
+  "visualReviewOwner": "user",
+  "automaticBrowserChecks": false,
+  "preservedUnityRelease": "eb8efc869f946e9d60acea6912ee8779cd8c7e69",
+  "gordonURL": "https://wpisimulator.netlify.app/gordon.html"
+}

@@ -1,0 +1,33 @@
+{
+  "release": "Gordon Library south facade continuation",
+  "sourceCommit": "e0404e7c11c26ba070ce8bdf8a6e22513c4e936f",
+  "revision": 7,
+  "bundleSHA256": "98091944027570dce34e7aa994ac0b37f160f9d53abcb9a7aa798a71b7b7f583",
+  "dataPack": "8a79f5d1508b41f6",
+  "buildingId": "87658319",
+  "fins": 16,
+  "bays": 15,
+  "visualReviewOwner": "user",
+  "automaticBrowserChecks": false,
+  "preservedUnityRelease": "eb8efc869f946e9d60acea6912ee8779cd8c7e69",
+  "gordonURL": "https://wpisimulator.netlify.app/gordon.html",
+  "status": "published",
+  "netlifyDeployId": "6b1cf3a3764dbc8ef7469705",
+  "dashboardURL": "https://app.netlify.com/projects/wpisimulator/deploys/6b1cf3a3764dbc8ef7469705",
+  "publishedDisplayTime": "Dec 11, 2026 at 11:13 PM America/Los_Angeles",
+  "verifiedAtUTC": "2026-12-12T07:14:21.239903+00:00",
+  "verification": "Brave Netlify overview showed Currently published Production and this deploy ID. Public release.json matches packaged bytes, commit and bundle SHA256. No simulation visual review performed.",
+  "releaseMetadataSHA256": "c95bf283f9b54fb82db20d366000512fa4d71184fab3d3a43812710ed5fbeb1c",
+  "archiveSHA256": "cf9c63a0af59a96fd9255d24db6d6b0ae0ba668a663211187e5dab7eff4e914d",
+  "packageFiles": {
+    "index.html": "7e1990ecdda5f33160b1a44ac61bfa67742662df9a6a1f0890965c6a95cbe90a",
+    "gordon.html": "7e1990ecdda5f33160b1a44ac61bfa67742662df9a6a1f0890965c6a95cbe90a",
+    "unity-daylight.html": "8fa7979cc5beb21440cd849f679bd26f82d6c9120783c9d42f40e74ce5222a97",
+    "release.json": "c95bf283f9b54fb82db20d366000512fa4d71184fab3d3a43812710ed5fbeb1c",
+    "_headers": "e789a9587c2ef8efe7b482cdd423a75c9cc65ceaf27ad298ab3dcc60a5ea1fc2",
+    "licenses/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "licenses/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397",
+    "licenses/HARVARD-UPSTREAM.md": "0e56cdf8dd8dcae32603dcfb8dc283848f7166a5f1e79640fe6b4d27ebf530f6"
+  },
+  "checks": "Existing bounded geometry/aperture/collision/clearance/grade and architecture checks passed before release; no repeated visual/browser QA."
+}

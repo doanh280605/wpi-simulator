@@ -81,3 +81,7 @@ The latest user explicitly takes responsibility for visual review to avoid token
 ## December11 Gordon publication request
 
 The latest user now requests GitHub push and publication to the existing website so they can review the simulation there. This supersedes the preceding no-deployment hold for the concrete Gordon update only. Preserve the current Unity ST02/lawn/movement release. Publish Gordon's local model and direct library start to the existing repository and Netlify project. The user still owns visual review; no automatic browser playtest/capture/benchmark. Browser use for the requested Netlify publication and nonvisual release-identity confirmation is allowed.
+
+## December11 Gordon publication completed
+
+Gordon south continuation is pushed to GitHub main at `e0404e7c11c26ba070ce8bdf8a6e22513c4e936f` and published to https://wpisimulator.netlify.app/gordon.html (Netlify `6b1cf3a3764dbc8ef7469705`). Root also starts at Gordon; unity-daylight.html preserves the Unity start. Receipt: `research/gordon-hosted-2026-12-11/deployment-receipt.json`. Exact public release metadata matches the packaged commit/bundle identity. This supersedes earlier local-only/no-deployment wording for this bounded release. The user owns simulation visual review; do not request the same sketch approval or run automatic visual checks. Hidden repeated facade details remain user-directed estimates.
