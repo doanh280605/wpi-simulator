@@ -1,0 +1,642 @@
+{
+  "schema": "GordonSouthFacade/v1",
+  "revision": 7,
+  "featureSHA256": "59b48e7b312b446b0bfa32ba368698ed3e0797f56555722a0e513f886aad3298",
+  "status": "user-directed estimated continuation",
+  "sourceDate": "2026-07-24",
+  "frame": {
+    "name": "WPI local transverse Mercator",
+    "proj": "+proj=tmerc +lat_0=42.274 +lon_0=-71.808 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "axes": "x east, z south, y up",
+    "origin": [
+      42.274,
+      -71.808
+    ],
+    "vertical": "NAVD88 metres, relative display zero",
+    "authoringScale": [
+      1.0015134522820093,
+      1.0045635237880457
+    ],
+    "authoringFrame": "Legacy campus subframe; all scene objects and camera share the migration matrix",
+    "datumLimit": "OSM/orthophoto horizontal datum and capture uncertainty remain; no survey accuracy claim"
+  },
+  "faces": [
+    {
+      "id": "F15",
+      "a": [
+        141.0031,
+        2.8731
+      ],
+      "b": [
+        139.1803,
+        2.6119
+      ],
+      "length": 1.8414193655981799,
+      "outwardNormalXZ": [
+        -0.1418471016867741,
+        0.989888579458851
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    },
+    {
+      "id": "F16",
+      "a": [
+        139.1803,
+        2.6119
+      ],
+      "b": [
+        138.2289,
+        2.4612
+      ],
+      "length": 0.9632613612099048,
+      "outwardNormalXZ": [
+        -0.15644767460693457,
+        0.9876862483147585
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    },
+    {
+      "id": "F17",
+      "a": [
+        138.2289,
+        2.4612
+      ],
+      "b": [
+        133.3816,
+        1.758
+      ],
+      "length": 4.898041193171019,
+      "outwardNormalXZ": [
+        -0.14356759616077142,
+        0.9896405131827505
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    },
+    {
+      "id": "F18",
+      "a": [
+        133.3816,
+        1.758
+      ],
+      "b": [
+        129.4556,
+        1.1753
+      ],
+      "length": 3.9690068392483155,
+      "outwardNormalXZ": [
+        -0.14681254621127252,
+        0.989164332290122
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    },
+    {
+      "id": "F19",
+      "a": [
+        129.4556,
+        1.1753
+      ],
+      "b": [
+        115.7449,
+        -0.8438
+      ],
+      "length": 13.858573494411324,
+      "outwardNormalXZ": [
+        -0.14569320578443604,
+        0.9893298185075864
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    },
+    {
+      "id": "F20",
+      "a": [
+        115.7449,
+        -0.8438
+      ],
+      "b": [
+        113.0709,
+        -1.2457
+      ],
+      "length": 2.704033951340115,
+      "outwardNormalXZ": [
+        -0.14862979061369366,
+        0.9888929089351028
+      ],
+      "side": "S",
+      "status": "estimated",
+      "source": "current world OSM plan; not wall survey",
+      "verticalExtentNAVD88": [
+        null,
+        177.94
+      ],
+      "openingSchedule": [],
+      "openingStatus": "Explicit r07 estimated south bank; original observed fragments retained; measured aperture schedule unknown.",
+      "returns": "short plan segments retained, architectural fin/recess returns unregistered",
+      "designEstimateReference": "SOUTH-CONTINUATION-R07"
+    }
+  ],
+  "continuation": {
+    "id": "SOUTH-CONTINUATION-R07",
+    "decisionId": "UD-SOUTH-CONTINUATION-2026-12-10",
+    "status": "user-directed design; dimensions estimated",
+    "source": "G-SOUTH-2026",
+    "faceIdsWestToEast": [
+      "F20",
+      "F19",
+      "F18",
+      "F17",
+      "F16",
+      "F15"
+    ],
+    "scope": "South upper fin bank only, not copied to north/east/west; lower wall/entries remain unknown.",
+    "stationOriginXZ": [
+      113.0709,
+      -1.2457
+    ],
+    "stationEndXZ": [
+      141.0031,
+      2.8731
+    ],
+    "widthM": 28.23433620497886,
+    "widthBasis": "Existing OSM south outline chain, not a wall survey.",
+    "pattern": {
+      "pitchM": 1.573470835166652,
+      "firstFinAxisM": 3.3225799514270133,
+      "bayCount": 15,
+      "finCount": 16,
+      "countStatus": "Estimated design choice under user direction; unseen count not observed.",
+      "finWidthM": 0.28,
+      "finProjectionM": 0.55,
+      "glassRecessM": 0.12,
+      "detailStatus": "Illustrative design estimates; source has no metric depth controls.",
+      "topBelowRoofM": 0.6,
+      "bottomBelowRoofM": 8.7,
+      "verticalStatus": "Estimated upper-bank proportions; not floor/threshold controls.",
+      "absoluteBaseNAVD88": null,
+      "floorDivisions": null
+    },
+    "registration": "registration/south-module-study-r07.json",
+    "vegetation": "Omitted from design view only; original imagery and campus trees unchanged.",
+    "sillGroundAndEntryLevels": null,
+    "apertureScheduleMeasured": false,
+    "uncertainty": "No statistical metre tolerance from these data; perspective/corner/regularity assumptions dominate.",
+    "fins": [
+      {
+        "id": "SF-R07-00",
+        "index": 0,
+        "axisStationM": 3.3225799514270133,
+        "faceId": "F19",
+        "pointXZ": [
+          116.35684600200456,
+          -0.7536820503221997
+        ],
+        "sourcePredictionX": 554.7247490700523,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-01",
+        "index": 1,
+        "axisStationM": 4.8960507865936655,
+        "faceId": "F19",
+        "pointXZ": [
+          117.91352761778697,
+          -0.5244380401384563
+        ],
+        "sourcePredictionX": 624.1046687135279,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-02",
+        "index": 2,
+        "axisStationM": 6.469521621760317,
+        "faceId": "F19",
+        "pointXZ": [
+          119.47020923356938,
+          -0.2951940299547128
+        ],
+        "sourcePredictionX": 689.4109243063194,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-03",
+        "index": 3,
+        "axisStationM": 8.042992456926969,
+        "faceId": "F19",
+        "pointXZ": [
+          121.02689084935177,
+          -0.06595001977096937
+        ],
+        "sourcePredictionX": 750.9920630395986,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-04",
+        "index": 4,
+        "axisStationM": 9.616463292093622,
+        "faceId": "F19",
+        "pointXZ": [
+          122.58357246513418,
+          0.16329399041277426
+        ],
+        "sourcePredictionX": 809.157971930554,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-05",
+        "index": 5,
+        "axisStationM": 11.189934127260273,
+        "faceId": "F19",
+        "pointXZ": [
+          124.14025408091659,
+          0.39253800059651767
+        ],
+        "sourcePredictionX": 864.1850933374811,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-06",
+        "index": 6,
+        "axisStationM": 12.763404962426925,
+        "faceId": "F19",
+        "pointXZ": [
+          125.69693569669899,
+          0.6217820107802611
+        ],
+        "sourcePredictionX": 916.3208183281992,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-07",
+        "index": 7,
+        "axisStationM": 14.336875797593576,
+        "faceId": "F19",
+        "pointXZ": [
+          127.2536173124814,
+          0.8510260209640043
+        ],
+        "sourcePredictionX": 965.787205229864,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-08",
+        "index": 8,
+        "axisStationM": 15.910346632760229,
+        "faceId": "F19",
+        "pointXZ": [
+          128.8102989282638,
+          1.080270031147748
+        ],
+        "sourcePredictionX": 1012.7841412687309,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-09",
+        "index": 9,
+        "axisStationM": 17.483817467926883,
+        "faceId": "F18",
+        "pointXZ": [
+          130.36682809648414,
+          1.3105451889509196
+        ],
+        "sourcePredictionX": 1057.4920422369742,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-10",
+        "index": 10,
+        "axisStationM": 19.057288303093532,
+        "faceId": "F18",
+        "pointXZ": [
+          131.92324932452973,
+          1.5415504486509128
+        ],
+        "sourcePredictionX": 1100.074167067349,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-11",
+        "index": 11,
+        "axisStationM": 20.630759138260185,
+        "faceId": "F17",
+        "pointXZ": [
+          133.47971776346006,
+          1.7722339882543123
+        ],
+        "sourcePredictionX": 1140.6786099139022,
+        "status": "estimated",
+        "evidence": "visible axis fit/check"
+      },
+      {
+        "id": "SF-R07-12",
+        "index": 12,
+        "axisStationM": 22.204229973426838,
+        "faceId": "F17",
+        "pointXZ": [
+          135.0368882482525,
+          1.99813341368827
+        ],
+        "sourcePredictionX": 1179.4400209716193,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-13",
+        "index": 13,
+        "axisStationM": 23.77770080859349,
+        "faceId": "F17",
+        "pointXZ": [
+          136.5940587330449,
+          2.224032839122228
+        ],
+        "sourcePredictionX": 1216.481098172504,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-14",
+        "index": 14,
+        "axisStationM": 25.35117164376014,
+        "faceId": "F17",
+        "pointXZ": [
+          138.1512292178373,
+          2.449932264556185
+        ],
+        "sourcePredictionX": 1251.913884577285,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      },
+      {
+        "id": "SF-R07-15",
+        "index": 15,
+        "axisStationM": 26.924642478926792,
+        "faceId": "F15",
+        "pointXZ": [
+          139.70664913799214,
+          2.6873237408621624
+        ],
+        "sourcePredictionX": 1285.840900363168,
+        "status": "estimated",
+        "evidence": "user-directed repetition"
+      }
+    ],
+    "bays": [
+      {
+        "id": "SB-R07-00",
+        "index": 0,
+        "stationRangeM": [
+          3.4625799514270135,
+          4.756050786593666
+        ],
+        "status": "estimated",
+        "composition": "pale infill",
+        "observedFragmentId": "SP01",
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-01",
+        "index": 1,
+        "stationRangeM": [
+          5.036050786593665,
+          6.329521621760318
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": "SG01",
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-02",
+        "index": 2,
+        "stationRangeM": [
+          6.609521621760317,
+          7.902992456926969
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-03",
+        "index": 3,
+        "stationRangeM": [
+          8.18299245692697,
+          9.476463292093621
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-04",
+        "index": 4,
+        "stationRangeM": [
+          9.756463292093622,
+          11.049934127260272
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-05",
+        "index": 5,
+        "stationRangeM": [
+          11.329934127260273,
+          12.623404962426925
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-06",
+        "index": 6,
+        "stationRangeM": [
+          12.903404962426926,
+          14.196875797593576
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-07",
+        "index": 7,
+        "stationRangeM": [
+          14.476875797593577,
+          15.770346632760228
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-08",
+        "index": 8,
+        "stationRangeM": [
+          16.050346632760228,
+          17.343817467926883
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-09",
+        "index": 9,
+        "stationRangeM": [
+          17.623817467926884,
+          18.91728830309353
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": "SG02",
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-10",
+        "index": 10,
+        "stationRangeM": [
+          19.197288303093533,
+          20.490759138260184
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-11",
+        "index": 11,
+        "stationRangeM": [
+          20.770759138260185,
+          22.064229973426837
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": "SG03",
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-12",
+        "index": 12,
+        "stationRangeM": [
+          22.344229973426838,
+          23.63770080859349
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-13",
+        "index": 13,
+        "stationRangeM": [
+          23.91770080859349,
+          25.21117164376014
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      },
+      {
+        "id": "SB-R07-14",
+        "index": 14,
+        "stationRangeM": [
+          25.49117164376014,
+          26.78464247892679
+        ],
+        "status": "estimated",
+        "composition": "recessed dark glazing",
+        "observedFragmentId": null,
+        "limitation": "Full cut/head/base/depth estimated even where a fragment is observed."
+      }
+    ]
+  },
+  "historicalRoofNAVD88": 177.94775130704028,
+  "limits": [
+    "South bank only; other Gordon assemblies retain their existing baseline model.",
+    "Wall/depth/hidden module dimensions are estimated under explicit user direction.",
+    "No physical doorway threshold or route acceptance claim."
+  ],
+  "retainedParapet": {
+    "classification": "estimated",
+    "basis": "Unchanged existing Gordon north/east roof-edge profile continued across south to close the corner join; not a new measured dimension.",
+    "baseAboveBuildingGroundM": 17.46,
+    "brickCenterAboveRoofM": 0.12,
+    "brickHeightM": 0.46,
+    "brickDepthM": 0.55,
+    "capCenterAboveRoofM": 0.39,
+    "capHeightM": 0.11,
+    "capDepthM": 0.69
+  }
+}

@@ -1,4 +1,5 @@
 import {box,prism} from './realism-kit.js';
+import {buildGordonSouth} from './gordon-south.js';
 
 // Gordon is embedded in the hillside. The Quad reaches the SECOND floor;
 // a median-footprint pad is not the main entrance elevation.
@@ -42,15 +43,21 @@ export function buildGordonLibrary(ctx,b){
 
   // Actual floor slabs and a small interior core establish depth behind glass.
   // There is no solid exterior extrusion hiding behind every glazed panel.
-  for(const level of [.15,4.37,8.52,12.83,17.25])prism(ctx,points,y+level,.19,'masonry',level===17.25?'#a4a59c':'#b9b9ab');
-  prism(ctx,points,y+.2,3.55,'masonry','#b9b8ab');
+  // Keep retained slab/base edges behind the new south wall, instead of
+  // coplanar with its outer brick skin. No terrain/support polygon is moved.
+  const slabPoints=points.map((p,i)=>i>=14&&i<=20?[p[0]+.05,p[1]-.34]:p);
+  for(const level of [.15,4.37,8.52,12.83,17.25])prism(ctx,slabPoints,y+level,.19,'masonry',level===17.25?'#a4a59c':'#b9b9ab');
+  prism(ctx,slabPoints,y+.2,3.55,'masonry','#b9b8ab');
   const cx=130.3,cz=-25.1;
   const core=points.map(p=>[cx+(p[0]-cx)*.47,cz+(p[1]-cz)*.61]);
   prism(ctx,core,y+.3,16.6,'masonry','#85867f');
 
   // The remaining three sides: smooth pale precast fins, recessed dark glazing,
   // exposed floor edges, and a thin brick parapet. Each bay is actual geometry.
-  const other=points.slice(0,21);
+  // North/east retain their existing context model. The reviewed south bank
+  // is compiled separately from its explicit r07 input, with no duplicate
+  // generic glass plane or inherited fin row across it.
+  const other=points.slice(0,15);
   for(let i=0;i<other.length-1;i++){
     const a=other[i],c=other[i+1],dx=c[0]-a[0],dz=c[1]-a[1],len=Math.hypot(dx,dz),ry=-Math.atan2(dz,dx),nx=dz/len,nz=-dx/len;
     const x=(a[0]+c[0])/2,z=(a[1]+c[1])/2;
@@ -62,14 +69,16 @@ export function buildGordonLibrary(ctx,b){
     box(ctx,x,top+.12,z,len+.05,.46,.55,'masonry',BRICK,ry,1);
     box(ctx,x+nx*.04,top+.39,z+nz*.04,len+.1,.11,.69,'metal','#8d9085',ry);
   }
-  const outer=chainTools(other,-1),finCount=Math.round(outer.total/1.9);
+  const outer=chainTools(other,-1),oldOuter=chainTools(points.slice(0,21),-1),finCount=Math.round(oldOuter.total/1.9);
   for(let j=0;j<=finCount;j++){
-    const p=outer.at(outer.total*j/finCount);
+    const station=oldOuter.total*j/finCount;if(station>outer.total)continue;
+    const p=oldOuter.at(station);
     box(ctx,p.x+p.nx*.16,y+10.54,p.z+p.nz*.16,.32,13.32,1.02,'masonry',FINS,p.angle);
   }
-  for(const s of [1.4,27.3,82.5,outer.total-1.4]){
+  for(const s of [1.4,27.3,82.5,oldOuter.total-1.4].filter(s=>s<=outer.total)){
     const p=outer.at(s);box(ctx,p.x,y+8.75,p.z,2.8,17.15,.65,'masonry',CONCRETE,p.angle);
   }
+  buildGordonSouth(ctx,b);
 
   // Main Quad face: its broad blank wall is the library's defining feature.
   // Recess the glass lobby 2.5 metres behind the precast field and soffit.
@@ -139,7 +148,7 @@ export function buildGordonLibrary(ctx,b){
     }
   }
 
-  b.visualModel='photo-rebuilt-gordon-v1';
+  b.visualModel='gordon-r07-south-continuation';
   b.visualHeight=21.65;
 }
 

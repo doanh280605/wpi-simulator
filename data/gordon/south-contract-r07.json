@@ -1,0 +1,67 @@
+{
+  "schema": "CampusBuildingContract/v1",
+  "identity": {
+    "id": "87658319",
+    "name": "George C. Gordon Library",
+    "scope": "south facade continuation; other assemblies retained"
+  },
+  "frame": {
+    "units": "metres",
+    "axes": "projected x east, z south, NAVD88; one shared authoring conversion"
+  },
+  "sources": [
+    {
+      "id": "G-SOUTH-2026",
+      "sha256": "2767227fd25cfda98f9f0a29c6daa579286737c77bdf3df77831994bf84808db"
+    },
+    {
+      "id": "WPI-OSM",
+      "sha256": "e24a73b2859ef5c4640a8f22702fe126015e20862a590cda77fc14bb681d388a"
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "revision": 7,
+    "decision": "December11 user explicitly requests local construction of the approved repeated design behind tree occlusion. Estimated fields remain estimates.",
+    "featureSHA256": "59b48e7b312b446b0bfa32ba368698ed3e0797f56555722a0e513f886aad3298"
+  },
+  "features": [
+    {
+      "id": "SOUTH-CONTINUATION-R07",
+      "kind": "facade-chain",
+      "classification": "user-directed",
+      "sources": [
+        "G-SOUTH-2026",
+        "WPI-OSM"
+      ],
+      "input": {
+        "document": "gordonSouth",
+        "pointer": "/continuation"
+      }
+    },
+    {
+      "id": "SOUTH-PLAN-FACES",
+      "kind": "wall-faces",
+      "classification": "estimated",
+      "sources": [
+        "WPI-OSM"
+      ],
+      "input": {
+        "document": "gordonSouth",
+        "pointer": "/faces"
+      }
+    },
+    {
+      "id": "GORDON-RETAINED-PARAPET-JOIN",
+      "kind": "roof-edge-profile",
+      "classification": "estimated",
+      "sources": [
+        "WPI-OSM"
+      ],
+      "input": {
+        "document": "gordonSouth",
+        "pointer": "/retainedParapet"
+      }
+    }
+  ]
+}

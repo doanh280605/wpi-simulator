@@ -71,3 +71,13 @@ The user explicitly requested GitHub push and deployment of the December9 correc
 User explicitly requested one additional matching group on the pictured PV04 terrace, plus GitHub push and live deployment without opening a separate preview for confirmation. ST02 at estimatedUV[-43.5,13.2] uses the same furniture/support/collision definition as ST01. Preserve the north three-table row and previous lawn/movement fixes. Evidence: `research/unity-extra-bench-2026-12-10/change.json`.
 
 ST02 publication completed at the same live URL; runtime commit `eb8efc869f946e9d60acea6912ee8779cd8c7e69`. Receipt: `research/unity-hosted-2026-12-10-extra-bench/deployment-receipt.json`. Build and live release identity confirmed; user will review visually.
+
+## December11 Gordon review ownership
+
+The current target is **George C. Gordon Library87658319**, not Unity. The user approved the provisional plan, directed repeated fins/windows behind the tree occlusion as estimates, and explicitly requested a local build now. The south continuation is implemented; Unity remains unchanged campus context.
+
+The latest user explicitly takes responsibility for visual review to avoid token waste. For Gordon, **do not automatically open, refresh, inspect or poll Brave, capture screenshots, benchmark, or run browser QA unless the user asks again**. Deliver the local preview link and let the user check it. This supersedes the earlier automatic-browser verification rule for this target. An unperformed agent browser check is not a blocker or a visual pass. Do not request the same sketch approval again or repeat already-passing checks without a new defect/change. No deployment.
+
+## December11 Gordon publication request
+
+The latest user now requests GitHub push and publication to the existing website so they can review the simulation there. This supersedes the preceding no-deployment hold for the concrete Gordon update only. Preserve the current Unity ST02/lawn/movement release. Publish Gordon's local model and direct library start to the existing repository and Netlify project. The user still owns visual review; no automatic browser playtest/capture/benchmark. Browser use for the requested Netlify publication and nonvisual release-identity confirmation is allowed.

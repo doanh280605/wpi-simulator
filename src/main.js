@@ -11,7 +11,8 @@ const state={playing:false,ready:false,walked:0,riding:null,bikeTransition:null,
 let saved={};try{saved=JSON.parse(localStorage.getItem('boynton-hill-profile')||'{}');}catch{}
 const profile={name:typeof saved.name==='string'?saved.name.slice(0,24):'Visitor',color:saved.color||'#923d3b',skin:saved.skin||'#c2916e'};
 const localUnityStart=window.__CAMPUS_START__==='unity'||(location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')&&new URLSearchParams(location.search).get('start')==='unity';
-const SPAWN=localUnityStart?{x:100,z:17}:{x:26,z:83};
+const gordonStart=window.__CAMPUS_START__==='gordon'||new URLSearchParams(location.search).get('start')==='gordon';
+const SPAWN=gordonStart?{x:107,z:-27}:localUnityStart?{x:100,z:17}:{x:26,z:83};
 let jumpPending=false;
 const keys=new Set(),player={...SPAWN,rotation:0},camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.15,1800);
 scene.add(camera); // Camera shares the complete authored-to-projected migration.
@@ -20,6 +21,7 @@ const remotes=new Map(),remoteBikes=new Map();
 const flat=new THREE.Vector3(),target=new THREE.Vector3(),desired=new THREE.Vector3();
 const velocity={x:0,z:0},cameraAnchor=new THREE.Vector3(),smoothTarget=new THREE.Vector3();let cameraTracking=false;
 if(localUnityStart)lookYaw=-1.5;
+if(gordonStart)lookYaw=-Math.PI/2;
 let panelType='',audioContext=null,windGain=null;
 let pendingRoom=location.hash.startsWith('#room=')?location.hash.slice(6):'';
 const mouseLook=createMouseLook(canvas,{
@@ -36,7 +38,7 @@ const loadTimer=setTimeout(()=>{if(!state.ready)$('loading-text').textContent='S
 function escapeHTML(s){const el=document.createElement('span');el.textContent=s;return el.innerHTML;}
 function closePanel({capturePointer=false}={}){if($('panel').open)$('panel').close();panelType='';document.body.classList.remove('panel-open');keys.clear();mouseLook.reset();if(capturePointer)mouseLook.capture();}
 function openPanel(type,markup){keys.clear();jumpPending=false;panelType=type;$('panel').dataset.panel=type;$('panel-kicker').textContent=({settings:'Settings',map:'Campus map',friends:'Friends',customize:'Character',credits:'Credits'})[type]||type;$('panel-content').innerHTML=markup;document.body.classList.add('panel-open');if(!$('panel').open)$('panel').showModal();mouseLook.release();}
-function begin({capturePointer=false}={}){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;localAvatar.root.position.set(p.x,world.height(p.x,p.z),p.z);player.y=localAvatar.root.position.y;world.footMotion.reset(player,false);jumpPending=false;lookYaw=localUnityStart?-1.5:-.65;lookPitch=.12;localAvatar.root.visible=true;if(capturePointer)mouseLook.capture();if(pendingRoom){room.open(pendingRoom,false);pendingRoom='';}}
+function begin({capturePointer=false}={}){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;localAvatar.root.position.set(p.x,world.height(p.x,p.z),p.z);player.y=localAvatar.root.position.y;world.footMotion.reset(player,false);jumpPending=false;lookYaw=gordonStart?-Math.PI/2:localUnityStart?-1.5:-.65;lookPitch=.12;localAvatar.root.visible=true;if(capturePointer)mouseLook.capture();if(pendingRoom){room.open(pendingRoom,false);pendingRoom='';}}
 
 const room=new CampusRoom(event=>{
   if(event.type==='status'||event.type==='error'){
@@ -174,7 +176,8 @@ function update(dt,time){
   }else{
     cameraTracking=false;
     const t=matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.sin(elapsed*.035);
-    camera.position.set(-3+t*9,world.height(0,110)+14,126+t*2);camera.lookAt(58,world.height(53,57)+12,56);
+    if(gordonStart){const y=world.height(107,-27);camera.position.set(94,y+5,-30);camera.lookAt(114,y+4.8,-27);}
+    else {camera.position.set(-3+t*9,world.height(0,110)+14,126+t*2);camera.lookAt(58,world.height(53,57)+12,56);}
   }
   world.update(dt,player,camera);
   for(const [id,r] of remotes){
@@ -230,7 +233,7 @@ async function init(){
     renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
     await prepareStudent();world=await createWorld(scene,progress,renderer);localAvatar=avatar(profile.color,profile.skin);localAvatar.root.visible=false;scene.add(localAvatar.root);
     const spawn=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=spawn.x;player.z=spawn.z;player.y=world.height(spawn.x,spawn.z);world.footMotion.reset(player,false);
-    if(localUnityStart&&window.__CAMPUS_TEST_TIME__)world.setReferenceTime(window.__CAMPUS_TEST_TIME__);
+    if((localUnityStart||gordonStart)&&window.__CAMPUS_TEST_TIME__)world.setReferenceTime(window.__CAMPUS_TEST_TIME__);
     world.update(0,player,camera);world.prepareReflections(renderer);
     mapImage=paintMap(world.data,1536,true);miniCtx=$('minimap').getContext('2d');await progress(100,'Ready');
     state.ready=true;clearTimeout(loadTimer);update(1/60,performance.now());renderer.render(scene,camera);
