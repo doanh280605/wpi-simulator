@@ -562,7 +562,7 @@
       0.55
     ],
     "formula": "Downhill positive signed distance from source-inverted wall polyline. Smooth envelope in distance and v. finished=min(native,native+(upper-3.90-native)*envelope). Existing lower native points never raised. FG01 is source-based finished cut estimate, NOT historic DEM edit. The150mm negative transition stays inside the360mm concrete wall thickness; upper planting west of the wall is unchanged. FG02 localFills explicitly raise the user-marked library-side lawn; the original downhill cut and protected undercroft remain separate.",
-    "renderAdapter": "Refine only triangles touching bounded strip by three midpoint subdivisions, sample identical finished-height callback for all new vertices. No global hillside flattening. Refinement includes V=-27 through17 to cover FG02.",
+    "renderAdapter": "Refine triangles touching the wall strip or local fill bounds including feather; use identical finished soil heights for new render and collision vertices.",
     "uncertainty": "Toe elevation and blend width estimated from finished photo, not survey. Exact upper-terrace cut footprint is outside table feet/paver supports; check root native recapture.",
     "outerDownhillBlend": {
       "widthMetres": 4,
@@ -611,21 +611,32 @@
     "localFills": [
       {
         "id": "FG02-library-corner-lawn",
-        "classification": "User-directed fill from December 9 screenshot; finished level estimated, not surveyed",
-        "source": "research/unity-upper-lawn-speed-2026-12-09/user-hole.png",
-        "bounds": "Inside RW04/RW07 library link and uphill side of T01/RL01; joins PV01 and the existing stair approach",
+        "classification": "User-directed December 9 and 14 lawn repair; finished grades estimated",
+        "source": [
+          "research/unity-upper-lawn-speed-2026-12-09/user-hole.png",
+          "research/gordon-feedback-2026-12-14/references/01-hole.png"
+        ],
+        "bounds": "Between footway 1019764624, Gordon southwest fin return, RW04/RW07 and Unity stair 1110665659. West edge follows the footway grade.",
         "ring": [
           [
-            -47,
-            -20.5
+            -48.2,
+            -20.6
           ],
           [
-            -43,
-            -25.85
+            -48.35,
+            -28.2
           ],
           [
-            -41.15,
-            -25.85
+            -46.5,
+            -30.1
+          ],
+          [
+            -42.2,
+            -30.1
+          ],
+          [
+            -41.22,
+            -25.55
           ],
           [
             -40.58,
@@ -654,7 +665,12 @@
         ],
         "soilRelativeUpper": -0.035,
         "supportAboveSoil": 0.025,
-        "featherMetres": 0.25
+        "featherMetres": 2.6,
+        "footwayTransition": {
+          "edgeU": -48.2,
+          "fullGradeU": -45.8,
+          "footwaySampleU": -49.1
+        }
       }
     ]
   },
@@ -801,7 +817,7 @@
     ],
     "classification": "user-directed",
     "metricClassification": "estimated",
-    "uncertainty": "Photo-observed uphill-only topology; conservative existing side-court envelope, not a surveyed endpoint. U maximum estimated \u00b11m. The retained concrete T01 side footprint is unchanged.",
+    "uncertainty": "Photo-observed uphill-only topology; conservative existing side-court envelope, not a surveyed endpoint. U maximum estimated ±1m. The retained concrete T01 side footprint is unchanged.",
     "protectedOpenArea": {
       "id": "U06-OPEN-UNDERCROFT",
       "plan": [

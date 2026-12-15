@@ -45,7 +45,9 @@ export async function createWorld(scene,progress,renderer) {
   const supportHeight=unity.walking(makeUnityWalkingHeight(data,height,(x,z,previousY=null)=>steps.height(x,z,walkingHeight(x,z,previousY))));
   const styles={...historicStyles,...eastStyles,...westStyles};
   const context=architecture(scene);
-  const photoModels={'87658299':buildInnovationStudio,'87658319':buildGordonLibrary};
+  const gordonArt=new THREE.Group();gordonArt.name='Gordon entrance artwork and lighting';scene.add(gordonArt);
+  let gordon;
+  const photoModels={'87658299':buildInnovationStudio,'87658319':(ctx,b)=>{gordon=buildGordonLibrary(ctx,b,data,height,gordonArt);}};
   const replaced=new Set([...Object.keys(photoModels),'988097287','977042892']);
   for(const b of data.buildings) {
     if(photoModels[b.id]){photoModels[b.id](context,b,data);continue;}
@@ -112,6 +114,7 @@ export async function createWorld(scene,progress,renderer) {
       const daylight=THREE.MathUtils.smoothstep(degrees,-8,12);
       if(unity.reflections&&Math.abs(clock.altitude-unity.reflections.solarAltitude)>2*Math.PI/180)reflectionDirty=true;
       scene.userData.dusk=degrees<4;
+      gordon?.art.update(degrees);
       sky.material.uniforms.top.value.copy(nightTop).lerp(dayTop,daylight);
       sky.material.uniforms.bottom.value.copy(nightHorizon).lerp(dayHorizon,daylight);
       scene.fog.color.copy(sky.material.uniforms.bottom.value);

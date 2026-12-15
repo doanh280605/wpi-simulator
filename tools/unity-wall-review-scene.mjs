@@ -17,10 +17,13 @@ export async function reviewScene({before=false}={}){
  export {createCampusSteps} from './src/campus-steps.js';
  export {unityPoint,unityLayout} from './src/landmarks/unity-hall.js';
  export {createCampusCollision,EYE_HEIGHT} from './src/building-pipeline/collision.js';
+ export {buildGordonLibrary} from './src/landmarks/gordon-library.js';
+ export {createFoliage} from './src/foliage.js';
+ export {campusTime} from './src/campus-time.js';
  export {createFootMotion} from './src/building-pipeline/motion.js';
  export * as THREE from 'three';`,resolveDir:root},bundle:true,format:'esm',platform:'node',write:false,plugins,alias:{three:path.join(root,'vendor/three.module.js')}});
  const m=await import('data:text/javascript;base64,'+Buffer.from(bundle.outputFiles[0].text).toString('base64'));
- globalThis.document={createElement(){const canvas={width:512,height:512};canvas.getContext=()=>new Proxy({},{get(o,k){if(k==='getImageData')return(x,y,w,h)=>({data:new Uint8ClampedArray(w*h*4)});return()=>{};}});return canvas;}};
+ globalThis.document={createElement(){const canvas={width:512,height:512};canvas.getContext=()=>new Proxy({},{get(o,k){if(k==='createLinearGradient'||k==='createRadialGradient')return()=>({addColorStop(){}});if(k==='measureText')return()=>({width:32});if(k==='getImageData')return(x,y,w,h)=>({data:new Uint8ClampedArray(w*h*4)});return()=>{};}});return canvas;}};
  m.THREE.TextureLoader.prototype.load=function(url,onLoad){const texture=new m.THREE.Texture();queueMicrotask(()=>onLoad?.(texture));return texture;};
  const projected={world:JSON.parse(await readFile(root+'/data/world.json')),terrain:JSON.parse(await readFile(root+'/data/terrain.json'))};
  const {world:data,terrain,scale}=m.authoringPack(projected),native=m.makeTerrainHeight(terrain,data.buildings),levels=m.prepareUnitySite(data,native),scene=new m.THREE.Scene();

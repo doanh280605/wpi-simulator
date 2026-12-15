@@ -18,7 +18,8 @@ button:disabled { opacity: .4; cursor: wait; }
 [hidden] { display: none !important; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 #scene { display: block; width: 100vw; height: 100vh; }
-body.playing:not(.panel-open) #scene { cursor: none; }
+body.mouse-captured #scene { cursor: none; }
+#resume-capture { position: fixed; z-index: 8; top: 50%; left: 50%; transform: translate(-50%, -50%); padding: .75rem 1.2rem; }
 #vignette { position: fixed; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(10, 18, 37, .23), rgba(10, 18, 37, .42)); transition: opacity .4s; }
 body.playing #vignette { opacity: 0; }
 #loading-screen { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 46px; background: linear-gradient(180deg, #1d288d 0%, #4653b1 53%, #cdb3c2 100%); }

@@ -1,0 +1,15 @@
+{
+  "frame": "WPI authored XZ, metres",
+  "status": "Photo-observed topology; grades, dimensions and positions estimated",
+  "sources": ["artist-daylight.jpg", "artist-night.jpg", "streetview-2017-north-upper-context.png", "streetview-2017-north-lower-hillside.png", "streetview-2017-north-return.png"],
+  "court": {"stationMargin": 1.6, "lobbyDepth": 2.5, "maxReach": 8.2},
+  "planters": {"outsidePanel": 4.5, "outset": 3.1, "width": 5.1, "depth": 1.65, "rimHeight": 0.68},
+  "northRail": {"edge": [[114.25,-56.5],[114.55,-64],[115.75,-73],[116.28,-77.2]], "height": 0.93, "maxPostSpacing": 2.25},
+  "northTrees": [
+    {"id":"G-N01","x":117.8,"z":-71.5,"height":13,"radius":3.5,"species":"pine"},
+    {"id":"G-N02","x":121.2,"z":-65.5,"height":14,"radius":4.3,"species":"oak"},
+    {"id":"G-N03","x":125,"z":-60.5,"height":12,"radius":3.2,"species":"pine"},
+    {"id":"G-N04","x":128.7,"z":-66.5,"height":15,"radius":4.1,"species":"oak"},
+    {"id":"G-N05","x":133.6,"z":-72,"height":13,"radius":3.3,"species":"pine"}
+  ]
+}

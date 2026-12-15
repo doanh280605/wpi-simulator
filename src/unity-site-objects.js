@@ -12,10 +12,14 @@ const S=bounded?{...sourcePlan,southRetaining:bounded.wall,paving:sourcePlan.pav
 // the 360mm retaining wall thickness; the upper planting west of it is intact.
 const origin=unityPoint(0,0),axis=unityPoint(1,0),UX=axis[0]-origin[0],UZ=axis[2]-origin[2],N=UX*UX+UZ*UZ;
 const siteLocal=(x,z)=>[((x-origin[0])*UX+(z-origin[2])*UZ)/N,(-(x-origin[0])*UZ+(z-origin[2])*UX)/N];
+const gradeBounds=[[-53,-27,-20,17],...(S.finishedGrade.localFills??[]).map(({ring,featherMetres:f})=>{
+ const u=ring.map(p=>p[0]),v=ring.map(p=>p[1]);return [Math.min(...u)-f,Math.min(...v)-f,Math.max(...u)+f,Math.max(...v)+f];
+})];
+const touchesGrade=q=>gradeBounds.some(([u0,v0,u1,v1])=>Math.max(...q.map(p=>p[0]))>=u0&&Math.min(...q.map(p=>p[0]))<=u1&&Math.max(...q.map(p=>p[1]))>=v0&&Math.min(...q.map(p=>p[1]))<=v1);
 const smooth=(a,b,x)=>{const t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);};
 export function createUnityFinishedGrade(nativeHeight,upper){
  const F=S.finishedGrade,path=F.wallPathUV??S.retaining.extensionUV;
- const terrace=S.paving[0].ring,landing=upper+.012;
+ const landing=upper+.012;
  const terraceWeightFor=(u,v,s)=>{const terrace=s.ring;
   // The south dining terrace must never raise earth beneath the suspended
   // pavilion. Its outer backing stops INSIDE the retaining wall thickness.
@@ -38,21 +42,35 @@ export function createUnityFinishedGrade(nativeHeight,upper){
  // Back the full-width final tread and its adjoining footway. A centre-only
  // patch leaves the cross-slope stair's high edge hanging over the junction.
  const southLanding=(u,v)=>1-smooth(0,.55,Math.hypot(Math.max(-47-u,0,u+44.6),Math.max(-20.3-v,0,v+17.8)));
- // User-marked fills share one polygon and level across soil, plants and feet.
- const fill=(u,v,y,support=false)=>{for(const p of F.localFills??[]){
+ // Blend finished soil once. The paving datum is an offset from that soil.
+ const grade=(x,z,support)=>{
+  const [u,v]=siteLocal(x,z),base=baseFinished(x,z);
+  const y=base+Math.max(0,upper-.27-base)*southLanding(u,v);
+  let offset=.05-.075*Math.max(terraceWeight(u,v),approachWeight(u,v)),soil=y-offset;
+  for(const p of F.localFills??[]){
   let inside=false,distance=Infinity;
   for(let i=0,j=p.ring.length-1;i<p.ring.length;j=i++){
    const a=p.ring[j],b=p.ring[i],dx=b[0]-a[0],dv=b[1]-a[1],t=Math.max(0,Math.min(1,((u-a[0])*dx+(v-a[1])*dv)/(dx*dx+dv*dv)));
    distance=Math.min(distance,Math.hypot(u-a[0]-dx*t,v-a[1]-dv*t));
    if((a[1]>v)!==(b[1]>v)&&u<(b[0]-a[0])*(v-a[1])/(b[1]-a[1])+a[0])inside=!inside;
   }
-  const w=inside?1:1-smooth(0,p.featherMetres,distance),target=upper+p.soilRelativeUpper+(support?p.supportAboveSoil:0);
-  y+=Math.max(0,target-y)*w;
- }return y;};
- const finished=(x,z)=>{const q=siteLocal(x,z),y=baseFinished(x,z),w=southLanding(...q);return fill(...q,y+Math.max(0,upper-.27-y)*w,true);};
+   const w=inside?1:1-smooth(0,p.featherMetres,distance);
+   if(w===0)continue;
+   let target=upper+p.soilRelativeUpper;
+   const edge=p.footwayTransition;
+   if(edge&&u<edge.fullGradeU){
+    const [px,,pz]=unityPoint(edge.footwaySampleU,v),contact=nativeHeight(px,pz)-.04;
+    target=contact+(target-contact)*smooth(edge.edgeU,edge.fullGradeU,u);
+   }
+   soil+=Math.max(0,target-soil)*w;
+   offset+=(p.supportAboveSoil-offset)*w;
+  }
+  return support?soil+offset:soil;
+ };
+ const finished=(x,z)=>grade(x,z,true);
  finished.approachY=approachY;
- finished.pavingResolution=triangle=>{const q=triangle.map(p=>siteLocal(...p));return Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17?.25:Infinity;};
- finished.soilHeight=(x,z)=>{const q=siteLocal(x,z),t=Math.max(terraceWeight(...q),approachWeight(...q));return fill(...q,finished(x,z)-.05+.075*t);};
+ finished.pavingResolution=triangle=>touchesGrade(triangle.map(p=>siteLocal(...p)))?.25:Infinity;
+ finished.soilHeight=(x,z)=>grade(x,z,false);
  finished.datum=nativeHeight.datum;finished.source={...S.finishedGrade,terrace:'Backed terrace; outer downhill connection blends over4m, inner retaining/approach margins retain0.75m blend; source DEM unchanged'};finished.native=nativeHeight;finished.cutWeight=(x,z)=>Math.max(weight(...siteLocal(x,z)),terraceWeight(...siteLocal(x,z)));
  return finished;
 }
@@ -69,8 +87,7 @@ export function applyUnityFinishedGradeGeometry(source,finishedHeight){
  };
  const count=oldIndex?.count??pos.count;
  for(let k=0;k<count;k+=3){const ids=[0,1,2].map(j=>oldIndex?oldIndex.getX(k+j):k+j),p=ids.map(vertex),q=p.map(p=>siteLocal(p.x,p.z));
-  // Only triangles intersecting the small source-derived wall strip are refined.
-  const touch=Math.max(...q.map(p=>p[0]))>=-53&&Math.min(...q.map(p=>p[0]))<=-20&&Math.max(...q.map(p=>p[1]))>=-27&&Math.min(...q.map(p=>p[1]))<=17;
+  const touch=touchesGrade(q);
   if(touch)emit(...p,3);else indices.push(...ids);
  }
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(positions,3));if(uv)g.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));g.setIndex(indices);g.computeVertexNormals();g.userData={...source.userData,finishedGrade:'FG01',addedRefinedTriangles:addedTriangles,rawDEMUnmodified:true};return g;

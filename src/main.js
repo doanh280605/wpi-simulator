@@ -7,7 +7,7 @@ import {createMouseLook} from './mouse-look.js';
 
 const $=id=>document.getElementById(id);
 const canvas=$('scene'),scene=new THREE.Scene();
-const state={playing:false,ready:false,walked:0,riding:null,bikeTransition:null,waypoint:null,quality:'auto',sensitivity:.0035,sound:false};
+const state={playing:false,ready:false,walked:0,riding:null,bikeTransition:null,waypoint:null,quality:'auto',sensitivity:.0025,sound:false};
 let saved={};try{saved=JSON.parse(localStorage.getItem('boynton-hill-profile')||'{}');}catch{}
 const profile={name:typeof saved.name==='string'?saved.name.slice(0,24):'Visitor',color:saved.color||'#923d3b',skin:saved.skin||'#c2916e'};
 const localUnityStart=window.__CAMPUS_START__==='unity'||(location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')&&new URLSearchParams(location.search).get('start')==='unity';
@@ -25,9 +25,16 @@ if(gordonStart)lookYaw=-Math.PI/2;
 let panelType='',audioContext=null,windGain=null;
 let pendingRoom=location.hash.startsWith('#room=')?location.hash.slice(6):'';
 const mouseLook=createMouseLook(canvas,{
-  enabled:()=>state.playing&&!$('panel').open,
+  playing:()=>state.playing,
+  dialog:$('panel'),
+  clearInput:()=>{keys.clear();jumpPending=false;velocity.x=velocity.z=0;},
+  onState:mode=>{
+    document.body.classList.toggle('mouse-captured',mode==='captured');
+    $('resume-capture').hidden=!state.playing||mode!=='awaiting-capture';
+  },
   onMove:(dx,dy)=>{lookYaw-=dx*state.sensitivity;lookPitch=THREE.MathUtils.clamp(lookPitch+dy*state.sensitivity,-.15,.9);},
-  onUnlock:()=>{if(state.playing&&!$('panel').open)settingsPanel();},
+  onPause:settingsPanel,
+  onResume:()=>closePanel({capturePointer:true}),
 });
 
 function fatal(message){$('fatal-message').textContent=message;$('fatal').hidden=false;}
@@ -36,9 +43,9 @@ function saveProfile(){try{localStorage.setItem('boynton-hill-profile',JSON.stri
 function progress(n,text){$('loading-bar').style.width=n+'%';$('loading-progress').setAttribute('aria-valuenow',String(n));$('loading-text').textContent=text;return new Promise(resolve=>{let done=false;const finish=()=>{if(!done){done=true;resolve();}};requestAnimationFrame(()=>requestAnimationFrame(finish));setTimeout(finish,document.hidden?0:100);});}
 const loadTimer=setTimeout(()=>{if(!state.ready)$('loading-text').textContent='Still shaping the hill. The first visit takes a moment…';},12000);
 function escapeHTML(s){const el=document.createElement('span');el.textContent=s;return el.innerHTML;}
-function closePanel({capturePointer=false}={}){if($('panel').open)$('panel').close();panelType='';document.body.classList.remove('panel-open');keys.clear();mouseLook.reset();if(capturePointer)mouseLook.capture();}
+function closePanel({capturePointer=false}={}){if($('panel').open)$('panel').close();panelType='';document.body.classList.remove('panel-open');keys.clear();mouseLook.reset();mouseLook.sync();if(capturePointer)mouseLook.capture();}
 function openPanel(type,markup){keys.clear();jumpPending=false;panelType=type;$('panel').dataset.panel=type;$('panel-kicker').textContent=({settings:'Settings',map:'Campus map',friends:'Friends',customize:'Character',credits:'Credits'})[type]||type;$('panel-content').innerHTML=markup;document.body.classList.add('panel-open');if(!$('panel').open)$('panel').showModal();mouseLook.release();}
-function begin({capturePointer=false}={}){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;localAvatar.root.position.set(p.x,world.height(p.x,p.z),p.z);player.y=localAvatar.root.position.y;world.footMotion.reset(player,false);jumpPending=false;lookYaw=gordonStart?-Math.PI/2:localUnityStart?-1.5:-.65;lookPitch=.12;localAvatar.root.visible=true;if(capturePointer)mouseLook.capture();if(pendingRoom){room.open(pendingRoom,false);pendingRoom='';}}
+function begin({capturePointer=false}={}){if(!state.ready)return;closePanel();state.playing=true;document.body.classList.add('playing');$('title-screen').hidden=true;$('hud').hidden=false;const p=world.collision.safeSpot(SPAWN.x,SPAWN.z);player.x=p.x;player.z=p.z;localAvatar.root.position.set(p.x,world.height(p.x,p.z),p.z);player.y=localAvatar.root.position.y;world.footMotion.reset(player,false);jumpPending=false;lookYaw=gordonStart?-Math.PI/2:localUnityStart?-1.5:-.65;lookPitch=.12;localAvatar.root.visible=true;mouseLook.sync();if(capturePointer)mouseLook.capture();if(pendingRoom){room.open(pendingRoom,false);pendingRoom='';}}
 
 const room=new CampusRoom(event=>{
   if(event.type==='status'||event.type==='error'){
@@ -77,7 +84,7 @@ function customizePanel(){
   document.querySelectorAll('[data-top]').forEach(b=>b.onclick=()=>{profile.color=b.dataset.top;localAvatar.setColor(profile.color);customizePanel();});
   document.querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{profile.skin=b.dataset.skin;localAvatar.setSkin(profile.skin);customizePanel();});
   $('custom-name').oninput=e=>profile.name=e.target.value.slice(0,24)||'Visitor';
-  $('save-look').onclick=()=>{saveProfile();closePanel();if(!state.playing)begin();};
+  $('save-look').onclick=()=>{saveProfile();if(state.playing)closePanel({capturePointer:true});else begin({capturePointer:true});};
 }
 function settingsPanel(){
   openPanel('settings',`<div class="settings-tabs" role="tablist" aria-label="Settings sections"><button role="tab" aria-selected="true" aria-controls="settings-controls" id="tab-controls">Controls</button><button role="tab" aria-selected="false" aria-controls="settings-display" id="tab-display">Display</button><button role="tab" aria-selected="false" aria-controls="settings-online" id="tab-online">Online</button></div><section id="settings-controls" role="tabpanel" aria-labelledby="tab-controls"><h2 class="settings-section-title">Movement</h2><div class="control-row"><span>Forward</span><kbd>W</kbd></div><div class="control-row"><span>Back</span><kbd>S</kbd></div><div class="control-row"><span>Left</span><kbd>A</kbd></div><div class="control-row"><span>Right</span><kbd>D</kbd></div><div class="control-row"><span>Sprint</span><kbd>Shift</kbd></div><div class="control-row"><span>Jump / steer in air</span><kbd>Space / WASD</kbd></div><h2 class="settings-section-title">Bike</h2><div class="control-row"><span>Get on / off</span><kbd>E</kbd></div><h2 class="settings-section-title">Camera</h2><div class="control-row"><span>Look around</span><kbd>Mouse</kbd></div><div class="control-row"><span>Zoom</span><kbd>Scroll</kbd></div><h2 class="settings-section-title">World</h2><div class="control-row"><span>Open map</span><kbd>M</kbd></div><div class="control-row"><span>Wave</span><kbd>Q</kbd></div><div class="control-row"><span>Friends & chat</span><kbd>P</kbd></div></section><section id="settings-display" role="tabpanel" aria-labelledby="tab-display" hidden><div class="field"><label for="quality">Picture quality</label><select id="quality"><option value="auto">Auto</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></div><div class="field"><label for="look-speed">Look sensitivity</label><input id="look-speed" type="range" min="1" max="7" step=".5" value="${state.sensitivity*1000}"></div><button class="panel-action alt" id="sound-toggle">Ambient sound: ${state.sound?'On':'Off'}</button></section><section id="settings-online" role="tabpanel" aria-labelledby="tab-online" hidden><button class="panel-action alt" id="settings-friends">Friends & chat</button><p class="small-note">${room.active?'Room '+escapeHTML(room.room):'Exploring solo'}</p></section><div class="settings-actions"><button class="panel-action" id="resume">Resume</button><button class="panel-action alt" id="return-title">Main menu</button><button class="text-button" id="edit-look">Character</button><button class="text-button" id="settings-credits">Credits</button></div>`);
@@ -99,7 +106,7 @@ function mapPanel(){
   function list(query=''){
     const list=$('building-list');list.replaceChildren();
     for(const b of world.data.landmarks.filter(b=>b.name.toLowerCase().includes(query.toLowerCase()))){
-      const button=document.createElement('button'),name=document.createElement('span'),distance=document.createElement('small');name.textContent=b.name;distance.textContent=Math.round(Math.hypot(b.x-player.x,b.z-player.z))+' m';button.append(name,distance);button.onclick=()=>{state.waypoint=b;closePanel();toast(b.name+' marked on your map.');};list.append(button);
+      const button=document.createElement('button'),name=document.createElement('span'),distance=document.createElement('small');name.textContent=b.name;distance.textContent=Math.round(Math.hypot(b.x-player.x,b.z-player.z))+' m';button.append(name,distance);button.onclick=()=>{state.waypoint=b;closePanel({capturePointer:true});toast(b.name+' marked on your map.');};list.append(button);
     }
     if(!list.children.length){const p=document.createElement('p');p.className='small-note';p.textContent='No buildings match. Try another name.';list.append(p);}
   }
@@ -134,12 +141,12 @@ const rideModel=bicycle();rideModel.visible=false;rideModel.userData.transient=t
 function update(dt,time){
   elapsed+=dt;let moved=0;
   if(!Number.isFinite(player.y)){player.y=world.height(player.x,player.z);world.footMotion.reset(player,false);}
-  if(state.bikeTransition&&state.playing&&!$('panel').open){
+  if(state.bikeTransition&&mouseLook.mode()==='captured'){
     const t=state.bikeTransition;t.remaining=Math.max(0,t.remaining-dt);const f=1-t.remaining/.6,e=f*f*(3-2*f);velocity.x=velocity.z=0;
     world.collision.move(player,t.from.x+(t.to.x-t.from.x)*e-player.x,t.from.z+(t.to.z-t.from.z)*e-player.z);
     player.y=world.height(player.x,player.z,player.y);world.footMotion.reset(player,false);jumpPending=false;
     if(t.remaining===0)state.bikeTransition=null;
-  }else if(state.playing&&!$('panel').open){
+  }else if(mouseLook.mode()==='captured'){
     let forward=Number(keys.has('KeyW')||keys.has('ArrowUp'))-Number(keys.has('KeyS')||keys.has('ArrowDown'));
     let side=Number(keys.has('KeyD')||keys.has('ArrowRight'))-Number(keys.has('KeyA')||keys.has('ArrowLeft'));
     const norm=Math.hypot(side,forward),sprint=keys.has('ShiftLeft')||keys.has('ShiftRight');
@@ -204,25 +211,26 @@ function renderFrame(time){const dt=Math.min(.05,Math.max(.001,(time-lastFrame)/
 function resize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);}
 function isInput(){return ['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);}
 window.addEventListener('keydown',e=>{
-  if(e.code==='Escape'){keys.clear();if($('panel').open){e.preventDefault();closePanel({capturePointer:true});}else if(state.playing&&!document.pointerLockElement)settingsPanel();return;}
   if(isInput())return;
-  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();
   if($('panel').open)return;
-  keys.add(e.code);if(e.repeat||!state.ready)return;
-  if(e.code==='KeyM')mapPanel();if(e.code==='KeyP')friendsPanel();
+  if(!e.repeat&&state.ready){if(e.code==='KeyM')mapPanel();if(e.code==='KeyP')friendsPanel();}
+  if(mouseLook.mode()!=='captured')return;
+  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault();
+  if(e.repeat||!state.ready)return;
+  keys.add(e.code);
   if(e.code==='Space'&&state.playing&&!state.riding&&!state.bikeTransition)jumpPending=true;
   if(e.code==='KeyE'&&state.playing)interact();
   if(e.code==='KeyQ'&&state.playing){wavePending=true;room.wave();}
-  if(e.code==='KeyF'&&state.playing)mouseLook.capture();
 });
-window.addEventListener('keyup',e=>keys.delete(e.code));window.addEventListener('blur',()=>{keys.clear();jumpPending=false;});
-canvas.addEventListener('wheel',e=>{if(!state.playing)return;e.preventDefault();cameraDistance=THREE.MathUtils.clamp(cameraDistance+e.deltaY*.006,2.5,11);},{passive:false});
+window.addEventListener('keyup',e=>keys.delete(e.code));
+canvas.addEventListener('wheel',e=>{if(mouseLook.mode()!=='captured')return;e.preventDefault();cameraDistance=THREE.MathUtils.clamp(cameraDistance+e.deltaY*.006,2.5,11);},{passive:false});
 window.addEventListener('resize',resize);window.addEventListener('beforeunload',()=>room.close());
-$('close-panel').onclick=()=>closePanel({capturePointer:true});$('panel').addEventListener('cancel',e=>{e.preventDefault();closePanel({capturePointer:true});});
+$('close-panel').onclick=()=>closePanel({capturePointer:true});
+$('resume-capture').onclick=()=>mouseLook.capture();
 $('play').onclick=()=>begin({capturePointer:true});
 $('minimap-button').onclick=mapPanel;$('open-settings').onclick=settingsPanel;
 function creditsPanel(){openPanel('credits',`<h2 class="panel-title">A place we know.</h2><p class="panel-intro">An independent, unofficial interpretation of Worcester Polytechnic Institute. Not affiliated with or endorsed by WPI.</p><p class="small-note">Map geometry © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. Terrain: USGS 3DEP, public domain. Campus layout checked against WPI’s official campus directory. Buildings are stylized; unmeasured heights and architectural details are estimates. Exterior exploration only.</p><p class="small-note">Three.js 0.180.0 and PeerJS 1.5.5, MIT licenses. Original procedural models, tree meshes and authored character poses. Unity masonry uses a prepared material crop from WPI Canto photography; source credit: Worcester Polytechnic Institute. No third-party map tiles or building models are used.</p><p class="small-note">Multiplayer uses PeerJS’s public signaling service. Movement, display name, avatar color, waves and chat are sent to room participants. Room data is not saved by this site.</p><div class="button-row"><button class="panel-action" id="credits-close">Back to campus</button></div>`);}
-$('panel-content').addEventListener('click',e=>{if(e.target.id==='credits-close')closePanel();});
+$('panel-content').addEventListener('click',e=>{if(e.target.id==='credits-close')closePanel({capturePointer:true});});
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();fatal('The graphics connection was interrupted. Reload to return to campus.');});
 window.addEventListener('error',e=>{if(!state.ready)fatal(e.message||'The campus could not open. Please reload.');});
 

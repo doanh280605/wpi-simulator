@@ -6,7 +6,8 @@ import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {DATA_SCHEMA,validateDataPack} from '../src/data-pack.js';
 const root=path.resolve(import.meta.dirname,'..');process.chdir(root);
-const out='labs/gordon-r07';await mkdir(out,{recursive:true});
+const release=process.argv.includes('--release');
+const out='labs/gordon-feedback-2026-12-14';await mkdir(out,{recursive:true});
 const hash=s=>createHash('sha256').update(s).digest('hex'),inline=s=>s.replace(/<\/script/gi,'<\\/script');
 const data={world:JSON.parse(await readFile('data/world.json')),terrain:JSON.parse(await readFile('data/terrain.json'))};
 for(const d of Object.values(data)){d.schemaVersion=DATA_SCHEMA;delete d.packId;}
@@ -27,7 +28,8 @@ for(const before of (process.argv.includes('--release')?[false]:[true,false])){
  const file=before?'baseline.html':'WPI-Simulator-Gordon.html';await writeFile(out+'/'+file,html);
  if(!before)await writeFile(out+'/index.html',html);
  const sources={};for(const name of Object.keys(result.metafile.inputs).filter(n=>!n.startsWith('<')))sources[name]=hash(await readFile(name));
+ for(const name of ['index.html','src/style.css','data/world.json','data/terrain.json','data/facade-photo-sources.json','vendor/peerjs.min.js','tools/gordon-r07-review.js',...Object.keys(treeTextures).map(n=>'assets/trees/'+n+'.webp'),...Object.values(JSON.parse(await readFile('data/facade-photo-sources.json'))).map(s=>'assets/facades/'+s.file),'assets/facades/unity-masonry.png'])sources[name]=hash(await readFile(name));
  identities.push({variant:label,file,htmlSHA256:hash(html),bundleSHA256:hash(script),bytes:Buffer.byteLength(html),packId:id,sources});
 }
-await writeFile(out+'/identity.json',JSON.stringify({scope:'Local Gordon south continuation only; no deployment',revision:7,variants:identities},null,2)+'\n');
+await writeFile(out+'/identity.json',JSON.stringify({scope:release?'Gordon feedback release':'Local Gordon south continuation',revision:release?8:7,variants:identities},null,2)+'\n');
 console.log(JSON.stringify(identities.map(({variant,file,htmlSHA256,bundleSHA256,bytes})=>({variant,file,htmlSHA256,bundleSHA256,bytes}))));

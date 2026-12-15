@@ -8,7 +8,7 @@ export function createFoliage(scene,data,height,collision,localTrees=[]){
  const profiles=data.treeProfiles||data.trees.map(([x,z])=>({x,z,height:7,radius:2.4}));
  for(const p of profiles)if(!collision.blocked(p.x,p.z,.7)&&!authored.some(a=>Math.hypot(a.x-p.x,a.z-p.z)<4.5))trees.push(p);
  trees.push(...authored);
- const world={trees:trees.map(p=>[p.x,p.z]),treeData:trees.map((p,i)=>({...p,id:'WPI-'+i,base:p.baseY??height(p.x,p.z)}))};
+ const world={trees:trees.map(p=>[p.x,p.z]),treeData:trees.map((p,i)=>({...p,id:p.id??'WPI-'+i,rootContact:p.baseY!==undefined,base:p.baseY??height(p.x,p.z)}))};
  const group=new THREE.Group();group.name='WPI trees';scene.add(group);
  const textures=new Map(),loader=new THREE.TextureLoader(),loads=[];
  const texture=name=>{

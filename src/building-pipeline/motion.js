@@ -3,7 +3,7 @@ import {EYE_HEIGHT,PLAYER_RADIUS} from './collision.js';
 // Metres and seconds in the retained WPI frame. Vertical units are unchanged
 // by the scene's horizontal projection adapter. Nominal flat-ground jump:
 // h=v²/(2g)=0.767m; flight=2v/g=0.568s. Animation never changes these values.
-export const MOTION=Object.freeze({walkSpeed:1.65,runSpeed:4.6,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:4.6,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
+export const MOTION=Object.freeze({walkSpeed:1.9,runSpeed:5.2,jumpImpulse:5.4,gravity:19,terminalSpeed:46,airAcceleration:7.5,airSpeed:5.2,maxStep:.5,landingMargin:.015,maxDt:.1,substep:1/120,stride:.24});
 
 // Speeds are WPI playtest tuning; Harvard immediate input/sweep algorithms remain.
 // Harvard ground-motion's body sweep → bounded step lift → down-sweep support

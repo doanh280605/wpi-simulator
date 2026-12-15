@@ -1,5 +1,7 @@
-import {box,prism} from './realism-kit.js';
+import {box,prism,quad} from './realism-kit.js';
 import {buildGordonSouth} from './gordon-south.js';
+import {buildGordonSite} from './gordon-site.js';
+import {buildGordonArtwork} from './gordon-art.js';
 
 // Gordon is embedded in the hillside. The Quad reaches the SECOND floor;
 // a median-footprint pad is not the main entrance elevation.
@@ -20,10 +22,17 @@ function chainTools(points,normalSign=1){
       s-=length;
     }
   }
-  return {total,at};
+  const breaks=lengths.map((_,i)=>lengths.slice(0,i+1).reduce((a,b)=>a+b,0)).slice(0,-1);
+  function surfacePoint(s,y,offset){
+    const p=at(s),joint=breaks.find(station=>Math.abs(station-s)<1e-6);
+    if(joint===undefined)return [p.x+p.nx*offset,y,p.z+p.nz*offset];
+    const a=at(joint-.001),b=at(joint+.001),scale=offset/(1+a.nx*b.nx+a.nz*b.nz);
+    return [p.x+(a.nx+b.nx)*scale,y,p.z+(a.nz+b.nz)*scale];
+  }
+  return {total,at,breaks,surfacePoint};
 }
 
-export function buildGordonLibrary(ctx,b){
+export function buildGordonLibrary(ctx,b,data,height,artGroup){
   const y=b.ground,entry=y+GORDON_ENTRY_OFFSET,top=y+17.46;
   // Use the real bowed ground outline. The long west front runs from the
   // northwest corner around the curve to the southwest corner.
@@ -46,7 +55,7 @@ export function buildGordonLibrary(ctx,b){
   // Keep retained slab/base edges behind the new south wall, instead of
   // coplanar with its outer brick skin. No terrain/support polygon is moved.
   const slabPoints=points.map((p,i)=>i>=14&&i<=20?[p[0]+.05,p[1]-.34]:p);
-  for(const level of [.15,4.37,8.52,12.83,17.25])prism(ctx,slabPoints,y+level,.19,'masonry',level===17.25?'#a4a59c':'#b9b9ab');
+  for(const level of [.15,4.37,8.52,12.83,17.25])prism(ctx,slabPoints,y+level-(level===GORDON_ENTRY_OFFSET?.19:0),.19,'masonry',level===17.25?'#a4a59c':'#b9b9ab');
   prism(ctx,slabPoints,y+.2,3.55,'masonry','#b9b8ab');
   const cx=130.3,cz=-25.1;
   const core=points.map(p=>[cx+(p[0]-cx)*.47,cz+(p[1]-cz)*.61]);
@@ -83,10 +92,18 @@ export function buildGordonLibrary(ctx,b){
   // Main Quad face: its broad blank wall is the library's defining feature.
   // Recess the glass lobby 2.5 metres behind the precast field and soffit.
   const friezeBase=entry+3.28,friezeTop=top-.06;
-  strip(blankStart,blankEnd,friezeBase,friezeTop-friezeBase,.57,'masonry',CONCRETE,-.10);
+  const stations=[blankStart,...front.breaks.filter(s=>s>blankStart&&s<blankEnd),blankEnd];
+  const panel=(s,y,offset=.195)=>front.surfacePoint(s,y,offset);
+  for(let i=1;i<stations.length;i++){
+    const [a,c]=[stations[i-1],stations[i]];
+    quad(ctx,[panel(a,friezeBase),panel(c,friezeBase),panel(c,friezeTop),panel(a,friezeTop)],'masonry',CONCRETE);
+  }
+  for(const [s,side] of [[blankStart,-1],[blankEnd,1]]){
+    const edge=[panel(s,friezeBase),panel(s,friezeTop),panel(s,friezeTop,-.39),panel(s,friezeBase,-.39)];
+    quad(ctx,side<0?edge:edge.reverse(),'masonry',CONCRETE);
+  }
   strip(blankStart,blankEnd,entry+3.12,.2,3.2,'masonry','#c9c7b8',-1.15);
   strip(blankStart-.22,blankEnd+.22,friezeBase-.12,.2,.79,'masonry','#e1ddcf',.02);
-  strip(blankStart,blankEnd,entry-.07,.2,3.0,'masonry','#b9b7a9',-1.05);
   const nPanels=9;
   for(let i=1;i<nPanels;i++)frontBox(blankStart+span*i/nPanels,(friezeBase+friezeTop)/2,.012,friezeTop-friezeBase,.012,'masonry','#bcbbae',.194);
   for(let row=1;row<4;row++)strip(blankStart,blankEnd,friezeBase+(friezeTop-friezeBase)*row/4,.012,.012,'masonry','#bcbbae',.199);
@@ -122,17 +139,6 @@ export function buildGordonLibrary(ctx,b){
   strip(0,L,top-.12,.48,.55,'masonry',BRICK,0,1);
   strip(0,L,top+.36,.11,.69,'metal','#909184',.03);
 
-  // Forecourt is at the Quad/entry elevation, not at the lower street base.
-  strip(blankStart-1.6,blankEnd+1.6,entry-.18,.15,7.3,'masonry','#bdbbab',3.3,0,1.7);
-  b.landscapeTrees=[];
-  for(const s of [blankStart-4.5,blankEnd+4.5]){
-    frontBox(s,entry+.36,5.1,.8,1.65,'masonry',BRICK,3.1,1);
-    frontBox(s,entry+.8,5.24,.13,1.77,'masonry','#c9c7b6',3.1);
-    frontBox(s,entry+.85,4.72,.05,1.3,'masonry','#464b37',3.1);
-    const p=front.at(s);
-    b.landscapeTrees.push({x:p.x+p.nx*3.1,z:p.z+p.nz*3.1,baseY:entry+.87,height:4.5,radius:1.4,color:'#702b3d',source:'current exterior photo'});
-  }
-
   // Clean setback upper roof volumes: their positions/heights are supported by
   // classified roof-return plateaus. Historic entrance photo12 also shows the
   // clerestory above the front parapet. This is not an inflated surface envelope.
@@ -150,6 +156,11 @@ export function buildGordonLibrary(ctx,b){
 
   b.visualModel='gordon-r07-south-continuation';
   b.visualHeight=21.65;
+  if(!height)return;
+  const site=buildGordonSite(ctx,data,height,{front,blankStart,blankEnd,entry});
+  b.landscapeTrees=site.trees;
+  const art=buildGordonArtwork(artGroup,front,{middle,bottom:friezeBase,top:friezeTop});
+  return {site,art,front,entry,middle};
 }
 
 export const gordonReview={

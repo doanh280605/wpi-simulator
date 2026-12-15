@@ -270,7 +270,7 @@ export function addCanopy(T,group,world,texture,compact=false){
     const dims=treeSize(info,index);
     const rng=seeded(dims.seed^129211),key=garden?'Kirkland garden beech':dims.type+'-'+dims.variant,angle=rng()*TAU;
     const base=inventoryTreeBase(info);
-    const t={...dims,x,z,angle,key,base,tint:tintFor(T,dims.type,rng,info.species||'')};
+    const t={...dims,x,z,angle,key,base,rootContact:info.rootContact===true,tint:tintFor(T,dims.type,rng,info.species||'')};
     // Negative WPI elevations are ordinary hillside terrain, not Pusey purple.
     const tx=Math.floor(x/tileSize),tz=Math.floor(z/tileSize),fk=tileKey(tx,tz);
     if(!farTiles.has(fk))farTiles.set(fk,{cx:(tx+.5)*tileSize,cz:(tz+.5)*tileSize,trees:[]});
@@ -340,7 +340,11 @@ export function addCanopy(T,group,world,texture,compact=false){
       prepare(form,form.rows.length);
       const [wood,leaf]=form.meshes,ratio=wood.geometry.attributes.stemScale;
       for(const [i,t] of form.rows.entries()){
-        dummy.position.set(t.x,t.base+.09,t.z);dummy.scale.set(t.radius,t.height,t.radius);
+        // Surveyed/placed contacts seat the lowest emitted wood vertex in soil.
+        const woodGeometry=wood.geometry;
+        if(!woodGeometry.boundingBox)woodGeometry.computeBoundingBox();
+        const root=t.rootContact?-woodGeometry.boundingBox.min.y*t.height-.035:.09;
+        dummy.position.set(t.x,t.base+root,t.z);dummy.scale.set(t.radius,t.height,t.radius);
         dummy.rotation.set(0,t.angle,0);dummy.updateMatrix();
         for(const m of form.meshes)m.setMatrixAt(i,dummy.matrix);
         leaf.setColorAt(i,t.tint);
