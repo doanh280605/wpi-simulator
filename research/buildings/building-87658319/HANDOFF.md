@@ -21,3 +21,8 @@ The user explicitly takes over visual review and declines further agent checks t
 ## December11 Gordon publication completed
 
 Gordon south continuation is pushed to GitHub main at `e0404e7c11c26ba070ce8bdf8a6e22513c4e936f` and published to https://wpisimulator.netlify.app/gordon.html (Netlify `6b1cf3a3764dbc8ef7469705`). Root also starts at Gordon; unity-daylight.html preserves the Unity start. Receipt: `research/gordon-hosted-2026-12-11/deployment-receipt.json`. Exact public release metadata matches the packaged commit/bundle identity. This supersedes earlier local-only/no-deployment wording for this bounded release. The user owns simulation visual review; do not request the same sketch approval or run automatic visual checks. Hidden repeated facade details remain user-directed estimates.
+
+
+## December 14 Gordon feedback release
+
+The bounded feedback corrections are live at [Gordon](https://wpisimulator.netlify.app/gordon.html), with [daylight](https://wpisimulator.netlify.app/gordon-daylight.html), [night](https://wpisimulator.netlify.app/gordon-night.html) and [Unity daylight](https://wpisimulator.netlify.app/unity-daylight.html) review pages. The normal Gordon page follows the Worcester clock. Runtime commit `f6b58f10478c6f8988d236379ac2bdafbcf054f1` is on main. Public production release metadata matches the packaged bundle. Details and focused results are in `research/gordon-feedback-2026-12-14/REVIEW.md` and `research/gordon-hosted-2026-12-14/deployment-receipt.json`. The user owns visual acceptance of the filled lawn, controls, entrance joins, artwork, and hillside landscaping.
