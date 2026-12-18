@@ -108,10 +108,25 @@ export function buildGordonLibrary(ctx,b,data,height,artGroup){
   for(let i=1;i<nPanels;i++)frontBox(blankStart+span*i/nPanels,(friezeBase+friezeTop)/2,.012,friezeTop-friezeBase,.012,'masonry','#bcbbae',.194);
   for(let row=1;row<4;row++)strip(blankStart,blankEnd,friezeBase+(friezeTop-friezeBase)*row/4,.012,.012,'masonry','#bcbbae',.199);
 
+  const lobbyDepth=-2.48,wingDepth=-.44,threshold=entry+.12,soffit=entry+3.18;
   const lobbyBays=Math.round(span/1.35);
+  function facadeBand(start,end,bottom,head,depth,surface,color){
+    const breaks=[start,...front.breaks.filter(s=>s>start&&s<end),end];
+    for(let i=1;i<breaks.length;i++){
+      const [a,b]=[breaks[i-1],breaks[i]];
+      quad(ctx,[panel(a,bottom,depth),panel(b,bottom,depth),panel(b,head,depth),panel(a,head,depth)],surface,color);
+    }
+  }
+  // Both ends of the recessed storefront turn back to the flanking fin bank.
+  // These masonry jambs are visible and indexed with the same triangles.
+  const base=b.foundationBottom??y-.25;
+  facadeBand(blankStart,blankEnd,base,threshold,lobbyDepth,'masonry','#a4a296');
+  for(const s of [blankStart,blankEnd]){
+    frontBox(s,(base+soffit)/2,.27,soffit-base,wingDepth-lobbyDepth+.18,'masonry','#c9c5b6',(lobbyDepth+wingDepth)/2);
+  }
   for(let j=0;j<lobbyBays;j++){
-    const a=blankStart+span*j/lobbyBays,c=blankStart+span*(j+1)/lobbyBays,s=(a+c)/2;
-    frontBox(s,entry+1.61,c-a-.04,3.04,.025,'glass',j%4===0?'#4d6a70':'#72939a',-2.48);
+    const a=blankStart+span*j/lobbyBays,c=blankStart+span*(j+1)/lobbyBays;
+    facadeBand(a,c,threshold,soffit,lobbyDepth,'glass',j%4===0?'#4d6a70':'#72939a');
   }
   for(let j=0;j<=lobbyBays;j++)frontBox(blankStart+span*j/lobbyBays,entry+1.65,.066,3.16,.12,'metal',FRAME,-2.44);
   for(const level of [.16,2.48,3.18])strip(blankStart,blankEnd,entry+level,.065,.12,'metal',FRAME,-2.43);
@@ -131,7 +146,7 @@ export function buildGordonLibrary(ctx,b,data,height,artGroup){
     const n=Math.max(3,Math.round((s1-s0)/1.65));
     for(let j=0;j<n;j++){
       const a=s0+(s1-s0)*j/n,c=s0+(s1-s0)*(j+1)/n;
-      frontBox((a+c)/2,y+10.6,c-a-.25,13.4,.035,'glass','#5e8591',-.44);
+      facadeBand(a,c,y+3.90,y+17.30,wingDepth,'glass','#5e8591');
     }
     for(let j=0;j<=n;j++)frontBox(s0+(s1-s0)*j/n,y+10.6,.33,13.4,1.13,'masonry',FINS,.13);
     for(const level of [4.34,8.52])strip(s0,s1,y+level,.2,.7,'masonry','#c3c2b5',-.16);

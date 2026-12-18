@@ -2,6 +2,10 @@
 
 These rules apply to later Codex sessions working in this repository. New explicit user instructions override older project instructions. Keep chat replies short and direct; no emojis.
 
+## Reconstruction skill
+
+For building, terrain, path, or architecture-polish work, use `$wpi-campus-reconstruction` from [the repository skill](.agents/skills/wpi-campus-reconstruction/SKILL.md). Read its `SKILL.md` at the start of the task if the skill is not already loaded. Its Harvard reference tracks the inspected upstream methods and their WPI adoption status. The current user request and target handoff control scope, review and publication.
+
 ## Read before work
 
 1. Read `research/unity-wall-stop-handoff-2026-12-07/HANDOFF-PROMPT.md` for the current wall correction. The earlier `research/unity-handoff-2026-12-04/HANDOFF-PROMPT.md` remains background for preserved geometry/jumping requirements.
@@ -49,7 +53,7 @@ Use the actual Harvard evidence workflow, adapted to WPI datasets, with the user
 - Preserve unrelated dirty work, dated evidence and frozen artifacts. Inspect current Git state; do not reset, overwrite or deploy an old build as the new model.
 - Use bounded checks appropriate to changed geometry and movement. Show matched photo comparisons and affected route traces once geometry work is authorized; avoid repeated full rebuild loops without a specific unresolved issue.
 - Jumping/air strafing is a requested WPI feature, not a verified Harvard feature. Follow the handoff's movement acceptance criteria; never fake it by animating only the avatar while its collision remains grounded.
-- No publication based solely on historical permission or this handoff. Release the concrete reviewed/tested artifact under the user's current release instruction and record its hash and URL.
+- The user requests deployment of completed simulator fixes to the existing Netlify site at https://wpisimulator.netlify.app/ so they can review the live build. Publish the bounded, tested release, confirm its public identity, and send the direct review link. Follow any newer hold or narrower user instruction. This standing preference supersedes older per-release approval notes below.
 - Update the handoff and decision record when a reviewed architectural rule changes, so future sessions inherit the correction.
 
 ## December 8 terrace and movement feedback
@@ -85,3 +89,8 @@ The latest user now requests GitHub push and publication to the existing website
 ## December11 Gordon publication completed
 
 Gordon south continuation is pushed to GitHub main at `e0404e7c11c26ba070ce8bdf8a6e22513c4e936f` and published to https://wpisimulator.netlify.app/gordon.html (Netlify `6b1cf3a3764dbc8ef7469705`). Root also starts at Gordon; unity-daylight.html preserves the Unity start. Receipt: `research/gordon-hosted-2026-12-11/deployment-receipt.json`. Exact public release metadata matches the packaged commit/bundle identity. This supersedes earlier local-only/no-deployment wording for this bounded release. The user owns simulation visual review; do not request the same sketch approval or run automatic visual checks. Hidden repeated facade details remain user-directed estimates.
+
+
+## December 14 Gordon feedback release
+
+The bounded feedback corrections are live at [Gordon](https://wpisimulator.netlify.app/gordon.html), with [daylight](https://wpisimulator.netlify.app/gordon-daylight.html), [night](https://wpisimulator.netlify.app/gordon-night.html) and [Unity daylight](https://wpisimulator.netlify.app/unity-daylight.html) review pages. The normal Gordon page follows the Worcester clock. Runtime commit `f6b58f10478c6f8988d236379ac2bdafbcf054f1` is on main. Public production release metadata matches the packaged bundle. Details and focused results are in `research/gordon-feedback-2026-12-14/REVIEW.md` and `research/gordon-hosted-2026-12-14/deployment-receipt.json`. The user owns visual acceptance of the filled lawn, controls, entrance joins, artwork, and hillside landscaping.

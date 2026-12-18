@@ -53,6 +53,34 @@ walkBoth(lawn(-47.8,-28.8),lawn(-43.2,-28.8));
 walkBoth(lawn(-44,-22.8),lawn(-44,-18.8));
 const mid=g.site.rows[Math.floor(g.site.rows.length/2)];
 walkBoth(mid[2],mid[0].map((v,i)=>i===1?v:v*.84+mid[1][i]*.16));
+// Sweep from the public recess toward the old gaps on both ends.
+const [north,south]=[g.front.total*.235,g.front.total*.765];
+const at=(s,depth,y)=>new T.Vector3(...g.front.surfacePoint(s,y,depth));
+for(const [station,sign] of [[north,-1],[south,1]]){
+  for(const recess of [-.76,-1.40,-2.26]){
+    const start=at(station-sign*.70,recess,g.entry+m.EYE_HEIGHT+.003);
+    const end=at(station+sign*.70,recess,start.y),eye=start.clone();
+    const result=collision.moveOnFoot(eye,end.clone().sub(start));
+    assert(result.wall&&eye.distanceTo(end)>.50,'Player entered through lobby return');
+    for(const elevation of [.26,1.5,2.95]){
+      const a=at(station-sign*.70,recess,g.entry+elevation);
+      const b=at(station+sign*.70,recess,g.entry+elevation);
+      const visible=new T.Raycaster(a,b.clone().sub(a).normalize(),0,a.distanceTo(b)).intersectObjects(architecture.children);
+      assert(visible.length,'Missing visible lobby return '+[station,recess,elevation]);
+    }
+  }
+}
+const doorApproach=at(g.middle+.23,-1,g.entry+m.EYE_HEIGHT+.003);
+const behindDoor=at(g.middle+.23,-3.1,doorApproach.y);
+assert(collision.moveOnFoot(doorApproach,behindDoor.clone().sub(doorApproach)).wall,'Closed entrance glass must block passage');
+assert.equal(g.site.benches.length,2);
+for(const bench of g.site.benches){
+  const point=at(bench.station,bench.outset+.05,g.entry);
+  const seat=ray(point.x,point.z,[architecture],g.entry+1,.8);
+  assert(seat&&Math.abs(seat.point.y-g.entry-.4775)<.03,'Visible bench seat missing '+bench.id);
+  const footing=ray(point.x,point.z,[architecture],g.entry+.12,.20);
+  assert(footing&&Math.abs(footing.point.y-g.entry)<.012,'Bench lacks apron support '+bench.id);
+}
 for(let i=1;i<g.site.rows.length;i++){
   const [a,b]=g.site.rows.slice(i-1,i+1);
   for(const j of [1,2]){
@@ -115,4 +143,4 @@ for(const id of ['R38','R39']){
     assert(hit?.object.material===m.unity.materials.glass,'Protected glazing obscured '+id);
   }
 }
-console.log(JSON.stringify({soilSamples,twoWayRoutes:3,forecourtSections:g.site.rows.length,verifiedTrees:g.site.trees.length,undercroft:open.pass,artwork:'day/night active and outward-facing'}));
+console.log(JSON.stringify({soilSamples,twoWayRoutes:3,blockedEntranceSweeps:7,benches:2,forecourtSections:g.site.rows.length,verifiedTrees:g.site.trees.length,undercroft:open.pass,artwork:'day/night active and outward-facing'}));

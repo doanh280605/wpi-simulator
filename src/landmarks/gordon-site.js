@@ -5,7 +5,7 @@ import {surfaceHeight} from '../walking-surfaces.js';
 import site from '../../data/gordon/site-feedback.json' with {type:'json'};
 
 export function buildGordonSite(ctx,data,height,{front,blankStart,blankEnd,entry}){
-  const soil=height.soilHeight??height, {court,planters,northRail,northTrees}=site;
+  const soil=height.soilHeight??height, {court,planters,entryBenches,northRail,northTrees}=site;
   const paved=data.groundSurfaces.filter(s=>s.material!=='grass'&&s.material!=='mulch'&&
     s.ring.some(([x,z])=>x>95&&x<140&&z>-90&&z<8));
   const covering=(x,z)=>paved.find(s=>inside(x,z,s.ring)&&!s.holes.some(r=>inside(x,z,r)));
@@ -60,6 +60,23 @@ export function buildGordonSite(ctx,data,height,{front,blankStart,blankEnd,entry
     trees.push({id:'G-P'+(i+1),x,z,baseY:soilY,height:4.5,radius:1.4,species:'crabapple',source:'artist-daylight.jpg'});
   }
 
+  // Timber seats sit on the level covered apron behind the brick planters.
+  const benches=entryBenches.map(({id,edge,inset,outset,length})=>{
+    const station=edge==='north'?blankStart+inset:blankEnd-inset;
+    const p=front.at(station);
+    const piece=(u,n,y,w,h,d,material,color)=>{
+      box(ctx,p.x+p.dx*u+p.nx*(outset+n),entry+y,p.z+p.dz*u+p.nz*(outset+n),w,h,d,material,color,p.angle);
+    };
+    for(const side of [-1,1]){
+      const u=side*(length/2-.18);
+      piece(u,0,.21,.065,.44,.42,'metal','#34302b');
+      piece(u,-.20,.46,.065,.46,.065,'metal','#34302b');
+    }
+    for(const n of [-.15,-.05,.05,.15])piece(0,n,.455,length,.045,.086,'masonry','#835331');
+    for(const y of [.62,.73,.84])piece(0,-.22,y,length,.082,.044,'masonry','#835331');
+    return {id,station,outset};
+  });
+
   let previous;
   for(let i=1;i<northRail.edge.length;i++){
     const a=northRail.edge[i-1],b=northRail.edge[i],n=Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/northRail.maxPostSpacing);
@@ -73,5 +90,5 @@ export function buildGordonSite(ctx,data,height,{front,blankStart,blankEnd,entry
   }
   const mapped=data.treeProfiles??data.trees.map(([x,z])=>({x,z}));
   trees.push(...northTrees.filter(p=>!mapped.some(t=>Math.hypot(t.x-p.x,t.z-p.z)<4.5)).map(p=>({...p,baseY:soil(p.x,p.z)})));
-  return {trees,rows};
+  return {trees,rows,benches};
 }

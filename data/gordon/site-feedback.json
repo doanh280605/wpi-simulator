@@ -4,6 +4,10 @@
   "sources": ["artist-daylight.jpg", "artist-night.jpg", "streetview-2017-north-upper-context.png", "streetview-2017-north-lower-hillside.png", "streetview-2017-north-return.png"],
   "court": {"stationMargin": 1.6, "lobbyDepth": 2.5, "maxReach": 8.2},
   "planters": {"outsidePanel": 4.5, "outset": 3.1, "width": 5.1, "depth": 1.65, "rimHeight": 0.68},
+  "entryBenches": [
+    {"id":"G-B01","edge":"north","inset":1.25,"outset":-0.66,"length":1.95},
+    {"id":"G-B02","edge":"south","inset":1.25,"outset":-0.66,"length":1.95}
+  ],
   "northRail": {"edge": [[114.25,-56.5],[114.55,-64],[115.75,-73],[116.28,-77.2]], "height": 0.93, "maxPostSpacing": 2.25},
   "northTrees": [
     {"id":"G-N01","x":117.8,"z":-71.5,"height":13,"radius":3.5,"species":"pine"},
